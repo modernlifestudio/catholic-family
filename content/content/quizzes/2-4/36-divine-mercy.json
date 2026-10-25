@@ -1,0 +1,28 @@
+{
+  "id": "quiz-divine-mercy-2-4-36",
+  "age_group": "2-4",
+  "title": "Quiz: Divine Mercy",
+  "theme": "Divine Mercy",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Divine Mercy Sunday is the",
+      "choices": [
+        "Second Sunday of Easter",
+        "First Sunday of Advent",
+        "Halloween"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Divine Mercy"
+}

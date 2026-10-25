@@ -1,0 +1,41 @@
+{
+  "id": "quiz-luminous-2-4-98",
+  "age_group": "2-4",
+  "title": "Quiz: Luminous Mysteries",
+  "theme": "Luminous Mysteries",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Includes Wedding at",
+      "choices": [
+        "Cana",
+        "Jericho",
+        "Babel"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Proposed by St. John Paul",
+      "choices": [
+        "II",
+        "I only",
+        "XXIII only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Luminous Mysteries for ages 2-4."
+}

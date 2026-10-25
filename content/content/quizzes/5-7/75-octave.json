@@ -1,0 +1,45 @@
+{
+  "id": "quiz-octave-5-7-75",
+  "age_group": "5-7",
+  "title": "Quiz: Easter Octave",
+  "theme": "Easter Octave",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "First eight Easter days have special",
+      "choices": [
+        "solemnity",
+        "sadness",
+        "silence",
+        "boredom"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Alleluia is the song of",
+      "choices": [
+        "Easter",
+        "Lent only",
+        "Advent only",
+        "Good Friday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:1-9"
+  ],
+  "ccc_refs": [
+    "1169"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Easter Octave for ages 5-7."
+}

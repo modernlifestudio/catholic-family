@@ -1,0 +1,45 @@
+{
+  "id": "quiz-lent-5-7-73",
+  "age_group": "5-7",
+  "title": "Quiz: Lent Pillars",
+  "theme": "Lent Pillars",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Lent pillars: prayer, fasting, and",
+      "choices": [
+        "almsgiving",
+        "shopping",
+        "sleep",
+        "complaining"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Ash Wednesday begins",
+      "choices": [
+        "Lent",
+        "Christmas",
+        "OT only",
+        "Pentecost"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 6:1-18"
+  ],
+  "ccc_refs": [
+    "1434-1438"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Lent Pillars for ages 5-7."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "quiz-holy-days-2-4-26",
+  "age_group": "2-4",
+  "title": "Quiz: Holy Days",
+  "theme": "Holy Days",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Christmas is a holy day celebrating",
+      "choices": [
+        "Jesus' birth",
+        "Halloween",
+        "summer"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Holy Days"
+}

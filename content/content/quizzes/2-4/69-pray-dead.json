@@ -1,0 +1,44 @@
+{
+  "id": "quiz-pray-dead-2-4-69",
+  "age_group": "2-4",
+  "title": "Quiz: Pray for the Dead",
+  "theme": "Pray for the Dead",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Praying for the dead is a spiritual work of",
+      "choices": [
+        "mercy",
+        "waste",
+        "fear"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Offer Masses for the",
+      "choices": [
+        "faithful departed",
+        "pets",
+        "weather"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "2 Mc 12:46"
+  ],
+  "ccc_refs": [
+    "958",
+    "1032"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Pray for the Dead for ages 2-4."
+}

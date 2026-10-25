@@ -1,0 +1,27 @@
+# Quiz: Mary
+
+## Question 1
+
+We ____ Mary; we ____ God alone.
+
+**Options:** 
+- A. worship / honor
+- B. honor / worship
+- C. ignore / forget
+
+**Answer:** B. honor / worship
+
+## Question 2
+
+The Immaculate Conception means Mary was:
+
+**Options:** 
+- A. not real
+- B. conceived without original sin
+- C. an apostle
+
+**Answer:** B. conceived without original sin
+
+---
+
+**Catechism:** 26

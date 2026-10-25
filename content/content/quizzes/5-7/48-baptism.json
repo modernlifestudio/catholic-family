@@ -1,0 +1,45 @@
+{
+  "id": "quiz-baptism-5-7-48",
+  "age_group": "5-7",
+  "title": "Quiz: Baptism Effects",
+  "theme": "Baptism Effects",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Baptism makes us",
+      "choices": [
+        "children of God",
+        "automatic popes",
+        "invisible",
+        "rich"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Baptism joins us to",
+      "choices": [
+        "Christ and the Church",
+        "a club",
+        "a team",
+        "nowhere"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Rom 6:3-4"
+  ],
+  "ccc_refs": [
+    "1262-1274"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Baptism Effects for ages 5-7."
+}

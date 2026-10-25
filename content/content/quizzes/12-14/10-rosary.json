@@ -1,0 +1,45 @@
+{
+  "id": "quiz-rosary-12-14-10",
+  "age_group": "12-14",
+  "title": "Quiz: Rosary",
+  "theme": "Rosary",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "A decade of the Rosary has how many Hail Marys?",
+      "choices": [
+        "3",
+        "5",
+        "10",
+        "20"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "The Rosary helps us meditate on the mysteries of:",
+      "choices": [
+        "sports scores",
+        "Christ's life",
+        "weather",
+        "math"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SUSEJ",
+    "answer": "JESUS"
+  },
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Rosary for ages 12-14."
+}

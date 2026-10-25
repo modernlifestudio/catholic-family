@@ -1,0 +1,28 @@
+{
+  "id": "quiz-confession-parts-2-4-27",
+  "age_group": "2-4",
+  "title": "Quiz: Confession",
+  "theme": "Confession",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "After confession we do the",
+      "choices": [
+        "penance",
+        "shopping",
+        "racing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Confession"
+}

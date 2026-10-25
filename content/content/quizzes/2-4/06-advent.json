@@ -1,0 +1,39 @@
+{
+  "id": "quiz-advent-2-4-06",
+  "age_group": "2-4",
+  "title": "Quiz: Advent",
+  "theme": "Advent",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Advent prepares us for:",
+      "choices": [
+        "Halloween",
+        "Christmas and Christ's return",
+        "Summer"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Gaudete Sunday is the ____ Sunday of Advent.",
+      "choices": [
+        "First",
+        "Second",
+        "Third"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Advent for ages 2-4."
+}

@@ -1,0 +1,115 @@
+import { router, useLocalSearchParams } from 'expo-router';
+import { useMemo, type ReactNode } from 'react';
+import { View } from 'react-native';
+import { AppText, Banner, Button, Card, Screen } from '../components/ui';
+import { getBibleStory, getSaint, planSource } from '../content/catalog';
+import { formatLong, isIsoDate, localIso } from '../logic/dates';
+import { tasksFor, type PlanTask } from '../logic/family';
+import { buildDayPlan } from '../logic/plan';
+import { extractQuestions } from '../logic/text';
+import { useFamily } from '../state/FamilyContext';
+
+export default function PlanScreen() {
+  const params = useLocalSearchParams<{ date?: string }>();
+  const { family, ageBand, childId, markTask } = useFamily();
+  const date = params.date && isIsoDate(params.date) ? params.date : family?.previewDate ?? localIso();
+  const plan = useMemo(() => buildDayPlan(date, ageBand, planSource()), [date, ageBand]);
+  const done = family ? tasksFor(family, childId, plan.date) : [];
+  const story = plan.bibleStoryId ? getBibleStory(plan.bibleStoryId) : null;
+  const saint = plan.saintIds[0] ? getSaint(plan.saintIds[0]) : null;
+  if (!family) return null;
+  const toggle = (task: PlanTask) => {
+    if (plan.inLibrary) markTask(plan.date, task);
+  };
+  return (
+    <Screen back title={formatLong(plan.date)} kicker={plan.season?.season ?? 'Outside the included year'}>
+      {plan.notice ? <Banner text={plan.notice} /> : null}
+      {plan.daily ? <AppText>{familyPlanNotes(plan.daily.body)}</AppText> : null}
+      {plan.prompt ? (
+        <Card>
+          <AppText variant="label">Prayer {done.includes('prayer') ? '· marked' : ''}</AppText>
+          <AppText variant="heading">{plan.prompt.title}</AppText>
+          <AppText>{plan.prompt.prayerText}</AppText>
+          <Row>
+            <Button label="Open prayer" tone="secondary" onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: plan.prompt?.traditionalPrayer || 'sign-of-cross', prompt: plan.prompt?.id } })} />
+            <Button label={done.includes('prayer') ? 'Prayer marked' : 'Mark prayer'} onPress={() => toggle('prayer')} />
+          </Row>
+        </Card>
+      ) : null}
+      {plan.mass ? (
+        <Card>
+          <AppText variant="label">Mass companion {done.includes('learning') ? '· marked' : ''}</AppText>
+          <AppText variant="heading">{plan.mass.title}</AppText>
+          <AppText variant="small">{plan.mass.scriptureRefs.join(' · ')}</AppText>
+          <Row>
+            <Button label="Open companion" tone="secondary" onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: plan.mass!.id } })} />
+            <Button label={done.includes('learning') ? 'Learning marked' : 'Mark learning'} onPress={() => toggle('learning')} />
+          </Row>
+        </Card>
+      ) : null}
+      {story ? (
+        <Card>
+          <AppText variant="label">Bible story</AppText>
+          <AppText variant="heading">{story.title}</AppText>
+          <Button label="Open story" tone="secondary" onPress={() => router.push({ pathname: '/story/[id]', params: { id: story.id } })} />
+        </Card>
+      ) : null}
+      {plan.virtue ? (
+        <Card>
+          <AppText variant="label">Virtue {done.includes('virtue') ? '· marked' : ''}</AppText>
+          <AppText variant="heading">{plan.virtue.title}</AppText>
+          <AppText>{plan.virtue.definition}</AppText>
+          {plan.action ? <AppText variant="small">{plan.action}</AppText> : null}
+          <Row>
+            <Button label="Open virtue" tone="secondary" onPress={() => router.push({ pathname: '/virtue/[id]', params: { id: plan.virtueLesson?.id || plan.virtue!.id } })} />
+            <Button label={done.includes('virtue') ? 'Virtue marked' : 'Mark virtue'} onPress={() => toggle('virtue')} />
+          </Row>
+        </Card>
+      ) : null}
+      {plan.discussion ? (
+        <Card>
+          <AppText variant="label">Discussion {done.includes('discussion') ? '· marked' : ''}</AppText>
+          <AppText>{extractQuestions(plan.discussion.body)[0] ?? plan.discussion.title}</AppText>
+          <Row>
+            <Button label="Open discussion" tone="secondary" onPress={() => router.push({ pathname: '/discussion/[id]', params: { id: plan.discussion!.id } })} />
+            <Button label={done.includes('discussion') ? 'Talk marked' : 'Mark talk'} onPress={() => toggle('discussion')} />
+          </Row>
+        </Card>
+      ) : null}
+      {saint ? (
+        <Card>
+          <AppText variant="label">Saints roster</AppText>
+          <AppText variant="heading">{saint.name}</AppText>
+          <AppText variant="small">{saint.role}</AppText>
+          <Button label="Open saint" tone="secondary" onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.id, ofDay: '1' } })} />
+        </Card>
+      ) : (
+        <AppText variant="small">No roster saint uses this month and day.</AppText>
+      )}
+      {plan.quiz ? <Button label={plan.quiz.title} tone="secondary" onPress={() => router.push({ pathname: '/quiz/[id]', params: { id: plan.quiz!.id } })} /> : null}
+      {plan.printableId ? (
+        <Button label="Open the printable outline" tone="secondary" onPress={() => router.push({ pathname: '/printable/[id]', params: { id: plan.printableId! } })} />
+      ) : null}
+    </Screen>
+  );
+}
+
+function Row({ children }: { children: ReactNode }) {
+  return <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 8 }}>{children}</View>;
+}
+
+/** Drop repository paths and the internal Links section. The cards below are the family-facing records. */
+function familyPlanNotes(body: string): string {
+  const cut = body.split(/^## Links/m)[0] ?? body;
+  return cut
+    .replace(/`[^`\n]*`/g, '')
+    .replace(/see\s+[\w./-]+\/?/gi, '')
+    .replace(/^#+\s*/gm, '')
+    .replace(/[*]/g, '')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/\s+from\s+or\s+/g, ' or ')
+    .replace(/\s+—\s*(?=\n|$)/g, '')
+    .replace(/[ \t]+\n/g, '\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}

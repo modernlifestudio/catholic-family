@@ -1,0 +1,49 @@
+{
+  "id": "quiz-cmd8-12-14-62",
+  "age_group": "12-14",
+  "title": "Quiz: 8th Commandment",
+  "theme": "8th Commandment",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Do not bear false",
+      "choices": [
+        "witness",
+        "gifts",
+        "flowers",
+        "songs"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Truthfulness builds",
+      "choices": [
+        "trust",
+        "trees only",
+        "weather",
+        "nothing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: UTHTR",
+    "answer": "TRUTH"
+  },
+  "scripture_refs": [
+    "Ex 20:16"
+  ],
+  "ccc_refs": [
+    "2464-2513"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on 8th Commandment for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

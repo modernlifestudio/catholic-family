@@ -1,0 +1,49 @@
+{
+  "id": "quiz-glorious-8-11-100",
+  "age_group": "8-11",
+  "title": "Quiz: Glorious Mysteries",
+  "theme": "Glorious Mysteries",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "First Glorious Mystery is the",
+      "choices": [
+        "Resurrection",
+        "Nativity",
+        "Annunciation",
+        "Temptation"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Fifth is Coronation of",
+      "choices": [
+        "Mary",
+        "Caesar",
+        "David without Mary",
+        "no one"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SENRI",
+    "answer": "RISEN"
+  },
+  "scripture_refs": [
+    "Mt 28:1-10"
+  ],
+  "ccc_refs": [
+    "2678"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Glorious Mysteries for ages 8-11."
+}

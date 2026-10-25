@@ -1,0 +1,41 @@
+{
+  "id": "quiz-mass-intro-2-4-102",
+  "age_group": "2-4",
+  "title": "Quiz: Introductory Rites",
+  "theme": "Introductory Rites",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Mass opens with Sign of Cross and often",
+      "choices": [
+        "Penitential Act",
+        "sports",
+        "weather"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "We confess sins before sacred",
+      "choices": [
+        "mysteries",
+        "gossip",
+        "ads"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Ps 100"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Introductory Rites for ages 2-4."
+}

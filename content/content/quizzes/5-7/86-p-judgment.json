@@ -1,0 +1,45 @@
+{
+  "id": "quiz-p-judgment-5-7-86",
+  "age_group": "5-7",
+  "title": "Quiz: Particular Judgment",
+  "theme": "Particular Judgment",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "At death we face particular",
+      "choices": [
+        "judgment",
+        "vacation",
+        "party",
+        "void"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Christ is the just",
+      "choices": [
+        "Judge",
+        "hobby",
+        "accident",
+        "myth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Heb 9:27"
+  ],
+  "ccc_refs": [
+    "1021-1022"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Particular Judgment for ages 5-7."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "quiz-confirmation-5-7-49",
+  "age_group": "5-7",
+  "title": "Quiz: Confirmation",
+  "theme": "Confirmation",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Confirmation seals the gift of the",
+      "choices": [
+        "Holy Spirit",
+        "internet",
+        "trophy",
+        "license"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Traditional number of Spirit gifts",
+      "choices": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Acts 8:14-17"
+  ],
+  "ccc_refs": [
+    "1302-1305"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Confirmation for ages 5-7."
+}

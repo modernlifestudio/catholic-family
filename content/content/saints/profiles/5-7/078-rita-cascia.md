@@ -1,0 +1,22 @@
+---
+id: saint-profile-rita-cascia-5-7
+saint_id: rita-cascia
+age_group: "5-7"
+title: "Saint Rita of Cascia"
+feast_date: "05-22"
+one_liner: "Saint Rita of Cascia"
+scripture_refs: ["Heb 12:1"]
+ccc_refs: ["946-948"]
+sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+review_status: approved_draft
+---
+
+# Saint Rita of Cascia
+
+**Feast:** 05-22
+
+Saint Rita of Cascia is a friend of Jesus in heaven.
+
+**Patron ideas:** impossible causes, abuse victims
+
+**Pray:** Saint Rita of Cascia, pray for us.

@@ -1,0 +1,49 @@
+{
+  "id": "quiz-advent-8-11-72",
+  "age_group": "8-11",
+  "title": "Quiz: Advent",
+  "theme": "Advent",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Advent means",
+      "choices": [
+        "coming",
+        "ending",
+        "forgetting",
+        "shopping only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Prepare for Christmas and Christs",
+      "choices": [
+        "return",
+        "retirement",
+        "vanishing",
+        "hobby"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: MECO",
+    "answer": "COME"
+  },
+  "scripture_refs": [
+    "Mk 13:33-37"
+  ],
+  "ccc_refs": [
+    "524"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Advent for ages 8-11."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "quiz-lit-year-12-14-71",
+  "age_group": "12-14",
+  "title": "Quiz: Liturgical Year",
+  "theme": "Liturgical Year",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Liturgical year begins with",
+      "choices": [
+        "Advent",
+        "Halloween",
+        "summer",
+        "tax day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Ordinary Time focuses on Jesus",
+      "choices": [
+        "ministry",
+        "vacation",
+        "shopping",
+        "silence"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: ARYE",
+    "answer": "YEAR"
+  },
+  "scripture_refs": [
+    "Lk 4:16-21"
+  ],
+  "ccc_refs": [
+    "1163-1173"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Liturgical Year for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

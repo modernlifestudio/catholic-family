@@ -1,0 +1,43 @@
+{
+  "id": "quiz-prayer-forms-2-4-95",
+  "age_group": "2-4",
+  "title": "Quiz: Forms of Prayer",
+  "theme": "Forms of Prayer",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Thanksgiving and praise are forms of",
+      "choices": [
+        "prayer",
+        "sports",
+        "taxes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Highest prayer of the Church is",
+      "choices": [
+        "Eucharist",
+        "games",
+        "argument"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Ps 95"
+  ],
+  "ccc_refs": [
+    "2626-2643"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Forms of Prayer for ages 2-4."
+}

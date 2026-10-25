@@ -1,0 +1,49 @@
+{
+  "id": "quiz-church-one-12-14-44",
+  "age_group": "12-14",
+  "title": "Quiz: Church is One",
+  "theme": "Church is One",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "The Church is one in Lord, faith, and",
+      "choices": [
+        "Baptism",
+        "hobby",
+        "dialect",
+        "nation"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Jesus prayed that His followers be",
+      "choices": [
+        "one",
+        "rich",
+        "famous",
+        "hidden"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: ITYUN",
+    "answer": "UNITY"
+  },
+  "scripture_refs": [
+    "Jn 17:21"
+  ],
+  "ccc_refs": [
+    "813-822"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Church is One for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

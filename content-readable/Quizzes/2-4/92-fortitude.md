@@ -1,0 +1,28 @@
+# Quiz: Fortitude
+
+## Question 1
+
+Fortitude gives firmness in
+
+**Options:** 
+- A. difficulties
+- B. comfort only
+- C. complaining
+
+**Answer:** A. difficulties
+
+## Question 2
+
+Martyrs show fortitude for
+
+**Options:** 
+- A. Christ
+- B. fame
+- C. wealth
+
+**Answer:** A. Christ
+
+---
+
+**Scripture:** Jn 16:33
+**Catechism:** 1808

@@ -1,0 +1,49 @@
+{
+  "id": "quiz-heaven-15-18-84",
+  "age_group": "15-18",
+  "title": "Quiz: Heaven",
+  "theme": "Heaven",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Heaven is life with the",
+      "choices": [
+        "Holy Trinity",
+        "internet",
+        "money",
+        "fame"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Blessed see God in beatific",
+      "choices": [
+        "vision",
+        "confusion",
+        "nightmare",
+        "argument"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: ORYGL",
+    "answer": "GLORY"
+  },
+  "scripture_refs": [
+    "Jn 14:2-3"
+  ],
+  "ccc_refs": [
+    "1023-1029"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Heaven for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

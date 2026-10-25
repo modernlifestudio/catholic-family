@@ -1,0 +1,49 @@
+{
+  "id": "quiz-church-holy-12-14-45",
+  "age_group": "12-14",
+  "title": "Quiz: Church is Holy",
+  "theme": "Church is Holy",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "The Church is holy because of",
+      "choices": [
+        "Christ",
+        "our perfection",
+        "angels",
+        "robots"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Holiness is",
+      "choices": [
+        "possible by grace",
+        "impossible",
+        "clergy only",
+        "a game"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: LYHO",
+    "answer": "HOLY"
+  },
+  "scripture_refs": [
+    "Eph 5:25-27"
+  ],
+  "ccc_refs": [
+    "823-829"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Church is Holy for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

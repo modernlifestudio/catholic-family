@@ -1,0 +1,49 @@
+{
+  "id": "quiz-penance-12-14-51",
+  "age_group": "12-14",
+  "title": "Quiz: Penance",
+  "theme": "Penance",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Confession needs sorrow, confession, and",
+      "choices": [
+        "penance",
+        "bribe",
+        "hiding",
+        "forgetting"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Priests absolve in the person of",
+      "choices": [
+        "Christ",
+        "themselves alone",
+        "Caesar",
+        "a coach"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: RCYME",
+    "answer": "MERCY"
+  },
+  "scripture_refs": [
+    "Jn 20:22-23"
+  ],
+  "ccc_refs": [
+    "1440-1460"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Penance for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

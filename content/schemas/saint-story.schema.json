@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://catholic-family-app.local/schemas/saint-story.schema.json",
+  "title": "saint-story",
+  "description": "Age-adapted illustrated saint story",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable slug id"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string",
+      "description": "Markdown body"
+    },
+    "scripture_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ccc_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "approved_draft",
+        "DRAFT_NEEDS_REVIEW",
+        "verified"
+      ]
+    },
+    "liturgical_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date or feast key"
+    },
+    "age_group": {
+      "type": "string",
+      "enum": [
+        "2-4",
+        "5-7",
+        "8-11",
+        "12-14",
+        "15-18"
+      ]
+    },
+    "ages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "saint_id": {
+      "type": "string"
+    },
+    "master_id": {
+      "type": "string"
+    },
+    "illustration_prompt": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "body",
+    "review_status"
+  ],
+  "additionalProperties": true
+}

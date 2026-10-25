@@ -1,0 +1,45 @@
+{
+  "id": "quiz-advent-15-18-06",
+  "age_group": "15-18",
+  "title": "Quiz: Advent",
+  "theme": "Advent",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Advent prepares us for:",
+      "choices": [
+        "Halloween",
+        "Christmas and Christ's return",
+        "Summer",
+        "Only school"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Gaudete Sunday is the ____ Sunday of Advent.",
+      "choices": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SUSEJ",
+    "answer": "JESUS"
+  },
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Advent for ages 15-18."
+}

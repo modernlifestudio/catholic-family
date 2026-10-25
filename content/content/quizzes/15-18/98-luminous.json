@@ -1,0 +1,47 @@
+{
+  "id": "quiz-luminous-15-18-98",
+  "age_group": "15-18",
+  "title": "Quiz: Luminous Mysteries",
+  "theme": "Luminous Mysteries",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Includes Wedding at",
+      "choices": [
+        "Cana",
+        "Jericho",
+        "Babel",
+        "Eden dance"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Proposed by St. John Paul",
+      "choices": [
+        "II",
+        "I only",
+        "XXIII only",
+        "never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: GHTLI",
+    "answer": "LIGHT"
+  },
+  "scripture_refs": [
+    "Jn 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Luminous Mysteries for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

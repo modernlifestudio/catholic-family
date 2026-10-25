@@ -1,0 +1,47 @@
+{
+  "id": "quiz-year-b-12-14-101",
+  "age_group": "12-14",
+  "title": "Quiz: Year B / Mark",
+  "theme": "Year B / Mark",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Year B Gospels often from",
+      "choices": [
+        "Mark",
+        "Thomas only",
+        "phone book",
+        "nowhere"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Advent 2026-2027 is Year",
+      "choices": [
+        "B",
+        "Z",
+        "X",
+        "none"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: RKMA",
+    "answer": "MARK"
+  },
+  "scripture_refs": [
+    "Mk 1:1"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Year B / Mark for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "quiz-forgive-5-7-70",
+  "age_group": "5-7",
+  "title": "Quiz: Forgive Injuries",
+  "theme": "Forgive Injuries",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Forgiveness is taught in the",
+      "choices": [
+        "Our Father",
+        "weather report",
+        "cheer",
+        "nothing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Forgiveness needs Gods",
+      "choices": [
+        "grace",
+        "revenge",
+        "gossip",
+        "pride"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 6:14-15"
+  ],
+  "ccc_refs": [
+    "2840-2845"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Forgive Injuries for ages 5-7."
+}

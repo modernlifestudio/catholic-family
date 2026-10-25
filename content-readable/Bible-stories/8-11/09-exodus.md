@@ -1,0 +1,11 @@
+# The Exodus and Passover
+
+**Read:** Ex 12–14
+
+The Lord liberated Israel from slavery in Egypt. The Passover lamb and the crossing of the sea foreshadow Christ's saving work and Christian Baptism (CCC 1094, 1363).
+
+## Questions
+1. What did you learn about God?
+2. What is one way to live this story this week?
+
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit...

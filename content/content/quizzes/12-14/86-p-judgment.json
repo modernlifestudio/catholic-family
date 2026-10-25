@@ -1,0 +1,49 @@
+{
+  "id": "quiz-p-judgment-12-14-86",
+  "age_group": "12-14",
+  "title": "Quiz: Particular Judgment",
+  "theme": "Particular Judgment",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "At death we face particular",
+      "choices": [
+        "judgment",
+        "vacation",
+        "party",
+        "void"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Christ is the just",
+      "choices": [
+        "Judge",
+        "hobby",
+        "accident",
+        "myth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: DGEJU",
+    "answer": "JUDGE"
+  },
+  "scripture_refs": [
+    "Heb 9:27"
+  ],
+  "ccc_refs": [
+    "1021-1022"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Particular Judgment for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

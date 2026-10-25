@@ -1,0 +1,29 @@
+{
+  "id": "quiz-pentecost-color-5-7-39",
+  "age_group": "5-7",
+  "title": "Quiz: Pentecost",
+  "theme": "Pentecost",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "The liturgical color of Pentecost is often",
+      "choices": [
+        "red",
+        "green always",
+        "black always",
+        "plaid"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Pentecost"
+}

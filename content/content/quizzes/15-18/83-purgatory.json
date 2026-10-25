@@ -1,0 +1,49 @@
+{
+  "id": "quiz-purgatory-15-18-83",
+  "age_group": "15-18",
+  "title": "Quiz: Purgatory",
+  "theme": "Purgatory",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Purification for those who die in Gods",
+      "choices": [
+        "grace",
+        "hatred",
+        "rejection of God",
+        "despair"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Help holy souls by",
+      "choices": [
+        "prayer and Masses",
+        "forgetting",
+        "mocking",
+        "ignoring"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: RGEPU",
+    "answer": "PURGE"
+  },
+  "scripture_refs": [
+    "1 Cor 3:15"
+  ],
+  "ccc_refs": [
+    "1030-1032"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Purgatory for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "quiz-saints-2-4-15",
+  "age_group": "2-4",
+  "title": "Quiz: Communion of Saints",
+  "theme": "Communion of Saints",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Saints in heaven ____ for us.",
+      "choices": [
+        "charge money",
+        "intercede / pray",
+        "forget us"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "All Saints Day is:",
+      "choices": [
+        "Nov 1",
+        "Dec 25",
+        "Feb 14"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Communion of Saints for ages 2-4."
+}

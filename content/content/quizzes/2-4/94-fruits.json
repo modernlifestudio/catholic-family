@@ -1,0 +1,43 @@
+{
+  "id": "quiz-fruits-2-4-94",
+  "age_group": "2-4",
+  "title": "Quiz: Fruits of the Spirit",
+  "theme": "Fruits of the Spirit",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Love, joy, peace are fruits of the",
+      "choices": [
+        "Holy Spirit",
+        "flesh",
+        "Empire"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Spirit living opposes works of the",
+      "choices": [
+        "flesh",
+        "sacraments",
+        "Church"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Gal 5:22-23"
+  ],
+  "ccc_refs": [
+    "1832"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Fruits of the Spirit for ages 2-4."
+}

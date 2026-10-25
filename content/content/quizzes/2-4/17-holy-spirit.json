@@ -1,0 +1,39 @@
+{
+  "id": "quiz-holy-spirit-2-4-17",
+  "age_group": "2-4",
+  "title": "Quiz: Holy Spirit",
+  "theme": "Holy Spirit",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "The Holy Spirit came upon the Church at:",
+      "choices": [
+        "Christmas",
+        "Pentecost",
+        "Halloween"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Confirmation seals us with the gift of the:",
+      "choices": [
+        "Holy Spirit",
+        "internet",
+        "sports trophy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Holy Spirit for ages 2-4."
+}

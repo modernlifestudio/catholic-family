@@ -1,0 +1,45 @@
+{
+  "id": "quiz-cmd5-5-7-59",
+  "age_group": "5-7",
+  "title": "Quiz: 5th Commandment",
+  "theme": "5th Commandment",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "You shall not",
+      "choices": [
+        "kill",
+        "pray",
+        "share",
+        "rest"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Life is sacred from conception to",
+      "choices": [
+        "natural death",
+        "fame",
+        "graduation",
+        "Friday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Ex 20:13"
+  ],
+  "ccc_refs": [
+    "2258-2330"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on 5th Commandment for ages 5-7."
+}

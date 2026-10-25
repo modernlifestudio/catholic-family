@@ -1,0 +1,49 @@
+{
+  "id": "quiz-welcome-8-11-68",
+  "age_group": "8-11",
+  "title": "Quiz: Welcome the Stranger",
+  "theme": "Welcome the Stranger",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Welcoming strangers is",
+      "choices": [
+        "mercy",
+        "fear",
+        "exclusion",
+        "pride"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Hospitality shows Gods",
+      "choices": [
+        "welcome",
+        "anger only",
+        "absence",
+        "boredom"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: ESTGU",
+    "answer": "GUEST"
+  },
+  "scripture_refs": [
+    "Mt 25:35"
+  ],
+  "ccc_refs": [
+    "2447"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Welcome the Stranger for ages 8-11."
+}

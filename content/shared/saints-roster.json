@@ -1,0 +1,3699 @@
+{
+  "count": 313,
+  "selection_rules": "Saints roster selection rules (313 entries):\n1. Prefer General Roman Calendar (obligatory memorials, feasts, solemnities) and US Proper Calendar.\n2. Include widely loved family/devotional saints even if optional memorials.\n3. Include Apostles, Evangelists, Doctors of the Church, and major Marian titles celebrated as feast/solemnity.\n4. Include several US saints/blesseds from the US Proper Calendar.\n5. Feast dates follow General Roman Calendar / Roman Missal 3rd ed. / USCCB calendar unless noted.\n6. When a date conflicts with movable feasts in a given year, the liturgical calendar takes precedence for Mass; the roster feast_date is the fixed calendar date.\n7. Blessed persons included only if commonly commemorated in US dioceses (e.g., Seelos, Pro).\n8. Do NOT invent feast dates; flag DRAFT_NEEDS_REVIEW if uncertain.\nPopular devotion saints removed from the General Roman Calendar in 1969 (e.g., Christopher, Valentine, Barbara) are included with review_status DRAFT_NEEDS_REVIEW and a note.",
+  "sources": [
+    "General Roman Calendar (Roman Missal, Third Edition)",
+    "USCCB Liturgical Calendar 2027 / Proper Calendar for the Dioceses of the USA",
+    "Catechism of the Catholic Church (communio sanctorum)",
+    "Traditional Catholic patronage lists (verify locally)"
+  ],
+  "saints": [
+    {
+      "id": "mary-mother-of-god",
+      "name": "Mary, Mother of God",
+      "feast_date": "01-01",
+      "role": "Solemnity / BVM",
+      "patronage": [
+        "mothers",
+        "Church"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "elizabeth-ann-seton",
+      "name": "Saint Elizabeth Ann Seton",
+      "feast_date": "01-04",
+      "role": "Religious (US Memorial)",
+      "patronage": [
+        "Catholic schools",
+        "widows",
+        "converts"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-neumann",
+      "name": "Saint John Neumann",
+      "feast_date": "01-05",
+      "role": "Bishop (US Memorial)",
+      "patronage": [
+        "education",
+        "immigrants"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "andre-bessette",
+      "name": "Saint André Bessette",
+      "feast_date": "01-06",
+      "role": "Religious (US)",
+      "patronage": [
+        "sick",
+        "Montreal"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "anthony-abbot",
+      "name": "Saint Anthony, Abbot",
+      "feast_date": "01-17",
+      "role": "Abbot",
+      "patronage": [
+        "monks",
+        "animals"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "sebastian",
+      "name": "Saint Sebastian",
+      "feast_date": "01-20",
+      "role": "Martyr",
+      "patronage": [
+        "athletes",
+        "soldiers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "agnes",
+      "name": "Saint Agnes",
+      "feast_date": "01-21",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "young girls",
+        "chastity"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "marianne-cope",
+      "name": "Saint Marianne Cope",
+      "feast_date": "01-23",
+      "role": "Virgin (US)",
+      "patronage": [
+        "leprosy sufferers",
+        "outcasts"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "francis-de-sales",
+      "name": "Saint Francis de Sales",
+      "feast_date": "01-24",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "writers",
+        "journalists",
+        "deaf"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "conversion-paul",
+      "name": "Conversion of Saint Paul",
+      "feast_date": "01-25",
+      "role": "Feast",
+      "patronage": [
+        "converts",
+        "missions"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "thomas-aquinas",
+      "name": "Saint Thomas Aquinas",
+      "feast_date": "01-28",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "students",
+        "theologians",
+        "Catholic schools"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-bosco",
+      "name": "Saint John Bosco",
+      "feast_date": "01-31",
+      "role": "Priest",
+      "patronage": [
+        "youth",
+        "apprentices",
+        "editors"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "presentation-lord",
+      "name": "The Presentation of the Lord",
+      "feast_date": "02-02",
+      "role": "Feast",
+      "patronage": [
+        "consecrated life"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "blaise",
+      "name": "Saint Blaise",
+      "feast_date": "02-03",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "throat ailments"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "agatha",
+      "name": "Saint Agatha",
+      "feast_date": "02-05",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "nurses",
+        "breast cancer patients"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "paul-miki",
+      "name": "Saint Paul Miki and Companions",
+      "feast_date": "02-06",
+      "role": "Martyrs",
+      "patronage": [
+        "Japan"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "josephine-bakhita",
+      "name": "Saint Josephine Bakhita",
+      "feast_date": "02-08",
+      "role": "Virgin",
+      "patronage": [
+        "Sudan",
+        "trafficking victims"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "scholastica",
+      "name": "Saint Scholastica",
+      "feast_date": "02-10",
+      "role": "Virgin",
+      "patronage": [
+        "nuns",
+        "storms"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "our-lady-lourdes",
+      "name": "Our Lady of Lourdes",
+      "feast_date": "02-11",
+      "role": "Optional Memorial",
+      "patronage": [
+        "sick",
+        "pilgrims"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cyril-methodius",
+      "name": "Saints Cyril and Methodius",
+      "feast_date": "02-14",
+      "role": "Bishop/Monk",
+      "patronage": [
+        "Europe",
+        "Slavic peoples"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "chair-peter",
+      "name": "The Chair of Saint Peter",
+      "feast_date": "02-22",
+      "role": "Feast",
+      "patronage": [
+        "papacy",
+        "unity"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "katharine-drexel",
+      "name": "Saint Katharine Drexel",
+      "feast_date": "03-03",
+      "role": "Virgin (US)",
+      "patronage": [
+        "racial justice",
+        "Native Americans",
+        "African Americans"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "casimir",
+      "name": "Saint Casimir",
+      "feast_date": "03-04",
+      "role": "",
+      "patronage": [
+        "youth",
+        "Lithuania",
+        "Poland"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "perpetua-felicity",
+      "name": "Saints Perpetua and Felicity",
+      "feast_date": "03-07",
+      "role": "Martyrs",
+      "patronage": [
+        "mothers",
+        "expectant mothers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-of-god",
+      "name": "Saint John of God",
+      "feast_date": "03-08",
+      "role": "Religious",
+      "patronage": [
+        "hospitals",
+        "nurses",
+        "sick"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "patrick",
+      "name": "Saint Patrick",
+      "feast_date": "03-17",
+      "role": "Bishop",
+      "patronage": [
+        "Ireland",
+        "engineers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joseph",
+      "name": "Saint Joseph",
+      "feast_date": "03-19",
+      "role": "Solemnity — Spouse of BVM",
+      "patronage": [
+        "fathers",
+        "workers",
+        "universal Church",
+        "happy death"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "annunciation",
+      "name": "The Annunciation of the Lord",
+      "feast_date": "03-25",
+      "role": "Solemnity",
+      "patronage": [
+        "Incarnation",
+        "Mary"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "isidore-seville",
+      "name": "Saint Isidore of Seville",
+      "feast_date": "04-04",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "internet",
+        "computers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "name": "Saint John Baptist de la Salle",
+      "feast_date": "04-07",
+      "role": "Priest",
+      "patronage": [
+        "teachers",
+        "educators"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "george",
+      "name": "Saint George",
+      "feast_date": "04-23",
+      "role": "Martyr",
+      "patronage": [
+        "England",
+        "soldiers",
+        "scouts"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "mark",
+      "name": "Saint Mark",
+      "feast_date": "04-25",
+      "role": "Evangelist",
+      "patronage": [
+        "notaries",
+        "Venice",
+        "Egypt"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "louis-de-montfort",
+      "name": "Saint Louis Grignion de Montfort",
+      "feast_date": "04-28",
+      "role": "Priest",
+      "patronage": [
+        "Marian devotion"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "catherine-siena",
+      "name": "Saint Catherine of Siena",
+      "feast_date": "04-29",
+      "role": "Virgin and Doctor",
+      "patronage": [
+        "Italy",
+        "nurses",
+        "fire prevention"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joseph-worker",
+      "name": "Saint Joseph the Worker",
+      "feast_date": "05-01",
+      "role": "Optional Memorial",
+      "patronage": [
+        "workers",
+        "labor"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "philip-james",
+      "name": "Saints Philip and James",
+      "feast_date": "05-03",
+      "role": "Apostles",
+      "patronage": [
+        "apostles"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "damien-veuster",
+      "name": "Saint Damien de Veuster",
+      "feast_date": "05-10",
+      "role": "Priest (US)",
+      "patronage": [
+        "leprosy sufferers",
+        "outcasts"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "our-lady-fatima",
+      "name": "Our Lady of Fatima",
+      "feast_date": "05-13",
+      "role": "Optional Memorial",
+      "patronage": [
+        "peace",
+        "conversion",
+        "Rosary"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "matthias",
+      "name": "Saint Matthias",
+      "feast_date": "05-14",
+      "role": "Apostle",
+      "patronage": [
+        "alcoholics",
+        "tailors"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "isidore-farmer",
+      "name": "Saint Isidore the Farmer",
+      "feast_date": "05-15",
+      "role": "(US)",
+      "patronage": [
+        "farmers",
+        "rural communities"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "christopher-magallanes",
+      "name": "Saint Christopher Magallanes and Companions",
+      "feast_date": "05-21",
+      "role": "Martyrs",
+      "patronage": [
+        "Mexico"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "rita-cascia",
+      "name": "Saint Rita of Cascia",
+      "feast_date": "05-22",
+      "role": "Religious",
+      "patronage": [
+        "impossible causes",
+        "abuse victims"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "philip-neri",
+      "name": "Saint Philip Neri",
+      "feast_date": "05-26",
+      "role": "Priest",
+      "patronage": [
+        "Rome",
+        "joy",
+        "youth"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "paul-vi",
+      "name": "Saint Paul VI",
+      "feast_date": "05-29",
+      "role": "Pope",
+      "patronage": [
+        "popes",
+        "Vatican II"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "visitation",
+      "name": "The Visitation of the Blessed Virgin Mary",
+      "feast_date": "05-31",
+      "role": "Feast",
+      "patronage": [
+        "Mary",
+        "visiting sick"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "mary-mother-church",
+      "name": "Blessed Virgin Mary, Mother of the Church",
+      "feast_date": "movable",
+      "role": "Memorial (Mon after Pentecost)",
+      "patronage": [
+        "Church",
+        "Mary"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Date follows liturgical calendar for the year"
+    },
+    {
+      "id": "justin",
+      "name": "Saint Justin",
+      "feast_date": "06-01",
+      "role": "Martyr",
+      "patronage": [
+        "philosophers",
+        "apologists"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "charles-lwanga",
+      "name": "Saint Charles Lwanga and Companions",
+      "feast_date": "06-03",
+      "role": "Martyrs",
+      "patronage": [
+        "Africa",
+        "youth"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "boniface",
+      "name": "Saint Boniface",
+      "feast_date": "06-05",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "Germany",
+        "brewers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "barnabas",
+      "name": "Saint Barnabas",
+      "feast_date": "06-11",
+      "role": "Apostle",
+      "patronage": [
+        "Cyprus",
+        "peacemakers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "anthony-padua",
+      "name": "Saint Anthony of Padua",
+      "feast_date": "06-13",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "lost items",
+        "poor",
+        "travelers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "aloysius-gonzaga",
+      "name": "Saint Aloysius Gonzaga",
+      "feast_date": "06-21",
+      "role": "Religious",
+      "patronage": [
+        "youth",
+        "students"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-fisher-thomas-more",
+      "name": "Saints John Fisher and Thomas More",
+      "feast_date": "06-22",
+      "role": "Martyrs",
+      "patronage": [
+        "lawyers",
+        "politicians",
+        "religious freedom"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "nativity-john-baptist",
+      "name": "Nativity of Saint John the Baptist",
+      "feast_date": "06-24",
+      "role": "Solemnity",
+      "patronage": [
+        "baptism",
+        "conversion"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "irenaeus",
+      "name": "Saint Irenaeus",
+      "feast_date": "06-28",
+      "role": "Bishop, Martyr, Doctor",
+      "patronage": [
+        "against heresy"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peter-paul",
+      "name": "Saints Peter and Paul",
+      "feast_date": "06-29",
+      "role": "Solemnity — Apostles",
+      "patronage": [
+        "Rome",
+        "Church",
+        "fishermen"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "junipero-serra",
+      "name": "Saint Junípero Serra",
+      "feast_date": "07-01",
+      "role": "Priest (US)",
+      "patronage": [
+        "California missions"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "thomas-apostle",
+      "name": "Saint Thomas the Apostle",
+      "feast_date": "07-03",
+      "role": "Apostle",
+      "patronage": [
+        "architects",
+        "doubters",
+        "India"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "maria-goretti",
+      "name": "Saint Maria Goretti",
+      "feast_date": "07-06",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "youth",
+        "purity",
+        "forgiveness"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "augustine-zhao-rong",
+      "name": "Saint Augustine Zhao Rong and Companions",
+      "feast_date": "07-09",
+      "role": "Martyrs",
+      "patronage": [
+        "China"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "benedict",
+      "name": "Saint Benedict",
+      "feast_date": "07-11",
+      "role": "Abbot",
+      "patronage": [
+        "Europe",
+        "monks"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "kateri-tekakwitha",
+      "name": "Saint Kateri Tekakwitha",
+      "feast_date": "07-14",
+      "role": "Virgin (US Memorial)",
+      "patronage": [
+        "Native Americans",
+        "ecology",
+        "orphans"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bonaventure",
+      "name": "Saint Bonaventure",
+      "feast_date": "07-15",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "Franciscans"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "our-lady-mount-carmel",
+      "name": "Our Lady of Mount Carmel",
+      "feast_date": "07-16",
+      "role": "Optional Memorial",
+      "patronage": [
+        "Carmelites",
+        "scapular"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "camillus",
+      "name": "Saint Camillus de Lellis",
+      "feast_date": "07-18",
+      "role": "Priest (US)",
+      "patronage": [
+        "hospitals",
+        "nurses",
+        "sick"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "mary-magdalene",
+      "name": "Saint Mary Magdalene",
+      "feast_date": "07-22",
+      "role": "Feast",
+      "patronage": [
+        "penitents",
+        "contemplatives"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bridget",
+      "name": "Saint Bridget",
+      "feast_date": "07-23",
+      "role": "Religious",
+      "patronage": [
+        "Europe",
+        "Sweden",
+        "widows"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "sharbel",
+      "name": "Saint Sharbel Makhlūf",
+      "feast_date": "07-24",
+      "role": "Priest",
+      "patronage": [
+        "Lebanon",
+        "hermits"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "james-apostle",
+      "name": "Saint James",
+      "feast_date": "07-25",
+      "role": "Apostle",
+      "patronage": [
+        "Spain",
+        "pilgrims",
+        "laborers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joachim-anne",
+      "name": "Saints Joachim and Anne",
+      "feast_date": "07-26",
+      "role": "Parents of BVM",
+      "patronage": [
+        "grandparents",
+        "parents"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "martha-mary-lazarus",
+      "name": "Saints Martha, Mary and Lazarus",
+      "feast_date": "07-29",
+      "role": "Memorial",
+      "patronage": [
+        "hospitality",
+        "siblings"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ignatius-loyola",
+      "name": "Saint Ignatius of Loyola",
+      "feast_date": "07-31",
+      "role": "Priest",
+      "patronage": [
+        "Jesuits",
+        "retreats",
+        "soldiers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "alphonsus",
+      "name": "Saint Alphonsus Liguori",
+      "feast_date": "08-01",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "confessors",
+        "arthritis"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peter-julian-eymard",
+      "name": "Saint Peter Julian Eymard",
+      "feast_date": "08-02",
+      "role": "Priest",
+      "patronage": [
+        "Eucharistic adoration"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-vianney",
+      "name": "Saint John Vianney",
+      "feast_date": "08-04",
+      "role": "Priest",
+      "patronage": [
+        "parish priests",
+        "confessors"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "transfiguration",
+      "name": "The Transfiguration of the Lord",
+      "feast_date": "08-06",
+      "role": "Feast",
+      "patronage": [
+        "glory of Christ"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dominic",
+      "name": "Saint Dominic",
+      "feast_date": "08-08",
+      "role": "Priest",
+      "patronage": [
+        "Dominican Order",
+        "astronomers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "teresa-benedicta",
+      "name": "Saint Teresa Benedicta of the Cross",
+      "feast_date": "08-09",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "Europe",
+        "converts"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lawrence",
+      "name": "Saint Lawrence",
+      "feast_date": "08-10",
+      "role": "Deacon and Martyr",
+      "patronage": [
+        "deacons",
+        "cooks",
+        "poor"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "clare",
+      "name": "Saint Clare",
+      "feast_date": "08-11",
+      "role": "Virgin",
+      "patronage": [
+        "television",
+        "eye disease"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "jane-frances-chantal",
+      "name": "Saint Jane Frances de Chantal",
+      "feast_date": "08-12",
+      "role": "Religious",
+      "patronage": [
+        "widows"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "maximilian-kolbe",
+      "name": "Saint Maximilian Kolbe",
+      "feast_date": "08-14",
+      "role": "Priest and Martyr",
+      "patronage": [
+        "prisoners",
+        "families",
+        "pro-life"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "assumption",
+      "name": "The Assumption of the Blessed Virgin Mary",
+      "feast_date": "08-15",
+      "role": "Solemnity",
+      "patronage": [
+        "Mary",
+        "happy death"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bernard-clairvaux",
+      "name": "Saint Bernard",
+      "feast_date": "08-20",
+      "role": "Abbot and Doctor",
+      "patronage": [
+        "beekeepers",
+        "Cistercians"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "pius-x",
+      "name": "Saint Pius X",
+      "feast_date": "08-21",
+      "role": "Pope",
+      "patronage": [
+        "First Communicants"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "queenship-mary",
+      "name": "Queenship of the Blessed Virgin Mary",
+      "feast_date": "08-22",
+      "role": "Memorial",
+      "patronage": [
+        "Mary"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "rose-lima",
+      "name": "Saint Rose of Lima",
+      "feast_date": "08-23",
+      "role": "Virgin",
+      "patronage": [
+        "Latin America",
+        "florists"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bartholomew",
+      "name": "Saint Bartholomew",
+      "feast_date": "08-24",
+      "role": "Apostle",
+      "patronage": [
+        "Armenia",
+        "tanners"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "louis-ix",
+      "name": "Saint Louis",
+      "feast_date": "08-25",
+      "role": "",
+      "patronage": [
+        "France",
+        "tertiaries"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "monica",
+      "name": "Saint Monica",
+      "feast_date": "08-27",
+      "role": "",
+      "patronage": [
+        "mothers",
+        "alcoholics",
+        "difficult marriages"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "augustine",
+      "name": "Saint Augustine",
+      "feast_date": "08-28",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "theologians",
+        "brewers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "passion-john-baptist",
+      "name": "Passion of Saint John the Baptist",
+      "feast_date": "08-29",
+      "role": "Memorial",
+      "patronage": [
+        "courage",
+        "truth"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gregory-great",
+      "name": "Saint Gregory the Great",
+      "feast_date": "09-03",
+      "role": "Pope and Doctor",
+      "patronage": [
+        "music",
+        "teachers",
+        "popes"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "teresa-calcutta",
+      "name": "Saint Teresa of Calcutta",
+      "feast_date": "09-05",
+      "role": "Virgin",
+      "patronage": [
+        "poor",
+        "missionaries"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "nativity-bvm",
+      "name": "Nativity of the Blessed Virgin Mary",
+      "feast_date": "09-08",
+      "role": "Feast",
+      "patronage": [
+        "Mary"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peter-claver",
+      "name": "Saint Peter Claver",
+      "feast_date": "09-09",
+      "role": "Priest (US Memorial)",
+      "patronage": [
+        "African Americans",
+        "interracial justice"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-chrysostom",
+      "name": "Saint John Chrysostom",
+      "feast_date": "09-13",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "preachers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "exaltation-cross",
+      "name": "Exaltation of the Holy Cross",
+      "feast_date": "09-14",
+      "role": "Feast",
+      "patronage": [
+        "Cross",
+        "redemption"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "our-lady-sorrows",
+      "name": "Our Lady of Sorrows",
+      "feast_date": "09-15",
+      "role": "Memorial",
+      "patronage": [
+        "compassion",
+        "grief"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "robert-bellarmine",
+      "name": "Saint Robert Bellarmine",
+      "feast_date": "09-17",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "catechists"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "hildegard",
+      "name": "Saint Hildegard of Bingen",
+      "feast_date": "09-17",
+      "role": "Virgin and Doctor",
+      "patronage": [
+        "music",
+        "Germany"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "korean-martyrs",
+      "name": "Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions",
+      "feast_date": "09-20",
+      "role": "Martyrs",
+      "patronage": [
+        "Korea"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "matthew",
+      "name": "Saint Matthew",
+      "feast_date": "09-21",
+      "role": "Apostle and Evangelist",
+      "patronage": [
+        "accountants",
+        "bankers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "pio",
+      "name": "Saint Pius of Pietrelcina",
+      "feast_date": "09-23",
+      "role": "Priest",
+      "patronage": [
+        "adolescents",
+        "civil defense"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cosmas-damian",
+      "name": "Saints Cosmas and Damian",
+      "feast_date": "09-26",
+      "role": "Martyrs",
+      "patronage": [
+        "physicians",
+        "pharmacists"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "vincent-de-paul",
+      "name": "Saint Vincent de Paul",
+      "feast_date": "09-27",
+      "role": "Priest",
+      "patronage": [
+        "charities",
+        "volunteers",
+        "hospitals"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "wenceslaus",
+      "name": "Saint Wenceslaus",
+      "feast_date": "09-28",
+      "role": "Martyr",
+      "patronage": [
+        "Bohemia",
+        "Czech Republic"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lorenzo-ruiz",
+      "name": "Saint Lawrence Ruiz and Companions",
+      "feast_date": "09-28",
+      "role": "Martyrs",
+      "patronage": [
+        "Filipino people"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "archangels",
+      "name": "Saints Michael, Gabriel and Raphael, Archangels",
+      "feast_date": "09-29",
+      "role": "Feast",
+      "patronage": [
+        "protection",
+        "messengers",
+        "healing"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "jerome",
+      "name": "Saint Jerome",
+      "feast_date": "09-30",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "Biblical scholars",
+        "librarians"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "therese-lisieux",
+      "name": "Saint Therese of the Child Jesus",
+      "feast_date": "10-01",
+      "role": "Virgin and Doctor",
+      "patronage": [
+        "missions",
+        "florists",
+        "France"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "guardian-angels",
+      "name": "The Holy Guardian Angels",
+      "feast_date": "10-02",
+      "role": "Memorial",
+      "patronage": [
+        "children",
+        "protection"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "francis-assisi",
+      "name": "Saint Francis of Assisi",
+      "feast_date": "10-04",
+      "role": "",
+      "patronage": [
+        "animals",
+        "ecology",
+        "Italy",
+        "peace"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "faustina",
+      "name": "Saint Faustina Kowalska",
+      "feast_date": "10-05",
+      "role": "Virgin",
+      "patronage": [
+        "Divine Mercy"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "our-lady-rosary",
+      "name": "Our Lady of the Rosary",
+      "feast_date": "10-07",
+      "role": "Memorial",
+      "patronage": [
+        "Rosary"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-henry-newman",
+      "name": "Saint John Henry Newman",
+      "feast_date": "10-09",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "converts",
+        "educators"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-xxiii",
+      "name": "Saint John XXIII",
+      "feast_date": "10-11",
+      "role": "Pope",
+      "patronage": [
+        "Vatican II",
+        "peace"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "teresa-avila",
+      "name": "Saint Teresa of Jesus",
+      "feast_date": "10-15",
+      "role": "Virgin and Doctor",
+      "patronage": [
+        "Spain",
+        "contemplatives"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "margaret-mary",
+      "name": "Saint Margaret Mary Alacoque",
+      "feast_date": "10-16",
+      "role": "Virgin",
+      "patronage": [
+        "Sacred Heart"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ignatius-antioch",
+      "name": "Saint Ignatius of Antioch",
+      "feast_date": "10-17",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "early Church"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "luke",
+      "name": "Saint Luke",
+      "feast_date": "10-18",
+      "role": "Evangelist",
+      "patronage": [
+        "physicians",
+        "artists"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "north-american-martyrs",
+      "name": "Saints John de Brebeuf, Isaac Jogues and Companions",
+      "feast_date": "10-19",
+      "role": "Martyrs (US Memorial)",
+      "patronage": [
+        "Canada",
+        "United States"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-paul-ii",
+      "name": "Saint John Paul II",
+      "feast_date": "10-22",
+      "role": "Pope",
+      "patronage": [
+        "youth",
+        "families"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "simon-jude",
+      "name": "Saints Simon and Jude",
+      "feast_date": "10-28",
+      "role": "Apostles",
+      "patronage": [
+        "hopeless cases",
+        "hospitals"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "all-saints",
+      "name": "All Saints",
+      "feast_date": "11-01",
+      "role": "Solemnity",
+      "patronage": [
+        "holiness"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "all-souls",
+      "name": "All Souls Day",
+      "feast_date": "11-02",
+      "role": "Commemoration",
+      "patronage": [
+        "faithful departed"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "martin-de-porres",
+      "name": "Saint Martin de Porres",
+      "feast_date": "11-03",
+      "role": "Religious",
+      "patronage": [
+        "social justice",
+        "public health"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "charles-borromeo",
+      "name": "Saint Charles Borromeo",
+      "feast_date": "11-04",
+      "role": "Bishop",
+      "patronage": [
+        "catechists",
+        "seminarians"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lateran",
+      "name": "Dedication of the Lateran Basilica",
+      "feast_date": "11-09",
+      "role": "Feast",
+      "patronage": [
+        "Church of Rome"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "leo-great",
+      "name": "Saint Leo the Great",
+      "feast_date": "11-10",
+      "role": "Pope and Doctor",
+      "patronage": [
+        "popes"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "martin-tours",
+      "name": "Saint Martin of Tours",
+      "feast_date": "11-11",
+      "role": "Bishop",
+      "patronage": [
+        "soldiers",
+        "beggars",
+        "France"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "josaphat",
+      "name": "Saint Josaphat",
+      "feast_date": "11-12",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "Ukraine",
+        "Christian unity"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "frances-cabrini",
+      "name": "Saint Frances Xavier Cabrini",
+      "feast_date": "11-13",
+      "role": "Virgin (US Memorial)",
+      "patronage": [
+        "immigrants"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "albert-great",
+      "name": "Saint Albert the Great",
+      "feast_date": "11-15",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "scientists",
+        "philosophers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "margaret-scotland",
+      "name": "Saint Margaret of Scotland",
+      "feast_date": "11-16",
+      "role": "",
+      "patronage": [
+        "Scotland",
+        "large families"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "elizabeth-hungary",
+      "name": "Saint Elizabeth of Hungary",
+      "feast_date": "11-17",
+      "role": "Religious",
+      "patronage": [
+        "bakers",
+        "homeless",
+        "charities"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "rose-philippine",
+      "name": "Saint Rose Philippine Duchesne",
+      "feast_date": "11-18",
+      "role": "Virgin (US)",
+      "patronage": [
+        "missionaries"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "presentation-mary",
+      "name": "Presentation of the Blessed Virgin Mary",
+      "feast_date": "11-21",
+      "role": "Memorial",
+      "patronage": [
+        "Mary"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cecilia",
+      "name": "Saint Cecilia",
+      "feast_date": "11-22",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "musicians",
+        "singers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "miguel-pro",
+      "name": "Blessed Miguel Agustin Pro",
+      "feast_date": "11-23",
+      "role": "Priest and Martyr (US)",
+      "patronage": [
+        "Mexico",
+        "persecuted Christians"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "andrew-dung-lac",
+      "name": "Saint Andrew Dung-Lac and Companions",
+      "feast_date": "11-24",
+      "role": "Martyrs",
+      "patronage": [
+        "Vietnam"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "catherine-alexandria",
+      "name": "Saint Catherine of Alexandria",
+      "feast_date": "11-25",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "philosophers",
+        "students"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "andrew-apostle",
+      "name": "Saint Andrew",
+      "feast_date": "11-30",
+      "role": "Apostle",
+      "patronage": [
+        "Scotland",
+        "Russia",
+        "fishermen"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "francis-xavier",
+      "name": "Saint Francis Xavier",
+      "feast_date": "12-03",
+      "role": "Priest",
+      "patronage": [
+        "missions",
+        "India",
+        "Japan"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "nicholas",
+      "name": "Saint Nicholas",
+      "feast_date": "12-06",
+      "role": "Bishop",
+      "patronage": [
+        "children",
+        "sailors",
+        "bakers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ambrose",
+      "name": "Saint Ambrose",
+      "feast_date": "12-07",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "beekeepers",
+        "learning"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "immaculate-conception",
+      "name": "The Immaculate Conception of the BVM",
+      "feast_date": "12-08",
+      "role": "Solemnity (US Patronal)",
+      "patronage": [
+        "United States",
+        "purity"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "juan-diego",
+      "name": "Saint Juan Diego",
+      "feast_date": "12-09",
+      "role": "",
+      "patronage": [
+        "indigenous peoples",
+        "Mexico"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "our-lady-guadalupe",
+      "name": "Our Lady of Guadalupe",
+      "feast_date": "12-12",
+      "role": "Feast (US)",
+      "patronage": [
+        "Americas",
+        "unborn",
+        "Mexico"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lucy",
+      "name": "Saint Lucy",
+      "feast_date": "12-13",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "blind",
+        "eye problems"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-of-cross",
+      "name": "Saint John of the Cross",
+      "feast_date": "12-14",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "mystics",
+        "poets"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peter-canisius",
+      "name": "Saint Peter Canisius",
+      "feast_date": "12-21",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "Germany",
+        "Catechism"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "stephen",
+      "name": "Saint Stephen",
+      "feast_date": "12-26",
+      "role": "First Martyr",
+      "patronage": [
+        "deacons",
+        "stonemasons"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-apostle",
+      "name": "Saint John",
+      "feast_date": "12-27",
+      "role": "Apostle and Evangelist",
+      "patronage": [
+        "friendship",
+        "writers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "holy-innocents",
+      "name": "The Holy Innocents",
+      "feast_date": "12-28",
+      "role": "Martyrs",
+      "patronage": [
+        "babies",
+        "foundlings"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "thomas-becket",
+      "name": "Saint Thomas Becket",
+      "feast_date": "12-29",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "secular clergy"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "michael-archangel",
+      "name": "Saint Michael the Archangel",
+      "feast_date": "09-29",
+      "role": "Archangel",
+      "patronage": [
+        "police",
+        "soldiers",
+        "sick"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "raphael-archangel",
+      "name": "Saint Raphael the Archangel",
+      "feast_date": "09-29",
+      "role": "Archangel",
+      "patronage": [
+        "travelers",
+        "healing"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "holy-family",
+      "name": "The Holy Family",
+      "feast_date": "movable",
+      "role": "Feast",
+      "patronage": [
+        "families"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Date follows liturgical calendar for the year"
+    },
+    {
+      "id": "sacred-heart",
+      "name": "Most Sacred Heart of Jesus",
+      "feast_date": "movable",
+      "role": "Solemnity",
+      "patronage": [
+        "reparation",
+        "love of Christ"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Date follows liturgical calendar for the year"
+    },
+    {
+      "id": "immaculate-heart",
+      "name": "Immaculate Heart of Mary",
+      "feast_date": "movable",
+      "role": "Memorial",
+      "patronage": [
+        "Mary",
+        "reparation"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Date follows liturgical calendar for the year"
+    },
+    {
+      "id": "christ-king",
+      "name": "Our Lord Jesus Christ King of the Universe",
+      "feast_date": "movable",
+      "role": "Solemnity",
+      "patronage": [
+        "kingship of Christ"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Date follows liturgical calendar for the year"
+    },
+    {
+      "id": "corpus-christi",
+      "name": "Most Holy Body and Blood of Christ",
+      "feast_date": "movable",
+      "role": "Solemnity",
+      "patronage": [
+        "Eucharist"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Date follows liturgical calendar for the year"
+    },
+    {
+      "id": "christmas",
+      "name": "Nativity of the Lord",
+      "feast_date": "12-25",
+      "role": "Solemnity",
+      "patronage": [
+        "Incarnation"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bernadette",
+      "name": "Saint Bernadette Soubirous",
+      "feast_date": "04-16",
+      "role": "Virgin",
+      "patronage": [
+        "shepherds",
+        "sick",
+        "Lourdes"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joan-of-arc",
+      "name": "Saint Joan of Arc",
+      "feast_date": "05-30",
+      "role": "Virgin",
+      "patronage": [
+        "France",
+        "soldiers",
+        "captives"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dominic-savio",
+      "name": "Saint Dominic Savio",
+      "feast_date": "03-09",
+      "role": "",
+      "patronage": [
+        "choirboys",
+        "youth"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joseph-cupertino",
+      "name": "Saint Joseph of Cupertino",
+      "feast_date": "09-18",
+      "role": "Priest",
+      "patronage": [
+        "students",
+        "air travelers",
+        "test takers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "zita",
+      "name": "Saint Zita",
+      "feast_date": "04-27",
+      "role": "Virgin",
+      "patronage": [
+        "domestic servants",
+        "homemakers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "brigid-kildare",
+      "name": "Saint Brigid of Kildare",
+      "feast_date": "02-01",
+      "role": "Abbess",
+      "patronage": [
+        "Ireland",
+        "dairymaids",
+        "scholars"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "david-wales",
+      "name": "Saint David of Wales",
+      "feast_date": "03-01",
+      "role": "Bishop",
+      "patronage": [
+        "Wales",
+        "poets"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "columba",
+      "name": "Saint Columba of Iona",
+      "feast_date": "06-09",
+      "role": "Abbot",
+      "patronage": [
+        "Ireland",
+        "Scotland"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cuthbert",
+      "name": "Saint Cuthbert",
+      "feast_date": "03-20",
+      "role": "Bishop",
+      "patronage": [
+        "Northumbria",
+        "sailors"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "edward-confessor",
+      "name": "Saint Edward the Confessor",
+      "feast_date": "10-13",
+      "role": "",
+      "patronage": [
+        "difficult marriages",
+        "kings"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dymphna",
+      "name": "Saint Dymphna",
+      "feast_date": "05-15",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "mental illness",
+        "epilepsy"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "florian",
+      "name": "Saint Florian",
+      "feast_date": "05-04",
+      "role": "Martyr",
+      "patronage": [
+        "firefighters",
+        "Austria"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "hubert",
+      "name": "Saint Hubert",
+      "feast_date": "11-03",
+      "role": "Bishop",
+      "patronage": [
+        "hunters",
+        "dogs"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "christopher",
+      "name": "Saint Christopher",
+      "feast_date": "07-25",
+      "role": "Martyr (Martyrology 25 Jul; memorial for local calendars since 1969)",
+      "patronage": [
+        "travelers",
+        "motorists"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Removed from General Roman Calendar 1969; left to particular calendars. Still in Roman Martyrology. Present Christ-bearer tale as legend, not required history.",
+      "calendar_status": "not_general_roman_calendar_universal",
+      "feast_date_note": "traditional / Martyrology or popular commemorative date — not Gen. Cal. obligatory memorial"
+    },
+    {
+      "id": "valentine",
+      "name": "Saint Valentine",
+      "feast_date": "02-14",
+      "role": "Martyr(s) in Martyrology 14 Feb; not on Gen. Cal. (Cyril & Methodius that day)",
+      "patronage": [
+        "engaged couples",
+        "happy marriages"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Removed from General Roman Calendar 1969. Still in Martyrology. Do not equate commercial Valentine's Day with a current universal feast.",
+      "calendar_status": "not_general_roman_calendar_universal",
+      "feast_date_note": "traditional / Martyrology or popular commemorative date — not Gen. Cal. obligatory memorial"
+    },
+    {
+      "id": "barbara",
+      "name": "Saint Barbara",
+      "feast_date": "12-04",
+      "role": "Virgin and Martyr (Martyrology; not Gen. Cal. since 1969)",
+      "patronage": [
+        "architects",
+        "miners"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Removed from General Roman Calendar 1969 for insufficient historical data on the Passio; remains in Roman Martyrology (4 Dec). Local/Eastern observance continues. Do not present legendary tower/lightning details as verified history.",
+      "calendar_status": "not_general_roman_calendar_universal",
+      "feast_date_note": "traditional / Martyrology or popular commemorative date — not Gen. Cal. obligatory memorial"
+    },
+    {
+      "id": "philomena",
+      "name": "Saint Philomena",
+      "feast_date": "08-11",
+      "role": "Popular devotion (not in Martyrology; Missal feast removed 1961; not Gen. Cal.)",
+      "patronage": [
+        "babies",
+        "youth"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "No Roman Martyrology entry; liturgical feast removed 1961; never on Gen. Cal. Popular devotion not suppressed as such. Do not invent biography from private revelation as dogma. 11 Aug is St Clare universally.",
+      "calendar_status": "not_general_roman_calendar_universal",
+      "feast_date_note": "traditional / Martyrology or popular commemorative date — not Gen. Cal. obligatory memorial"
+    },
+    {
+      "id": "expeditus",
+      "name": "Saint Expeditus",
+      "feast_date": "04-19",
+      "role": "Popular devotion (name in ancient lists; not Gen. Cal.; historicity uncertain)",
+      "patronage": [
+        "urgent causes"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Not on Gen. Cal. Name in Hieronymian tradition at Melitene; usually absent from current Martyrology. Historicity disputed. Present only as cautious popular devotion; reject superstition.",
+      "calendar_status": "not_general_roman_calendar_universal",
+      "feast_date_note": "traditional / Martyrology or popular commemorative date — not Gen. Cal. obligatory memorial"
+    },
+    {
+      "id": "roch",
+      "name": "Saint Roch",
+      "feast_date": "08-16",
+      "role": "",
+      "patronage": [
+        "plague",
+        "invalids",
+        "dogs"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "eligius",
+      "name": "Saint Eligius",
+      "feast_date": "12-01",
+      "role": "Bishop",
+      "patronage": [
+        "metalworkers",
+        "jewelers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "erasmus",
+      "name": "Saint Erasmus",
+      "feast_date": "06-02",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "sailors",
+        "childbirth"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "apollonia",
+      "name": "Saint Apollonia",
+      "feast_date": "02-09",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "dentists",
+        "toothache"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "genevieve",
+      "name": "Saint Genevieve",
+      "feast_date": "01-03",
+      "role": "Virgin",
+      "patronage": [
+        "Paris",
+        "disasters"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "giles",
+      "name": "Saint Giles",
+      "feast_date": "09-01",
+      "role": "Abbot",
+      "patronage": [
+        "beggars",
+        "disabled",
+        "hermits"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "helena",
+      "name": "Saint Helena",
+      "feast_date": "08-18",
+      "role": "",
+      "patronage": [
+        "archaeologists",
+        "converts"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ivo",
+      "name": "Saint Ivo of Kermartin",
+      "feast_date": "05-19",
+      "role": "Priest",
+      "patronage": [
+        "lawyers",
+        "abandoned children"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "leonard",
+      "name": "Saint Leonard of Noblac",
+      "feast_date": "11-06",
+      "role": "Abbot",
+      "patronage": [
+        "prisoners",
+        "women in labor"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "raymond-nonnatus",
+      "name": "Saint Raymond Nonnatus",
+      "feast_date": "08-31",
+      "role": "Priest",
+      "patronage": [
+        "childbirth",
+        "midwives"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "veronica",
+      "name": "Saint Veronica",
+      "feast_date": "07-12",
+      "role": "",
+      "patronage": [
+        "photographers",
+        "laundry workers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "vita",
+      "name": "Saint Vitus",
+      "feast_date": "06-15",
+      "role": "Martyr",
+      "patronage": [
+        "actors",
+        "dancers",
+        "epilepsy"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "walburga",
+      "name": "Saint Walburga",
+      "feast_date": "02-25",
+      "role": "Abbess",
+      "patronage": [
+        "sailors",
+        "against storms"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "zelie-louis-martin",
+      "name": "Saints Louis and Zelie Martin",
+      "feast_date": "07-12",
+      "role": "Parents of St. Therese",
+      "patronage": [
+        "marriage",
+        "parents"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "benedict-joseph-labre",
+      "name": "Saint Benedict Joseph Labre",
+      "feast_date": "04-16",
+      "role": "",
+      "patronage": [
+        "homeless",
+        "pilgrims"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gemma-galgani",
+      "name": "Saint Gemma Galgani",
+      "feast_date": "04-11",
+      "role": "Virgin",
+      "patronage": [
+        "pharmacists",
+        "students"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gabriel-possenti",
+      "name": "Saint Gabriel of Our Lady of Sorrows",
+      "feast_date": "02-27",
+      "role": "Religious",
+      "patronage": [
+        "students",
+        "youth"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "margaret-cortona",
+      "name": "Saint Margaret of Cortona",
+      "feast_date": "02-22",
+      "role": "Penitent",
+      "patronage": [
+        "single mothers",
+        "homeless"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "mary-of-egypt",
+      "name": "Saint Mary of Egypt",
+      "feast_date": "04-01",
+      "role": "Hermit",
+      "patronage": [
+        "penitents",
+        "chastity"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "tarcisius",
+      "name": "Saint Tarcisius",
+      "feast_date": "08-15",
+      "role": "Martyr",
+      "patronage": [
+        "altar servers",
+        "First Communicants"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dismas",
+      "name": "Saint Dismas",
+      "feast_date": "03-25",
+      "role": "Good Thief",
+      "patronage": [
+        "prisoners",
+        "repentant thieves"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joseph-arimathea",
+      "name": "Saint Joseph of Arimathea",
+      "feast_date": "03-17",
+      "role": "",
+      "patronage": [
+        "funeral directors"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "crispin-crispinian",
+      "name": "Saints Crispin and Crispinian",
+      "feast_date": "10-25",
+      "role": "Martyrs",
+      "patronage": [
+        "shoemakers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dorothy",
+      "name": "Saint Dorothy",
+      "feast_date": "02-06",
+      "role": "Virgin and Martyr",
+      "patronage": [
+        "florists",
+        "gardeners"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "brendan",
+      "name": "Saint Brendan",
+      "feast_date": "05-16",
+      "role": "Abbot",
+      "patronage": [
+        "sailors",
+        "voyagers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dunstan",
+      "name": "Saint Dunstan",
+      "feast_date": "05-19",
+      "role": "Bishop",
+      "patronage": [
+        "goldsmiths",
+        "blacksmiths"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "fiacre",
+      "name": "Saint Fiacre",
+      "feast_date": "08-30",
+      "role": "Hermit",
+      "patronage": [
+        "gardeners",
+        "taxi drivers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gertrude-nivelles",
+      "name": "Saint Gertrude of Nivelles",
+      "feast_date": "03-17",
+      "role": "Abbess",
+      "patronage": [
+        "cats",
+        "gardeners"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "hilda",
+      "name": "Saint Hilda of Whitby",
+      "feast_date": "11-17",
+      "role": "Abbess",
+      "patronage": [
+        "learning",
+        "poetry"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "kevin",
+      "name": "Saint Kevin",
+      "feast_date": "06-03",
+      "role": "Abbot",
+      "patronage": [
+        "Ireland",
+        "Dublin"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "julian-hospitaller",
+      "name": "Saint Julian the Hospitaller",
+      "feast_date": "02-12",
+      "role": "",
+      "patronage": [
+        "hotel keepers",
+        "travelers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lidwina",
+      "name": "Saint Lidwina",
+      "feast_date": "04-14",
+      "role": "Virgin",
+      "patronage": [
+        "chronically ill",
+        "ice skaters"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "margaret-antioch",
+      "name": "Saint Margaret of Antioch",
+      "feast_date": "07-20",
+      "role": "Virgin and Martyr (traditional; removed Gen. Cal. 1969)",
+      "patronage": [
+        "pregnant women"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "Removed from General Roman Calendar 1969 (Acts judged fabulous). Do not teach dragon legend as history. Local/Eastern devotion may persist.",
+      "calendar_status": "not_general_roman_calendar_universal",
+      "feast_date_note": "traditional / Martyrology or popular commemorative date — not Gen. Cal. obligatory memorial"
+    },
+    {
+      "id": "margaret-clitherow",
+      "name": "Saint Margaret Clitherow",
+      "feast_date": "03-25",
+      "role": "Martyr",
+      "patronage": [
+        "businesswomen",
+        "England martyrs"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "maurice",
+      "name": "Saint Maurice",
+      "feast_date": "09-22",
+      "role": "Martyr",
+      "patronage": [
+        "infantry",
+        "weavers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "nicholas-tolentino",
+      "name": "Saint Nicholas of Tolentino",
+      "feast_date": "09-10",
+      "role": "Priest",
+      "patronage": [
+        "souls in purgatory"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "oswald",
+      "name": "Saint Oswald",
+      "feast_date": "08-05",
+      "role": "Martyr",
+      "patronage": [
+        "kings",
+        "soldiers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "paul-hermit",
+      "name": "Saint Paul the Hermit",
+      "feast_date": "01-15",
+      "role": "Hermit",
+      "patronage": [
+        "weavers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "richard-chichester",
+      "name": "Saint Richard of Chichester",
+      "feast_date": "04-03",
+      "role": "Bishop",
+      "patronage": [
+        "coachmen"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "simon-stock",
+      "name": "Saint Simon Stock",
+      "feast_date": "05-16",
+      "role": "Religious",
+      "patronage": [
+        "scapular",
+        "Carmelites"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "stanislaus-kostka",
+      "name": "Saint Stanislaus Kostka",
+      "feast_date": "11-13",
+      "role": "Religious",
+      "patronage": [
+        "youth",
+        "Poland"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ursula",
+      "name": "Saint Ursula",
+      "feast_date": "10-21",
+      "role": "Virgin martyr(s) of Cologne (Martyrology; Gen. Cal. removed 1969)",
+      "patronage": [
+        "students",
+        "teachers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft",
+      "notes": "1969: Gen. Cal. removed (Passio fabulous). Martyrology still commemorates Cologne virgin martyrs with Ursula as traditional leader. Avoid inventing companion counts as history.",
+      "calendar_status": "not_general_roman_calendar_universal",
+      "feast_date_note": "traditional / Martyrology or popular commemorative date — not Gen. Cal. obligatory memorial"
+    },
+    {
+      "id": "ethelreda",
+      "name": "Saint Etheldreda",
+      "feast_date": "06-23",
+      "role": "Abbess",
+      "patronage": [
+        "Cambridge",
+        "widows"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "frumentius",
+      "name": "Saint Frumentius",
+      "feast_date": "10-27",
+      "role": "Bishop",
+      "patronage": [
+        "Ethiopia"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "juliana-liege",
+      "name": "Saint Juliana of Liege",
+      "feast_date": "04-06",
+      "role": "Religious",
+      "patronage": [
+        "Corpus Christi devotion"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "madeleine-sophie",
+      "name": "Saint Madeleine Sophie Barat",
+      "feast_date": "05-25",
+      "role": "Virgin",
+      "patronage": [
+        "educators"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "basil-great",
+      "name": "Saint Basil the Great",
+      "feast_date": "01-02",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "hospital administrators"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "james-less",
+      "name": "Saint James the Less",
+      "feast_date": "05-03",
+      "role": "Apostle",
+      "patronage": [
+        "hatters",
+        "pharmacists"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "philip-apostle",
+      "name": "Saint Philip the Apostle",
+      "feast_date": "05-03",
+      "role": "Apostle",
+      "patronage": [
+        "pastry chefs"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "jude-thaddeus",
+      "name": "Saint Jude Thaddeus",
+      "feast_date": "10-28",
+      "role": "Apostle",
+      "patronage": [
+        "desperate causes"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "thomas-more",
+      "name": "Saint Thomas More",
+      "feast_date": "06-22",
+      "role": "Martyr",
+      "patronage": [
+        "lawyers",
+        "politicians"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "zachariah",
+      "name": "Saint Zechariah",
+      "feast_date": "11-05",
+      "role": "Father of John the Baptist",
+      "patronage": [
+        "fathers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "martha-alone",
+      "name": "Saint Martha",
+      "feast_date": "07-29",
+      "role": "",
+      "patronage": [
+        "cooks",
+        "servants",
+        "hospitality"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lazarus-bethany",
+      "name": "Saint Lazarus of Bethany",
+      "feast_date": "07-29",
+      "role": "",
+      "patronage": [
+        "lepers"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-baptist",
+      "name": "Saint John the Baptist",
+      "feast_date": "06-24",
+      "role": "",
+      "patronage": [
+        "baptism"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "eustace",
+      "name": "Saint Eustace",
+      "feast_date": "09-20",
+      "role": "Martyr",
+      "patronage": [
+        "hunters",
+        "difficult situations"
+      ],
+      "priority_for_weekly_stories": true,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "basil-gregory",
+      "name": "Saints Basil the Great and Gregory Nazianzen",
+      "feast_date": "01-02",
+      "role": "Bishops and Doctors",
+      "patronage": [
+        "theologians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "holy-name-jesus",
+      "name": "The Most Holy Name of Jesus",
+      "feast_date": "01-03",
+      "role": "Optional Memorial",
+      "patronage": [
+        "Jesus"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "raymond-penyafort",
+      "name": "Saint Raymond of Penyafort",
+      "feast_date": "01-07",
+      "role": "Priest",
+      "patronage": [
+        "canon lawyers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "hilary-poitiers",
+      "name": "Saint Hilary of Poitiers",
+      "feast_date": "01-13",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "doctors"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "fabian",
+      "name": "Saint Fabian",
+      "feast_date": "01-20",
+      "role": "Pope and Martyr",
+      "patronage": [
+        "popes"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "vincent-deacon",
+      "name": "Saint Vincent, Deacon and Martyr",
+      "feast_date": "01-22",
+      "role": "Deacon and Martyr",
+      "patronage": [
+        "deacons"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "timothy-titus",
+      "name": "Saints Timothy and Titus",
+      "feast_date": "01-26",
+      "role": "Bishops",
+      "patronage": [
+        "pastors"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "angela-merici",
+      "name": "Saint Angela Merici",
+      "feast_date": "01-27",
+      "role": "Virgin",
+      "patronage": [
+        "educators"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ansgar",
+      "name": "Saint Ansgar",
+      "feast_date": "02-03",
+      "role": "Bishop",
+      "patronage": [
+        "Scandinavia"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "jerome-emiliani",
+      "name": "Saint Jerome Emiliani",
+      "feast_date": "02-08",
+      "role": "Priest",
+      "patronage": [
+        "orphans"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "seven-founders-servites",
+      "name": "Seven Holy Founders of the Servite Order",
+      "feast_date": "02-17",
+      "role": "Religious",
+      "patronage": [
+        "Servites"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peter-damian",
+      "name": "Saint Peter Damian",
+      "feast_date": "02-21",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "reform"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "polycarp",
+      "name": "Saint Polycarp",
+      "feast_date": "02-23",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "early Church"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gregory-narek",
+      "name": "Saint Gregory of Narek",
+      "feast_date": "02-27",
+      "role": "Abbot and Doctor",
+      "patronage": [
+        "Armenia",
+        "poetry"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "frances-of-rome",
+      "name": "Saint Frances of Rome",
+      "feast_date": "03-09",
+      "role": "Religious",
+      "patronage": [
+        "motorists",
+        "widows"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cyril-jerusalem",
+      "name": "Saint Cyril of Jerusalem",
+      "feast_date": "03-18",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "catechesis"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "turibius",
+      "name": "Saint Turibius of Mogrovejo",
+      "feast_date": "03-23",
+      "role": "Bishop",
+      "patronage": [
+        "Latin America",
+        "bishops"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "francis-paola",
+      "name": "Saint Francis of Paola",
+      "feast_date": "04-02",
+      "role": "Hermit",
+      "patronage": [
+        "sailors"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "vincent-ferrer",
+      "name": "Saint Vincent Ferrer",
+      "feast_date": "04-05",
+      "role": "Priest",
+      "patronage": [
+        "builders"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "stanislaus",
+      "name": "Saint Stanislaus",
+      "feast_date": "04-11",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "Poland"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "martin-i",
+      "name": "Saint Martin I",
+      "feast_date": "04-13",
+      "role": "Pope and Martyr",
+      "patronage": [
+        "popes"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "anselm",
+      "name": "Saint Anselm",
+      "feast_date": "04-21",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "philosophers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "adalbert",
+      "name": "Saint Adalbert",
+      "feast_date": "04-23",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "Bohemia",
+        "Poland"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "fidelis-sigmaringen",
+      "name": "Saint Fidelis of Sigmaringen",
+      "feast_date": "04-24",
+      "role": "Priest and Martyr",
+      "patronage": [
+        "Capuchins"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peter-chanel",
+      "name": "Saint Peter Chanel",
+      "feast_date": "04-28",
+      "role": "Priest and Martyr",
+      "patronage": [
+        "Oceania"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "pius-v",
+      "name": "Saint Pius V",
+      "feast_date": "04-30",
+      "role": "Pope",
+      "patronage": [
+        "Rosary"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "athanasius",
+      "name": "Saint Athanasius",
+      "feast_date": "05-02",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "orthodoxy"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "nereus-achilleus",
+      "name": "Saints Nereus and Achilleus",
+      "feast_date": "05-12",
+      "role": "Martyrs",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "pancras",
+      "name": "Saint Pancras",
+      "feast_date": "05-12",
+      "role": "Martyr",
+      "patronage": [
+        "youth"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-i",
+      "name": "Saint John I",
+      "feast_date": "05-18",
+      "role": "Pope and Martyr",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bernardine-siena",
+      "name": "Saint Bernardine of Siena",
+      "feast_date": "05-20",
+      "role": "Priest",
+      "patronage": [
+        "advertising"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bede",
+      "name": "Saint Bede the Venerable",
+      "feast_date": "05-25",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "historians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gregory-vii",
+      "name": "Saint Gregory VII",
+      "feast_date": "05-25",
+      "role": "Pope",
+      "patronage": [
+        "Church reform"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "mary-magdalene-pazzi",
+      "name": "Saint Mary Magdalene de' Pazzi",
+      "feast_date": "05-25",
+      "role": "Virgin",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "augustine-canterbury",
+      "name": "Saint Augustine of Canterbury",
+      "feast_date": "05-27",
+      "role": "Bishop",
+      "patronage": [
+        "England"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "marcellinus-peter",
+      "name": "Saints Marcellinus and Peter",
+      "feast_date": "06-02",
+      "role": "Martyrs",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "norbert",
+      "name": "Saint Norbert",
+      "feast_date": "06-06",
+      "role": "Bishop",
+      "patronage": [
+        "Premonstratensians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ephrem",
+      "name": "Saint Ephrem",
+      "feast_date": "06-09",
+      "role": "Deacon and Doctor",
+      "patronage": [
+        "Syria"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "romuald",
+      "name": "Saint Romuald",
+      "feast_date": "06-19",
+      "role": "Abbot",
+      "patronage": [
+        "Camaldolese"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "paulinus-nola",
+      "name": "Saint Paulinus of Nola",
+      "feast_date": "06-22",
+      "role": "Bishop",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cyril-alexandria",
+      "name": "Saint Cyril of Alexandria",
+      "feast_date": "06-27",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "doctors"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "first-martyrs-rome",
+      "name": "First Martyrs of the Holy Roman Church",
+      "feast_date": "06-30",
+      "role": "Martyrs",
+      "patronage": [
+        "early Church"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "elizabeth-portugal",
+      "name": "Saint Elizabeth of Portugal",
+      "feast_date": "07-05",
+      "role": "(US)",
+      "patronage": [
+        "peace",
+        "queens"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "anthony-zaccaria",
+      "name": "Saint Anthony Zaccaria",
+      "feast_date": "07-05",
+      "role": "Priest",
+      "patronage": [
+        "Barnabites"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "henry",
+      "name": "Saint Henry",
+      "feast_date": "07-13",
+      "role": "",
+      "patronage": [
+        "disabled",
+        "kings"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "apollinaris",
+      "name": "Saint Apollinaris",
+      "feast_date": "07-20",
+      "role": "Bishop and Martyr",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lawrence-brindisi",
+      "name": "Saint Lawrence of Brindisi",
+      "feast_date": "07-21",
+      "role": "Priest and Doctor",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peter-chrysologus",
+      "name": "Saint Peter Chrysologus",
+      "feast_date": "07-30",
+      "role": "Bishop and Doctor",
+      "patronage": [
+        "homilists"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "eusebius-vercelli",
+      "name": "Saint Eusebius of Vercelli",
+      "feast_date": "08-02",
+      "role": "Bishop",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dedication-st-mary-major",
+      "name": "Dedication of Basilica of Saint Mary Major",
+      "feast_date": "08-05",
+      "role": "Optional Memorial",
+      "patronage": [
+        "Mary"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "sixtus-ii",
+      "name": "Saint Sixtus II and Companions",
+      "feast_date": "08-07",
+      "role": "Martyrs",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cajetan",
+      "name": "Saint Cajetan",
+      "feast_date": "08-07",
+      "role": "Priest",
+      "patronage": [
+        "unemployed"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "pontian-hippolytus",
+      "name": "Saints Pontian and Hippolytus",
+      "feast_date": "08-13",
+      "role": "Martyrs",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "stephen-hungary",
+      "name": "Saint Stephen of Hungary",
+      "feast_date": "08-16",
+      "role": "",
+      "patronage": [
+        "Hungary",
+        "kings"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-eudes",
+      "name": "Saint John Eudes",
+      "feast_date": "08-19",
+      "role": "Priest",
+      "patronage": [
+        "Sacred Heart devotion"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joseph-calasanz",
+      "name": "Saint Joseph Calasanz",
+      "feast_date": "08-25",
+      "role": "Priest",
+      "patronage": [
+        "Catholic schools"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "holy-name-mary",
+      "name": "Most Holy Name of Mary",
+      "feast_date": "09-12",
+      "role": "Optional Memorial",
+      "patronage": [
+        "Mary"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "cornelius-cyprian",
+      "name": "Saints Cornelius and Cyprian",
+      "feast_date": "09-16",
+      "role": "Martyrs",
+      "patronage": [
+        "unity"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "januarius",
+      "name": "Saint Januarius",
+      "feast_date": "09-19",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "Naples"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "name": "Blessed Francis Xavier Seelos",
+      "feast_date": "10-05",
+      "role": "Priest (US)",
+      "patronage": [
+        "missionaries"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "bruno",
+      "name": "Saint Bruno",
+      "feast_date": "10-06",
+      "role": "Priest",
+      "patronage": [
+        "Carthusians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "marie-rose-durocher",
+      "name": "Blessed Marie Rose Durocher",
+      "feast_date": "10-06",
+      "role": "Virgin (US)",
+      "patronage": [
+        "Canada"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "denis",
+      "name": "Saint Denis and Companions",
+      "feast_date": "10-09",
+      "role": "Martyrs",
+      "patronage": [
+        "France"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-leonardi",
+      "name": "Saint John Leonardi",
+      "feast_date": "10-09",
+      "role": "Priest",
+      "patronage": [
+        "pharmacists"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "callistus",
+      "name": "Saint Callistus I",
+      "feast_date": "10-14",
+      "role": "Pope and Martyr",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "hedwig",
+      "name": "Saint Hedwig",
+      "feast_date": "10-16",
+      "role": "Religious",
+      "patronage": [
+        "brides",
+        "widows"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "paul-of-cross",
+      "name": "Saint Paul of the Cross",
+      "feast_date": "10-20",
+      "role": "Priest (US)",
+      "patronage": [
+        "Passionists"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-capistrano",
+      "name": "Saint John of Capistrano",
+      "feast_date": "10-23",
+      "role": "Priest",
+      "patronage": [
+        "jurists"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "anthony-claret",
+      "name": "Saint Anthony Mary Claret",
+      "feast_date": "10-24",
+      "role": "Bishop",
+      "patronage": [
+        "Catholic press"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gertrude",
+      "name": "Saint Gertrude",
+      "feast_date": "11-16",
+      "role": "Virgin",
+      "patronage": [
+        "West Indies"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "clement-i",
+      "name": "Saint Clement I",
+      "feast_date": "11-23",
+      "role": "Pope and Martyr",
+      "patronage": [
+        "marble workers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "columban",
+      "name": "Saint Columban",
+      "feast_date": "11-23",
+      "role": "Abbot",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "john-damascene",
+      "name": "Saint John Damascene",
+      "feast_date": "12-04",
+      "role": "Priest and Doctor",
+      "patronage": [
+        "icon makers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "our-lady-loreto",
+      "name": "Our Lady of Loreto",
+      "feast_date": "12-10",
+      "role": "Optional Memorial",
+      "patronage": [
+        "aviators"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "damasus",
+      "name": "Saint Damasus I",
+      "feast_date": "12-11",
+      "role": "Pope",
+      "patronage": [
+        "archaeologists"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "quiz-creation-5-7-20",
+  "age_group": "5-7",
+  "title": "Quiz: Creation & Stewardship",
+  "theme": "Creation & Stewardship",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "God created the world and called it:",
+      "choices": [
+        "useless",
+        "good",
+        "a mistake",
+        "boring"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Care for creation is part of respecting God the:",
+      "choices": [
+        "Creator",
+        "weather app",
+        "emperor",
+        "inventor of screens only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Creation & Stewardship for ages 5-7."
+}

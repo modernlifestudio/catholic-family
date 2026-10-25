@@ -1,0 +1,45 @@
+{
+  "id": "quiz-joseph-12-14-14",
+  "age_group": "12-14",
+  "title": "Quiz: Saint Joseph",
+  "theme": "Saint Joseph",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Joseph was the ____ father of Jesus.",
+      "choices": [
+        "foster / earthly",
+        "biological (as God)",
+        "unrelated",
+        "Roman"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Joseph's feast as Spouse of Mary is:",
+      "choices": [
+        "March 19",
+        "December 25",
+        "July 4",
+        "October 31"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SUSEJ",
+    "answer": "JESUS"
+  },
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Saint Joseph for ages 12-14."
+}

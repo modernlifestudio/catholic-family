@@ -1,0 +1,45 @@
+{
+  "id": "quiz-mary-12-14-13",
+  "age_group": "12-14",
+  "title": "Quiz: Mary",
+  "theme": "Mary",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "We ____ Mary; we ____ God alone.",
+      "choices": [
+        "worship / honor",
+        "honor / worship",
+        "ignore / forget",
+        "fear / fear"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "The Immaculate Conception means Mary was:",
+      "choices": [
+        "not real",
+        "conceived without original sin",
+        "an apostle",
+        "a priest"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SUSEJ",
+    "answer": "JESUS"
+  },
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Mary for ages 12-14."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "quiz-ic-12-14-78",
+  "age_group": "12-14",
+  "title": "Quiz: Immaculate Conception",
+  "theme": "Immaculate Conception",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Mary preserved from",
+      "choices": [
+        "original sin",
+        "breathing",
+        "loving God",
+        "prayer"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Dec 8 patronal feast of",
+      "choices": [
+        "United States",
+        "moon",
+        "Olympics",
+        "ocean"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: ACEGR",
+    "answer": "GRACE"
+  },
+  "scripture_refs": [
+    "Lk 1:28"
+  ],
+  "ccc_refs": [
+    "490-493"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Immaculate Conception for ages 12-14. Challenge: Explain one answer to a younger sibling."
+}

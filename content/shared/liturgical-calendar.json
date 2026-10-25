@@ -1,0 +1,1131 @@
+{
+  "liturgical_year": "2026-2027",
+  "sunday_cycle": "B",
+  "weekday_cycle": "I",
+  "start": "2026-11-29",
+  "end": "2027-11-21",
+  "principal_celebrations": {
+    "First Sunday of Advent": "2026-11-29",
+    "Ash Wednesday": "2027-02-10",
+    "Easter Sunday": "2027-03-28",
+    "Ascension (Thursday)": "2027-05-06",
+    "Pentecost": "2027-05-16",
+    "Corpus Christi": "2027-05-30",
+    "Christ the King": "2027-11-21",
+    "Next Advent I": "2027-11-28"
+  },
+  "sundays_and_sunday_solemnities": [
+    {
+      "id": "advent-1-2026",
+      "date": "2026-11-29",
+      "title": "First Sunday of Advent",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": 2,
+      "readings": {
+        "first": "Is 63:16b-17, 19b; 64:2-7",
+        "second": "1 Cor 1:3-9",
+        "gospel": "Mk 13:33-37"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "advent-2-2026",
+      "date": "2026-12-06",
+      "title": "Second Sunday of Advent",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": 5,
+      "readings": {
+        "first": "Is 40:1-5, 9-11",
+        "second": "2 Pt 3:8-14",
+        "gospel": "Mk 1:1-8"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "advent-3-2026",
+      "date": "2026-12-13",
+      "title": "Third Sunday of Advent (Gaudete)",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet or rose",
+      "lectionary": 8,
+      "readings": {
+        "first": "Is 61:1-2a, 10-11",
+        "second": "1 Thes 5:16-24",
+        "gospel": "Jn 1:6-8, 19-28"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "advent-4-2026",
+      "date": "2026-12-20",
+      "title": "Fourth Sunday of Advent",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": 11,
+      "readings": {
+        "first": "2 Sm 7:1-5, 8b-12, 14a, 16",
+        "second": "Rom 16:25-27",
+        "gospel": "Lk 1:26-38"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "holy-family-2026",
+      "date": "2026-12-27",
+      "title": "The Holy Family of Jesus, Mary and Joseph",
+      "season": "Christmas",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": 17,
+      "readings": {
+        "first": "Sir 3:2-6, 12-14 or Gn 15:1-6; 21:1-3 (Year B option)",
+        "second": "Col 3:12-21 or Heb 11:8, 11-12, 17-19 (Year B option)",
+        "gospel": "Lk 2:22-40 or 2:22, 39-40"
+      },
+      "notes": "Year B optional readings available per USCCB",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "epiphany-2027",
+      "date": "2027-01-03",
+      "title": "The Epiphany of the Lord",
+      "season": "Christmas",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 20,
+      "readings": {
+        "first": "Is 60:1-6",
+        "second": "Eph 3:2-3a, 5-6",
+        "gospel": "Mt 2:1-12"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "baptism-lord-2027",
+      "date": "2027-01-10",
+      "title": "The Baptism of the Lord",
+      "season": "Christmas",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": 21,
+      "readings": {
+        "first": "Is 42:1-4, 6-7 or Is 55:1-11 (Year B)",
+        "second": "Acts 10:34-38 or 1 Jn 5:1-9 (Year B)",
+        "gospel": "Mk 1:7-11"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-2-2027",
+      "date": "2027-01-17",
+      "title": "Second Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 65,
+      "readings": {
+        "first": "1 Sm 3:3b-10, 19",
+        "second": "1 Cor 6:13c-15a, 17-20",
+        "gospel": "Jn 1:35-42"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-3-2027",
+      "date": "2027-01-24",
+      "title": "Third Sunday in Ordinary Time (Sunday of the Word of God)",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 68,
+      "readings": {
+        "first": "Jon 3:1-5, 10",
+        "second": "1 Cor 7:29-31",
+        "gospel": "Mk 1:14-20"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-4-2027",
+      "date": "2027-01-31",
+      "title": "Fourth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 71,
+      "readings": {
+        "first": "Dt 18:15-20",
+        "second": "1 Cor 7:32-35",
+        "gospel": "Mk 1:21-28"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-5-2027",
+      "date": "2027-02-07",
+      "title": "Fifth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 74,
+      "readings": {
+        "first": "Jb 7:1-4, 6-7",
+        "second": "1 Cor 9:16-19, 22-23",
+        "gospel": "Mk 1:29-39"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "lent-1-2027",
+      "date": "2027-02-14",
+      "title": "First Sunday of Lent",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": 23,
+      "readings": {
+        "first": "Gn 9:8-15",
+        "second": "1 Pt 3:18-22",
+        "gospel": "Mk 1:12-15"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "lent-2-2027",
+      "date": "2027-02-21",
+      "title": "Second Sunday of Lent",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": 26,
+      "readings": {
+        "first": "Gn 22:1-2, 9a, 10-13, 15-18",
+        "second": "Rom 8:31b-34",
+        "gospel": "Mk 9:2-10"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "lent-3-2027",
+      "date": "2027-02-28",
+      "title": "Third Sunday of Lent",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": 29,
+      "readings": {
+        "first": "Ex 20:1-17 or 20:1-3, 7-8, 12-17",
+        "second": "1 Cor 1:22-25",
+        "gospel": "Jn 2:13-25"
+      },
+      "notes": "Year A Scrutinies option available",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "lent-4-2027",
+      "date": "2027-03-07",
+      "title": "Fourth Sunday of Lent (Laetare)",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet or rose",
+      "lectionary": 32,
+      "readings": {
+        "first": "2 Chr 36:14-16, 19-23",
+        "second": "Eph 2:4-10",
+        "gospel": "Jn 3:14-21"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "lent-5-2027",
+      "date": "2027-03-14",
+      "title": "Fifth Sunday of Lent",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": 35,
+      "readings": {
+        "first": "Jer 31:31-34",
+        "second": "Heb 5:7-9",
+        "gospel": "Jn 12:20-33"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "palm-sunday-2027",
+      "date": "2027-03-21",
+      "title": "Palm Sunday of the Passion of the Lord",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "red",
+      "lectionary": "37/38",
+      "readings": {
+        "procession": "Mk 11:1-10 or Jn 12:12-16",
+        "first": "Is 50:4-7",
+        "second": "Phil 2:6-11",
+        "gospel": "Mk 14:1\u201415:47 or 15:1-39"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "easter-2027",
+      "date": "2027-03-28",
+      "title": "Easter Sunday of the Resurrection of the Lord",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 42,
+      "readings": {
+        "first": "Acts 10:34a, 37-43",
+        "second": "Col 3:1-4 or 1 Cor 5:6b-8",
+        "gospel": "Jn 20:1-9"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "easter-2-2027",
+      "date": "2027-04-04",
+      "title": "Second Sunday of Easter (Divine Mercy)",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": 44,
+      "readings": {
+        "first": "Acts 4:32-35",
+        "second": "1 Jn 5:1-6",
+        "gospel": "Jn 20:19-31"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "easter-3-2027",
+      "date": "2027-04-11",
+      "title": "Third Sunday of Easter",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": 47,
+      "readings": {
+        "first": "Acts 3:13-15, 17-19",
+        "second": "1 Jn 2:1-5a",
+        "gospel": "Lk 24:35-48"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "easter-4-2027",
+      "date": "2027-04-18",
+      "title": "Fourth Sunday of Easter (Good Shepherd)",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": 50,
+      "readings": {
+        "first": "Acts 4:8-12",
+        "second": "1 Jn 3:1-2",
+        "gospel": "Jn 10:11-18"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "easter-5-2027",
+      "date": "2027-04-25",
+      "title": "Fifth Sunday of Easter",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": 53,
+      "readings": {
+        "first": "Acts 9:26-31",
+        "second": "1 Jn 3:18-24",
+        "gospel": "Jn 15:1-8"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "easter-6-2027",
+      "date": "2027-05-02",
+      "title": "Sixth Sunday of Easter",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": 56,
+      "readings": {
+        "first": "Acts 10:25-26, 34-35, 44-48",
+        "second": "1 Jn 4:7-10",
+        "gospel": "Jn 15:9-17"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ascension-sun-2027",
+      "date": "2027-05-09",
+      "title": "The Ascension of the Lord (transferred Sunday) / Seventh Sunday of Easter",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "58 or 60",
+      "readings": {
+        "ascension": {
+          "first": "Acts 1:1-11",
+          "second": "Eph 1:17-23 or Eph 4:1-13",
+          "gospel": "Mk 16:15-20"
+        },
+        "easter7": {
+          "first": "Acts 1:15-17, 20a, 20c-26",
+          "second": "1 Jn 4:11-16",
+          "gospel": "Jn 17:11b-19"
+        }
+      },
+      "notes": "Most US provinces celebrate Ascension on Sunday May 9; provinces of Boston, Hartford, New York, Omaha, Philadelphia keep Thursday May 6",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "pentecost-2027",
+      "date": "2027-05-16",
+      "title": "Pentecost Sunday",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "red",
+      "lectionary": 63,
+      "readings": {
+        "first": "Acts 2:1-11",
+        "second": "1 Cor 12:3b-7, 12-13 or Gal 5:16-25",
+        "gospel": "Jn 20:19-23 or Jn 15:26-27; 16:12-15"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "trinity-2027",
+      "date": "2027-05-23",
+      "title": "The Most Holy Trinity",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 165,
+      "readings": {
+        "first": "Dt 4:32-34, 39-40",
+        "second": "Rom 8:14-17",
+        "gospel": "Mt 28:16-20"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "corpus-christi-2027",
+      "date": "2027-05-30",
+      "title": "The Most Holy Body and Blood of Christ (Corpus Christi)",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 168,
+      "readings": {
+        "first": "Ex 24:3-8",
+        "second": "Heb 9:11-15",
+        "gospel": "Mk 14:12-16, 22-26"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-10-2027",
+      "date": "2027-06-06",
+      "title": "Tenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 89,
+      "readings": {
+        "first": "Gn 3:9-15",
+        "second": "2 Cor 4:13\u20145:1",
+        "gospel": "Mk 3:20-35"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-11-2027",
+      "date": "2027-06-13",
+      "title": "Eleventh Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 92,
+      "readings": {
+        "first": "Ez 17:22-24",
+        "second": "2 Cor 5:6-10",
+        "gospel": "Mk 4:26-34"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-12-2027",
+      "date": "2027-06-20",
+      "title": "Twelfth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 95,
+      "readings": {
+        "first": "Jb 38:1, 8-11",
+        "second": "2 Cor 5:14-17",
+        "gospel": "Mk 4:35-41"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-13-2027",
+      "date": "2027-06-27",
+      "title": "Thirteenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 98,
+      "readings": {
+        "first": "Wis 1:13-15; 2:23-24",
+        "second": "2 Cor 8:7, 9, 13-15",
+        "gospel": "Mk 5:21-43 or 5:21-24, 35b-43"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-14-2027",
+      "date": "2027-07-04",
+      "title": "Fourteenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 101,
+      "readings": {
+        "first": "Ez 2:2-5",
+        "second": "2 Cor 12:7-10",
+        "gospel": "Mk 6:1-6a"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-15-2027",
+      "date": "2027-07-11",
+      "title": "Fifteenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 104,
+      "readings": {
+        "first": "Am 7:12-15",
+        "second": "Eph 1:3-14 or 1:3-10",
+        "gospel": "Mk 6:7-13"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-16-2027",
+      "date": "2027-07-18",
+      "title": "Sixteenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 107,
+      "readings": {
+        "first": "Jer 23:1-6",
+        "second": "Eph 2:13-18",
+        "gospel": "Mk 6:30-34"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-17-2027",
+      "date": "2027-07-25",
+      "title": "Seventeenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 110,
+      "readings": {
+        "first": "2 Kgs 4:42-44",
+        "second": "Eph 4:1-6",
+        "gospel": "Jn 6:1-15"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-18-2027",
+      "date": "2027-08-01",
+      "title": "Eighteenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 113,
+      "readings": {
+        "first": "Ex 16:2-4, 12-15",
+        "second": "Eph 4:17, 20-24",
+        "gospel": "Jn 6:24-35"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-19-2027",
+      "date": "2027-08-08",
+      "title": "Nineteenth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 116,
+      "readings": {
+        "first": "1 Kgs 19:4-8",
+        "second": "Eph 4:30\u20145:2",
+        "gospel": "Jn 6:41-51"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-21-2027",
+      "date": "2027-08-22",
+      "title": "Twenty-First Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 122,
+      "readings": {
+        "first": "Jos 24:1-2a, 15-17, 18b",
+        "second": "Eph 5:21-32 or 5:2a, 25-32",
+        "gospel": "Jn 6:60-69"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-22-2027",
+      "date": "2027-08-29",
+      "title": "Twenty-Second Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 125,
+      "readings": {
+        "first": "Dt 4:1-2, 6-8",
+        "second": "Jas 1:17-18, 21b-22, 27",
+        "gospel": "Mk 7:1-8, 14-15, 21-23"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-23-2027",
+      "date": "2027-09-05",
+      "title": "Twenty-Third Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 128,
+      "readings": {
+        "first": "Is 35:4-7a",
+        "second": "Jas 2:1-5",
+        "gospel": "Mk 7:31-37"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-24-2027",
+      "date": "2027-09-12",
+      "title": "Twenty-Fourth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 131,
+      "readings": {
+        "first": "Is 50:4c-9a",
+        "second": "Jas 2:14-18",
+        "gospel": "Mk 8:27-35"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-25-2027",
+      "date": "2027-09-19",
+      "title": "Twenty-Fifth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 134,
+      "readings": {
+        "first": "Wis 2:12, 17-20",
+        "second": "Jas 3:16\u20144:3",
+        "gospel": "Mk 9:30-37"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-26-2027",
+      "date": "2027-09-26",
+      "title": "Twenty-Sixth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 137,
+      "readings": {
+        "first": "Nm 11:25-29",
+        "second": "Jas 5:1-6",
+        "gospel": "Mk 9:38-43, 45, 47-48"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-27-2027",
+      "date": "2027-10-03",
+      "title": "Twenty-Seventh Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 140,
+      "readings": {
+        "first": "Gn 2:18-24",
+        "second": "Heb 2:9-11",
+        "gospel": "Mk 10:2-16 or 10:2-12"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-28-2027",
+      "date": "2027-10-10",
+      "title": "Twenty-Eighth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 143,
+      "readings": {
+        "first": "Wis 7:7-11",
+        "second": "Heb 4:12-13",
+        "gospel": "Mk 10:17-30 or 10:17-27"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-29-2027",
+      "date": "2027-10-17",
+      "title": "Twenty-Ninth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 146,
+      "readings": {
+        "first": "Is 53:10-11",
+        "second": "Heb 4:14-16",
+        "gospel": "Mk 10:35-45 or 10:42-45"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-30-2027",
+      "date": "2027-10-24",
+      "title": "Thirtieth Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 149,
+      "readings": {
+        "first": "Jer 31:7-9",
+        "second": "Heb 5:1-6",
+        "gospel": "Mk 10:46-52"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-31-2027",
+      "date": "2027-10-31",
+      "title": "Thirty-First Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 152,
+      "readings": {
+        "first": "Dt 6:2-6",
+        "second": "Heb 7:23-28",
+        "gospel": "Mk 12:28b-34"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-32-2027",
+      "date": "2027-11-07",
+      "title": "Thirty-Second Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 155,
+      "readings": {
+        "first": "1 Kgs 17:10-16",
+        "second": "Heb 9:24-28",
+        "gospel": "Mk 12:38-44 or 12:41-44"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ot-33-2027",
+      "date": "2027-11-14",
+      "title": "Thirty-Third Sunday in Ordinary Time",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": 158,
+      "readings": {
+        "first": "Dn 12:1-3",
+        "second": "Heb 10:11-14, 18",
+        "gospel": "Mk 13:24-32"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "assumption-2027",
+      "date": "2027-08-15",
+      "title": "The Assumption of the Blessed Virgin Mary",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 622,
+      "readings": {
+        "first": "Rv 11:19a; 12:1-6a, 10ab",
+        "second": "1 Cor 15:20-27",
+        "gospel": "Lk 1:39-56"
+      },
+      "notes": "Falls on Sunday; replaces 20th Sunday in Ordinary Time",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "christ-king-2027",
+      "date": "2027-11-21",
+      "title": "Our Lord Jesus Christ, King of the Universe",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 161,
+      "readings": {
+        "first": "Dn 7:13-14",
+        "second": "Rv 1:5-8",
+        "gospel": "Jn 18:33b-37"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    }
+  ],
+  "major_feasts": [
+    {
+      "id": "christmas-2026",
+      "date": "2026-12-25",
+      "title": "The Nativity of the Lord (Christmas)",
+      "rank": "Solemnity",
+      "holy_day": true,
+      "color": "white",
+      "lectionary": "13-16",
+      "readings_note": "Vigil/Night/Dawn/Day Masses per Roman Missal",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "mary-mother-god-2027",
+      "date": "2027-01-01",
+      "title": "Solemnity of Mary, the Holy Mother of God",
+      "rank": "Solemnity",
+      "holy_day": true,
+      "color": "white",
+      "lectionary": 18,
+      "readings": {
+        "first": "Nm 6:22-27",
+        "second": "Gal 4:4-7",
+        "gospel": "Lk 2:16-21"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ash-wednesday-2027",
+      "date": "2027-02-10",
+      "title": "Ash Wednesday",
+      "rank": "",
+      "color": "violet",
+      "lectionary": 219,
+      "readings": {
+        "first": "Jl 2:12-18",
+        "second": "2 Cor 5:20\u20146:2",
+        "gospel": "Mt 6:1-6, 16-18"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "st-joseph-2027",
+      "date": "2027-03-19",
+      "title": "Saint Joseph, Spouse of the Blessed Virgin Mary",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 543,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "holy-thursday-2027",
+      "date": "2027-03-25",
+      "title": "Thursday of Holy Week (Holy Thursday)",
+      "rank": "",
+      "color": "white",
+      "lectionary": 39,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "good-friday-2027",
+      "date": "2027-03-26",
+      "title": "Friday of the Passion of the Lord (Good Friday)",
+      "rank": "",
+      "color": "red",
+      "lectionary": 40,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "holy-saturday-2027",
+      "date": "2027-03-27",
+      "title": "Holy Saturday / Easter Vigil",
+      "rank": "",
+      "color": "white",
+      "lectionary": 41,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "annunciation-2027",
+      "date": "2027-04-05",
+      "title": "The Annunciation of the Lord (transferred)",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 545,
+      "notes": "Transferred from Mar 25 (Holy Thursday)",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "ascension-thu-2027",
+      "date": "2027-05-06",
+      "title": "The Ascension of the Lord (Thursday)",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 58,
+      "notes": "Observed Thu in provinces of Boston, Hartford, New York, Omaha, Philadelphia",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "sacred-heart-2027",
+      "date": "2027-06-04",
+      "title": "The Most Sacred Heart of Jesus",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 171,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "nativity-john-baptist-2027",
+      "date": "2027-06-24",
+      "title": "The Nativity of Saint John the Baptist",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 587,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "peter-paul-2027",
+      "date": "2027-06-29",
+      "title": "Saints Peter and Paul, Apostles",
+      "rank": "Solemnity",
+      "color": "red",
+      "lectionary": 591,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "transfiguration-2027",
+      "date": "2027-08-06",
+      "title": "The Transfiguration of the Lord",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": 614,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "all-saints-2027",
+      "date": "2027-11-01",
+      "title": "All Saints",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 667,
+      "notes": "Monday; Mass obligation abrogated in US this year",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "all-souls-2027",
+      "date": "2027-11-02",
+      "title": "The Commemoration of All the Faithful Departed (All Souls)",
+      "rank": "",
+      "color": "violet or white or black",
+      "lectionary": 668,
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "immaculate-conception-2026",
+      "date": "2026-12-08",
+      "title": "The Immaculate Conception of the Blessed Virgin Mary",
+      "rank": "Solemnity",
+      "holy_day": true,
+      "color": "white",
+      "lectionary": 689,
+      "readings": {
+        "first": "Gn 3:9-15, 20",
+        "second": "Eph 1:3-6, 11-12",
+        "gospel": "Lk 1:26-38"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    },
+    {
+      "id": "our-lady-guadalupe-2026",
+      "date": "2026-12-12",
+      "title": "Our Lady of Guadalupe",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": "690A",
+      "sources": [
+        "USCCB Liturgical Calendar 2027"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.usccb.org/resources/2027cal.pdf",
+    "USCCB Liturgical Calendar for the Dioceses of the United States of America 2027"
+  ],
+  "review_status": "verified"
+}

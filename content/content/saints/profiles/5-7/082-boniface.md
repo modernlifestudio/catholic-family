@@ -1,0 +1,22 @@
+---
+id: saint-profile-boniface-5-7
+saint_id: boniface
+age_group: "5-7"
+title: "Saint Boniface"
+feast_date: "06-05"
+one_liner: "Saint Boniface"
+scripture_refs: ["Heb 12:1"]
+ccc_refs: ["946-948"]
+sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+review_status: approved_draft
+---
+
+# Saint Boniface
+
+**Feast:** 06-05
+
+Saint Boniface is a friend of Jesus in heaven.
+
+**Patron ideas:** Germany, brewers
+
+**Pray:** Saint Boniface, pray for us.

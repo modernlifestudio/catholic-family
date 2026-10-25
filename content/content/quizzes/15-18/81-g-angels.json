@@ -1,0 +1,49 @@
+{
+  "id": "quiz-g-angels-15-18-81",
+  "age_group": "15-18",
+  "title": "Quiz: Guardian Angels",
+  "theme": "Guardian Angels",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Guardian angels",
+      "choices": [
+        "guard and guide",
+        "scare only",
+        "replace God",
+        "do homework"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Feast of Guardian Angels",
+      "choices": [
+        "Oct 2",
+        "Dec 25 only",
+        "never",
+        "July 4"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: GELAN",
+    "answer": "ANGEL"
+  },
+  "scripture_refs": [
+    "Mt 18:10"
+  ],
+  "ccc_refs": [
+    "336"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Guardian Angels for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

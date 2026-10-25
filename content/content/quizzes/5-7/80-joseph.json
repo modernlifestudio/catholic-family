@@ -1,0 +1,45 @@
+{
+  "id": "quiz-joseph-5-7-80",
+  "age_group": "5-7",
+  "title": "Quiz: Saint Joseph",
+  "theme": "Saint Joseph",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Joseph is patron of the universal",
+      "choices": [
+        "Church",
+        "weather",
+        "internet",
+        "olympics"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Joseph was Jesus",
+      "choices": [
+        "foster father",
+        "enemy",
+        "stranger",
+        "tax man"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 1:20-21"
+  ],
+  "ccc_refs": [
+    "437"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Saint Joseph for ages 5-7."
+}

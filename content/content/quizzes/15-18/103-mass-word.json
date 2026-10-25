@@ -1,0 +1,49 @@
+{
+  "id": "quiz-mass-word-15-18-103",
+  "age_group": "15-18",
+  "title": "Quiz: Liturgy of the Word",
+  "theme": "Liturgy of the Word",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "We hear",
+      "choices": [
+        "Sacred Scripture",
+        "ads",
+        "recipes",
+        "scores"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "We stand for the",
+      "choices": [
+        "Gospel",
+        "weather",
+        "credits",
+        "never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: RDWO",
+    "answer": "WORD"
+  },
+  "scripture_refs": [
+    "Lk 4:16-21"
+  ],
+  "ccc_refs": [
+    "1100-1103"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Liturgy of the Word for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

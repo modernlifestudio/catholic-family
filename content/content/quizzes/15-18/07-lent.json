@@ -1,0 +1,45 @@
+{
+  "id": "quiz-lent-15-18-07",
+  "age_group": "15-18",
+  "title": "Quiz: Lent",
+  "theme": "Lent",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Lent's three pillars include prayer, fasting, and:",
+      "choices": [
+        "shopping",
+        "almsgiving",
+        "sleeping in",
+        "video games"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Ash Wednesday begins:",
+      "choices": [
+        "Advent",
+        "Lent",
+        "Easter",
+        "Ordinary Time"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SUSEJ",
+    "answer": "JESUS"
+  },
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Lent for ages 15-18."
+}

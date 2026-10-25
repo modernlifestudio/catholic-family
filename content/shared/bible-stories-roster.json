@@ -1,0 +1,757 @@
+{
+  "count": 52,
+  "selection_note": "52 Bible stories balanced OT/NT for weekly family use across the liturgical year. Narratives paraphrased for ages; always cite Scripture. Prefer NABRE for US families.",
+  "sources": [
+    "Sacred Scripture (Catholic canon)",
+    "CCC Scripture index themes",
+    "Directory for Masses with Children (adaptation principles)"
+  ],
+  "stories": [
+    {
+      "id": "creation",
+      "week_number": 1,
+      "title": "Creation of the World",
+      "testament": "OT",
+      "scripture_refs": [
+        "Gn 1:1\u20142:3"
+      ],
+      "theme": "God creates all things good",
+      "ccc_refs": [
+        "280-301"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "adam-eve",
+      "week_number": 2,
+      "title": "Adam and Eve in the Garden",
+      "testament": "OT",
+      "scripture_refs": [
+        "Gn 2:4\u20143:24"
+      ],
+      "theme": "Original holiness, fall, promise of a Redeemer",
+      "ccc_refs": [
+        "374-379",
+        "396-412"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "noah",
+      "week_number": 3,
+      "title": "Noah and the Ark",
+      "testament": "OT",
+      "scripture_refs": [
+        "Gn 6:5\u20149:17"
+      ],
+      "theme": "Covenant; God saves through water",
+      "ccc_refs": [
+        "56-58",
+        "701",
+        "1219"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "abraham",
+      "week_number": 4,
+      "title": "God Calls Abraham",
+      "testament": "OT",
+      "scripture_refs": [
+        "Gn 12:1-9; 15:1-6"
+      ],
+      "theme": "Faith and covenant",
+      "ccc_refs": [
+        "59-61",
+        "145-147"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "isaac",
+      "week_number": 5,
+      "title": "Abraham and Isaac",
+      "testament": "OT",
+      "scripture_refs": [
+        "Gn 22:1-18"
+      ],
+      "theme": "Trust and sacrifice foreshadowing Christ",
+      "ccc_refs": [
+        "2572"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "jacob",
+      "week_number": 6,
+      "title": "Jacob and Esau / Jacob's Dream",
+      "testament": "OT",
+      "scripture_refs": [
+        "Gn 25:19-34; 28:10-22"
+      ],
+      "theme": "God's fidelity despite sin",
+      "ccc_refs": [
+        "2573"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joseph-egypt",
+      "week_number": 7,
+      "title": "Joseph in Egypt",
+      "testament": "OT",
+      "scripture_refs": [
+        "Gn 37; 39-45"
+      ],
+      "theme": "Providence; forgiveness",
+      "ccc_refs": [
+        "312"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "moses-bush",
+      "week_number": 8,
+      "title": "Moses and the Burning Bush",
+      "testament": "OT",
+      "scripture_refs": [
+        "Ex 3:1-15"
+      ],
+      "theme": "God reveals His Name",
+      "ccc_refs": [
+        "203-213"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "exodus",
+      "week_number": 9,
+      "title": "The Exodus and Passover",
+      "testament": "OT",
+      "scripture_refs": [
+        "Ex 12\u201314"
+      ],
+      "theme": "Liberation; type of Baptism and Eucharist",
+      "ccc_refs": [
+        "1094",
+        "1363"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ten-commandments",
+      "week_number": 10,
+      "title": "The Ten Commandments",
+      "testament": "OT",
+      "scripture_refs": [
+        "Ex 20:1-17"
+      ],
+      "theme": "Covenant law of love",
+      "ccc_refs": [
+        "2056-2074"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "manna",
+      "week_number": 11,
+      "title": "Manna in the Desert",
+      "testament": "OT",
+      "scripture_refs": [
+        "Ex 16"
+      ],
+      "theme": "God provides; foreshadows Eucharist",
+      "ccc_refs": [
+        "1334",
+        "1094"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joshua",
+      "week_number": 12,
+      "title": "Joshua and the Promised Land",
+      "testament": "OT",
+      "scripture_refs": [
+        "Jos 1; 3\u20136"
+      ],
+      "theme": "Courage to enter God's promises",
+      "ccc_refs": [
+        "128-130"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ruth",
+      "week_number": 13,
+      "title": "Ruth's Loyalty",
+      "testament": "OT",
+      "scripture_refs": [
+        "Ruth 1\u20134"
+      ],
+      "theme": "Loyalty, providence, ancestry of David",
+      "ccc_refs": [
+        "489"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "samuel",
+      "week_number": 14,
+      "title": "God Calls Samuel",
+      "testament": "OT",
+      "scripture_refs": [
+        "1 Sm 3"
+      ],
+      "theme": "Listening to God's voice",
+      "ccc_refs": [
+        "2578"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "david-goliath",
+      "week_number": 15,
+      "title": "David and Goliath",
+      "testament": "OT",
+      "scripture_refs": [
+        "1 Sm 17"
+      ],
+      "theme": "Trust in the Lord, not weapons",
+      "ccc_refs": [
+        "2579"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "david-king",
+      "week_number": 16,
+      "title": "David the Shepherd King",
+      "testament": "OT",
+      "scripture_refs": [
+        "2 Sm 5\u20137"
+      ],
+      "theme": "Covenant with David; Messiah promised",
+      "ccc_refs": [
+        "2579",
+        "437"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "elijah",
+      "week_number": 17,
+      "title": "Elijah and the Still Small Voice",
+      "testament": "OT",
+      "scripture_refs": [
+        "1 Kgs 19:1-13"
+      ],
+      "theme": "God speaks in quiet",
+      "ccc_refs": [
+        "2583"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "elijah-widow",
+      "week_number": 18,
+      "title": "Elijah and the Widow of Zarephath",
+      "testament": "OT",
+      "scripture_refs": [
+        "1 Kgs 17"
+      ],
+      "theme": "God cares for the poor",
+      "ccc_refs": [
+        "2583"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "jonah",
+      "week_number": 19,
+      "title": "Jonah and the Great Fish",
+      "testament": "OT",
+      "scripture_refs": [
+        "Jonah 1\u20134"
+      ],
+      "theme": "Mercy for all nations; repentance",
+      "ccc_refs": [
+        "29"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "daniel-lions",
+      "week_number": 20,
+      "title": "Daniel in the Lions' Den",
+      "testament": "OT",
+      "scripture_refs": [
+        "Dn 6"
+      ],
+      "theme": "Faithfulness under pressure",
+      "ccc_refs": [
+        "992"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "three-youths",
+      "week_number": 21,
+      "title": "The Three Young Men in the Furnace",
+      "testament": "OT",
+      "scripture_refs": [
+        "Dn 3"
+      ],
+      "theme": "Worship God alone",
+      "ccc_refs": [
+        "2113"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "esther",
+      "week_number": 22,
+      "title": "Esther Saves Her People",
+      "testament": "OT",
+      "scripture_refs": [
+        "Esther (passim)"
+      ],
+      "theme": "Courage for others",
+      "ccc_refs": [
+        "210"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "tobit",
+      "week_number": 23,
+      "title": "Tobit, Tobias, and Raphael",
+      "testament": "OT",
+      "scripture_refs": [
+        "Tobit 5\u201312"
+      ],
+      "theme": "Guardian care; marriage blessing",
+      "ccc_refs": [
+        "336"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "isaiah-call",
+      "week_number": 24,
+      "title": "The Call of Isaiah",
+      "testament": "OT",
+      "scripture_refs": [
+        "Is 6:1-8"
+      ],
+      "theme": "Here I am; send me",
+      "ccc_refs": [
+        "208",
+        "2584"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "dry-bones",
+      "week_number": 25,
+      "title": "Ezekiel and the Dry Bones",
+      "testament": "OT",
+      "scripture_refs": [
+        "Ez 37:1-14"
+      ],
+      "theme": "Hope of resurrection",
+      "ccc_refs": [
+        "992-1004"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "annunciation",
+      "week_number": 26,
+      "title": "The Annunciation",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 1:26-38"
+      ],
+      "theme": "Mary's fiat; Incarnation begins",
+      "ccc_refs": [
+        "484-494"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "visitation",
+      "week_number": 27,
+      "title": "The Visitation",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 1:39-56"
+      ],
+      "theme": "Joy; Magnificat",
+      "ccc_refs": [
+        "717",
+        "2676"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "nativity",
+      "week_number": 28,
+      "title": "The Birth of Jesus",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 2:1-20"
+      ],
+      "theme": "God with us",
+      "ccc_refs": [
+        "525-526"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "magi",
+      "week_number": 29,
+      "title": "The Visit of the Magi",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mt 2:1-12"
+      ],
+      "theme": "Christ for the nations",
+      "ccc_refs": [
+        "528"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "presentation",
+      "week_number": 30,
+      "title": "The Presentation in the Temple",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 2:22-40"
+      ],
+      "theme": "Light to the nations",
+      "ccc_refs": [
+        "529"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "finding-temple",
+      "week_number": 31,
+      "title": "The Finding in the Temple",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 2:41-52"
+      ],
+      "theme": "Jesus in the Father's house",
+      "ccc_refs": [
+        "534"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "baptism-jesus",
+      "week_number": 32,
+      "title": "The Baptism of Jesus",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 1:7-11"
+      ],
+      "theme": "Trinity revealed; model of Baptism",
+      "ccc_refs": [
+        "535-537"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "temptation",
+      "week_number": 33,
+      "title": "The Temptation in the Desert",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 1:12-13; Mt 4:1-11"
+      ],
+      "theme": "Jesus conquers where Adam fell",
+      "ccc_refs": [
+        "538-540"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "call-disciples",
+      "week_number": 34,
+      "title": "Jesus Calls the First Disciples",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 1:14-20"
+      ],
+      "theme": "Follow me",
+      "ccc_refs": [
+        "787",
+        "878"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "wedding-cana",
+      "week_number": 35,
+      "title": "Wedding at Cana",
+      "testament": "NT",
+      "scripture_refs": [
+        "Jn 2:1-11"
+      ],
+      "theme": "Mary's intercession; first sign",
+      "ccc_refs": [
+        "1335",
+        "2618"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "sermon-mount",
+      "week_number": 36,
+      "title": "The Sermon on the Mount / Beatitudes",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mt 5:1-12"
+      ],
+      "theme": "Heart of Christian life",
+      "ccc_refs": [
+        "1716-1729"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "calming-storm",
+      "week_number": 37,
+      "title": "Jesus Calms the Storm",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 4:35-41"
+      ],
+      "theme": "Faith amid fear",
+      "ccc_refs": [
+        "2610"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "feeding-5000",
+      "week_number": 38,
+      "title": "Feeding of the Five Thousand",
+      "testament": "NT",
+      "scripture_refs": [
+        "Jn 6:1-15"
+      ],
+      "theme": "Bread of Life begins",
+      "ccc_refs": [
+        "1335",
+        "1094"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "walking-water",
+      "week_number": 39,
+      "title": "Jesus Walks on Water",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 6:45-52"
+      ],
+      "theme": "Take heart; it is I",
+      "ccc_refs": [
+        "548"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "good-samaritan",
+      "week_number": 40,
+      "title": "The Good Samaritan",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 10:25-37"
+      ],
+      "theme": "Who is my neighbor?",
+      "ccc_refs": [
+        "1825",
+        "2447"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "prodigal-son",
+      "week_number": 41,
+      "title": "The Prodigal Son",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 15:11-32"
+      ],
+      "theme": "Father's mercy",
+      "ccc_refs": [
+        "1439",
+        "1465"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lost-sheep",
+      "week_number": 42,
+      "title": "The Lost Sheep",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 15:1-7"
+      ],
+      "theme": "God seeks the lost",
+      "ccc_refs": [
+        "605",
+        "1443"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "transfiguration",
+      "week_number": 43,
+      "title": "The Transfiguration",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 9:2-10"
+      ],
+      "theme": "Glory of the Son",
+      "ccc_refs": [
+        "554-556"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "mary-martha",
+      "week_number": 44,
+      "title": "Mary and Martha",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 10:38-42"
+      ],
+      "theme": "Prayer and service",
+      "ccc_refs": [
+        "2709"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "lazarus",
+      "week_number": 45,
+      "title": "Raising of Lazarus",
+      "testament": "NT",
+      "scripture_refs": [
+        "Jn 11:1-44"
+      ],
+      "theme": "I am the Resurrection",
+      "ccc_refs": [
+        "994",
+        "1001"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "last-supper",
+      "week_number": 46,
+      "title": "The Last Supper / Eucharist",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 14:12-26"
+      ],
+      "theme": "This is my Body",
+      "ccc_refs": [
+        "1323",
+        "1337-1344"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "passion",
+      "week_number": 47,
+      "title": "The Passion of Jesus",
+      "testament": "NT",
+      "scripture_refs": [
+        "Mk 14\u201315"
+      ],
+      "theme": "Suffered for our salvation",
+      "ccc_refs": [
+        "599-618"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "resurrection",
+      "week_number": 48,
+      "title": "The Resurrection",
+      "testament": "NT",
+      "scripture_refs": [
+        "Jn 20:1-18"
+      ],
+      "theme": "He is risen",
+      "ccc_refs": [
+        "638-655"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "thomas",
+      "week_number": 49,
+      "title": "Jesus and Thomas",
+      "testament": "NT",
+      "scripture_refs": [
+        "Jn 20:24-29"
+      ],
+      "theme": "Blessed who have not seen",
+      "ccc_refs": [
+        "644"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "emmaus",
+      "week_number": 50,
+      "title": "Road to Emmaus",
+      "testament": "NT",
+      "scripture_refs": [
+        "Lk 24:13-35"
+      ],
+      "theme": "Word and Bread",
+      "ccc_refs": [
+        "1329",
+        "1347"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "ascension",
+      "week_number": 51,
+      "title": "The Ascension",
+      "testament": "NT",
+      "scripture_refs": [
+        "Acts 1:1-11"
+      ],
+      "theme": "Seated at the right hand",
+      "ccc_refs": [
+        "659-667"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "pentecost",
+      "week_number": 52,
+      "title": "Pentecost",
+      "testament": "NT",
+      "scripture_refs": [
+        "Acts 2:1-11"
+      ],
+      "theme": "Gift of the Holy Spirit",
+      "ccc_refs": [
+        "731-747"
+      ],
+      "review_status": "approved_draft"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "quiz-orders-5-7-53",
+  "age_group": "5-7",
+  "title": "Quiz: Holy Orders",
+  "theme": "Holy Orders",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Holy Orders configures a man to Christ the",
+      "choices": [
+        "Priest",
+        "athlete",
+        "celebrity",
+        "hobbyist"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Degrees include bishop, priest, and",
+      "choices": [
+        "deacon",
+        "mayor",
+        "chef",
+        "pilot"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Heb 5:1-4"
+  ],
+  "ccc_refs": [
+    "1536-1600"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Holy Orders for ages 5-7."
+}

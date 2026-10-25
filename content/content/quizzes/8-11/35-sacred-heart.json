@@ -1,0 +1,29 @@
+{
+  "id": "quiz-sacred-heart-8-11-35",
+  "age_group": "8-11",
+  "title": "Quiz: Sacred Heart",
+  "theme": "Sacred Heart",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "The Sacred Heart devotion honors",
+      "choices": [
+        "Jesus' love",
+        "a sports team",
+        "weather",
+        "money"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Sacred Heart"
+}

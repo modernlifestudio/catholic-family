@@ -1,0 +1,28 @@
+# Quiz: Confirmation
+
+## Question 1
+
+Confirmation seals the gift of the
+
+**Options:** 
+- A. Holy Spirit
+- B. internet
+- C. trophy
+
+**Answer:** A. Holy Spirit
+
+## Question 2
+
+Traditional number of Spirit gifts
+
+**Options:** 
+- A. 3
+- B. 5
+- C. 7
+
+**Answer:** C. 7
+
+---
+
+**Scripture:** Acts 8:14-17
+**Catechism:** 1302-1305

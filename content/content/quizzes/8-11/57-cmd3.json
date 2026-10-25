@@ -1,0 +1,49 @@
+{
+  "id": "quiz-cmd3-8-11-57",
+  "age_group": "8-11",
+  "title": "Quiz: 3rd Commandment",
+  "theme": "3rd Commandment",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Keep holy the",
+      "choices": [
+        "Lords Day",
+        "party night",
+        "Monday only",
+        "never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Sunday Mass binds Catholics who are",
+      "choices": [
+        "able",
+        "always asleep",
+        "pets",
+        "robots"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: STRE",
+    "answer": "REST"
+  },
+  "scripture_refs": [
+    "Ex 20:8-11"
+  ],
+  "ccc_refs": [
+    "2168-2195"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on 3rd Commandment for ages 8-11."
+}

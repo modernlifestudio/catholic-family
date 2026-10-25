@@ -1,0 +1,49 @@
+{
+  "id": "quiz-pentecost-15-18-76",
+  "age_group": "15-18",
+  "title": "Quiz: Pentecost",
+  "theme": "Pentecost",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Spirit came upon the",
+      "choices": [
+        "Apostles",
+        "army",
+        "weather",
+        "market"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Pentecost color is often",
+      "choices": [
+        "red",
+        "violet only",
+        "black only",
+        "none"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: REFI",
+    "answer": "FIRE"
+  },
+  "scripture_refs": [
+    "Acts 2:1-11"
+  ],
+  "ccc_refs": [
+    "731-732"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Pentecost for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

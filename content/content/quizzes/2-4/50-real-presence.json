@@ -1,0 +1,43 @@
+{
+  "id": "quiz-real-presence-2-4-50",
+  "age_group": "2-4",
+  "title": "Quiz: Real Presence",
+  "theme": "Real Presence",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "After consecration the Eucharist is",
+      "choices": [
+        "Jesus Body and Blood",
+        "only a symbol",
+        "plain bread"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "This is called the Real",
+      "choices": [
+        "Presence",
+        "Guess",
+        "Hobby"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 6:51"
+  ],
+  "ccc_refs": [
+    "1373-1377"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Real Presence for ages 2-4."
+}

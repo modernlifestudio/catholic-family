@@ -1,0 +1,43 @@
+{
+  "id": "quiz-triduum-2-4-74",
+  "age_group": "2-4",
+  "title": "Quiz: Sacred Triduum",
+  "theme": "Sacred Triduum",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Triduum includes Thursday, Friday, and",
+      "choices": [
+        "Easter Vigil",
+        "Halloween",
+        "Ash Wednesday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Holy Thursday recalls the",
+      "choices": [
+        "Last Supper",
+        "census",
+        "Olympics"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 13:1-15"
+  ],
+  "ccc_refs": [
+    "1168-1169"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Sacred Triduum for ages 2-4."
+}

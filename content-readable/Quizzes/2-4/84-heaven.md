@@ -1,0 +1,28 @@
+# Quiz: Heaven
+
+## Question 1
+
+Heaven is life with the
+
+**Options:** 
+- A. Holy Trinity
+- B. internet
+- C. money
+
+**Answer:** A. Holy Trinity
+
+## Question 2
+
+Blessed see God in beatific
+
+**Options:** 
+- A. vision
+- B. confusion
+- C. nightmare
+
+**Answer:** A. vision
+
+---
+
+**Scripture:** Jn 14:2-3
+**Catechism:** 1023-1029

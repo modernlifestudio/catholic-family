@@ -1,0 +1,746 @@
+{
+  "count": 52,
+  "liturgical_year": "2026-2027 Year B",
+  "mapping_note": "One virtue per week across ~52 weeks from Advent I 2026 through Christ the King 2027. Align week_number to calendar weeks in daily-plan.",
+  "sources": [
+    "CCC 1803-1845 (virtues)",
+    "CCC 1830-1832 (gifts and fruits)",
+    "Scripture as cited"
+  ],
+  "virtues": [
+    {
+      "id": "hope",
+      "week_number": 1,
+      "title": "Hope",
+      "definition": "Theological virtue by which we desire the Kingdom of Heaven and eternal life as our happiness, placing our trust in Christ's promises (CCC 1817).",
+      "season_context": "Advent",
+      "scripture_refs": [
+        "1 Pt 1:3"
+      ],
+      "ccc_refs": [
+        "1817-1821"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "watchfulness",
+      "week_number": 2,
+      "title": "Watchfulness",
+      "definition": "Staying awake in faith, ready for the Lord's coming (Mk 13:33-37).",
+      "season_context": "Advent",
+      "scripture_refs": [
+        "Mk 13:33-37"
+      ],
+      "ccc_refs": [
+        "672-677"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "repentance",
+      "week_number": 3,
+      "title": "Repentance / Conversion",
+      "definition": "Turning the heart back to God (CCC 1427-1433).",
+      "season_context": "Advent",
+      "scripture_refs": [
+        "Mk 1:4"
+      ],
+      "ccc_refs": [
+        "1427-1433"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "joy",
+      "week_number": 4,
+      "title": "Joy",
+      "definition": "Fruit of the Spirit; Christian joy in the Lord (Phil 4:4; Gaudete).",
+      "season_context": "Advent",
+      "scripture_refs": [
+        "Phil 4:4"
+      ],
+      "ccc_refs": [
+        "1832"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "humility",
+      "week_number": 5,
+      "title": "Humility",
+      "definition": "Mary's fiat; knowing we are creatures dependent on God (CCC 2559).",
+      "season_context": "Advent",
+      "scripture_refs": [
+        "Lk 1:38"
+      ],
+      "ccc_refs": [
+        "2559",
+        "2546"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "wonder",
+      "week_number": 6,
+      "title": "Wonder / Awe",
+      "definition": "Reverent amazement before the Incarnation.",
+      "season_context": "Christmas",
+      "scripture_refs": [
+        "Lk 2:10-14"
+      ],
+      "ccc_refs": [
+        "214"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gratitude",
+      "week_number": 7,
+      "title": "Gratitude",
+      "definition": "Thanksgiving for the gift of the Son.",
+      "season_context": "Christmas",
+      "scripture_refs": [
+        "Lk 2:20"
+      ],
+      "ccc_refs": [
+        "2637-2638"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "obedience",
+      "week_number": 8,
+      "title": "Obedience",
+      "definition": "Holy Family: listening and doing God's will.",
+      "season_context": "Christmas",
+      "scripture_refs": [
+        "Lk 2:51"
+      ],
+      "ccc_refs": [
+        "2716",
+        "2825"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "generosity",
+      "week_number": 9,
+      "title": "Generosity",
+      "definition": "Magi offering gifts; sharing what we have.",
+      "season_context": "Christmas",
+      "scripture_refs": [
+        "Mt 2:11"
+      ],
+      "ccc_refs": [
+        "1936-1938"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "faith",
+      "week_number": 10,
+      "title": "Faith",
+      "definition": "Theological virtue by which we believe in God and all He has revealed (CCC 1814).",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Heb 11:1"
+      ],
+      "ccc_refs": [
+        "1814-1816"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "listening",
+      "week_number": 11,
+      "title": "Listening",
+      "definition": "Samuel: Speak, Lord, your servant is listening.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "1 Sm 3:10"
+      ],
+      "ccc_refs": [
+        "2656"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "discipleship",
+      "week_number": 12,
+      "title": "Discipleship",
+      "definition": "Leaving nets to follow Jesus.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 1:16-20"
+      ],
+      "ccc_refs": [
+        "618",
+        "2233"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "authority-under-god",
+      "week_number": 13,
+      "title": "Right Authority",
+      "definition": "Jesus teaches with authority; living under God's Word.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 1:22"
+      ],
+      "ccc_refs": [
+        "1897-1904"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "compassion",
+      "week_number": 14,
+      "title": "Compassion",
+      "definition": "Jesus heals and serves; mercy in action.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 1:29-39"
+      ],
+      "ccc_refs": [
+        "2447"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "prayer",
+      "week_number": 15,
+      "title": "Prayer",
+      "definition": "Jesus rises early to pray; family prayer.",
+      "season_context": "Lent prep / OT",
+      "scripture_refs": [
+        "Mk 1:35"
+      ],
+      "ccc_refs": [
+        "2558-2565"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "temperance",
+      "week_number": 16,
+      "title": "Temperance",
+      "definition": "Cardinal virtue moderating attractions of pleasures (CCC 1809).",
+      "season_context": "Lent",
+      "scripture_refs": [
+        "Mt 6:16-18"
+      ],
+      "ccc_refs": [
+        "1809"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "penance",
+      "week_number": 17,
+      "title": "Penance",
+      "definition": "Prayer, fasting, almsgiving (CCC 1434).",
+      "season_context": "Lent",
+      "scripture_refs": [
+        "Jl 2:12-13"
+      ],
+      "ccc_refs": [
+        "1434-1439"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "trust",
+      "week_number": 18,
+      "title": "Trust in God",
+      "definition": "Abraham; Jesus in the desert.",
+      "season_context": "Lent",
+      "scripture_refs": [
+        "Mk 1:12-15"
+      ],
+      "ccc_refs": [
+        "1817"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "sacrifice",
+      "week_number": 19,
+      "title": "Sacrifice",
+      "definition": "Offering what is costly out of love.",
+      "season_context": "Lent",
+      "scripture_refs": [
+        "Gn 22:1-18"
+      ],
+      "ccc_refs": [
+        "2099-2100"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "reverence",
+      "week_number": 20,
+      "title": "Reverence",
+      "definition": "Cleansing of the Temple; holy places and times.",
+      "season_context": "Lent",
+      "scripture_refs": [
+        "Jn 2:13-25"
+      ],
+      "ccc_refs": [
+        "2096-2097"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "mercy",
+      "week_number": 21,
+      "title": "Mercy",
+      "definition": "God so loved the world; Divine Mercy.",
+      "season_context": "Lent",
+      "scripture_refs": [
+        "Jn 3:16-17"
+      ],
+      "ccc_refs": [
+        "1846-1848"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "perseverance",
+      "week_number": 22,
+      "title": "Perseverance",
+      "definition": "Following Christ to the Cross.",
+      "season_context": "Lent",
+      "scripture_refs": [
+        "Mk 14:32-42"
+      ],
+      "ccc_refs": [
+        "2015"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "fortitude",
+      "week_number": 23,
+      "title": "Fortitude",
+      "definition": "Cardinal virtue ensuring firmness in difficulties (CCC 1808).",
+      "season_context": "Holy Week",
+      "scripture_refs": [
+        "Mk 15:1-39"
+      ],
+      "ccc_refs": [
+        "1808"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "love",
+      "week_number": 24,
+      "title": "Charity / Love",
+      "definition": "Theological virtue by which we love God above all and neighbor as ourselves (CCC 1822).",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Jn 15:9-17"
+      ],
+      "ccc_refs": [
+        "1822-1829"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "peace",
+      "week_number": 25,
+      "title": "Peace",
+      "definition": "Peace of the Risen Lord (Jn 20:19-21).",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Jn 20:19-21"
+      ],
+      "ccc_refs": [
+        "2302-2306"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "forgiveness",
+      "week_number": 26,
+      "title": "Forgiveness",
+      "definition": "As the Father has forgiven you.",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Jn 20:22-23"
+      ],
+      "ccc_refs": [
+        "2840-2845"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "witness",
+      "week_number": 27,
+      "title": "Witness / Testimony",
+      "definition": "Apostles proclaim the Resurrection.",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Acts 4:32-35"
+      ],
+      "ccc_refs": [
+        "2471-2474"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "shepherding",
+      "week_number": 28,
+      "title": "Pastoral Care / Care for Others",
+      "definition": "Good Shepherd Sunday.",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Jn 10:11-18"
+      ],
+      "ccc_refs": [
+        "754"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "abiding",
+      "week_number": 29,
+      "title": "Abiding in Christ",
+      "definition": "I am the vine; remain in me.",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Jn 15:1-8"
+      ],
+      "ccc_refs": [
+        "787-795"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "friendship",
+      "week_number": 30,
+      "title": "Friendship with Christ",
+      "definition": "I call you friends.",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Jn 15:15"
+      ],
+      "ccc_refs": [
+        "2347"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "unity",
+      "week_number": 31,
+      "title": "Unity",
+      "definition": "That they may be one.",
+      "season_context": "Easter",
+      "scripture_refs": [
+        "Jn 17:11"
+      ],
+      "ccc_refs": [
+        "813-822"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "courage",
+      "week_number": 32,
+      "title": "Courage of the Spirit",
+      "definition": "Pentecost boldness.",
+      "season_context": "Pentecost",
+      "scripture_refs": [
+        "Acts 2:1-11"
+      ],
+      "ccc_refs": [
+        "1302-1303"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "truthfulness",
+      "week_number": 33,
+      "title": "Truthfulness",
+      "definition": "Living in the Spirit of truth.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Jn 16:13"
+      ],
+      "ccc_refs": [
+        "2464-2470"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "prudence",
+      "week_number": 34,
+      "title": "Prudence",
+      "definition": "Cardinal virtue disposing practical reason to discern true good (CCC 1806).",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mt 7:24-27"
+      ],
+      "ccc_refs": [
+        "1806"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "justice",
+      "week_number": 35,
+      "title": "Justice",
+      "definition": "Cardinal virtue giving God and neighbor their due (CCC 1807).",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mic 6:8"
+      ],
+      "ccc_refs": [
+        "1807"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "hospitality",
+      "week_number": 36,
+      "title": "Hospitality",
+      "definition": "Welcoming as Christ.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 6:30-34"
+      ],
+      "ccc_refs": [
+        "1971"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "simplicity",
+      "week_number": 37,
+      "title": "Evangelical Simplicity",
+      "definition": "Traveling light for the mission.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 6:7-13"
+      ],
+      "ccc_refs": [
+        "2544-2547"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "patience",
+      "week_number": 38,
+      "title": "Patience",
+      "definition": "Fruit of the Spirit; waiting on God.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 4:26-29"
+      ],
+      "ccc_refs": [
+        "1832"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "faithfulness",
+      "week_number": 39,
+      "title": "Fidelity",
+      "definition": "Keeping covenant with God and others.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 10:2-12"
+      ],
+      "ccc_refs": [
+        "1640",
+        "2364"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "detachment",
+      "week_number": 40,
+      "title": "Detachment / Poverty of Spirit",
+      "definition": "Sell what you have; follow me.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 10:17-27"
+      ],
+      "ccc_refs": [
+        "2544-2557"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "service",
+      "week_number": 41,
+      "title": "Service / Servant Leadership",
+      "definition": "Not to be served but to serve.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 10:42-45"
+      ],
+      "ccc_refs": [
+        "1551",
+        "876"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "sight",
+      "week_number": 42,
+      "title": "Spiritual Sight",
+      "definition": "Bartimaeus: Lord, that I may see.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 10:46-52"
+      ],
+      "ccc_refs": [
+        "1151"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "love-of-god",
+      "week_number": 43,
+      "title": "Love of God with Whole Heart",
+      "definition": "The Greatest Commandment.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 12:28-34"
+      ],
+      "ccc_refs": [
+        "2083"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "love-of-neighbor",
+      "week_number": 44,
+      "title": "Love of Neighbor",
+      "definition": "Widow's mite; care for the poor.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mk 12:41-44"
+      ],
+      "ccc_refs": [
+        "2443-2449"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "stewardship",
+      "week_number": 45,
+      "title": "Stewardship",
+      "definition": "Using gifts for God's glory.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "1 Pt 4:10"
+      ],
+      "ccc_refs": [
+        "2402-2406"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "chastity",
+      "week_number": 46,
+      "title": "Chastity",
+      "definition": "Successful integration of sexuality within the person (CCC 2337).",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "1 Cor 6:19-20"
+      ],
+      "ccc_refs": [
+        "2337-2359"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "kindness",
+      "week_number": 47,
+      "title": "Kindness",
+      "definition": "Fruit of the Spirit; gentle charity.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Eph 4:32"
+      ],
+      "ccc_refs": [
+        "1832"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "gentleness",
+      "week_number": 48,
+      "title": "Gentleness / Meekness",
+      "definition": "Learn from me, for I am gentle.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mt 11:29"
+      ],
+      "ccc_refs": [
+        "1832"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "diligence",
+      "week_number": 49,
+      "title": "Diligence",
+      "definition": "Faithful work as gift to God.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Col 3:23"
+      ],
+      "ccc_refs": [
+        "2427"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "purity-of-heart",
+      "week_number": 50,
+      "title": "Purity of Heart",
+      "definition": "Blessed are the clean of heart.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Mt 5:8"
+      ],
+      "ccc_refs": [
+        "2518-2533"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "wisdom",
+      "week_number": 51,
+      "title": "Wisdom",
+      "definition": "Gift of the Spirit; seeing with God's eyes.",
+      "season_context": "Ordinary Time",
+      "scripture_refs": [
+        "Wis 7:7-11"
+      ],
+      "ccc_refs": [
+        "1831"
+      ],
+      "review_status": "approved_draft"
+    },
+    {
+      "id": "kingship-of-christ",
+      "week_number": 52,
+      "title": "Surrender to Christ the King",
+      "definition": "Christ reigns by the Cross and truth.",
+      "season_context": "Christ the King",
+      "scripture_refs": [
+        "Jn 18:36-37"
+      ],
+      "ccc_refs": [
+        "2105",
+        "786"
+      ],
+      "review_status": "approved_draft"
+    }
+  ]
+}

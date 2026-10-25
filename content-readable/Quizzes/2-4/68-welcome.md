@@ -1,0 +1,28 @@
+# Quiz: Welcome the Stranger
+
+## Question 1
+
+Welcoming strangers is
+
+**Options:** 
+- A. mercy
+- B. fear
+- C. exclusion
+
+**Answer:** A. mercy
+
+## Question 2
+
+Hospitality shows Gods
+
+**Options:** 
+- A. welcome
+- B. anger only
+- C. absence
+
+**Answer:** A. welcome
+
+---
+
+**Scripture:** Mt 25:35
+**Catechism:** 2447

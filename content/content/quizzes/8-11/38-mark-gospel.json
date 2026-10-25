@@ -1,0 +1,29 @@
+{
+  "id": "quiz-mark-gospel-8-11-38",
+  "age_group": "8-11",
+  "title": "Quiz: Gospel of Mark",
+  "theme": "Gospel of Mark",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Year B features especially the Gospel of",
+      "choices": [
+        "Mark",
+        "only Thomas",
+        "only Judas",
+        "none"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Gospel of Mark"
+}

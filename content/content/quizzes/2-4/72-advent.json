@@ -1,0 +1,43 @@
+{
+  "id": "quiz-advent-2-4-72",
+  "age_group": "2-4",
+  "title": "Quiz: Advent",
+  "theme": "Advent",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Advent means",
+      "choices": [
+        "coming",
+        "ending",
+        "forgetting"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Prepare for Christmas and Christs",
+      "choices": [
+        "return",
+        "retirement",
+        "vanishing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mk 13:33-37"
+  ],
+  "ccc_refs": [
+    "524"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Advent for ages 2-4."
+}

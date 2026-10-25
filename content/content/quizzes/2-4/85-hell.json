@@ -1,0 +1,43 @@
+{
+  "id": "quiz-hell-2-4-85",
+  "age_group": "2-4",
+  "title": "Quiz: Hell",
+  "theme": "Hell",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Hell is separation from",
+      "choices": [
+        "God",
+        "homework",
+        "sports"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "God respects human",
+      "choices": [
+        "freedom",
+        "forced love",
+        "robots"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 25:41-46"
+  ],
+  "ccc_refs": [
+    "1033-1037"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Hell for ages 2-4."
+}

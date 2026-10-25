@@ -1,0 +1,29 @@
+{
+  "id": "quiz-creed-5-7-21",
+  "age_group": "5-7",
+  "title": "Quiz: Apostles' Creed",
+  "theme": "Apostles' Creed",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "I believe in God the Father",
+      "choices": [
+        "Apostles' Creed",
+        "Nicene only never",
+        "nothing",
+        "sports cheer"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Apostles' Creed"
+}

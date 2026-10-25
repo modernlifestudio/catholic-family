@@ -1,0 +1,28 @@
+# Quiz: Guardian Angels
+
+## Question 1
+
+Guardian angels
+
+**Options:** 
+- A. guard and guide
+- B. scare only
+- C. replace God
+
+**Answer:** A. guard and guide
+
+## Question 2
+
+Feast of Guardian Angels
+
+**Options:** 
+- A. Oct 2
+- B. Dec 25 only
+- C. never
+
+**Answer:** A. Oct 2
+
+---
+
+**Scripture:** Mt 18:10
+**Catechism:** 336

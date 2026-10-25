@@ -1,0 +1,39 @@
+{
+  "id": "quiz-hail-mary-2-4-03",
+  "age_group": "2-4",
+  "title": "Quiz: Hail Mary",
+  "theme": "Hail Mary",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "The first words of the Hail Mary come from which angel's greeting?",
+      "choices": [
+        "Gabriel",
+        "Michael",
+        "Raphael"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mary is Mother of:",
+      "choices": [
+        "the Apostles only",
+        "God (Jesus)",
+        "angels"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Hail Mary for ages 2-4."
+}

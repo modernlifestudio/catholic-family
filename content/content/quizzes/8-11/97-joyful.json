@@ -1,0 +1,50 @@
+{
+  "id": "quiz-joyful-8-11-97",
+  "age_group": "8-11",
+  "title": "Quiz: Joyful Mysteries",
+  "theme": "Joyful Mysteries",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "First Joyful Mystery is the",
+      "choices": [
+        "Annunciation",
+        "Crucifixion",
+        "Pentecost",
+        "Ascension"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Joyful Mysteries focus on Christs early life with",
+      "choices": [
+        "Mary",
+        "Caesar",
+        "Pilate",
+        "Herod only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: FULJOY",
+    "answer": "JOYFUL"
+  },
+  "scripture_refs": [
+    "Lk 1:26-38"
+  ],
+  "ccc_refs": [
+    "2678",
+    "2708"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Joyful Mysteries for ages 8-11."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "quiz-reconciliation-5-7-12",
+  "age_group": "5-7",
+  "title": "Quiz: Reconciliation",
+  "theme": "Reconciliation",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "In Confession we tell sins to the priest who acts in the person of:",
+      "choices": [
+        "a coach",
+        "Christ",
+        "a judge only",
+        "a king"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Being sorry for sin because we love God is called:",
+      "choices": [
+        "attrition only",
+        "perfect contrition (charity)",
+        "pride",
+        "envy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Reconciliation for ages 5-7."
+}

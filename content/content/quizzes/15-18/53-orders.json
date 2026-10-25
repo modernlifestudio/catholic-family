@@ -1,0 +1,49 @@
+{
+  "id": "quiz-orders-15-18-53",
+  "age_group": "15-18",
+  "title": "Quiz: Holy Orders",
+  "theme": "Holy Orders",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Holy Orders configures a man to Christ the",
+      "choices": [
+        "Priest",
+        "athlete",
+        "celebrity",
+        "hobbyist"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Degrees include bishop, priest, and",
+      "choices": [
+        "deacon",
+        "mayor",
+        "chef",
+        "pilot"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: DEROR",
+    "answer": "ORDER"
+  },
+  "scripture_refs": [
+    "Heb 5:1-4"
+  ],
+  "ccc_refs": [
+    "1536-1600"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Holy Orders for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

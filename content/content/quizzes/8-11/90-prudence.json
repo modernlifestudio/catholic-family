@@ -1,0 +1,49 @@
+{
+  "id": "quiz-prudence-8-11-90",
+  "age_group": "8-11",
+  "title": "Quiz: Prudence",
+  "theme": "Prudence",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Prudence discerns the true",
+      "choices": [
+        "good",
+        "gossip",
+        "lie",
+        "sinful shortcut"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Prudence is a",
+      "choices": [
+        "cardinal virtue",
+        "sin",
+        "accident",
+        "hobby"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SEWI",
+    "answer": "WISE"
+  },
+  "scripture_refs": [
+    "Mt 7:24"
+  ],
+  "ccc_refs": [
+    "1806"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Prudence for ages 8-11."
+}

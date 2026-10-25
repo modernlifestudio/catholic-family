@@ -1,0 +1,49 @@
+{
+  "id": "quiz-beat-mercy-15-18-66",
+  "age_group": "15-18",
+  "title": "Quiz: Merciful",
+  "theme": "Merciful",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "The merciful receive",
+      "choices": [
+        "mercy",
+        "revenge",
+        "fame",
+        "nothing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mercy is key to the",
+      "choices": [
+        "Kingdom",
+        "Empire",
+        "market",
+        "stadium"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: NDKI",
+    "answer": "KIND"
+  },
+  "scripture_refs": [
+    "Mt 5:7"
+  ],
+  "ccc_refs": [
+    "1716-1729"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Merciful for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

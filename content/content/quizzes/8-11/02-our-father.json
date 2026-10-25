@@ -1,0 +1,45 @@
+{
+  "id": "quiz-our-father-8-11-02",
+  "age_group": "8-11",
+  "title": "Quiz: Our Father",
+  "theme": "Our Father",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Who taught the Our Father?",
+      "choices": [
+        "Moses",
+        "Jesus",
+        "Peter",
+        "David"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "'Hallowed' means:",
+      "choices": [
+        "hollow",
+        "made fun of",
+        "holy / honored as holy",
+        "hungry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SUSEJ",
+    "answer": "JESUS"
+  },
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Our Father for ages 8-11."
+}

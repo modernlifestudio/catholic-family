@@ -1,0 +1,29 @@
+{
+  "id": "quiz-fatima-5-7-34",
+  "age_group": "5-7",
+  "title": "Quiz: Fatima",
+  "theme": "Fatima",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Our Lady of Fatima asked for",
+      "choices": [
+        "prayer and conversion",
+        "more candy",
+        "less Mass",
+        "silence forever"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Quiz on Fatima"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "quiz-year-b-2-4-18",
+  "age_group": "2-4",
+  "title": "Quiz: Liturgical Year B",
+  "theme": "Liturgical Year B",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "In Year B, Sundays often feature the Gospel of:",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "only John always"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Our app year begins Advent:",
+      "choices": [
+        "2025",
+        "2026",
+        "2030"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Liturgical Year B for ages 2-4."
+}

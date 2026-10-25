@@ -1,0 +1,49 @@
+{
+  "id": "quiz-cmd1-8-11-55",
+  "age_group": "8-11",
+  "title": "Quiz: 1st Commandment",
+  "theme": "1st Commandment",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Worship",
+      "choices": [
+        "God alone",
+        "money",
+        "celebrities",
+        "self only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Idolatry replaces God with a",
+      "choices": [
+        "creature",
+        "friendship",
+        "homework",
+        "practice"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: ODG",
+    "answer": "GOD"
+  },
+  "scripture_refs": [
+    "Ex 20:2-5"
+  ],
+  "ccc_refs": [
+    "2084-2141"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on 1st Commandment for ages 8-11."
+}

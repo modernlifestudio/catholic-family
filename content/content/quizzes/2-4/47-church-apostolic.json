@@ -1,0 +1,43 @@
+{
+  "id": "quiz-church-apostolic-2-4-47",
+  "age_group": "2-4",
+  "title": "Quiz: Church is Apostolic",
+  "theme": "Church is Apostolic",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Apostolic means built on the",
+      "choices": [
+        "Apostles",
+        "athletes",
+        "emperors"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Bishops succeed the",
+      "choices": [
+        "Apostles",
+        "Senate",
+        "Olympians"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Eph 2:20"
+  ],
+  "ccc_refs": [
+    "857-865"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Church is Apostolic for ages 2-4."
+}

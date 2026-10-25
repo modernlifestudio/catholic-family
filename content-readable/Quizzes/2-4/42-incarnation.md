@@ -1,0 +1,28 @@
+# Quiz: Incarnation
+
+## Question 1
+
+The Son of God became
+
+**Options:** 
+- A. angel
+- B. man
+- C. myth
+
+**Answer:** B. man
+
+## Question 2
+
+Jesus is true God and true
+
+**Options:** 
+- A. man
+- B. spirit only
+- C. prophet only
+
+**Answer:** A. man
+
+---
+
+**Scripture:** Jn 1:14
+**Catechism:** 461-463

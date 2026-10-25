@@ -1,0 +1,43 @@
+{
+  "id": "quiz-fortitude-2-4-92",
+  "age_group": "2-4",
+  "title": "Quiz: Fortitude",
+  "theme": "Fortitude",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Fortitude gives firmness in",
+      "choices": [
+        "difficulties",
+        "comfort only",
+        "complaining"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Martyrs show fortitude for",
+      "choices": [
+        "Christ",
+        "fame",
+        "wealth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 16:33"
+  ],
+  "ccc_refs": [
+    "1808"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Fortitude for ages 2-4."
+}

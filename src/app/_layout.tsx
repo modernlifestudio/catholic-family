@@ -1,0 +1,87 @@
+import {
+  LibreBaskerville_400Regular,
+  LibreBaskerville_400Regular_Italic,
+  LibreBaskerville_700Bold,
+} from '@expo-google-fonts/libre-baskerville';
+import {
+  SourceSans3_400Regular,
+  SourceSans3_600SemiBold,
+  SourceSans3_700Bold,
+} from '@expo-google-fonts/source-sans-3';
+import { useFonts } from 'expo-font';
+import { Stack } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
+import { StatusBar } from 'expo-status-bar';
+import { Component, useEffect, type ReactNode } from 'react';
+import { View } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { AppText, fallbackFonts, FontProvider } from '../components/ui';
+import { FamilyProvider } from '../state/FamilyContext';
+import { colors } from '../theme/tokens';
+
+SplashScreen.preventAutoHideAsync().catch(() => undefined);
+
+const loadedFonts = {
+  display: 'LibreBaskerville_700Bold',
+  italic: 'LibreBaskerville_400Regular_Italic',
+  body: 'SourceSans3_400Regular',
+  medium: 'SourceSans3_600SemiBold',
+  bold: 'SourceSans3_700Bold',
+};
+
+export default function RootLayout() {
+  const [loaded, error] = useFonts({
+    LibreBaskerville_400Regular,
+    LibreBaskerville_400Regular_Italic,
+    LibreBaskerville_700Bold,
+    SourceSans3_400Regular,
+    SourceSans3_600SemiBold,
+    SourceSans3_700Bold,
+  });
+
+  useEffect(() => {
+    if (loaded || error) SplashScreen.hideAsync().catch(() => undefined);
+  }, [loaded, error]);
+
+  if (!loaded && !error) return null;
+
+  return (
+    <SafeAreaProvider>
+      <StatusBar style="dark" />
+      <FontProvider value={loaded ? loadedFonts : fallbackFonts}>
+        <FamilyProvider>
+          <ErrorGuard>
+            <Stack
+              screenOptions={{
+                headerShown: false,
+                contentStyle: { backgroundColor: colors.bg },
+                animation: 'fade',
+              }}
+            />
+          </ErrorGuard>
+        </FamilyProvider>
+      </FontProvider>
+    </SafeAreaProvider>
+  );
+}
+
+class ErrorGuard extends Component<{ children: ReactNode }, { message: string | null }> {
+  state = { message: null as string | null };
+
+  static getDerivedStateFromError(error: Error) {
+    return { message: error.message || 'Something went wrong opening this screen.' };
+  }
+
+  render() {
+    if (this.state.message) {
+      return (
+        <View style={{ flex: 1, backgroundColor: colors.bg, padding: 28, justifyContent: 'center', gap: 10 }}>
+          <AppText variant="title">This screen could not open</AppText>
+          <AppText>{this.state.message}</AppText>
+          <AppText variant="small">Go back and try another item. The library on this device is unchanged.</AppText>
+        </View>
+      );
+    }
+    return this.props.children;
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://catholic-family-app.local/schemas/monthly-challenge.schema.json",
+  "title": "monthly-challenge",
+  "description": "Monthly family challenge",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable slug id"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string",
+      "description": "Markdown body"
+    },
+    "scripture_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ccc_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "approved_draft",
+        "DRAFT_NEEDS_REVIEW",
+        "verified"
+      ]
+    },
+    "liturgical_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date or feast key"
+    },
+    "month": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "year": {
+      "type": "integer"
+    },
+    "challenges": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "body",
+    "review_status"
+  ],
+  "additionalProperties": true
+}

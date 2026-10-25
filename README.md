@@ -1,3 +1,105 @@
-# New repo
+# Catholic Family
 
-This repo was created by a Cursor cloud agent.
+A mobile app for Catholic parents. It helps a family pray, read, and keep the Church’s year in short sessions, with a separate experience for each child and no social features for children.
+
+The promise on the welcome screen is the product: raising children in the faith, with a plan short enough to keep.
+
+## Run it
+
+Requirements: Node 22+, npm, and the Expo Go app or a simulator.
+
+```bash
+npm install
+npm start
+```
+
+Then:
+
+- **Phone:** install Expo Go and scan the QR code. The SDK is 58, so Expo Go must match that SDK.
+- **iOS Simulator (Mac):** in the Expo terminal press `i`, or run `npm run ios`. Xcode is required. This repository does not contain `ios/`; Expo generates it with `npx expo prebuild` or EAS Build.
+- **Android emulator:** `npm run android`.
+- **Web preview:** `npm run web`.
+
+The library is bundled. The app opens with no API keys.
+
+Regenerate the JSON catalog after editing markdown under `content/`:
+
+```bash
+npm run content:build
+```
+
+Checks:
+
+```bash
+npm test
+npm run typecheck
+```
+
+## Content layout
+
+| Path | Role |
+| --- | --- |
+| `content/` | Structured library: `schemas/`, `shared/` JSON, and `content/` markdown and quiz JSON. Source of truth. |
+| `content-readable/` | Human-readable mirror of the same library. The app does not load it. |
+| `src/generated/` | Compact JSON produced by `scripts/build-catalog.mjs`. The app imports this. |
+| `scripts/build-catalog.mjs` | Parses front matter and writes the catalog. Fails if a required section is empty or the 29 Nov 2026 sample day is wrong. |
+
+Do not hand-edit `src/generated/`. Do not invent prayers, quotations, or feast dates in the UI. Screens quote the library and show each entry’s review status.
+
+The included liturgical year is **29 November 2026 – 21 November 2027, Sunday Year B**, taken from the USCCB calendar shipped in `content/shared/liturgical-calendar.json`. Fixed saint dates come from `content/shared/saints-roster.json` (`MM-DD`). If the device date is outside that year (for example 25 October 2026), Home says so, still lists roster saints for that month and day, and Settings can preview a date inside the library.
+
+Most entries are `approved_draft` and still need human theological review. A few seasonal and Mass items are marked `verified` in the files. The app shows that label. It does not treat draft text as official Church teaching.
+
+## What this version does
+
+- Welcome, local sign-up and sign-in, and onboarding (country defaults to the United Kingdom, English library, children by display name and age band, goals, session length, reminder preference).
+- Several child profiles on one family account. Switch child or choose Everyone (youngest reading level).
+- Tabs: Home, Discover, Calendar, My Family, Parent Hub.
+- Home daily plan from the catalog: season, roster saint, weekly saint story, prayer prompt, Mass companion, Bible story, virtue, discussion, quiz, printable, and a four-part completion mark. No streaks.
+- Discover search and libraries for stories, saints, prayers, games, printables, and parent guides.
+- Games: library quizzes, Who am I?, memory cards, Bible-story order, saint matching, a liturgical quiz, and symbol cards. Clues and pairs use roster fields only.
+- Calendar month, seasons, Sundays, major feasts, feast activities, and monthly challenges. Advent and Lent programmes are the open samples.
+- Sunday Mass companion reader.
+- Printable preview. There are no illustrated PDF files in the library. The app builds a PDF (or a browser print view) from the outline.
+- Favourites, in-progress and completed marks, and morning, mealtime, and bedtime prayer lists. Stored on the device.
+- Paywall with **£29.99 / year** and **£4.99 / month** (see `src/config/subscription.ts`). Premium is a local flag. Settings can turn the demo on. Privacy, deletion, notifications, and content-access controls are not locked.
+- Parent assistant that searches the library and uses guided templates. It does not call a language model.
+- Read-only content preview (counts, review status, search). A publishing CMS is not in the app.
+
+## External services still to configure
+
+Nothing below is required to run the demo.
+
+| Service | Why |
+| --- | --- |
+| Apple Developer Program | Signing, bundle id `com.catholicfamily.app`. |
+| Expo account and EAS | Set `extra.eas.projectId` and `owner` in `app.json`. `eas.json` is a stub for development, preview, and production builds and for App Store submit. |
+| App Store Connect | Create the app, then fill `appleId`, `ascAppId`, and `appleTeamId` in `eas.json`. |
+| StoreKit / RevenueCat or `expo-in-app-purchases` | Replace the local Premium flag. Digital content on iOS must use In-App Purchase, not a web checkout. Product ids in config: `catholic_family_annual`, `catholic_family_monthly`. Never store card numbers. |
+| Real authentication | Replace the on-device SHA-256 hash (SecureStore when the platform allows it, otherwise AsyncStorage). Suggested later step: Sign in with Apple plus a private backend. The local salt is not a production password hash. |
+| Optional assistant model | Only behind a server you control. Do not ship an API key in the client, do not send children’s names, and do not let a model invent prayers or citations. Until then, templates and search stay on. |
+| Push notifications | Preference is stored. Scheduling needs a dev build and `expo-notifications`, which this Expo Go demo does not include. |
+| Support contact and privacy policy URL | Not invented here. Add them before a public release, with a UK GDPR and Age Appropriate Design Code review. |
+
+`eas.json` submit placeholders are literal strings (`APPLE_ID_EMAIL`, and so on). Replace them before `eas submit`.
+
+## Known limits
+
+- One liturgical year, and it follows the USCCB file. England & Wales obligations are not calculated. The calendar screen says so.
+- Prayer “shelves” (Morning, Marian, Lent, and the rest) are browsing groups added by the catalog script. They are not a ranking from the Church.
+- Story shelves (Old Testament, Life of Jesus, Mary, Apostles, Saints, Virtues) are labels on ids already in the roster. There is no separate illustrated set for angels, Church history, or sacraments; those themes appear in prayers, quizzes, and parent guides.
+- Nicene Creed text in the library points families to the Roman Missal instead of reproducing it.
+- Saint entries do not gain quotations that the file does not already contain.
+- No server, no sync between devices, no analytics, and no child messaging.
+- Free tier is a fixed sample (early weeks, eight basic prayers, two quizzes per age, Advent and Lent, four parent guides, the first printable). It is enforced in the client only.
+- Admin preview cannot create or publish content.
+
+## Design
+
+Ivory and cream backgrounds, deep navy, muted gold, soft sage, Libre Baskerville and Source Sans 3, rounded cards. The icon is a navy disc and a plain gold Latin cross, without a corpus, so it does not imitate a particular crucifix.
+
+## Tests run
+
+`npm test` covers dates, draft-note stripping, premium locks (including that privacy routes stay open), favourites and completion, the 29 November 2026 plan against a fixture, game clues limited to roster fields, and the Trinity template quoting the library. A second script loads `src/generated/` and checks the real Advent Sunday plan, the 25 October 2026 roster day, and non-empty sections.
+
+`npm run typecheck` is `tsc --noEmit`.

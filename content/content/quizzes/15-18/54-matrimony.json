@@ -1,0 +1,49 @@
+{
+  "id": "quiz-matrimony-15-18-54",
+  "age_group": "15-18",
+  "title": "Quiz: Matrimony",
+  "theme": "Matrimony",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Marriage serves spouses and",
+      "choices": [
+        "children",
+        "fame",
+        "taxes",
+        "sports"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Christian marriage is a",
+      "choices": [
+        "sacrament",
+        "hobby",
+        "temp contract",
+        "club"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: WSVO",
+    "answer": "VOWS"
+  },
+  "scripture_refs": [
+    "Mt 19:4-6"
+  ],
+  "ccc_refs": [
+    "1601-1666"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Matrimony for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

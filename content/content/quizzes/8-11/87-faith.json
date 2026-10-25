@@ -1,0 +1,49 @@
+{
+  "id": "quiz-faith-8-11-87",
+  "age_group": "8-11",
+  "title": "Quiz: Virtue of Faith",
+  "theme": "Virtue of Faith",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Faith believes what God has",
+      "choices": [
+        "revealed",
+        "joked",
+        "hidden forever",
+        "never spoken"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Faith is a theological",
+      "choices": [
+        "virtue",
+        "sport",
+        "app",
+        "tax"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: ITHFA",
+    "answer": "FAITH"
+  },
+  "scripture_refs": [
+    "Heb 11:1"
+  ],
+  "ccc_refs": [
+    "1814-1816"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Virtue of Faith for ages 8-11."
+}

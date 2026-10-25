@@ -1,0 +1,45 @@
+{
+  "id": "quiz-paschal-5-7-43",
+  "age_group": "5-7",
+  "title": "Quiz: Paschal Mystery",
+  "theme": "Paschal Mystery",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "The Paschal Mystery ends with the",
+      "choices": [
+        "Resurrection",
+        "vacation",
+        "party",
+        "invention"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "We celebrate it especially at",
+      "choices": [
+        "Mass",
+        "mall",
+        "recess",
+        "nap"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "1 Cor 15:3-4"
+  ],
+  "ccc_refs": [
+    "571-573"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Paschal Mystery for ages 5-7."
+}

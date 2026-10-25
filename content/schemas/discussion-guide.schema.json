@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://catholic-family-app.local/schemas/discussion-guide.schema.json",
+  "title": "discussion-guide",
+  "description": "Family discussion guide",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable slug id"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string",
+      "description": "Markdown body"
+    },
+    "scripture_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ccc_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "approved_draft",
+        "DRAFT_NEEDS_REVIEW",
+        "verified"
+      ]
+    },
+    "liturgical_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date or feast key"
+    },
+    "age_group": {
+      "type": "string",
+      "enum": [
+        "2-4",
+        "5-7",
+        "8-11",
+        "12-14",
+        "15-18"
+      ]
+    },
+    "ages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "theme": {
+      "type": "string"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "closing_prayer": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "body",
+    "review_status"
+  ],
+  "additionalProperties": true
+}

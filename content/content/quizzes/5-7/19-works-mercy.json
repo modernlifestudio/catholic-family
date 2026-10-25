@@ -1,0 +1,41 @@
+{
+  "id": "quiz-works-mercy-5-7-19",
+  "age_group": "5-7",
+  "title": "Quiz: Works of Mercy",
+  "theme": "Works of Mercy",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Feeding the hungry is a ____ work of mercy.",
+      "choices": [
+        "corporal",
+        "invisible",
+        "optional myth",
+        "musical"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Praying for the living and the dead is a ____ work of mercy.",
+      "choices": [
+        "corporal",
+        "spiritual",
+        "athletic",
+        "financial only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Works of Mercy for ages 5-7."
+}

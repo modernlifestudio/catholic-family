@@ -1,0 +1,49 @@
+{
+  "id": "quiz-cmd10-15-18-64",
+  "age_group": "15-18",
+  "title": "Quiz: 10th Commandment",
+  "theme": "10th Commandment",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Do not covet neighbors",
+      "choices": [
+        "goods",
+        "prayers",
+        "virtues",
+        "Mass"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Envy opposes",
+      "choices": [
+        "charity",
+        "holy water",
+        "candles",
+        "hope as sin"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: VYEN",
+    "answer": "ENVY"
+  },
+  "scripture_refs": [
+    "Ex 20:17"
+  ],
+  "ccc_refs": [
+    "2534-2557"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on 10th Commandment for ages 15-18. Reflect: How does this truth form your conscience this week?"
+}

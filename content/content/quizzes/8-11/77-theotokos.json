@@ -1,0 +1,50 @@
+{
+  "id": "quiz-theotokos-8-11-77",
+  "age_group": "8-11",
+  "title": "Quiz: Mary Mother of God",
+  "theme": "Mary Mother of God",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "Mother of God protects truth about",
+      "choices": [
+        "Jesus",
+        "weather",
+        "sports",
+        "taxes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Theotokos means God-",
+      "choices": [
+        "bearer",
+        "denier",
+        "forgetter",
+        "builder"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: RYMA",
+    "answer": "MARY"
+  },
+  "scripture_refs": [
+    "Lk 1:43"
+  ],
+  "ccc_refs": [
+    "495",
+    "509"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Mary Mother of God for ages 8-11."
+}

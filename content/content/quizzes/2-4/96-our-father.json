@@ -1,0 +1,43 @@
+{
+  "id": "quiz-our-father-2-4-96",
+  "age_group": "2-4",
+  "title": "Quiz: Our Father Petitions",
+  "theme": "Our Father Petitions",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Hallowed means Gods name is",
+      "choices": [
+        "holy",
+        "forgotten",
+        "mocked"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Forgive us as we forgive teaches",
+      "choices": [
+        "mercy",
+        "revenge",
+        "pride"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 6:9-13"
+  ],
+  "ccc_refs": [
+    "2803-2854"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Our Father Petitions for ages 2-4."
+}

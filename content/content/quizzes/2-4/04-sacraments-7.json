@@ -1,0 +1,39 @@
+{
+  "id": "quiz-sacraments-7-2-4-04",
+  "age_group": "2-4",
+  "title": "Quiz: Seven Sacraments",
+  "theme": "Seven Sacraments",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "How many sacraments are there?",
+      "choices": [
+        "3",
+        "5",
+        "7"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Baptism, Confirmation, and Eucharist are sacraments of:",
+      "choices": [
+        "Healing",
+        "Initiation",
+        "Service"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Seven Sacraments for ages 2-4."
+}

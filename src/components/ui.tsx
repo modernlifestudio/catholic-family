@@ -1,0 +1,474 @@
+import NetInfo from '@react-native-community/netinfo';
+import { Ionicons } from '@expo/vector-icons';
+import { router } from 'expo-router';
+import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import {
+  Platform,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+  type StyleProp,
+  type TextStyle,
+  type ViewStyle,
+} from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { reviewLabel } from '../logic/text';
+import { colors, radius, space } from '../theme/tokens';
+
+export type FontSet = {
+  display: string | undefined;
+  italic: string | undefined;
+  body: string | undefined;
+  medium: string | undefined;
+  bold: string | undefined;
+};
+
+export const fallbackFonts: FontSet = {
+  display: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
+  italic: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
+  body: Platform.select({ android: 'sans-serif', default: undefined }),
+  medium: Platform.select({ android: 'sans-serif-medium', default: undefined }),
+  bold: Platform.select({ android: 'sans-serif-medium', default: undefined }),
+};
+
+const FontContext = createContext<FontSet>(fallbackFonts);
+export const FontProvider = FontContext.Provider;
+export function useFontsReady(): FontSet {
+  return useContext(FontContext);
+}
+
+type Variant = 'display' | 'title' | 'heading' | 'body' | 'small' | 'label';
+
+export function AppText({
+  children,
+  variant = 'body',
+  color,
+  style,
+  numberOfLines,
+}: {
+  children: ReactNode;
+  variant?: Variant;
+  color?: string;
+  style?: StyleProp<TextStyle>;
+  numberOfLines?: number;
+}) {
+  const fonts = useFontsReady();
+  const variantStyle: TextStyle =
+    variant === 'display'
+      ? { fontFamily: fonts.display, fontSize: 32, lineHeight: 38, color: colors.ink }
+      : variant === 'title'
+        ? { fontFamily: fonts.display, fontSize: 26, lineHeight: 32, color: colors.ink }
+        : variant === 'heading'
+          ? { fontFamily: fonts.medium, fontSize: 18, lineHeight: 24, color: colors.ink }
+          : variant === 'small'
+            ? { fontFamily: fonts.body, fontSize: 14, lineHeight: 20, color: colors.muted }
+            : variant === 'label'
+              ? { fontFamily: fonts.medium, fontSize: 13, lineHeight: 18, letterSpacing: 0.4, color: colors.gold }
+              : { fontFamily: fonts.body, fontSize: 16, lineHeight: 24, color: colors.inkSoft };
+  return (
+    <Text numberOfLines={numberOfLines} style={[variantStyle, color ? { color } : null, style]}>
+      {children}
+    </Text>
+  );
+}
+
+export function Screen({
+  children,
+  title,
+  kicker,
+  back,
+  scroll = true,
+  footer,
+}: {
+  children: ReactNode;
+  title?: string;
+  kicker?: string;
+  back?: boolean;
+  scroll?: boolean;
+  footer?: ReactNode;
+}) {
+  const insets = useSafeAreaInsets();
+  const online = useOnline();
+  const body = (
+    <View style={[styles.column, { paddingBottom: footer ? 12 : insets.bottom + 24 }]}>
+      {title || back ? (
+        <View style={styles.header}>
+          {back ? (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Go back"
+              onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+              style={styles.back}
+            >
+              <Ionicons name="chevron-back" size={22} color={colors.ink} />
+            </Pressable>
+          ) : null}
+          <View style={{ flex: 1 }}>
+            {kicker ? <AppText variant="label">{kicker}</AppText> : null}
+            {title ? <AppText variant="title">{title}</AppText> : null}
+          </View>
+        </View>
+      ) : null}
+      {!online ? (
+        <Banner tone="gold" text="You are offline. The library already on this device still opens." />
+      ) : null}
+      {children}
+    </View>
+  );
+  return (
+    <View style={[styles.root, { paddingTop: insets.top }]}>
+      {scroll ? (
+        <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+          {body}
+        </ScrollView>
+      ) : (
+        body
+      )}
+      {footer ? <View style={{ paddingBottom: insets.bottom, paddingHorizontal: space.lg }}>{footer}</View> : null}
+    </View>
+  );
+}
+
+function useOnline(): boolean {
+  const [online, setOnline] = useState(true);
+  useEffect(() => {
+    const unsubscribe = NetInfo.addEventListener((state) => {
+      setOnline(state.isConnected !== false);
+    });
+    return () => unsubscribe();
+  }, []);
+  return online;
+}
+
+export function Card({ children, style, onPress }: { children: ReactNode; style?: StyleProp<ViewStyle>; onPress?: () => void }) {
+  if (onPress) {
+    return (
+      <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => [styles.card, style, pressed && { opacity: 0.92 }]}>
+        {children}
+      </Pressable>
+    );
+  }
+  return <View style={[styles.card, style]}>{children}</View>;
+}
+
+export function Button({
+  label,
+  onPress,
+  tone = 'primary',
+  icon,
+  disabled,
+  testID,
+}: {
+  label: string;
+  onPress: () => void;
+  tone?: 'primary' | 'secondary' | 'ghost' | 'danger';
+  icon?: keyof typeof Ionicons.glyphMap;
+  disabled?: boolean;
+  testID?: string;
+}) {
+  const palette =
+    tone === 'primary'
+      ? { bg: colors.ink, fg: '#F7F1E6', border: colors.ink }
+      : tone === 'danger'
+        ? { bg: colors.dangerSoft, fg: colors.danger, border: colors.dangerSoft }
+        : tone === 'ghost'
+          ? { bg: 'transparent', fg: colors.ink, border: 'transparent' }
+          : { bg: colors.surface, fg: colors.ink, border: colors.line };
+  return (
+    <Pressable
+      testID={testID}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      disabled={disabled}
+      onPress={onPress}
+      style={({ pressed }) => [
+        styles.button,
+        { backgroundColor: palette.bg, borderColor: palette.border, opacity: disabled ? 0.45 : pressed ? 0.88 : 1 },
+      ]}
+    >
+      {icon ? <Ionicons name={icon} size={18} color={palette.fg} /> : null}
+      <AppText variant="heading" color={palette.fg} style={{ fontSize: 16 }}>
+        {label}
+      </AppText>
+    </Pressable>
+  );
+}
+
+export function Chip({
+  label,
+  selected,
+  onPress,
+}: {
+  label: string;
+  selected?: boolean;
+  onPress: () => void;
+}) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityState={{ selected: !!selected }}
+      onPress={onPress}
+      style={[styles.chip, selected && styles.chipOn]}
+    >
+      <AppText variant="small" color={selected ? '#F7F1E6' : colors.ink} style={{ fontSize: 14 }}>
+        {label}
+      </AppText>
+    </Pressable>
+  );
+}
+
+export function SearchField({ value, onChangeText, placeholder }: { value: string; onChangeText: (value: string) => void; placeholder: string }) {
+  return (
+    <View style={styles.search}>
+      <Ionicons name="search" size={18} color={colors.muted} />
+      <TextInput
+        value={value}
+        onChangeText={onChangeText}
+        placeholder={placeholder}
+        placeholderTextColor={colors.muted}
+        style={styles.searchInput}
+        autoCorrect={false}
+        accessibilityLabel={placeholder}
+      />
+    </View>
+  );
+}
+
+export function Field({
+  label,
+  value,
+  onChangeText,
+  placeholder,
+  secure,
+  keyboard,
+}: {
+  label: string;
+  value: string;
+  onChangeText: (value: string) => void;
+  placeholder?: string;
+  secure?: boolean;
+  keyboard?: 'email-address' | 'default';
+}) {
+  const fonts = useFontsReady();
+  return (
+    <View style={{ gap: 6 }}>
+      <AppText variant="label">{label}</AppText>
+      <TextInput
+        value={value}
+        onChangeText={onChangeText}
+        placeholder={placeholder}
+        placeholderTextColor={colors.muted}
+        secureTextEntry={secure}
+        autoCapitalize={keyboard === 'email-address' ? 'none' : 'words'}
+        keyboardType={keyboard === 'email-address' ? 'email-address' : 'default'}
+        style={[styles.input, { fontFamily: fonts.body }]}
+        accessibilityLabel={label}
+      />
+    </View>
+  );
+}
+
+export function Banner({ text, tone = 'sage' }: { text: string; tone?: 'sage' | 'gold' | 'danger' }) {
+  const background = tone === 'gold' ? colors.goldSoft : tone === 'danger' ? colors.dangerSoft : colors.sageSoft;
+  return (
+    <View style={[styles.banner, { backgroundColor: background }]}>
+      <AppText variant="small" color={colors.ink}>
+        {text}
+      </AppText>
+    </View>
+  );
+}
+
+export function EmptyState({ title, body, actionLabel, onAction }: { title: string; body: string; actionLabel?: string; onAction?: () => void }) {
+  return (
+    <Card>
+      <AppText variant="heading">{title}</AppText>
+      <AppText variant="small" style={{ marginTop: 6 }}>
+        {body}
+      </AppText>
+      {actionLabel && onAction ? (
+        <View style={{ marginTop: 14 }}>
+          <Button label={actionLabel} tone="secondary" onPress={onAction} />
+        </View>
+      ) : null}
+    </Card>
+  );
+}
+
+export function PremiumPanel() {
+  return (
+    <Card style={{ backgroundColor: colors.goldSoft, borderColor: colors.goldSoft }}>
+      <AppText variant="label">Premium family library</AppText>
+      <AppText variant="heading" style={{ marginTop: 4 }}>
+        This piece is part of the full library
+      </AppText>
+      <AppText variant="small" color={colors.ink} style={{ marginTop: 6 }}>
+        One subscription covers every child on the account. Privacy, account deletion, and parental controls stay free.
+      </AppText>
+      <View style={{ marginTop: 12 }}>
+        <Button label="See free and Premium" onPress={() => router.push('/paywall')} />
+      </View>
+    </Card>
+  );
+}
+
+export function Sources({
+  scriptureRefs,
+  cccRefs,
+  sources,
+  status,
+}: {
+  scriptureRefs?: string[];
+  cccRefs?: string[];
+  sources?: string[];
+  status?: string;
+}) {
+  return (
+    <View style={{ gap: 6, marginTop: 8 }}>
+      {status ? <AppText variant="label">{reviewLabel(status)}</AppText> : null}
+      {scriptureRefs?.length ? <AppText variant="small">Scripture cited: {scriptureRefs.join(' · ')}</AppText> : null}
+      {cccRefs?.length ? <AppText variant="small">Catechism cited: {cccRefs.join(' · ')}</AppText> : null}
+      {sources?.length ? <AppText variant="small">Sources in this entry: {sources.join('; ')}</AppText> : null}
+    </View>
+  );
+}
+
+export function SectionHeader({ title, action, onAction }: { title: string; action?: string; onAction?: () => void }) {
+  return (
+    <View style={styles.section}>
+      <AppText variant="heading">{title}</AppText>
+      {action && onAction ? (
+        <Pressable accessibilityRole="button" onPress={onAction} hitSlop={8}>
+          <AppText variant="small" color={colors.gold}>
+            {action}
+          </AppText>
+        </Pressable>
+      ) : null}
+    </View>
+  );
+}
+
+export function Logo({ size = 72 }: { size?: number }) {
+  const cross = Math.round(size * 0.1);
+  return (
+    <View
+      accessibilityLabel="Catholic Family"
+      style={{
+        width: size,
+        height: size,
+        borderRadius: size / 2,
+        backgroundColor: colors.ink,
+        alignItems: 'center',
+        justifyContent: 'center',
+        borderWidth: 3,
+        borderColor: colors.goldSoft,
+      }}
+    >
+      <View
+        style={{
+          position: 'absolute',
+          width: cross,
+          height: size * 0.52,
+          borderRadius: cross,
+          backgroundColor: colors.goldSoft,
+        }}
+      />
+      <View
+        style={{
+          position: 'absolute',
+          width: size * 0.36,
+          height: cross,
+          borderRadius: cross,
+          backgroundColor: colors.goldSoft,
+          top: size * 0.28,
+        }}
+      />
+    </View>
+  );
+}
+
+export function FavouriteButton({ saved, onPress }: { saved: boolean; onPress: () => void }) {
+  return (
+    <Pressable accessibilityRole="button" accessibilityLabel={saved ? 'Remove from favourites' : 'Save to favourites'} onPress={onPress} style={styles.iconBtn}>
+      <Ionicons name={saved ? 'heart' : 'heart-outline'} size={22} color={saved ? colors.gold : colors.ink} />
+    </Pressable>
+  );
+}
+
+export function LockDot() {
+  return <Ionicons name="lock-closed" size={14} color={colors.gold} />;
+}
+
+const styles = StyleSheet.create({
+  root: { flex: 1, backgroundColor: colors.bg },
+  scroll: { flexGrow: 1 },
+  column: { width: '100%', maxWidth: 760, alignSelf: 'center', paddingHorizontal: space.lg, gap: 14 },
+  header: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 4 },
+  back: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: colors.surface,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1,
+    borderColor: colors.line,
+  },
+  card: {
+    backgroundColor: colors.surface,
+    borderRadius: radius.md,
+    padding: space.md,
+    borderWidth: 1,
+    borderColor: colors.line,
+    gap: 4,
+  },
+  button: {
+    minHeight: 48,
+    borderRadius: radius.pill,
+    paddingHorizontal: 18,
+    alignItems: 'center',
+    justifyContent: 'center',
+    flexDirection: 'row',
+    gap: 8,
+    borderWidth: 1,
+  },
+  chip: {
+    minHeight: 40,
+    paddingHorizontal: 14,
+    borderRadius: radius.pill,
+    borderWidth: 1,
+    borderColor: colors.line,
+    backgroundColor: colors.surface,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  chipOn: { backgroundColor: colors.ink, borderColor: colors.ink },
+  search: {
+    minHeight: 48,
+    borderRadius: radius.pill,
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.line,
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 14,
+    gap: 8,
+  },
+  searchInput: { flex: 1, fontSize: 16, color: colors.ink, paddingVertical: 10 },
+  input: {
+    minHeight: 48,
+    borderRadius: radius.sm,
+    borderWidth: 1,
+    borderColor: colors.line,
+    backgroundColor: colors.surface,
+    paddingHorizontal: 14,
+    fontSize: 16,
+    color: colors.ink,
+  },
+  banner: { borderRadius: radius.sm, padding: 12 },
+  section: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 6 },
+  iconBtn: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+});

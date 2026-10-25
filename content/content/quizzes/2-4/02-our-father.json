@@ -1,0 +1,39 @@
+{
+  "id": "quiz-our-father-2-4-02",
+  "age_group": "2-4",
+  "title": "Quiz: Our Father",
+  "theme": "Our Father",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Who taught the Our Father?",
+      "choices": [
+        "Moses",
+        "Jesus",
+        "Peter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "'Hallowed' means:",
+      "choices": [
+        "hollow",
+        "made fun of",
+        "holy / honored as holy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Our Father for ages 2-4."
+}

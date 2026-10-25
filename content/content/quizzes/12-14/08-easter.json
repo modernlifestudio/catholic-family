@@ -1,0 +1,45 @@
+{
+  "id": "quiz-easter-12-14-08",
+  "age_group": "12-14",
+  "title": "Quiz: Easter",
+  "theme": "Easter",
+  "quiz_type": "multiple_choice+puzzle",
+  "questions": [
+    {
+      "prompt": "On Easter we celebrate that Jesus:",
+      "choices": [
+        "went on a trip",
+        "rose from the dead",
+        "became an angel",
+        "wrote a book"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Easter Season lasts about how many days until Pentecost?",
+      "choices": [
+        "3",
+        "12",
+        "40",
+        "50"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": {
+    "type": "unscramble",
+    "prompt": "Unscramble: SUSEJ",
+    "answer": "JESUS"
+  },
+  "scripture_refs": [],
+  "ccc_refs": [
+    "26"
+  ],
+  "sources": [
+    "CCC; liturgical common knowledge"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Easter for ages 12-14."
+}

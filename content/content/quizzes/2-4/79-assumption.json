@@ -1,0 +1,43 @@
+{
+  "id": "quiz-assumption-2-4-79",
+  "age_group": "2-4",
+  "title": "Quiz: Assumption",
+  "theme": "Assumption",
+  "quiz_type": "multiple_choice",
+  "questions": [
+    {
+      "prompt": "Mary assumed into",
+      "choices": [
+        "heaven",
+        "sea",
+        "museum"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Points to our hope of",
+      "choices": [
+        "resurrection",
+        "forgetting God",
+        "endless work"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Rev 12:1"
+  ],
+  "ccc_refs": [
+    "966"
+  ],
+  "sources": [
+    "CCC",
+    "Sacred Scripture",
+    "Roman liturgical tradition where applicable"
+  ],
+  "review_status": "approved_draft",
+  "body": "Interactive quiz on Assumption for ages 2-4."
+}

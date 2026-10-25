@@ -1,0 +1,28 @@
+# Quiz: Real Presence
+
+## Question 1
+
+After consecration the Eucharist is
+
+**Options:** 
+- A. Jesus Body and Blood
+- B. only a symbol
+- C. plain bread
+
+**Answer:** A. Jesus Body and Blood
+
+## Question 2
+
+This is called the Real
+
+**Options:** 
+- A. Presence
+- B. Guess
+- C. Hobby
+
+**Answer:** A. Presence
+
+---
+
+**Scripture:** Jn 6:51
+**Catechism:** 1373-1377
