@@ -32,7 +32,10 @@ export type PlanSource = {
   saints: { id: string; feastDate: string; priority: boolean; name: string }[];
   saintWeeks: { id: string; weekNumber: number | null }[];
   bibleWeekIds: { ageGroup: string; weekNumber: number | null; id: string }[];
-  printableWeeks: { weekNumber: number | null; id: string }[];
+  printableWeeks: { weekNumber: number | null; id: string; ageGroup?: string | null }[];
+  yearLabel?: string;
+  weekdayNote?: string;
+  allYears?: { cycle: string; start: string; end: string; label?: string }[];
 };
 
 export type DayPlan = {
@@ -59,7 +62,16 @@ export type DayPlan = {
 };
 
 export function seasonForDate(seasons: Season[], date: string): Season | null {
-  return seasons.find((season) => season.startDate <= date && date <= season.endDate) ?? null;
+  return (
+    seasons.find(
+      (season) =>
+        !season.ageGroup &&
+        Boolean(season.startDate) &&
+        Boolean(season.endDate) &&
+        season.startDate <= date &&
+        date <= season.endDate,
+    ) ?? null
+  );
 }
 
 export function sundayOnOrBefore(sundays: SundayCelebration[], date: string): SundayCelebration | null {
@@ -80,8 +92,9 @@ export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): Da
     .sort((a, b) => Number(b.priority) - Number(a.priority) || a.name.localeCompare(b.name))
     .map((saint) => saint.id);
   const weekSaintId = weekNumber ? source.saintWeeks.find((saint) => saint.weekNumber === weekNumber)?.id ?? null : null;
+  const promptIndex = daily?.prayerDay ?? dayIndex;
   const prompt =
-    (dayIndex ? source.prompts.find((item) => item.ageGroup === age && item.dayIndex === dayIndex) : null) ??
+    (promptIndex ? source.prompts.find((item) => item.ageGroup === age && item.dayIndex === promptIndex) : null) ??
     source.prompts.find((item) => item.ageGroup === age && item.date === date) ??
     null;
   const virtue = weekNumber ? source.virtues.find((item) => item.weekNumber === weekNumber) ?? null : null;
@@ -94,7 +107,10 @@ export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): Da
   const quiz = weekNumber
     ? source.quizzes.find((item) => item.ageGroup === age && item.order === weekNumber) ?? null
     : null;
-  const printableId = source.printableWeeks.find((item) => item.weekNumber === weekNumber)?.id ?? null;
+  const printableId =
+    source.printableWeeks.find((item) => item.weekNumber === weekNumber && item.ageGroup === age)?.id ??
+    source.printableWeeks.find((item) => item.weekNumber === weekNumber && !item.ageGroup)?.id ??
+    null;
   const sunday = inLibrary ? sundayOnOrBefore(source.sundays, date) : null;
   const mass = sunday
     ? source.massCompanions.find((item) => item.sundayId === sunday.id && item.ageGroup === age) ?? null
@@ -108,9 +124,15 @@ export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): Da
       .filter((item) => item.date > date && item.date <= addDays(date, 21))
       .sort((a, b) => (a.date < b.date ? -1 : 1))[0] ?? null;
 
+  const published = source.allYears ?? [];
+  const covering = published.find((year) => year.start <= date && date <= year.end);
   const notice = inLibrary
     ? null
-    : `The included liturgical year is ${source.start} to ${source.end} (Sunday cycle ${source.sundayCycle}). ${date} is outside that library, so there is no assigned daily plan. Saints with this month and day in the roster are still listed.`;
+    : covering && covering.cycle !== source.sundayCycle
+      ? `${date} falls in Sunday cycle ${covering.cycle} (${covering.start} to ${covering.end}). This screen is using cycle ${source.sundayCycle}. Choose Auto, or switch the lectionary year, in Settings.`
+      : published.length
+        ? `${date} is outside every Sunday cycle in this library: ${published.map((year) => `${year.cycle} (${year.start} to ${year.end})`).join('; ')}. Saints with this month and day are still listed.`
+        : `The included liturgical year is ${source.start} to ${source.end} (Sunday cycle ${source.sundayCycle}). ${date} is outside that library, so there is no assigned daily plan. Saints with this month and day in the roster are still listed.`;
 
   return {
     date,

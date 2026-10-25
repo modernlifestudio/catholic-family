@@ -2,7 +2,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { AppText, Button, Card, EmptyState, PremiumPanel, Screen } from '../../components/ui';
-import { bibleStories, planSource, quizzes, saints, virtueLessons } from '../../content/catalog';
+import { bibleStories, planSource, quizzes, resolveCycle, saints, virtueLessons } from '../../content/catalog';
 import { buildDayPlan } from '../../logic/plan';
 import {
   matchRound,
@@ -18,6 +18,7 @@ import {
 } from '../../logic/games';
 import { gameLocked } from '../../logic/premium';
 import { localIso } from '../../logic/dates';
+import { familyYear } from '../../logic/family';
 import type { AgeBand } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
 import { colors } from '../../theme/tokens';
@@ -45,7 +46,7 @@ export default function GameScreen() {
   if (kind === 'calendar' || kind === 'symbols') return <QuestionGame key={seed} rng={rng} theme={kind === 'calendar' ? 'liturgical' : 'symbol'} age={ageBand} />;
   if (kind === 'virtue') {
     const date = family?.previewDate ?? localIso();
-    const plan = buildDayPlan(date, ageBand, planSource());
+    const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
     const lesson = plan.virtueLesson ?? virtueLessons.find((item) => item.ageGroup === ageBand && item.weekNumber === 1);
     return (
       <Screen back title="Virtue challenge" kicker="From the virtue lessons">

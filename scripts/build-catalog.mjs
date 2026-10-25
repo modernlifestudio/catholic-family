@@ -334,7 +334,37 @@ function main() {
     },
   );
 
-  const calendar = JSON.parse(read(path.join(CONTENT, 'shared', 'liturgical-calendar.json')));
+  const calendarFiles = [
+    ['B', 'liturgical-calendar.json'],
+    ['A', 'liturgical-calendar-a.json'],
+    ['C', 'liturgical-calendar-c.json'],
+  ];
+  const years = calendarFiles.map(([cycle, name]) => {
+    const calendar = JSON.parse(read(path.join(CONTENT, 'shared', name)));
+    return {
+      meta: {
+        liturgicalYear: calendar.liturgical_year,
+        sundayCycle: calendar.sunday_cycle || cycle,
+        weekdayCycle: calendar.weekday_cycle ?? '',
+        weekdayNote: calendar.weekday_cycle_note ?? '',
+        start: calendar.start,
+        end: calendar.end,
+        principalCelebrations: calendar.principal_celebrations,
+        sources: calendar.sources ?? [],
+        reviewStatus: calendar.review_status ?? 'approved_draft',
+      },
+      sundays: (calendar.sundays_and_sunday_solemnities ?? []).map((sunday) => ({
+        ...sunday,
+        yearCycle: calendar.sunday_cycle || cycle,
+        lectionary: sunday.lectionary != null && sunday.lectionary !== '' ? Number(sunday.lectionary) : sunday.lectionary,
+      })),
+      majorFeasts: (calendar.major_feasts ?? []).map((feast) => ({
+        ...feast,
+        yearCycle: calendar.sunday_cycle || cycle,
+      })),
+    };
+  });
+  const calendar = years.find((year) => year.meta.sundayCycle === 'B');
   const seasons = walk(path.join(CONTENT, 'content', 'liturgical-seasons'), (f, n) => n.endsWith('.md')).map(
     (file) => {
       const { data, body } = parseMarkdown(file);
@@ -343,8 +373,10 @@ function main() {
         season: data.season,
         title: data.title,
         theme: data.theme ?? '',
-        startDate: data.start_date,
-        endDate: data.end_date,
+        startDate: data.start_date ?? '',
+        endDate: data.end_date ?? '',
+        ageGroup: data.age_group ?? null,
+        yearCycle: data.year_cycle ?? null,
         scriptureRefs: arr(data.scripture_refs),
         cccRefs: arr(data.ccc_refs),
         sources: arr(data.sources),
@@ -353,6 +385,11 @@ function main() {
       };
     },
   );
+  for (const season of seasons) {
+    if (!season.yearCycle && !season.ageGroup && season.startDate >= '2026-11-29' && season.startDate <= '2027-11-21') {
+      season.yearCycle = 'B';
+    }
+  }
 
   const feastActivities = walk(path.join(CONTENT, 'content', 'feast-days'), (f, n) => n.endsWith('.md')).map(
     (file) => {
@@ -362,6 +399,7 @@ function main() {
         feastId: data.feast_id,
         feastDate: data.feast_date,
         title: data.title,
+        ageGroup: data.age_group ?? null,
         ages: arr(data.ages),
         scriptureRefs: arr(data.scripture_refs),
         cccRefs: arr(data.ccc_refs),
@@ -384,6 +422,9 @@ function main() {
         date: data.date,
         dayIndex: data.day_index,
         title: data.title,
+        yearCycle:
+          data.year_cycle ??
+          (data.date >= '2026-11-29' && data.date <= '2027-11-21' ? 'B' : null),
         virtue,
         action,
         virtueWeek,
@@ -403,6 +444,9 @@ function main() {
         sundayId: data.sunday_id,
         ageGroup: data.age_group,
         date: data.liturgical_date,
+        yearCycle:
+          data.year_cycle ??
+          (data.liturgical_date >= '2026-11-29' && data.liturgical_date <= '2027-11-21' ? 'B' : null),
         title: data.title,
         season: data.season ?? '',
         color: data.color ?? '',
@@ -441,6 +485,7 @@ function main() {
       title: data.title,
       theme: data.theme ?? '',
       weekNumber: data.week_number ?? null,
+      ageGroup: data.age_group ?? null,
       ages: arr(data.ages),
       materials: arr(data.materials),
       scriptureRefs: arr(data.scripture_refs),
@@ -458,6 +503,8 @@ function main() {
       id: data.id,
       title: data.title,
       topic: data.topic ?? '',
+      ageGroup: data.age_group ?? null,
+      ages: arr(data.ages),
       seasonTags: arr(data.season_tags),
       index: Number((path.basename(file).match(/^(\d+)/) || [])[1] || 0),
       scriptureRefs: arr(data.scripture_refs),
@@ -477,6 +524,8 @@ function main() {
         theme: data.theme ?? '',
         month: data.month,
         year: data.year,
+        yearCycle: data.year_cycle ?? (data.year === 2026 || data.year === 2027 ? 'B' : null),
+        ageGroup: data.age_group ?? null,
         ages: arr(data.ages),
         scriptureRefs: arr(data.scripture_refs),
         cccRefs: arr(data.ccc_refs),
@@ -502,12 +551,26 @@ function main() {
       return acc;
     }, {});
 
+  const byAge = (rows) =>
+    Object.fromEntries(AGES.map((age) => [age, rows.filter((row) => row.ageGroup === age).length]));
+  const byYear = (rows) =>
+    Object.fromEntries(['A', 'B', 'C'].map((cycle) => [cycle, rows.filter((row) => row.yearCycle === cycle).length]));
+
   const stats = {
     generatedAt: new Date().toISOString(),
-    liturgicalYear: calendar.liturgical_year,
-    range: { start: calendar.start, end: calendar.end },
-    sundayCycle: calendar.sunday_cycle,
-    weekdayCycle: calendar.weekday_cycle,
+    liturgicalYear: calendar.meta.liturgicalYear,
+    range: { start: calendar.meta.start, end: calendar.meta.end },
+    sundayCycle: calendar.meta.sundayCycle,
+    weekdayCycle: calendar.meta.weekdayCycle,
+    years: years.map((year) => ({
+      cycle: year.meta.sundayCycle,
+      liturgicalYear: year.meta.liturgicalYear,
+      start: year.meta.start,
+      end: year.meta.end,
+      sundays: year.sundays.length,
+      majorFeasts: year.majorFeasts.length,
+      reviewStatus: year.meta.reviewStatus,
+    })),
     counts: {
       bibleStories: bibleStories.filter((s) => s.kind === 'bible-story').length,
       bibleMasters: bibleStories.filter((s) => s.kind === 'bible-master').length,
@@ -527,8 +590,22 @@ function main() {
       guides: guides.length,
       virtues: virtueLessons.length,
       monthly: monthly.length,
-      sundays: calendar.sundays_and_sunday_solemnities.length,
-      majorFeasts: calendar.major_feasts.length,
+      sundays: years.reduce((n, year) => n + year.sundays.length, 0),
+      majorFeasts: years.reduce((n, year) => n + year.majorFeasts.length, 0),
+    },
+    byAge: {
+      printables: byAge(printables),
+      guides: byAge(guides),
+      feastActivities: byAge(feastActivities),
+      seasons: byAge(seasons),
+      monthly: byAge(monthly),
+      massCompanions: byAge(massCompanions),
+    },
+    byYear: {
+      massCompanions: byYear(massCompanions),
+      dailyPlans: byYear(dailyPlans),
+      monthly: byYear(monthly),
+      seasons: byYear(seasons.filter((season) => season.startDate)),
     },
     reviewStatus: {
       bibleStories: statusCount(bibleStories),
@@ -536,10 +613,11 @@ function main() {
       guides: statusCount(guides),
       seasons: statusCount(seasons),
       prayers: statusCount(prayers),
+      massCompanions: statusCount(massCompanions),
+      printables: statusCount(printables),
     },
     sources: {
-      calendar: calendar.sources,
-      calendarReview: calendar.review_status,
+      calendar: years.map((year) => ({ cycle: year.meta.sundayCycle, sources: year.meta.sources, review: year.meta.reviewStatus })),
       saints: saintsRoster.sources,
       prayers: prayersJson.sources,
       stories: roster.sources,
@@ -548,8 +626,8 @@ function main() {
     honesty: {
       printables: 'Text outlines only. No PDF artwork files are in the library. The app can generate a print-ready PDF from the outline.',
       niceneCreed: 'The Nicene Creed entry points families to the Roman Missal text rather than reproducing it.',
-      theologicalReview: 'Corpus is approved_draft pending human Catholic theological review, except items marked verified.',
-      calendarScope: 'Movable feasts follow the included USCCB Year B calendar (29 Nov 2026 – 21 Nov 2027). Fixed saint dates come from the roster (MM-DD). England & Wales obligations are not a separate computed calendar in this library.',
+      theologicalReview: 'New Year A and Year C material, and the age-specific printables, guides, feasts, seasons, and monthly challenges, are approved_draft. Year B items keep the review status already in their files. Nothing here is a substitute for the Lectionary or the Catechism.',
+      calendarScope: 'Sunday cycles A (30 Nov 2025 – 22 Nov 2026), B (29 Nov 2026 – 21 Nov 2027), and C (28 Nov 2027 – 26 Nov 2028) follow the USCCB calendars. Citations only; no NABRE text. Responsorial psalms are not stored. England & Wales obligations are not calculated. The Ascension is Thursday in Boston, Hartford, New York, Omaha, and Philadelphia, and Sunday elsewhere in the United States.',
     },
   };
 
@@ -560,18 +638,10 @@ function main() {
   writeJson('prompts.json', prompts);
   writeJson('quizzes.json', quizzes);
   writeJson('calendar.json', {
-    meta: {
-      liturgicalYear: calendar.liturgical_year,
-      sundayCycle: calendar.sunday_cycle,
-      weekdayCycle: calendar.weekday_cycle,
-      start: calendar.start,
-      end: calendar.end,
-      principalCelebrations: calendar.principal_celebrations,
-      sources: calendar.sources,
-      reviewStatus: calendar.review_status,
-    },
-    sundays: calendar.sundays_and_sunday_solemnities,
-    majorFeasts: calendar.major_feasts,
+    meta: calendar.meta,
+    years,
+    sundays: calendar.sundays,
+    majorFeasts: calendar.majorFeasts,
     seasons,
     feastActivities,
     dailyPlans,
@@ -584,16 +654,43 @@ function main() {
     ['saints', stats.counts.saints, 300],
     ['prayers', stats.counts.prayers, 20],
     ['quizzes', stats.counts.quizzes, 100],
-    ['printables', stats.counts.printables, 20],
-    ['guides', stats.counts.guides, 15],
-    ['daily plans', stats.counts.dailyPlans, 300],
-    ['seasons', stats.counts.seasons, 6],
-    ['mass companions', stats.counts.massCompanions, 50],
+    ['printables', stats.counts.printables, 312],
+    ['guides', stats.counts.guides, 144],
+    ['daily plans', stats.counts.dailyPlans, 1000],
+    ['seasons', stats.counts.seasons, 48],
+    ['mass companions', stats.counts.massCompanions, 785],
+    ['feast activities', stats.counts.feastActivities, 180],
+    ['monthly challenges', stats.counts.monthly, 192],
   ];
   const failures = required.filter(([, count, min]) => count < min);
+  for (const age of AGES) {
+    if (stats.byAge.printables[age] < 52) failures.push([`printables ${age}`, stats.byAge.printables[age], 52]);
+    if (stats.byAge.guides[age] < 24) failures.push([`guides ${age}`, stats.byAge.guides[age], 24]);
+    if (stats.byAge.feastActivities[age] < 30) failures.push([`feasts ${age}`, stats.byAge.feastActivities[age], 30]);
+    if (stats.byAge.seasons[age] < 6) failures.push([`seasons ${age}`, stats.byAge.seasons[age], 6]);
+    if (stats.byAge.monthly[age] < 36) failures.push([`monthly ${age}`, stats.byAge.monthly[age], 36]);
+  }
+  for (const cycle of ['A', 'B', 'C']) {
+    const perAge = massCompanions.filter((item) => item.yearCycle === cycle);
+    for (const age of AGES) {
+      const count = perAge.filter((item) => item.ageGroup === age).length;
+      const min = cycle === 'C' ? 53 : 52;
+      if (count < min) failures.push([`mass ${cycle} ${age}`, count, min]);
+    }
+  }
   const sample = dailyPlans.find((plan) => plan.date === '2026-11-29');
-  if (!sample || sample.virtue !== 'Hope' || sample.prayerDay !== 1) {
+  if (!sample || sample.virtue !== 'Hope' || sample.prayerDay !== 1 || sample.yearCycle !== 'B') {
     console.error('Sample daily plan for 2026-11-29 did not match the library', sample);
+    process.exit(1);
+  }
+  const yearA = dailyPlans.find((plan) => plan.date === '2026-10-25');
+  if (!yearA || yearA.yearCycle !== 'A' || !/Mt 22:34-40/.test(yearA.body)) {
+    console.error('Year A daily plan for 2026-10-25 missing', yearA && yearA.yearCycle);
+    process.exit(1);
+  }
+  const yearC = massCompanions.find((item) => item.sundayId === 'advent-1-2027' && item.ageGroup === '5-7');
+  if (!yearC || !yearC.scriptureRefs.some((ref) => ref.includes('Lk 21:25-28'))) {
+    console.error('Year C Advent I companion missing', yearC);
     process.exit(1);
   }
   if (!prayers.some((prayer) => prayer.id === 'our-father' && prayer.text.includes('Our Father'))) {
@@ -605,6 +702,8 @@ function main() {
     process.exit(1);
   }
   console.log('catalog ok', stats.counts);
+  console.log('by age', stats.byAge);
+  console.log('by year', stats.byYear);
 }
 
 main();

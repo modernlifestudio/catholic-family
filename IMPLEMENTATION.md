@@ -9,17 +9,17 @@ Screens and behaviour in this build. The master prompt remains the target; this 
 | Welcome | `/welcome` | Working |
 | Sign in | `/sign-in` | Local account only |
 | Onboarding | `/onboarding` | Country, language note, children, goals, session, reminders |
-| Home | `/(tabs)` | Daily plan from the catalog and the active age |
-| Discover | `/(tabs)/discover` | Search plus library cards |
+| Home | `/(tabs)` | Daily plan for the active age and the resolved Sunday cycle (Auto, A, B, or C) |
+| Discover | `/(tabs)/discover` | Search plus library cards, including Sunday Mass for the open cycle |
 | Story, saint, prayer, virtue, discussion, guide libraries | `/library/[kind]` | Filters and age access |
 | Story reader | `/story/[id]` | Age adaptation, favourite, completed |
 | Saint | `/saint/[id]` | Roster, age profile, story, master; library note when present |
 | Prayer | `/prayer/[id]` | Traditional text; optional daily prompt |
 | Quiz | `/quiz/[id]` | Multiple choice and unscramble from the quiz JSON |
 | Games | `/game/[kind]` | Who am I, memory, order, match, liturgical, symbols, virtue |
-| Calendar | `/(tabs)/calendar` | Month, seasons, Sundays, feasts, monthly challenges |
+| Calendar | `/(tabs)/calendar` | Month for the open cycle, date seasons, age practices, Sundays, feasts, that month’s challenge |
 | Daily plan | `/plan` | Full day for a chosen date |
-| Season programme | `/programme/[id]` | Advent and Lent open; other seasons premium |
+| Season programme | `/programme/[id]` | Date boundaries per cycle, and a household practice per age. Advent and Lent stay open samples |
 | Monthly challenge | `/monthly/[id]` | December 2026 and Feb–Mar 2027 open as samples |
 | Feast activity | `/feast/[id]` | From `content/feast-days` |
 | Mass companion | `/gospel/[id]` | Sunday sample |
@@ -28,12 +28,12 @@ Screens and behaviour in this build. The master prompt remains the target; this 
 | Progress | `/progress` | Per active child |
 | Favourites | `/favourites` | Persisted |
 | Routines | `/routines` | Morning, mealtime, bedtime prayer ids |
-| Parent Hub | `/(tabs)/parent` | Guides |
+| Parent Hub | `/(tabs)/parent` | Age-specific guides, the Sunday Mass companion for the open date, and season practices |
 | Assistant | `/assistant` | Template and search fallback |
 | Guide | `/guide/[id]` | Parent article |
 | Paywall | `/paywall` | Free versus Premium, configured prices |
 | Subscription | `/subscription` | Local states: active, grace, billing error, expired, free |
-| Settings | `/settings` | Preview date, demo Premium, content access, export, delete, sign out |
+| Settings | `/settings` | Lectionary year, preview date, demo Premium, content access, export, delete, sign out |
 | Notifications | `/notifications` | Preference only |
 | Privacy and help | `/privacy` | Not paywalled |
 | Content preview | `/admin` | Counts and review status, read only |

@@ -13,6 +13,7 @@ import {
   toggleTask,
   type ContentAccess,
   type FamilyData,
+  type LectionaryYear,
   type Favourite,
   type PlanTask,
   type ReminderPref,
@@ -52,6 +53,7 @@ type FamilyContextValue = {
   markProgress: (kind: string, id: string, status: 'in_progress' | 'completed') => void;
   markTask: (date: string, task: PlanTask) => void;
   setPreviewDate: (date: string | null) => void;
+  setLectionaryYear: (year: LectionaryYear) => void;
   setSubscription: (subscription: SubscriptionState) => void;
   setContentAccess: (access: ContentAccess) => void;
   setSessionLength: (minutes: number) => void;
@@ -178,6 +180,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       },
       markTask: (date, task) => updateFamily((current) => toggleTask(current, childId, date, task)),
       setPreviewDate: (date) => updateFamily((current) => ({ ...current, previewDate: date })),
+      setLectionaryYear: (lectionaryYear) => updateFamily((current) => ({ ...current, lectionaryYear })),
       setSubscription: (subscription) => updateFamily((current) => ({ ...current, subscription })),
       setContentAccess: (contentAccess) => updateFamily((current) => ({ ...current, contentAccess })),
       setSessionLength: (sessionLengthMin) => updateFamily((current) => ({ ...current, sessionLengthMin })),

@@ -2,12 +2,16 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { View } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
-import { guides, prayers, printables, quizzes, saints, storyCards, STORY_FILTERS } from '../../content/catalog';
-import { itemMatchesAge } from '../../logic/age';
+import { guides, massCompanions, prayers, printables, quizzes, resolveCycle, saints, storyCards, STORY_FILTERS } from '../../content/catalog';
+import { itemMatchesAge, preferAgeItems } from '../../logic/age';
+import { localIso } from '../../logic/dates';
+import { familyYear } from '../../logic/family';
+import { reviewLabel } from '../../logic/text';
 import {
   gameLocked,
   guideLocked,
   prayerLocked,
+  massLocked,
   printableLocked,
   quizLocked,
   saintBodyLocked,
@@ -29,6 +33,8 @@ export default function LibraryScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
   const { ageBand, family, isPremium } = useFamily();
   const access = family?.contentAccess ?? 'age-matched';
+  const date = family?.previewDate ?? localIso();
+  const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
   const [shelf, setShelf] = useState('All');
@@ -43,9 +49,11 @@ export default function LibraryScreen() {
           ? 'Games and quizzes'
           : kind === 'printables'
             ? 'Printables'
-            : kind === 'guides'
-              ? 'Parent guides'
-              : 'Stories';
+      : kind === 'guides'
+        ? 'Parent guides'
+        : kind === 'mass'
+          ? 'Sunday Mass'
+          : 'Stories';
 
   const shelves = useMemo(() => ['All', ...new Set(prayers.map((prayer) => prayer.shelf))], []);
 
@@ -112,23 +120,42 @@ export default function LibraryScreen() {
         : null}
 
       {kind === 'printables'
-        ? printables
+        ? preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber))
             .filter((item) => !needle || item.title.toLowerCase().includes(needle))
             .map((item) => (
               <Card key={item.id} onPress={() => router.push({ pathname: '/printable/[id]', params: { id: item.id } })}>
                 <RowTitle title={item.title} locked={printableLocked(item.weekNumber, isPremium)} />
-                <AppText variant="small">Week {item.weekNumber} · text outline, no artwork file</AppText>
+                <AppText variant="small">
+                  Week {item.weekNumber} · {item.ageGroup ? `ages ${item.ageGroup}` : 'shared outline'} · {reviewLabel(item.reviewStatus)}
+                </AppText>
               </Card>
             ))
         : null}
 
       {kind === 'guides'
-        ? guides
+        ? preferAgeItems(guides, ageBand, access, (guide) => String(guide.index))
             .filter((guide) => !needle || `${guide.title} ${guide.topic}`.toLowerCase().includes(needle))
             .map((guide) => (
               <Card key={guide.id} onPress={() => router.push({ pathname: '/guide/[id]', params: { id: guide.id } })}>
                 <RowTitle title={guide.title} locked={guideLocked(guide.index, isPremium)} />
-                <AppText variant="small">{guide.topic}</AppText>
+                <AppText variant="small">
+                  {guide.topic} · {guide.ageGroup ? `ages ${guide.ageGroup}` : 'shared'} · {reviewLabel(guide.reviewStatus)}
+                </AppText>
+              </Card>
+            ))
+        : null}
+
+      {kind === 'mass'
+        ? massCompanions
+            .filter((item) => item.yearCycle === cycle && itemMatchesAge({ ageGroup: item.ageGroup }, ageBand, access))
+            .filter((item) => !needle || `${item.title} ${item.scriptureRefs.join(' ')}`.toLowerCase().includes(needle))
+            .map((item) => (
+              <Card key={item.id} onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: item.id } })}>
+                <RowTitle title={item.title} locked={massLocked({ season: item.season, sundayId: item.sundayId, isPremium })} />
+                <AppText variant="small">
+                  {item.date} · Lectionary {item.lectionary ?? '—'} · {item.scriptureRefs.join(' · ')}
+                </AppText>
+                <AppText variant="label">{reviewLabel(item.reviewStatus)}</AppText>
               </Card>
             ))
         : null}

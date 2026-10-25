@@ -15,6 +15,14 @@ export default function AdminScreen() {
       <AppText>
         Year {contentStats.liturgicalYear}, {contentStats.range.start} to {contentStats.range.end}, Sunday cycle {contentStats.sundayCycle}.
       </AppText>
+      {(contentStats.years ?? []).map((year) => (
+        <Card key={year.cycle}>
+          <AppText variant="heading">Cycle {year.cycle}</AppText>
+          <AppText variant="small">
+            {year.start} – {year.end} · {year.sundays} Sundays · {year.reviewStatus}
+          </AppText>
+        </Card>
+      ))}
       {Object.entries(contentStats.counts).map(([key, value]) => (
         <Card key={key}>
           <AppText variant="heading">{key}</AppText>
@@ -54,4 +62,5 @@ function openDoc(kind: string, id: string) {
   else if (kind === 'printable') router.push({ pathname: '/printable/[id]', params: { id } });
   else if (kind === 'feast') router.push({ pathname: '/feast/[id]', params: { id } });
   else if (kind === 'virtue') router.push({ pathname: '/virtue/[id]', params: { id } });
+  else if (kind === 'gospel') router.push({ pathname: '/gospel/[id]', params: { id } });
 }

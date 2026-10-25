@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Share } from 'react-native';
 import { AppText, Banner, Button, Card, Chip, Field, Screen } from '../components/ui';
+import { YearSwitcher } from '../components/YearSwitcher';
 import { PREVIEW_DATES, SESSION_LENGTHS } from '../config/subscription';
 import { formatLong, isIsoDate } from '../logic/dates';
 import { useFamily } from '../state/FamilyContext';
@@ -33,8 +34,14 @@ export default function SettingsScreen() {
         </AppText>
       </Card>
 
+      <AppText variant="heading">Lectionary year</AppText>
+      <AppText variant="small">
+        Auto follows the device date, or the preview date: Year A is 30 Nov 2025 – 22 Nov 2026, Year B is 29 Nov 2026 – 21 Nov 2027, Year C is 28 Nov 2027 – 26 Nov 2028. These are the USCCB Sunday cycles in this library.
+      </AppText>
+      <YearSwitcher />
+
       <AppText variant="heading">Preview a library date</AppText>
-      <AppText variant="small">The shipped year runs from 29 November 2026. Use a preview when your device date is outside it.</AppText>
+      <AppText variant="small">Pick a Sunday inside Year A, B, or C. Auto will follow that date.</AppText>
       <Chip label="Use the device date" selected={!family.previewDate} onPress={() => setPreviewDate(null)} />
       {PREVIEW_DATES.map((item) => (
         <Chip key={item.id} label={item.label} selected={family.previewDate === item.id} onPress={() => setPreviewDate(item.id)} />

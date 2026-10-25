@@ -60,7 +60,8 @@ export function guideLocked(index: number, isPremium: boolean): boolean {
 
 export function seasonLocked(id: string, isPremium: boolean): boolean {
   if (isPremium) return false;
-  return !FREE_SEASON_IDS.has(id);
+  if (FREE_SEASON_IDS.has(id)) return false;
+  return !/advent|lent/i.test(id);
 }
 
 export function monthlyLocked(year: number, month: number, isPremium: boolean): boolean {

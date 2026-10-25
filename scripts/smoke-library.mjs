@@ -1,8 +1,10 @@
 /**
  * Checks the generated catalog against the real library, not a fixture.
  */
+import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildDayPlan } from '../src/logic/plan.ts';
+import { preferAgeItems } from '../src/logic/age.ts';
 
 const read = (name) => JSON.parse(readFileSync(new URL(`../src/generated/${name}`, import.meta.url), 'utf8'));
 
@@ -14,56 +16,122 @@ const stories = read('bible-stories.json');
 const saints = read('saints.json');
 const stats = read('stats.json');
 
-const source = {
-  start: calendar.meta.start,
-  end: calendar.meta.end,
-  sundayCycle: calendar.meta.sundayCycle,
-  seasons: calendar.seasons,
-  dailyPlans: calendar.dailyPlans,
-  prompts,
-  virtues: virtues.definitions,
-  virtueLessons: virtues.lessons,
-  discussions: formation.discussions,
-  quizzes: read('quizzes.json'),
-  massCompanions: formation.massCompanions,
-  sundays: calendar.sundays,
-  majorFeasts: calendar.majorFeasts,
-  feastActivities: calendar.feastActivities,
-  saints: saints.map((saint) => ({
-    id: saint.id,
-    feastDate: saint.feastDate,
-    priority: saint.priority,
-    name: saint.name,
-  })),
-  saintWeeks: saints
-    .filter((saint) => saint.master?.weekNumber)
-    .map((saint) => ({ id: saint.id, weekNumber: saint.master.weekNumber })),
-  bibleWeekIds: stories
-    .filter((story) => story.kind === 'bible-story')
-    .map((story) => ({ ageGroup: story.ageGroup, weekNumber: story.weekNumber, id: story.id })),
-  printableWeeks: formation.printables.map((item) => ({ weekNumber: item.weekNumber, id: item.id })),
-};
-
-const plan = buildDayPlan('2026-11-29', '8-11', source);
-if (!plan.inLibrary) throw new Error('Advent Sunday should be inside the library');
-if (plan.virtue?.title !== 'Hope') throw new Error(`expected Hope, got ${plan.virtue?.title}`);
-if (plan.prompt?.traditionalPrayer !== 'sign-of-cross') throw new Error('day 1 prompt missing');
-if (!plan.bibleStoryId?.includes('creation')) throw new Error('week 1 story missing');
-if (plan.mass?.sundayId !== 'advent-1-2026') throw new Error('mass companion missing');
-if (plan.weekSaintId !== 'nicholas') throw new Error(`week saint ${plan.weekSaintId}`);
-
-const october = buildDayPlan('2026-10-25', '5-7', source);
-if (october.inLibrary) throw new Error('25 Oct 2026 is before the included year');
-if (!october.saintIds.includes('crispin-crispinian')) throw new Error('Crispin missing from roster day');
-if (october.season) throw new Error('outside dates must not invent a season');
-
-const required = ['bibleStories', 'saints', 'prayers', 'quizzes', 'printables', 'guides', 'dailyPlans', 'seasons'];
-for (const key of required) {
-  if (!stats.counts[key]) throw new Error(`empty category ${key}`);
+function sourceFor(cycle) {
+  const year = calendar.years.find((item) => item.meta.sundayCycle === cycle);
+  if (!year) throw new Error(`missing cycle ${cycle}`);
+  return {
+    start: year.meta.start,
+    end: year.meta.end,
+    sundayCycle: year.meta.sundayCycle,
+    yearLabel: year.meta.liturgicalYear,
+    weekdayNote: year.meta.weekdayNote || year.meta.weekdayCycle,
+    allYears: calendar.years.map((item) => ({
+      cycle: item.meta.sundayCycle,
+      start: item.meta.start,
+      end: item.meta.end,
+      label: item.meta.liturgicalYear,
+    })),
+    seasons: calendar.seasons.filter((season) => !season.ageGroup && season.yearCycle === cycle && season.startDate),
+    dailyPlans: calendar.dailyPlans.filter((plan) => plan.yearCycle === cycle),
+    prompts,
+    virtues: virtues.definitions,
+    virtueLessons: virtues.lessons,
+    discussions: formation.discussions,
+    quizzes: read('quizzes.json'),
+    massCompanions: formation.massCompanions.filter((item) => item.yearCycle === cycle),
+    sundays: year.sundays,
+    majorFeasts: year.majorFeasts,
+    feastActivities: calendar.feastActivities,
+    saints: saints.map((saint) => ({
+      id: saint.id,
+      feastDate: saint.feastDate,
+      priority: saint.priority,
+      name: saint.name,
+    })),
+    saintWeeks: saints
+      .filter((saint) => saint.master?.weekNumber)
+      .map((saint) => ({ id: saint.id, weekNumber: saint.master.weekNumber })),
+    bibleWeekIds: stories
+      .filter((story) => story.kind === 'bible-story')
+      .map((story) => ({ ageGroup: story.ageGroup, weekNumber: story.weekNumber, id: story.id })),
+    printableWeeks: formation.printables.map((item) => ({
+      weekNumber: item.weekNumber,
+      id: item.id,
+      ageGroup: item.ageGroup,
+    })),
+  };
 }
 
+const yearB = buildDayPlan('2026-11-29', '8-11', sourceFor('B'));
+if (!yearB.inLibrary) throw new Error('Advent Sunday should be inside Year B');
+if (yearB.virtue?.title !== 'Hope') throw new Error(`expected Hope, got ${yearB.virtue?.title}`);
+if (yearB.prompt?.traditionalPrayer !== 'sign-of-cross') throw new Error('day 1 prompt missing');
+if (!yearB.bibleStoryId?.includes('creation')) throw new Error('week 1 story missing');
+if (yearB.mass?.sundayId !== 'advent-1-2026') throw new Error('Year B mass companion missing');
+if (yearB.weekSaintId !== 'nicholas') throw new Error(`week saint ${yearB.weekSaintId}`);
+if (yearB.printableId !== 'printable-hope-8-11') throw new Error(`age printable ${yearB.printableId}`);
+
+const yearA = buildDayPlan('2026-10-25', '5-7', sourceFor('A'));
+if (!yearA.inLibrary) throw new Error('25 Oct 2026 should be inside Year A');
+if (yearA.sunday?.id !== 'ot-30-2026') throw new Error(`sunday ${yearA.sunday?.id}`);
+if (!yearA.sunday?.readings?.gospel?.includes('Mt 22:34-40')) throw new Error(yearA.sunday?.readings?.gospel);
+if (yearA.mass?.sundayId !== 'ot-30-2026' || yearA.mass?.ageGroup !== '5-7') throw new Error('Year A companion');
+if (yearA.mass?.reviewStatus !== 'approved_draft') throw new Error('Year A companion must stay an approved draft');
+if (!yearA.saintIds.includes('crispin-crispinian')) throw new Error('Crispin missing from roster day');
+
+const young = buildDayPlan('2026-10-25', '2-4', sourceFor('A'));
+const older = buildDayPlan('2026-10-25', '15-18', sourceFor('A'));
+if (young.mass?.id === older.mass?.id) throw new Error('age bands must not share one Mass companion');
+if (!young.mass?.body.includes('Ages 2–4') && !young.mass?.body.includes('ages 2-4') && !/For ages 2-4/.test(young.mass?.body ?? '')) {
+  throw new Error('young companion missing age section');
+}
+if (!/15-18/.test(older.mass?.body ?? '')) throw new Error('older companion missing age section');
+
+const yearC = buildDayPlan('2027-11-28', '15-18', sourceFor('C'));
+if (!yearC.inLibrary) throw new Error('Advent 2027 should be inside Year C');
+if (!yearC.sunday?.readings?.gospel?.includes('Lk 21:25-28')) throw new Error(yearC.sunday?.readings?.gospel);
+if (yearC.mass?.yearCycle !== 'C') throw new Error('Year C mass cycle');
+if (yearC.virtue?.title !== 'Hope' || yearC.prompt?.dayIndex !== 1) throw new Error('Year C should restart the household cycle');
+
+const gap = buildDayPlan('2026-11-23', '5-7', sourceFor('A'));
+if (gap.inLibrary) throw new Error('23 Nov 2026 sits between Christ the King and the next Advent');
+if (!gap.notice?.includes('outside every Sunday cycle')) throw new Error(gap.notice);
+
+const forced = buildDayPlan('2026-10-25', '5-7', sourceFor('C'));
+if (forced.inLibrary) throw new Error('a forced Year C must not pretend 25 Oct 2026 is inside it');
+if (!forced.notice?.includes('cycle A')) throw new Error(forced.notice);
+
+const before = buildDayPlan('2025-11-23', '5-7', sourceFor('A'));
+if (before.inLibrary) throw new Error('before Advent 2025 should be outside');
+if (before.season) throw new Error('outside dates must not invent a season');
+
+const ages = ['2-4', '5-7', '8-11', '12-14', '15-18'];
+for (const age of ages) {
+  assert.equal(stats.byAge.printables[age], 52, `printables ${age}`);
+  assert.equal(stats.byAge.guides[age], 24, `guides ${age}`);
+  assert.equal(stats.byAge.feastActivities[age], 30, `feasts ${age}`);
+  assert.equal(stats.byAge.seasons[age], 6, `seasons ${age}`);
+  assert.ok(stats.byAge.monthly[age] >= 36, `monthly ${age}`);
+  for (const cycle of ['A', 'B', 'C']) {
+    const count = formation.massCompanions.filter((item) => item.yearCycle === cycle && item.ageGroup === age).length;
+    assert.ok(count >= (cycle === 'C' ? 53 : 52), `mass ${cycle} ${age} ${count}`);
+  }
+}
+
+const guidesForChild = preferAgeItems(formation.guides, '2-4', 'age-matched', (guide) => String(guide.index));
+if (guidesForChild.length !== 24) throw new Error(`expected 24 age guides, got ${guidesForChild.length}`);
+if (guidesForChild.some((guide) => guide.ageGroup !== '2-4')) throw new Error('shared guide leaked into the age list');
+const exam = guidesForChild.find((guide) => guide.index === 3);
+const teen = formation.guides.find((guide) => guide.ageGroup === '15-18' && guide.index === 3);
+if (!exam?.body.includes('Confession comes later')) throw new Error('young examination coaching');
+if (!teen?.body.includes('seal')) throw new Error('older examination coaching');
+if (exam.body === teen.body) throw new Error('guide ages must not be duplicates');
+
+const palm = calendar.years.find((year) => year.meta.sundayCycle === 'A').sundays.find((sunday) => sunday.id === 'palm-sunday-2026');
+if (palm?.readings?.procession !== 'Mt 21:1-11') throw new Error(`palm procession ${palm?.readings?.procession}`);
+
 console.log('smoke ok', {
-  weekSaint: plan.weekSaintId,
-  octoberSaint: october.saintIds[0],
+  yearA: yearA.mass?.sundayId,
+  yearC: yearC.sunday?.readings?.gospel,
   counts: stats.counts,
 });

@@ -1,25 +1,42 @@
 import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
+import { YearSwitcher } from '../../components/YearSwitcher';
 import { AppText, Banner, Button, Card, Screen } from '../../components/ui';
-import { calendarMeta, feastActivities, majorFeasts, monthlyChallenges, saints, seasons, sundays } from '../../content/catalog';
-import { daysInMonth, formatLong, formatShort, localIso, monthDay, monthLabel, weekdayIndex } from '../../logic/dates';
+import { feastActivities, majorFeasts, monthlyChallenges, resolveCycle, saints, seasons, sundays, yearByCycle } from '../../content/catalog';
+import { preferAgeItems } from '../../logic/age';
+import { daysInMonth, formatLong, formatShort, localIso, monthLabel, weekdayIndex } from '../../logic/dates';
+import { familyYear } from '../../logic/family';
 import { monthlyLocked, seasonLocked } from '../../logic/premium';
+import { reviewLabel } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
 import { colors } from '../../theme/tokens';
 
 export default function CalendarScreen() {
-  const { isPremium, family } = useFamily();
+  const { isPremium, family, ageBand } = useFamily();
   const today = family?.previewDate ?? localIso();
+  const cycle = resolveCycle(family ? familyYear(family) : 'auto', today);
+  const year = yearByCycle(cycle);
+  const access = family?.contentAccess ?? 'age-matched';
   const [cursor, setCursor] = useState(() => monthOf(today));
   useEffect(() => {
     setCursor(monthOf(today));
   }, [today]);
   const cells = useMemo(() => buildCells(cursor.year, cursor.month), [cursor]);
   const inMonth = (iso: string) => iso.startsWith(`${cursor.year}-${String(cursor.month).padStart(2, '0')}`);
+  const monthKey = `${cursor.year}-${String(cursor.month).padStart(2, '0')}`;
   const monthSaints = saints.filter((saint) => saint.feastDate.startsWith(String(cursor.month).padStart(2, '0')));
-  const monthSundays = sundays.filter((sunday) => inMonth(sunday.date));
-  const monthMajor = majorFeasts.filter((feast) => inMonth(feast.date));
+  const monthSundays = sundays.filter((sunday) => inMonth(sunday.date) && (sunday.yearCycle ?? cycle) === cycle);
+  const monthMajor = majorFeasts.filter((feast) => inMonth(feast.date) && (feast.yearCycle ?? cycle) === cycle);
+  const dateSeasons = seasons.filter((season) => !season.ageGroup && season.yearCycle === cycle && season.startDate);
+  const ageSeasons = preferAgeItems(seasons.filter((season) => season.ageGroup), ageBand, access, (season) => season.season);
+  const monthFeasts = preferAgeItems(feastActivities, ageBand, access, (feast) => feast.feastId).filter((feast) => feastTouchesMonth(feast, monthKey, cursor.month));
+  const monthChallenge = preferAgeItems(
+    monthlyChallenges.filter((item) => item.year === cursor.year && item.month === cursor.month && (!item.yearCycle || item.yearCycle === cycle)),
+    ageBand,
+    access,
+    (item) => `${item.year}-${item.month}`,
+  );
 
   const shift = (delta: number) => {
     const date = new Date(Date.UTC(cursor.year, cursor.month - 1 + delta, 1));
@@ -27,8 +44,9 @@ export default function CalendarScreen() {
   };
 
   return (
-    <Screen title="Calendar" kicker={`${calendarMeta.liturgicalYear} · Year ${calendarMeta.sundayCycle}`}>
-      <Banner text="Movable feasts in this library follow the USCCB calendar for 29 Nov 2026 – 21 Nov 2027. England & Wales holy days of obligation can differ. Fixed saint dates come from the roster and are not a full national calendar." />
+    <Screen title="Calendar" kicker={`${year.meta.liturgicalYear} · Year ${cycle}`}>
+      <YearSwitcher />
+      <Banner text={`Movable feasts follow the USCCB calendar for cycle ${cycle} (${year.meta.start} to ${year.meta.end}). ${reviewLabel(year.meta.reviewStatus)}. England & Wales holy days of obligation can differ. Fixed saint dates come from the roster. Most U.S. provinces move the Ascension to Sunday; Boston, Hartford, New York, Omaha, and Philadelphia keep Thursday.`} />
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
         <Button label="Earlier" tone="ghost" onPress={() => shift(-1)} />
         <AppText variant="heading">{monthLabel(cursor.year, cursor.month)}</AppText>
@@ -74,14 +92,21 @@ export default function CalendarScreen() {
         })}
       </View>
 
-      <AppText variant="heading">Seasons in the library</AppText>
-      {seasons.map((season) => (
+      <AppText variant="heading">Seasons in cycle {cycle}</AppText>
+      {dateSeasons.map((season) => (
         <Card key={season.id} onPress={() => router.push({ pathname: '/programme/[id]', params: { id: season.id } })}>
-          <AppText variant="heading">{season.season}</AppText>
+          <AppText variant="heading">{season.title}</AppText>
           <AppText variant="small">
             {formatShort(season.startDate)} – {formatShort(season.endDate)} · {season.theme}
           </AppText>
-          {seasonLocked(season.id, isPremium) ? <AppText variant="label">Premium sample lock</AppText> : <AppText variant="label">Open sample</AppText>}
+          <AppText variant="label">{seasonLocked(season.id, isPremium) ? 'Premium sample lock' : 'Open sample'} · {reviewLabel(season.reviewStatus)}</AppText>
+        </Card>
+      ))}
+      <AppText variant="heading">Household practice · ages {ageBand}</AppText>
+      {ageSeasons.map((season) => (
+        <Card key={season.id} onPress={() => router.push({ pathname: '/programme/[id]', params: { id: season.id } })}>
+          <AppText variant="heading">{season.title}</AppText>
+          <AppText variant="small">{season.theme} · {reviewLabel(season.reviewStatus)}</AppText>
         </Card>
       ))}
 
@@ -109,22 +134,22 @@ export default function CalendarScreen() {
       {monthSaints.length > 12 ? <AppText variant="small">{monthSaints.length - 12} more saints this month are in the Saints library.</AppText> : null}
 
       <AppText variant="heading">Feast-day activities</AppText>
-      {feastActivities
-        .filter((feast) => monthDay(feast.feastDate).startsWith(String(cursor.month).padStart(2, '0')) || feast.feastDate.startsWith(`${cursor.year}-${String(cursor.month).padStart(2, '0')}`))
-        .map((feast) => (
-          <Card key={feast.id} onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}>
-            <AppText variant="heading">{feast.title}</AppText>
-            <AppText variant="small">{feast.feastDate}</AppText>
-          </Card>
-        ))}
+      {monthFeasts.length === 0 ? <AppText variant="small">No feast-day activity in the library is dated in this month.</AppText> : null}
+      {monthFeasts.map((feast) => (
+        <Card key={feast.id} onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}>
+          <AppText variant="heading">{feast.title}</AppText>
+          <AppText variant="small">{feast.feastDate} · {reviewLabel(feast.reviewStatus)}</AppText>
+        </Card>
+      ))}
 
-      <AppText variant="heading">Monthly challenges</AppText>
-      {monthlyChallenges.map((item) => (
+      <AppText variant="heading">Monthly challenge</AppText>
+      {monthChallenge.length === 0 ? <AppText variant="small">No monthly challenge is filed for this month in cycle {cycle}.</AppText> : null}
+      {monthChallenge.map((item) => (
         <Card key={item.id} onPress={() => router.push({ pathname: '/monthly/[id]', params: { id: item.id } })}>
           <AppText variant="heading">{item.title}</AppText>
           <AppText variant="small">
             {item.theme}
-            {monthlyLocked(item.year, item.month, isPremium) ? ' · Premium' : ' · Sample open'}
+            {monthlyLocked(item.year, item.month, isPremium) ? ' · Premium' : ' · Sample open'} · {reviewLabel(item.reviewStatus)}
           </AppText>
         </Card>
       ))}
@@ -150,10 +175,17 @@ function buildCells(year: number, month: number): { day: number | null; iso: str
 }
 
 function hasMark(iso: string): boolean {
-  const md = monthDay(iso);
+  const md = iso.slice(5);
   return (
     saints.some((saint) => saint.feastDate === md) ||
     sundays.some((sunday) => sunday.date === iso) ||
     majorFeasts.some((feast) => feast.date === iso)
   );
+}
+
+function feastTouchesMonth(feast: { feastDate: string; body: string }, monthKey: string, month: number): boolean {
+  const mm = String(month).padStart(2, '0');
+  if (feast.feastDate.startsWith(monthKey) || feast.feastDate.startsWith(`${mm}-`)) return true;
+  const dates = feast.body.match(/\d{4}-\d{2}-\d{2}/g) ?? [];
+  return dates.some((date) => date.startsWith(monthKey));
 }

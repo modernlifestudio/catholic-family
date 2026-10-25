@@ -1,0 +1,1085 @@
+{
+  "liturgical_year": "2027-2028",
+  "sunday_cycle": "C",
+  "weekday_cycle_note": "Weekday Cycle II runs 10 January–29 February 2028 and 5 June–2 December 2028. Advent, Christmas, Lent, the Triduum, and Easter use the Proper of Seasons (USCCB Liturgical Calendar 2028).",
+  "start": "2027-11-28",
+  "end": "2028-11-26",
+  "principal_celebrations": {
+    "First Sunday of Advent": "2027-11-28",
+    "Ash Wednesday": "2028-03-01",
+    "Easter Sunday": "2028-04-16",
+    "Ascension (Thursday)": "2028-05-25",
+    "Ascension (Sunday, most U.S. provinces)": "2028-05-28",
+    "Pentecost": "2028-06-04",
+    "Corpus Christi (Sunday in most U.S. dioceses)": "2028-06-18",
+    "Christ the King": "2028-11-26"
+  },
+  "review_status": "approved_draft",
+  "sources": [
+    "USCCB Liturgical Calendar 2028",
+    "https://www.usccb.org/resources/2028cal.pdf",
+    "Lectionary for Mass (USA), citations only"
+  ],
+  "sundays_and_sunday_solemnities": [
+    {
+      "id": "advent-1-2027",
+      "date": "2027-11-28",
+      "title": "FIRST SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "3",
+      "readings": {
+        "first": "Jer 33:14-16",
+        "second": "1 Thes 3:12—4:2",
+        "gospel": "Lk 21:25-28, 34-36"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "advent-2-2027",
+      "date": "2027-12-05",
+      "title": "SECOND SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "6",
+      "readings": {
+        "first": "Bar 5:1-9",
+        "second": "Phil 1:4-6, 8-11",
+        "gospel": "Lk 3:1-6"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "advent-3-2027",
+      "date": "2027-12-12",
+      "title": "THIRD SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet or rose",
+      "lectionary": "9",
+      "readings": {
+        "first": "Zep 3:14-18a",
+        "second": "Phil 4:4-7",
+        "gospel": "Lk 3:10-18"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "advent-4-2027",
+      "date": "2027-12-19",
+      "title": "FOURTH SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "12",
+      "readings": {
+        "first": "Mi 5:1-4a",
+        "second": "Heb 10:5-10",
+        "gospel": "Lk 1:39-45"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "holy-family-2027",
+      "date": "2027-12-26",
+      "title": "THE HOLY FAMILY OF JESUS, MARY AND JOSEPH",
+      "season": "Christmas",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": "17",
+      "readings": {
+        "first": "1 Sm 1:20-22, 24-28",
+        "second": "1 Jn 3:1-2, 21-24",
+        "gospel": "Lk 2:41-52"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "epiphany-2028",
+      "date": "2028-01-02",
+      "title": "THE EPIPHANY OF THE LORD",
+      "season": "Christmas",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "20",
+      "readings": {
+        "first": "Is 60:1-6",
+        "second": "Eph 3:2-3a, 5-6",
+        "gospel": "Mt 2:1-12"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "baptism-lord-2028",
+      "date": "2028-01-09",
+      "title": "THE BAPTISM OF THE LORD",
+      "season": "Christmas",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": "21",
+      "readings": {
+        "first": "Is 40:1-5, 9-11",
+        "second": "Ti 2:11-14; 3:4-7",
+        "gospel": "Lk 3:15-16, 21-22"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-2-2028",
+      "date": "2028-01-16",
+      "title": "SECOND SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "66",
+      "readings": {
+        "first": "Is 62:1-5",
+        "second": "1 Cor 12:4-11",
+        "gospel": "Jn 2:1-11"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-3-2028",
+      "date": "2028-01-23",
+      "title": "THIRD SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "69",
+      "readings": {
+        "first": "Neh 8:2-4a, 5-6, 8-10",
+        "second": "1 Cor 12:12-30 or 12:12-14, 27",
+        "gospel": "Lk 1:1-4; 4:14-21"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-4-2028",
+      "date": "2028-01-30",
+      "title": "FOURTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "72",
+      "readings": {
+        "first": "Jer 1:4-5, 17-19",
+        "second": "1 Cor 12:31—13:13 or 13:4-13",
+        "gospel": "Lk 4:21-30"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-5-2028",
+      "date": "2028-02-06",
+      "title": "FIFTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "75",
+      "readings": {
+        "first": "Is 6:1-2a, 3-8",
+        "second": "1 Cor 15:1-11 or 15:3-8, 11",
+        "gospel": "Lk 5:1-11"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-6-2028",
+      "date": "2028-02-13",
+      "title": "SIXTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "78",
+      "readings": {
+        "first": "Jer 17:5-8",
+        "second": "1 Cor 15:12, 16-20",
+        "gospel": "Lk 6:17, 20-26"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-7-2028",
+      "date": "2028-02-20",
+      "title": "SEVENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "81",
+      "readings": {
+        "first": "1 Sm 26:2, 7-9, 12-13, 22-23",
+        "second": "1 Cor 15:45-49",
+        "gospel": "Lk 6:27-38"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-8-2028",
+      "date": "2028-02-27",
+      "title": "EIGHTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "84",
+      "readings": {
+        "first": "Sir 27:4-7",
+        "second": "1 Cor 15:54-58",
+        "gospel": "Lk 6:39-45"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-1-2028",
+      "date": "2028-03-05",
+      "title": "FIRST SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "24",
+      "readings": {
+        "first": "Dt 26:4-10",
+        "second": "Rom 10:8-13",
+        "gospel": "Lk 4:1-13"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-2-2028",
+      "date": "2028-03-12",
+      "title": "SECOND SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "27",
+      "readings": {
+        "first": "Gn 15:5-12, 17-18",
+        "second": "Phil 3:17—4:1 or 3:20—4:1",
+        "gospel": "Lk 9:28b-36"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-3-2028",
+      "date": "2028-03-19",
+      "title": "THIRD SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "30",
+      "readings": {
+        "first": "Ex 3:1-8a, 13-15",
+        "second": "1 Cor 10:1-6, 10-12",
+        "gospel": "Lk 13:1-9"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-4-2028",
+      "date": "2028-03-26",
+      "title": "FOURTH SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet or rose",
+      "lectionary": "33",
+      "readings": {
+        "first": "Jos 5:9a, 10-12",
+        "second": "2 Cor 5:17-21",
+        "gospel": "Lk 15:1-3, 11-32"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-5-2028",
+      "date": "2028-04-02",
+      "title": "FIFTH SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "36",
+      "readings": {
+        "first": "Is 43:16-21",
+        "second": "Phil 3:8-14",
+        "gospel": "Jn 8:1-11"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "palm-sunday-2028",
+      "date": "2028-04-09",
+      "title": "PALM SUNDAY OF THE PASSION OF THE LORD",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "red",
+      "lectionary": "38",
+      "readings": {
+        "first": "Is 50:4-7",
+        "second": "Phil 2:6-11",
+        "gospel": "Lk 22:14—23:56 or 23:1-49",
+        "procession": "Lk 19:28-40"
+      },
+      "notes": "Procession Gospel is Lectionary 37.",
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-2028",
+      "date": "2028-04-16",
+      "title": "EASTER SUNDAY OF THE RESURRECTION OF THE LORD",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "42",
+      "readings": {
+        "first": "Acts 10:34a, 37-43",
+        "second": "Col 3:1-4 or 1 Cor 5:6b-8",
+        "gospel": "Jn 20:1-9"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-2-2028",
+      "date": "2028-04-23",
+      "title": "SECOND SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "45",
+      "readings": {
+        "first": "Acts 5:12-16",
+        "second": "Rv 1:9-11a, 12-13, 17-19",
+        "gospel": "Jn 20:19-31"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-3-2028",
+      "date": "2028-04-30",
+      "title": "THIRD SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "48",
+      "readings": {
+        "first": "Acts 5:27-32, 40b-41",
+        "second": "Rv 5:11-14",
+        "gospel": "Jn 21:1-19 or 21:1-14"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-4-2028",
+      "date": "2028-05-07",
+      "title": "FOURTH SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "51",
+      "readings": {
+        "first": "Acts 13:14, 43-52",
+        "second": "Rv 7:9, 14b-17",
+        "gospel": "Jn 10:27-30"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-5-2028",
+      "date": "2028-05-14",
+      "title": "FIFTH SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "54",
+      "readings": {
+        "first": "Acts 14:21-27",
+        "second": "Rv 21:1-5a",
+        "gospel": "Jn 13:31-33a, 34-35"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-6-2028",
+      "date": "2028-05-21",
+      "title": "SIXTH SUNDAY OF EASTER 13",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "57",
+      "readings": {
+        "first": "Acts 15:1-2, 22-29",
+        "second": "Rv 21:10-14, 22-23",
+        "gospel": "Jn 14:23-29"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ascension-sun-2028",
+      "date": "2028-05-28",
+      "title": "THE ASCENSION OF THE LORD",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "58",
+      "readings": {
+        "first": "Acts 1:1-11",
+        "second": "Eph 1:17-23 or Heb 9:24-28; 10:19-23",
+        "gospel": "Lk 24:46-53"
+      },
+      "notes": "Where the Ascension is kept on Thursday, this Sunday is SEVENTH SUNDAY OF EASTER (Lectionary 61): Acts 7:55-60 / Rv 22:12-14, 16-17, 20 / Jn 17:20-26. Provinces of Boston, Hartford, New York, Omaha, and Philadelphia.",
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "pentecost-2028",
+      "date": "2028-06-04",
+      "title": "PENTECOST SUNDAY",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "red",
+      "lectionary": "63",
+      "readings": {
+        "first": "Acts 2:1-11",
+        "second": "1 Cor 12:3b-7, 12-13 or Rom 8:8-17",
+        "gospel": "Jn 20:19-23 or Jn 14:15-16, 23b-26"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "trinity-2028",
+      "date": "2028-06-11",
+      "title": "THE MOST HOLY TRINITY",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "166",
+      "readings": {
+        "first": "Prv 8:22-31",
+        "second": "Rom 5:1-5",
+        "gospel": "Jn 16:12-15"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "corpus-christi-2028",
+      "date": "2028-06-18",
+      "title": "THE MOST HOLY BODY AND BLOOD OF CHRIST",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "169",
+      "readings": {
+        "first": "Gn 14:18-20",
+        "second": "1 Cor 11:23-26",
+        "gospel": "Lk 9:11b-17"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-12-2028",
+      "date": "2028-06-25",
+      "title": "TWELFTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "96",
+      "readings": {
+        "first": "Zec 12:10-11; 13:1",
+        "second": "Gal 3:26-29",
+        "gospel": "Lk 9:18-24"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-13-2028",
+      "date": "2028-07-02",
+      "title": "THIRTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "red",
+      "lectionary": "99",
+      "readings": {
+        "first": "1 Kgs 19:16b, 19-21",
+        "second": "Gal 5:1, 13-18",
+        "gospel": "Lk 9:51-62"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-14-2028",
+      "date": "2028-07-09",
+      "title": "FOURTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "102",
+      "readings": {
+        "first": "Is 66:10-14c",
+        "second": "Gal 6:14-18",
+        "gospel": "Lk 10:1-12, 17-20 or 10:1-9"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-15-2028",
+      "date": "2028-07-16",
+      "title": "FIFTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "105",
+      "readings": {
+        "first": "Dt 30:10-14",
+        "second": "Col 1:15-20",
+        "gospel": "Lk 10:25-37"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-16-2028",
+      "date": "2028-07-23",
+      "title": "SIXTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "108",
+      "readings": {
+        "first": "Gn 18:1-10a",
+        "second": "Col 1:24-28",
+        "gospel": "Lk 10:38-42"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-17-2028",
+      "date": "2028-07-30",
+      "title": "SEVENTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "111",
+      "readings": {
+        "first": "Gn 18:20-32",
+        "second": "Col 2:12-14",
+        "gospel": "Lk 11:1-13"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "transfiguration-2028",
+      "date": "2028-08-06",
+      "title": "THE TRANSFIGURATION OF THE LORD",
+      "season": "Ordinary Time",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": "614",
+      "readings": {
+        "first": "Dn 7:9-10, 13-14",
+        "second": "2 Pt 1:16-19",
+        "gospel": "Lk 9:28b-36"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-19-2028",
+      "date": "2028-08-13",
+      "title": "NINETEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "117",
+      "readings": {
+        "first": "Wis 18:6-9",
+        "second": "Heb 11:1-2, 8-19 or 11:1-2, 8-12",
+        "gospel": "Lk 12:32-48 or 12:35-40"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-20-2028",
+      "date": "2028-08-20",
+      "title": "TWENTIETH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "120",
+      "readings": {
+        "first": "Jer 38:4-6, 8-10",
+        "second": "Heb 12:1-4",
+        "gospel": "Lk 12:49-53"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-21-2028",
+      "date": "2028-08-27",
+      "title": "TWENTY-FIRST SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "123",
+      "readings": {
+        "first": "Is 66:18-21",
+        "second": "Heb 12:5-7, 11-13",
+        "gospel": "Lk 13:22-30"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-22-2028",
+      "date": "2028-09-03",
+      "title": "TWENTY-SECOND SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "126",
+      "readings": {
+        "first": "Sir 3:17-18, 20, 28-29",
+        "second": "Heb 12:18-19, 22-24a",
+        "gospel": "Lk 14:1, 7-14"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-23-2028",
+      "date": "2028-09-10",
+      "title": "TWENTY-THIRD SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "129",
+      "readings": {
+        "first": "Wis 9:13-18b",
+        "second": "Phlm 9-10, 12-17",
+        "gospel": "Lk 14:25-33"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-24-2028",
+      "date": "2028-09-17",
+      "title": "TWENTY-FOURTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "132",
+      "readings": {
+        "first": "Ex 32:7-11, 13-14",
+        "second": "1 Tm 1:12-17",
+        "gospel": "Lk 15:1-32 or 15:1-10"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-25-2028",
+      "date": "2028-09-24",
+      "title": "TWENTY-FIFTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "135",
+      "readings": {
+        "first": "Am 8:4-7",
+        "second": "1 Tm 2:1-8",
+        "gospel": "Lk 16:1-13 or 16:10-13"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-26-2028",
+      "date": "2028-10-01",
+      "title": "TWENTY-SIXTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "138",
+      "readings": {
+        "first": "Am 6:1a, 4-7",
+        "second": "1 Tm 6:11-16",
+        "gospel": "Lk 16:19-31"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-27-2028",
+      "date": "2028-10-08",
+      "title": "TWENTY-SEVENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "141",
+      "readings": {
+        "first": "Hb 1:2-3; 2:2-4",
+        "second": "2 Tm 1:6-8, 13-14",
+        "gospel": "Lk 17:5-10"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-28-2028",
+      "date": "2028-10-15",
+      "title": "TWENTY-EIGHTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "144",
+      "readings": {
+        "first": "2 Kgs 5:14-17",
+        "second": "2 Tm 2:8-13",
+        "gospel": "Lk 17:11-19"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-29-2028",
+      "date": "2028-10-22",
+      "title": "TWENTY-NINTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "147",
+      "readings": {
+        "first": "Ex 17:8-13",
+        "second": "2 Tm 3:14—4:2",
+        "gospel": "Lk 18:1-8"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-30-2028",
+      "date": "2028-10-29",
+      "title": "THIRTIETH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "150",
+      "readings": {
+        "first": "Sir 35:12-14, 16-18",
+        "second": "2 Tm 4:6-8, 16-18",
+        "gospel": "Lk 18:9-14"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-31-2028",
+      "date": "2028-11-05",
+      "title": "THIRTY-FIRST SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "153",
+      "readings": {
+        "first": "Wis 11:22—12:2",
+        "second": "2 Thes 1:11—2:2",
+        "gospel": "Lk 19:1-10"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-32-2028",
+      "date": "2028-11-12",
+      "title": "THIRTY-SECOND SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "156",
+      "readings": {
+        "first": "2 Mc 7:1-2, 9-14",
+        "second": "2 Thes 2:16—3:5",
+        "gospel": "Lk 20:27-38 or 20:27, 34-38"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-33-2028",
+      "date": "2028-11-19",
+      "title": "THIRTY-THIRD SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "159",
+      "readings": {
+        "first": "Mal 3:19-20a",
+        "second": "2 Thes 3:7-12",
+        "gospel": "Lk 21:5-19"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    },
+    {
+      "id": "christ-king-2028",
+      "date": "2028-11-26",
+      "title": "OUR LORD JESUS CHRIST, KING OF THE UNIVERSE",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "162",
+      "readings": {
+        "first": "2 Sm 5:1-3",
+        "second": "Col 1:12-20",
+        "gospel": "Lk 23:35-43"
+      },
+      "sources": [
+        "USCCB Liturgical Calendar 2028",
+        "https://www.usccb.org/resources/2028cal.pdf"
+      ]
+    }
+  ],
+  "major_feasts": [
+    {
+      "id": "immaculate-conception-2027",
+      "date": "2027-12-08",
+      "title": "The Immaculate Conception of the Blessed Virgin Mary",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "christmas-2027",
+      "date": "2027-12-25",
+      "title": "The Nativity of the Lord",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "mary-mother-god-2028",
+      "date": "2028-01-01",
+      "title": "Mary, the Holy Mother of God",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "ash-wednesday-2028",
+      "date": "2028-03-01",
+      "title": "Ash Wednesday",
+      "rank": "Feast",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "joseph-2028",
+      "date": "2028-03-20",
+      "title": "Saint Joseph, Spouse of the Blessed Virgin Mary (transferred)",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ],
+      "notes": "19 March 2028 is the Third Sunday of Lent, so the USCCB calendar keeps Saint Joseph on Monday 20 March."
+    },
+    {
+      "id": "annunciation-2028",
+      "date": "2028-03-25",
+      "title": "The Annunciation of the Lord",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "ascension-thu-2028",
+      "date": "2028-05-25",
+      "title": "The Ascension of the Lord (Thursday)",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ],
+      "notes": "Thursday observance in the provinces of Boston, Hartford, New York, Omaha, and Philadelphia. Most other U.S. provinces celebrate the Ascension on the following Sunday."
+    },
+    {
+      "id": "sacred-heart-2028",
+      "date": "2028-06-23",
+      "title": "The Most Sacred Heart of Jesus",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "john-baptist-2028",
+      "date": "2028-06-24",
+      "title": "The Nativity of Saint John the Baptist",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "peter-paul-2028",
+      "date": "2028-06-29",
+      "title": "Saints Peter and Paul, Apostles",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    },
+    {
+      "id": "assumption-2028",
+      "date": "2028-08-15",
+      "title": "The Assumption of the Blessed Virgin Mary",
+      "rank": "Solemnity",
+      "sources": [
+        "USCCB Liturgical Calendar 2028"
+      ]
+    }
+  ]
+}

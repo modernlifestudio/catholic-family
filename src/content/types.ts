@@ -154,6 +154,8 @@ export type Season = {
   theme: string;
   startDate: string;
   endDate: string;
+  ageGroup?: string | null;
+  yearCycle?: string | null;
   scriptureRefs: string[];
   cccRefs: string[];
   sources: string[];
@@ -166,6 +168,7 @@ export type FeastActivity = {
   feastId: string;
   feastDate: string;
   title: string;
+  ageGroup?: string | null;
   ages: string[];
   scriptureRefs: string[];
   cccRefs: string[];
@@ -179,6 +182,7 @@ export type DailyPlan = {
   date: string;
   dayIndex: number;
   title: string;
+  yearCycle?: string | null;
   virtue: string | null;
   action: string | null;
   virtueWeek: number | null;
@@ -196,7 +200,8 @@ export type SundayCelebration = {
   rank: string;
   color: string;
   lectionary?: number;
-  readings?: { first?: string; second?: string; gospel?: string };
+  yearCycle?: string;
+  readings?: { first?: string; second?: string; gospel?: string; procession?: string };
   sources?: string[];
   notes?: string;
 };
@@ -205,6 +210,7 @@ export type MajorFeast = {
   id: string;
   date: string;
   title: string;
+  yearCycle?: string;
   rank?: string;
   holy_day?: boolean | null;
   color?: string;
@@ -218,6 +224,7 @@ export type MassCompanion = {
   sundayId: string;
   ageGroup: string;
   date: string;
+  yearCycle?: string | null;
   title: string;
   season: string;
   color: string;
@@ -247,6 +254,7 @@ export type Printable = {
   title: string;
   theme: string;
   weekNumber: number | null;
+  ageGroup?: string | null;
   ages: string[];
   materials: string[];
   scriptureRefs: string[];
@@ -261,6 +269,8 @@ export type ParentGuide = {
   id: string;
   title: string;
   topic: string;
+  ageGroup?: string | null;
+  ages?: string[];
   seasonTags: string[];
   index: number;
   scriptureRefs: string[];
@@ -276,6 +286,8 @@ export type MonthlyChallenge = {
   theme: string;
   month: number;
   year: number;
+  yearCycle?: string | null;
+  ageGroup?: string | null;
   ages: string[];
   scriptureRefs: string[];
   cccRefs: string[];
@@ -288,11 +300,18 @@ export type CalendarMeta = {
   liturgicalYear: string;
   sundayCycle: string;
   weekdayCycle: string;
+  weekdayNote?: string;
   start: string;
   end: string;
   principalCelebrations: Record<string, string>;
   sources: string[];
   reviewStatus: string;
+};
+
+export type LiturgicalYearFile = {
+  meta: CalendarMeta;
+  sundays: SundayCelebration[];
+  majorFeasts: MajorFeast[];
 };
 
 export type ContentStats = {
@@ -301,7 +320,10 @@ export type ContentStats = {
   range: { start: string; end: string };
   sundayCycle: string;
   weekdayCycle: string;
+  years?: { cycle: string; liturgicalYear: string; start: string; end: string; sundays: number; majorFeasts: number; reviewStatus: string }[];
   counts: Record<string, number>;
+  byAge?: Record<string, Record<string, number>>;
+  byYear?: Record<string, Record<string, number>>;
   reviewStatus: Record<string, Record<string, number>>;
   sources: Record<string, unknown>;
   honesty: Record<string, string>;

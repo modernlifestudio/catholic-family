@@ -1,0 +1,997 @@
+{
+  "cycle": "A",
+  "start": "2025-11-30",
+  "end": "2026-11-22",
+  "count": 52,
+  "sundays": [
+    {
+      "id": "advent-1-2025",
+      "date": "2025-11-30",
+      "title": "FIRST SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "1",
+      "readings": {
+        "first": "Is 2:1-5",
+        "second": "Rom 13:11-14",
+        "gospel": "Mt 24:37-44"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "advent-2-2025",
+      "date": "2025-12-07",
+      "title": "SECOND SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "4",
+      "readings": {
+        "first": "Is 11:1-10",
+        "second": "Rom 15:4-9",
+        "gospel": "Mt 3:1-12"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "advent-3-2025",
+      "date": "2025-12-14",
+      "title": "THIRD SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet or rose",
+      "lectionary": "7",
+      "readings": {
+        "first": "Is 35:1-6a, 10",
+        "second": "Jas 5:7-10",
+        "gospel": "Mt 11:2-11"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "advent-4-2025",
+      "date": "2025-12-21",
+      "title": "FOURTH SUNDAY OF ADVENT",
+      "season": "Advent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "10",
+      "readings": {
+        "first": "Is 7:10-14",
+        "second": "Rom 1:1-7",
+        "gospel": "Mt 1:18-24"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "holy-family-2025",
+      "date": "2025-12-28",
+      "title": "THE HOLY FAMILY OF JESUS, MARY AND JOSEPH",
+      "season": "Christmas",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": "17",
+      "readings": {
+        "first": "Sir 3:2-6, 12-14",
+        "second": "Col 3:12-21 or 3:12-17",
+        "gospel": "Mt 2:13-15, 19-23"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "epiphany-2026",
+      "date": "2026-01-04",
+      "title": "THE EPIPHANY OF THE LORD",
+      "season": "Christmas",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "20",
+      "readings": {
+        "first": "Is 60:1-6",
+        "second": "Eph 3:2-3a, 5-6",
+        "gospel": "Mt 2:1-12"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "baptism-lord-2026",
+      "date": "2026-01-11",
+      "title": "THE BAPTISM OF THE LORD",
+      "season": "Christmas",
+      "rank": "Feast",
+      "color": "white",
+      "lectionary": "21",
+      "readings": {
+        "first": "Is 42:1-4, 6-7",
+        "second": "Acts 10:34-38",
+        "gospel": "Mt 3:13-17"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-2-2026",
+      "date": "2026-01-18",
+      "title": "SECOND SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "64",
+      "readings": {
+        "first": "Is 49:3, 5-6",
+        "second": "1 Cor 1:1-3",
+        "gospel": "Jn 1:29-34"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-3-2026",
+      "date": "2026-01-25",
+      "title": "THIRD SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "67",
+      "readings": {
+        "first": "Is 8:23—9:3",
+        "second": "1 Cor 1:10-13, 17",
+        "gospel": "Mt 4:12-23 or 4:12-17"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-4-2026",
+      "date": "2026-02-01",
+      "title": "FOURTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "70",
+      "readings": {
+        "first": "Zep 2:3; 3:12-13",
+        "second": "1 Cor 1:26-31",
+        "gospel": "Mt 5:1-12a"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-5-2026",
+      "date": "2026-02-08",
+      "title": "FIFTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "73",
+      "readings": {
+        "first": "Is 58:7-10",
+        "second": "1 Cor 2:1-5",
+        "gospel": "Mt 5:13-16"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-6-2026",
+      "date": "2026-02-15",
+      "title": "SIXTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "76",
+      "readings": {
+        "first": "Sir 15:15-20",
+        "second": "1 Cor 2:6-10",
+        "gospel": "Mt 5:17-37 or 5:20-22a, 27-28, 33-34a, 37"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-1-2026",
+      "date": "2026-02-22",
+      "title": "FIRST SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "22",
+      "readings": {
+        "first": "Gn 2:7-9; 3:1-7",
+        "second": "Rom 5:12-19 or 5:12, 17-19",
+        "gospel": "Mt 4:1-11"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-2-2026",
+      "date": "2026-03-01",
+      "title": "SECOND SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "25",
+      "readings": {
+        "first": "Gn 12:1-4a",
+        "second": "2 Tm 1:8b-10",
+        "gospel": "Mt 17:1-9"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-3-2026",
+      "date": "2026-03-08",
+      "title": "THIRD SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "28",
+      "readings": {
+        "first": "Ex 17:3-7",
+        "second": "Rom 5:1-2, 5-8",
+        "gospel": "Jn 4:5-42 or 4:5-15, 19b-26, 39a, 40-42"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-4-2026",
+      "date": "2026-03-15",
+      "title": "FOURTH SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet or rose",
+      "lectionary": "31",
+      "readings": {
+        "first": "1 Sm 16:1b, 6-7, 10-13a",
+        "second": "Eph 5:8-14",
+        "gospel": "Jn 9:1-41 or 9:1, 6-9, 13-17, 34-38"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "lent-5-2026",
+      "date": "2026-03-22",
+      "title": "FIFTH SUNDAY OF LENT",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "violet",
+      "lectionary": "34",
+      "readings": {
+        "first": "Ez 37:12-14",
+        "second": "Rom 8:8-11",
+        "gospel": "Jn 11:1-45 or 11:3-7, 17, 20-27, 33b-45"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "palm-sunday-2026",
+      "date": "2026-03-29",
+      "title": "PALM SUNDAY OF THE PASSION OF THE LORD",
+      "season": "Lent",
+      "rank": "Sunday",
+      "color": "red",
+      "lectionary": "38",
+      "readings": {
+        "first": "Is 50:4-7",
+        "second": "Phil 2:6-11",
+        "gospel": "Mt 26:14—27:66 or 27:11-54",
+        "procession": "Mt 21:1-11"
+      },
+      "notes": "Procession Gospel is Lectionary 37.",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-2026",
+      "date": "2026-04-05",
+      "title": "EASTER SUNDAY OF THE RESURRECTION OF THE LORD",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "42",
+      "readings": {
+        "first": "Acts 10:34a, 37-43",
+        "second": "Col 3:1-4 or 1 Cor 5:6b-8",
+        "gospel": "Jn 20:1-9"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-2-2026",
+      "date": "2026-04-12",
+      "title": "SECOND SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "43",
+      "readings": {
+        "first": "Acts 2:42-47",
+        "second": "1 Pt 1:3-9",
+        "gospel": "Jn 20:19-31"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-3-2026",
+      "date": "2026-04-19",
+      "title": "THIRD SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "46",
+      "readings": {
+        "first": "Acts 2:14, 22-33",
+        "second": "1 Pt 1:17-21",
+        "gospel": "Lk 24:13-35"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-4-2026",
+      "date": "2026-04-26",
+      "title": "FOURTH SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "49",
+      "readings": {
+        "first": "Acts 2:14a, 36-41",
+        "second": "1 Pt 2:20b-25",
+        "gospel": "Jn 10:1-10"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-5-2026",
+      "date": "2026-05-03",
+      "title": "FIFTH SUNDAY OF EASTER",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "52",
+      "readings": {
+        "first": "Acts 6:1-7",
+        "second": "1 Pt 2:4-9",
+        "gospel": "Jn 14:1-12"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "easter-6-2026",
+      "date": "2026-05-10",
+      "title": "SIXTH SUNDAY OF EASTER 11",
+      "season": "Easter",
+      "rank": "Sunday",
+      "color": "white",
+      "lectionary": "55",
+      "readings": {
+        "first": "Acts 8:5-8, 14-17",
+        "second": "1 Pt 3:15-18",
+        "gospel": "Jn 14:15-21"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ascension-sun-2026",
+      "date": "2026-05-17",
+      "title": "The Ascension of the Lord",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": 58,
+      "readings": {
+        "first": "Acts 1:1-11",
+        "second": "Eph 1:17-23",
+        "gospel": "Mt 28:16-20"
+      },
+      "notes": "Most U.S. provinces transfer the Ascension to this Sunday. The ecclesiastical provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep the Ascension on Thursday and use the Seventh Sunday of Easter on this date (see the same USCCB calendar row).",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "pentecost-2026",
+      "date": "2026-05-24",
+      "title": "PENTECOST SUNDAY",
+      "season": "Easter",
+      "rank": "Solemnity",
+      "color": "red",
+      "lectionary": "63",
+      "readings": {
+        "first": "Acts 2:1-11",
+        "second": "1 Cor 12:3b-7, 12-13",
+        "gospel": "Jn 20:19-23"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "trinity-2026",
+      "date": "2026-05-31",
+      "title": "THE MOST HOLY TRINITY",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "164",
+      "readings": {
+        "first": "Ex 34:4b-6, 8-9",
+        "second": "2 Cor 13:11-13",
+        "gospel": "Jn 3:16-18"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "corpus-christi-2026",
+      "date": "2026-06-07",
+      "title": "THE MOST HOLY BODY AND BLOOD OF CHRIST",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "167",
+      "readings": {
+        "first": "Dt 8:2-3, 14b-16a",
+        "second": "1 Cor 10:16-17",
+        "gospel": "Jn 6:51-58"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-11-2026",
+      "date": "2026-06-14",
+      "title": "ELEVENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "91",
+      "readings": {
+        "first": "Ex 19:2-6a",
+        "second": "Rom 5:6-11",
+        "gospel": "Mt 9:36—10:8"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-12-2026",
+      "date": "2026-06-21",
+      "title": "TWELFTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "94",
+      "readings": {
+        "first": "Jer 20:10-13",
+        "second": "Rom 5:12-15",
+        "gospel": "Mt 10:26-33"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-13-2026",
+      "date": "2026-06-28",
+      "title": "THIRTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "97",
+      "readings": {
+        "first": "2 Kgs 4:8-11, 14-16a",
+        "second": "Rom 6:3-4, 8-11",
+        "gospel": "Mt 10:37-42"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-14-2026",
+      "date": "2026-07-05",
+      "title": "FOURTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "100",
+      "readings": {
+        "first": "Zec 9:9-10",
+        "second": "Rom 8:9, 11-13",
+        "gospel": "Mt 11:25-30"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-15-2026",
+      "date": "2026-07-12",
+      "title": "FIFTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "103",
+      "readings": {
+        "first": "Is 55:10-11",
+        "second": "Rom 8:18-23",
+        "gospel": "Mt 13:1-23 or 13:1-9"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-16-2026",
+      "date": "2026-07-19",
+      "title": "SIXTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "106",
+      "readings": {
+        "first": "Wis 12:13, 16-19",
+        "second": "Rom 8:26-27",
+        "gospel": "Mt 13:24-43 or 13:24-30"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-17-2026",
+      "date": "2026-07-26",
+      "title": "SEVENTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "109",
+      "readings": {
+        "first": "1 Kgs 3:5, 7-12",
+        "second": "Rom 8:28-30",
+        "gospel": "Mt 13:44-52 or 13:44-46"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-18-2026",
+      "date": "2026-08-02",
+      "title": "EIGHTEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "112",
+      "readings": {
+        "first": "Is 55:1-3",
+        "second": "Rom 8:35, 37-39",
+        "gospel": "Mt 14:13-21"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-19-2026",
+      "date": "2026-08-09",
+      "title": "NINETEENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "115",
+      "readings": {
+        "first": "1 Kgs 19:9a, 11-13a",
+        "second": "Rom 9:1-5",
+        "gospel": "Mt 14:22-33"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-20-2026",
+      "date": "2026-08-16",
+      "title": "TWENTIETH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "118",
+      "readings": {
+        "first": "Is 56:1, 6-7",
+        "second": "Rom 11:13-15, 29-32",
+        "gospel": "Mt 15:21-28"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-21-2026",
+      "date": "2026-08-23",
+      "title": "TWENTY-FIRST SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "121",
+      "readings": {
+        "first": "Is 22:19-23",
+        "second": "Rom 11:33-36",
+        "gospel": "Mt 16:13-20"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-22-2026",
+      "date": "2026-08-30",
+      "title": "TWENTY-SECOND SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "124",
+      "readings": {
+        "first": "Jer 20:7-9",
+        "second": "Rom 12:1-2",
+        "gospel": "Mt 16:21-27"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-23-2026",
+      "date": "2026-09-06",
+      "title": "TWENTY-THIRD SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "127",
+      "readings": {
+        "first": "Ez 33:7-9",
+        "second": "Rom 13:8-10",
+        "gospel": "Mt 18:15-20"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-24-2026",
+      "date": "2026-09-13",
+      "title": "TWENTY-FOURTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "130",
+      "readings": {
+        "first": "Sir 27:30—28:7",
+        "second": "Rom 14:7-9",
+        "gospel": "Mt 18:21-35"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-25-2026",
+      "date": "2026-09-20",
+      "title": "TWENTY-FIFTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "133",
+      "readings": {
+        "first": "Is 55:6-9",
+        "second": "Phil 1:20c-24, 27a",
+        "gospel": "Mt 20:1-16a"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-26-2026",
+      "date": "2026-09-27",
+      "title": "TWENTY-SIXTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "136",
+      "readings": {
+        "first": "Ez 18:25-28",
+        "second": "Phil 2:1-11 or 2:1-5",
+        "gospel": "Mt 21:28-32"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-27-2026",
+      "date": "2026-10-04",
+      "title": "TWENTY-SEVENTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "139",
+      "readings": {
+        "first": "Is 5:1-7",
+        "second": "Phil 4:6-9",
+        "gospel": "Mt 21:33-43"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-28-2026",
+      "date": "2026-10-11",
+      "title": "TWENTY-EIGHTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "142",
+      "readings": {
+        "first": "Is 25:6-10a",
+        "second": "Phil 4:12-14, 19-20",
+        "gospel": "Mt 22:1-14 or 22:1-10"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-29-2026",
+      "date": "2026-10-18",
+      "title": "TWENTY-NINTH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "145",
+      "readings": {
+        "first": "Is 45:1, 4-6",
+        "second": "1 Thes 1:1-5b",
+        "gospel": "Mt 22:15-21"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-30-2026",
+      "date": "2026-10-25",
+      "title": "THIRTIETH SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "148",
+      "readings": {
+        "first": "Ex 22:20-26",
+        "second": "1 Thes 1:5c-10",
+        "gospel": "Mt 22:34-40"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "all-saints-2026",
+      "date": "2026-11-01",
+      "title": "ALL SAINTS",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "667",
+      "readings": {
+        "first": "Rv 7:2-4, 9-14",
+        "second": "1 Jn 3:1-3",
+        "gospel": "Mt 5:1-12a"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-32-2026",
+      "date": "2026-11-08",
+      "title": "THIRTY-SECOND SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "154",
+      "readings": {
+        "first": "Wis 6:12-16",
+        "second": "1 Thes 4:13-18 or 4:13-14",
+        "gospel": "Mt 25:1-13"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "ot-33-2026",
+      "date": "2026-11-15",
+      "title": "THIRTY-THIRD SUNDAY IN ORDINARY TIME",
+      "season": "Ordinary Time",
+      "rank": "Sunday",
+      "color": "green",
+      "lectionary": "157",
+      "readings": {
+        "first": "Prv 31:10-13, 19-20, 30-31",
+        "second": "1 Thes 5:1-6",
+        "gospel": "Mt 25:14-30 or 25:14-15, 19-21"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    },
+    {
+      "id": "christ-king-2026",
+      "date": "2026-11-22",
+      "title": "OUR LORD JESUS CHRIST, KING OF THE UNIVERSE",
+      "season": "Ordinary Time",
+      "rank": "Solemnity",
+      "color": "white",
+      "lectionary": "160",
+      "readings": {
+        "first": "Ez 34:11-12, 15-17",
+        "second": "1 Cor 15:20-26, 28",
+        "gospel": "Mt 25:31-46"
+      },
+      "notes": "",
+      "sources": [
+        "USCCB Liturgical Calendar 2026",
+        "https://www.usccb.org/resources/2026cal.pdf"
+      ]
+    }
+  ]
+}

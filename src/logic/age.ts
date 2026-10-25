@@ -35,3 +35,15 @@ export function itemMatchesAge(
   }
   return true;
 }
+
+export function preferAgeItems<T extends { ageGroup?: string | null; ages?: string[] | null }>(
+  items: T[],
+  band: AgeBand,
+  access: 'age-matched' | 'all-ages',
+  key: (item: T) => string,
+): T[] {
+  const matched = items.filter((item) => itemMatchesAge(item, band, access));
+  if (access === 'all-ages') return matched;
+  const specific = new Set(matched.filter((item) => item.ageGroup === band).map(key));
+  return matched.filter((item) => item.ageGroup === band || !specific.has(key(item)));
+}

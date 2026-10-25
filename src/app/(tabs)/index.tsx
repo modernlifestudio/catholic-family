@@ -2,22 +2,24 @@ import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
+import { YearSwitcher } from '../../components/YearSwitcher';
 import { AppText, Banner, Button, Card, Screen, SectionHeader } from '../../components/ui';
 import {
-  calendarMeta,
   getBibleStory,
   getPrayer,
   getSaint,
   labelFor,
   planSource,
+  resolveCycle,
+  yearByCycle,
 } from '../../content/catalog';
-import { activeChild, completionRatio, tasksFor, type PlanTask } from '../../logic/family';
+import { activeChild, completionRatio, familyYear, tasksFor, type PlanTask } from '../../logic/family';
 import { buildDayPlan } from '../../logic/plan';
 import { extractQuestions, firstParagraph } from '../../logic/text';
 import { formatLong, localIso } from '../../logic/dates';
 import { useFamily } from '../../state/FamilyContext';
 import { colors } from '../../theme/tokens';
-import { PREVIEW_DATES } from '../../config/subscription';
+import { reviewLabel } from '../../logic/text';
 
 const TASKS: { id: PlanTask; label: string }[] = [
   { id: 'prayer', label: 'Prayer' },
@@ -30,7 +32,9 @@ export default function HomeScreen() {
   const { family, ageBand, childId, isPremium, markTask, markProgress } = useFamily();
   const today = localIso();
   const date = family?.previewDate ?? today;
-  const plan = useMemo(() => buildDayPlan(date, ageBand, planSource()), [date, ageBand]);
+  const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
+  const year = yearByCycle(cycle);
+  const plan = useMemo(() => buildDayPlan(date, ageBand, planSource(cycle)), [date, ageBand, cycle]);
   const done = family ? tasksFor(family, childId, plan.date) : [];
   const ratio = family ? completionRatio(family, childId, plan.date) : 0;
   const childName = family ? (activeChild(family)?.displayName ?? 'Everyone') : '';
@@ -57,6 +61,11 @@ export default function HomeScreen() {
   return (
     <Screen kicker={formatLong(today)} title={greeting(family.parentName)}>
       <ChildSwitcher />
+      <YearSwitcher />
+      <AppText variant="small">
+        Sunday cycle {cycle} · {year.meta.liturgicalYear}
+        {year.meta.reviewStatus ? ` · ${reviewLabel(year.meta.reviewStatus)}` : ''}
+      </AppText>
       <AppText variant="small">
         Showing {childName === 'Everyone' ? 'the youngest reading level' : `${childName} · ages ${ageBand}`}. Aim for about {family.sessionLengthMin} minutes.
       </AppText>
@@ -120,7 +129,7 @@ export default function HomeScreen() {
 
       {plan.mass ? (
         <PlanCard
-          kicker="Scripture"
+          kicker={`Scripture · ${reviewLabel(plan.mass.reviewStatus)}`}
           title={plan.mass.title}
           body={plan.mass.scriptureRefs.join(' · ')}
           note={firstParagraph(plan.mass.body)}
@@ -182,7 +191,10 @@ export default function HomeScreen() {
       ) : null}
 
       {!plan.inLibrary ? (
-        <Button label="Open the First Sunday of Advent sample" onPress={() => router.push({ pathname: '/plan', params: { date: '2026-11-29' } })} />
+        <Button
+          label={`Open cycle ${cycle}, ${formatLong(year.meta.start)}`}
+          onPress={() => router.push({ pathname: '/plan', params: { date: year.meta.start } })}
+        />
       ) : null}
 
       {resume ? (
@@ -203,7 +215,7 @@ export default function HomeScreen() {
 
       <SessionTimer minutes={family.sessionLengthMin} />
       <AppText variant="small">
-        Library year {calendarMeta.liturgicalYear}, cycle {calendarMeta.sundayCycle}. {PREVIEW_DATES.length ? 'Change the preview date in Settings.' : ''}
+        {year.meta.weekdayNote || `Weekday cycle ${year.meta.weekdayCycle}`}. Change the year or the preview date in Settings.
       </AppText>
     </Screen>
   );

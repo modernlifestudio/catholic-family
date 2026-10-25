@@ -12,6 +12,7 @@ import type {
   CalendarMeta,
   ContentStats,
   DailyPlan,
+  LiturgicalYearFile,
   Discussion,
   FeastActivity,
   MajorFeast,
@@ -31,6 +32,7 @@ import type {
 import type { SearchDoc } from '../logic/search';
 import { stripMarkup } from '../logic/text';
 import type { PlanSource } from '../logic/plan';
+import type { LectionaryYear } from '../logic/family';
 
 export const bibleStories = bibleStoriesJson as BibleStory[];
 export const saints = saintsJson as Saint[];
@@ -40,9 +42,16 @@ export const prayers = (prayersJson as { prayers: Prayer[]; note: string; source
 export const prayerLibraryNote = (prayersJson as { note: string }).note;
 export const prompts = promptsJson as PrayerPrompt[];
 export const quizzes = quizzesJson as Quiz[];
-export const calendarMeta = (calendarJson as { meta: CalendarMeta }).meta;
-export const sundays = (calendarJson as { sundays: SundayCelebration[] }).sundays;
-export const majorFeasts = (calendarJson as { majorFeasts: MajorFeast[] }).majorFeasts;
+export const calendarMeta = (calendarJson as unknown as { meta: CalendarMeta }).meta;
+export const liturgicalYears = ((calendarJson as unknown as { years?: LiturgicalYearFile[] }).years ?? [
+  {
+    meta: (calendarJson as unknown as { meta: CalendarMeta }).meta,
+    sundays: (calendarJson as unknown as { sundays: SundayCelebration[] }).sundays,
+    majorFeasts: (calendarJson as unknown as { majorFeasts: MajorFeast[] }).majorFeasts,
+  },
+]) as LiturgicalYearFile[];
+export const sundays = liturgicalYears.flatMap((year) => year.sundays);
+export const majorFeasts = liturgicalYears.flatMap((year) => year.majorFeasts);
 export const seasons = (calendarJson as { seasons: Season[] }).seasons;
 export const feastActivities = (calendarJson as { feastActivities: FeastActivity[] }).feastActivities;
 export const dailyPlans = (calendarJson as { dailyPlans: DailyPlan[] }).dailyPlans;
@@ -84,21 +93,50 @@ export function virtueByWeek(week: number | null): VirtueDefinition | null {
   return virtueDefinitions.find((item) => item.weekNumber === week) ?? null;
 }
 
-export function planSource(): PlanSource {
+export type CycleId = 'A' | 'B' | 'C';
+
+export function yearByCycle(cycle: string): LiturgicalYearFile {
+  return liturgicalYears.find((year) => year.meta.sundayCycle === cycle) ?? liturgicalYears[0];
+}
+
+export function cycleForDate(date: string): CycleId | null {
+  const found = liturgicalYears.find((year) => year.meta.start <= date && date <= year.meta.end);
+  return (found?.meta.sundayCycle as CycleId) ?? null;
+}
+
+export function resolveCycle(preference: LectionaryYear, date: string): CycleId {
+  if (preference !== 'auto') return preference;
+  const match = cycleForDate(date);
+  if (match) return match;
+  const ordered = [...liturgicalYears].sort((a, b) => (a.meta.start < b.meta.start ? -1 : 1));
+  const upcoming = ordered.find((year) => year.meta.start > date);
+  return (upcoming ?? ordered[ordered.length - 1]).meta.sundayCycle as CycleId;
+}
+
+export function planSource(cycle: CycleId): PlanSource {
+  const year = yearByCycle(cycle);
   return {
-    start: calendarMeta.start,
-    end: calendarMeta.end,
-    sundayCycle: calendarMeta.sundayCycle,
-    seasons,
-    dailyPlans,
+    start: year.meta.start,
+    end: year.meta.end,
+    sundayCycle: year.meta.sundayCycle,
+    yearLabel: year.meta.liturgicalYear,
+    weekdayNote: year.meta.weekdayNote || year.meta.weekdayCycle,
+    allYears: liturgicalYears.map((item) => ({
+      cycle: item.meta.sundayCycle,
+      start: item.meta.start,
+      end: item.meta.end,
+      label: item.meta.liturgicalYear,
+    })),
+    seasons: seasons.filter((season) => !season.ageGroup && season.yearCycle === cycle && Boolean(season.startDate)),
+    dailyPlans: dailyPlans.filter((plan) => plan.yearCycle === cycle),
     prompts,
     virtues: virtueDefinitions,
     virtueLessons,
     discussions,
     quizzes,
-    massCompanions,
-    sundays,
-    majorFeasts,
+    massCompanions: massCompanions.filter((item) => item.yearCycle === cycle),
+    sundays: year.sundays,
+    majorFeasts: year.majorFeasts,
     feastActivities,
     saints: saints.map((saint) => ({
       id: saint.id,
@@ -112,7 +150,7 @@ export function planSource(): PlanSource {
     bibleWeekIds: bibleStories
       .filter((story) => story.kind === 'bible-story')
       .map((story) => ({ ageGroup: story.ageGroup, weekNumber: story.weekNumber, id: story.id })),
-    printableWeeks: printables.map((item) => ({ weekNumber: item.weekNumber, id: item.id })),
+    printableWeeks: printables.map((item) => ({ weekNumber: item.weekNumber, id: item.id, ageGroup: item.ageGroup ?? null })),
   };
 }
 
@@ -229,10 +267,26 @@ export function searchIndex(): SearchDoc[] {
       id: guide.id,
       title: guide.title,
       text: `${guide.topic} ${stripMarkup(guide.body).slice(0, 240)}`,
+      ageGroup: guide.ageGroup ?? undefined,
     });
   }
   for (const printable of printables) {
-    docs.push({ kind: 'printable', id: printable.id, title: printable.title, text: printable.theme });
+    docs.push({
+      kind: 'printable',
+      id: printable.id,
+      title: printable.title,
+      text: printable.theme,
+      ageGroup: printable.ageGroup ?? undefined,
+    });
+  }
+  for (const mass of massCompanions) {
+    docs.push({
+      kind: 'gospel',
+      id: mass.id,
+      title: mass.title,
+      text: `${mass.season} Year ${mass.yearCycle ?? ''} ${mass.scriptureRefs.join(' ')}`,
+      ageGroup: mass.ageGroup,
+    });
   }
   for (const feast of feastActivities) {
     docs.push({ kind: 'feast', id: feast.id, title: feast.title, text: feast.feastDate });
@@ -256,8 +310,8 @@ export function labelFor(kind: string, id: string): string {
 }
 
 export const LIBRARY_RANGE = {
-  start: calendarMeta.start,
-  end: calendarMeta.end,
-  label: '29 November 2026 – 21 November 2027',
-  cycle: `Year ${calendarMeta.sundayCycle}`,
+  start: liturgicalYears.map((year) => year.meta.start).sort()[0],
+  end: liturgicalYears.map((year) => year.meta.end).sort().at(-1) ?? calendarMeta.end,
+  label: liturgicalYears.map((year) => `Year ${year.meta.sundayCycle}: ${year.meta.start} – ${year.meta.end}`).join(' · '),
+  cycle: liturgicalYears.map((year) => year.meta.sundayCycle).join('/'),
 };

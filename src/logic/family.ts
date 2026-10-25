@@ -5,6 +5,7 @@ export const ALL_CHILDREN = 'all';
 
 export type ReminderPref = 'none' | 'morning' | 'evening' | 'both';
 export type ContentAccess = 'age-matched' | 'all-ages';
+export type LectionaryYear = 'auto' | 'A' | 'B' | 'C';
 export type SubscriptionStatus = 'free' | 'active' | 'grace' | 'billing_error' | 'expired';
 export type PlanTask = 'prayer' | 'learning' | 'virtue' | 'discussion';
 
@@ -55,6 +56,7 @@ export type FamilyData = {
   tasks: Record<string, PlanTask[]>;
   routines: Routines;
   previewDate: string | null;
+  lectionaryYear?: LectionaryYear;
   onboarded: boolean;
 };
 
@@ -120,8 +122,13 @@ export function createFamily(input: {
     tasks: {},
     routines: defaultRoutines(children[0]?.ageBand ?? '5-7'),
     previewDate: null,
+    lectionaryYear: 'auto',
     onboarded: true,
   };
+}
+
+export function familyYear(family: FamilyData): LectionaryYear {
+  return family.lectionaryYear ?? 'auto';
 }
 
 export function activeAgeBand(family: FamilyData): AgeBand {

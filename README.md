@@ -42,11 +42,15 @@ npm run typecheck
 | `content/` | Structured library: `schemas/`, `shared/` JSON, and `content/` markdown and quiz JSON. Source of truth. |
 | `content-readable/` | Human-readable mirror of the same library. The app does not load it. |
 | `src/generated/` | Compact JSON produced by `scripts/build-catalog.mjs`. The app imports this. |
-| `scripts/build-catalog.mjs` | Parses front matter and writes the catalog. Fails if a required section is empty or the 29 Nov 2026 sample day is wrong. |
+| `scripts/build-catalog.mjs` | Parses front matter and writes the catalog. Fails if a required section is short, or if the 29 Nov 2026, 25 Oct 2026, or Year C Advent samples are wrong. |
+| `scripts/expand-years.mjs` | Writes Year A and Year C calendars, Mass companions, daily plans, and the age-specific libraries from the parsed USCCB Sundays. |
+| `CONTENT_STATUS.md` | Counts by age and Sunday cycle, with the sources and the limits of the draft. |
 
 Do not hand-edit `src/generated/`. Do not invent prayers, quotations, or feast dates in the UI. Screens quote the library and show each entry’s review status.
 
-The included liturgical year is **29 November 2026 – 21 November 2027, Sunday Year B**, taken from the USCCB calendar shipped in `content/shared/liturgical-calendar.json`. Fixed saint dates come from `content/shared/saints-roster.json` (`MM-DD`). If the device date is outside that year (for example 25 October 2026), Home says so, still lists roster saints for that month and day, and Settings can preview a date inside the library.
+Three USCCB Sunday cycles are included. **Year A** is 30 November 2025 – 22 November 2026, **Year B** is 29 November 2026 – 21 November 2027, and **Year C** is 28 November 2027 – 26 November 2028 (a 53-Sunday year). Settings chooses Auto, A, B, or C. Auto follows the device date or the preview date. 25 October 2026 is the Thirtieth Sunday in Ordinary Time in Year A. Dates between the cycles (23–28 November 2026, and 22–27 November 2027) are outside every published year. Fixed saint dates still come from `content/shared/saints-roster.json` (`MM-DD`).
+
+Mass companions, printables, parent guides, feast-day activities, season practices, and monthly challenges each have a page for every age band. Shared Year B masters stay in the library. Home and the lists prefer the page for the active child. See `CONTENT_STATUS.md` for the counts.
 
 Most entries are `approved_draft` and still need human theological review. A few seasonal and Mass items are marked `verified` in the files. The app shows that label. It does not treat draft text as official Church teaching.
 
@@ -56,7 +60,7 @@ Most entries are `approved_draft` and still need human theological review. A few
 - Several child profiles on one family account. Switch child or choose Everyone (youngest reading level).
 - Tabs: Home, Discover, Calendar, My Family, Parent Hub.
 - Home daily plan from the catalog: season, roster saint, weekly saint story, prayer prompt, Mass companion, Bible story, virtue, discussion, quiz, printable, and a four-part completion mark. No streaks.
-- Discover search and libraries for stories, saints, prayers, games, printables, and parent guides.
+- Discover search and libraries for Sunday Mass (the active cycle and age), stories, saints, prayers, games, printables, and parent guides.
 - Games: library quizzes, Who am I?, memory cards, Bible-story order, saint matching, a liturgical quiz, and symbol cards. Clues and pairs use roster fields only.
 - Calendar month, seasons, Sundays, major feasts, feast activities, and monthly challenges. Advent and Lent programmes are the open samples.
 - Sunday Mass companion reader.
