@@ -85,7 +85,7 @@ Nothing below is required to run the demo.
 | Push notifications | Preference is stored. Scheduling needs a dev build and `expo-notifications`, which this Expo Go demo does not include. |
 | Support contact | hello@modernlife.studio. Developer site and privacy URL: https://modernlife.studio. TestFlight steps are in `TESTFLIGHT.md`. |
 
-`eas.json` submit placeholders are literal strings (`APPLE_ID_EMAIL`, and so on). Replace them before `eas submit`.
+`eas.json` submit fields are set for both preview and production: Apple ID `tjc790@gmail.com`, App Store Connect app id `6827214727`, team id `S9T6GF59C6`. Do not start a build until you mean to.
 
 ## Known limits
 
