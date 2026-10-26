@@ -34,14 +34,14 @@
       "ios": {
         "appleId": "APPLE_ID_EMAIL",
         "ascAppId": "APP_STORE_CONNECT_APP_ID",
-        "appleTeamId": "APPLE_TEAM_ID"
+        "appleTeamId": "S9T6GF59C6"
       }
     },
     "production": {
       "ios": {
         "appleId": "APPLE_ID_EMAIL",
         "ascAppId": "APP_STORE_CONNECT_APP_ID",
-        "appleTeamId": "APPLE_TEAM_ID"
+        "appleTeamId": "S9T6GF59C6"
       }
     }
   }

@@ -13,7 +13,7 @@ Catholic Family is ready to build once Tom fills the Apple placeholders. The Exp
 | EAS project id | `f75da82b-bfd7-4f5d-ace6-3fa9ef5743db` in `app.json` |
 | Apple ID | `APPLE_ID_EMAIL` in `eas.json` |
 | App Store Connect app id | `APP_STORE_CONNECT_APP_ID` in `eas.json` |
-| Apple team id | `APPLE_TEAM_ID` in `eas.json` |
+| Apple team id | `S9T6GF59C6` in `eas.json` |
 
 `preview` and `production` are store builds (`distribution: "store"`), which is what TestFlight accepts. `development` is a simulator client and is not a TestFlight build.
 
@@ -22,7 +22,7 @@ Catholic Family is ready to build once Tom fills the Apple placeholders. The Exp
 1. Sign in at https://developer.apple.com/account with the Apple Developer Program membership.
 2. Identifiers → add an explicit App ID with bundle id `com.catholicfamily.app`.
 3. Enable In-App Purchase on that App ID.
-4. Note the team id (Membership details). It replaces `APPLE_TEAM_ID`.
+4. The Apple team id is already `S9T6GF59C6` in `eas.json`. Confirm that matches Membership details.
 
 ## What Tom does in App Store Connect
 
@@ -54,7 +54,7 @@ The Expo owner is `modern-life-studio`. The EAS project id is `f75da82b-bfd7-4f5
 npx eas-cli login
 ```
 
-2. In `eas.json`, replace `APPLE_ID_EMAIL`, `APP_STORE_CONNECT_APP_ID`, and `APPLE_TEAM_ID` under both `submit.preview` and `submit.production`. Use the same three values in both places. Do not commit a password or an app-specific password. EAS asks for the Apple login in the terminal. Do not start a build until those three Apple fields are real.
+2. In `eas.json`, replace `APPLE_ID_EMAIL` and `APP_STORE_CONNECT_APP_ID` under both `submit.preview` and `submit.production`. The team id is already `S9T6GF59C6` in both places. Do not commit a password or an app-specific password. EAS asks for the Apple login in the terminal. Do not start a build until the Apple ID email and the App Store Connect app id are real.
 
 ## Commands
 
