@@ -1,6 +1,6 @@
 # TestFlight
 
-Catholic Family is ready to build once Tom fills the Apple placeholders. The Expo owner and EAS project id are already set. This file does not contain a real Apple ID, team id, or App Store Connect app id.
+The Expo owner, EAS project id, Apple ID, App Store Connect app id, and Apple team id are set. Do not start a build from this file.
 
 | Field | Value |
 | --- | --- |
@@ -11,8 +11,8 @@ Catholic Family is ready to build once Tom fills the Apple placeholders. The Exp
 | Privacy policy URL | https://modernlife.studio |
 | Expo owner | `modern-life-studio` in `app.json` |
 | EAS project id | `f75da82b-bfd7-4f5d-ace6-3fa9ef5743db` in `app.json` |
-| Apple ID | `APPLE_ID_EMAIL` in `eas.json` |
-| App Store Connect app id | `APP_STORE_CONNECT_APP_ID` in `eas.json` |
+| Apple ID | `tjc790@gmail.com` in `eas.json` |
+| App Store Connect app id | `6827214727` in `eas.json` |
 | Apple team id | `S9T6GF59C6` in `eas.json` |
 
 `preview` and `production` are store builds (`distribution: "store"`), which is what TestFlight accepts. `development` is a simulator client and is not a TestFlight build.
@@ -27,7 +27,7 @@ Catholic Family is ready to build once Tom fills the Apple placeholders. The Exp
 ## What Tom does in App Store Connect
 
 1. My Apps → add an iOS app named **Catholic Family**, bundle id `com.catholicfamily.app`, SKU of his choosing.
-2. Copy the Apple ID of that app (a number). It replaces `APP_STORE_CONNECT_APP_ID`.
+2. The App Store Connect app id is already `6827214727` in `eas.json`. Confirm that matches the Apple ID of the app record.
 3. App Information: privacy policy URL `https://modernlife.studio`. Support URL `https://modernlife.studio`.
 4. App Review information: contact email `hello@modernlife.studio`.
 5. In-App Purchases, create these products before a build that should sell them. Prices in the app are £29.99 / $29.99 a year, £4.99 / $4.99 a month, and £4.99 / $4.99 for a season pack. The store’s own price tiers are what customers pay.
@@ -54,7 +54,7 @@ The Expo owner is `modern-life-studio`. The EAS project id is `f75da82b-bfd7-4f5
 npx eas-cli login
 ```
 
-2. In `eas.json`, replace `APPLE_ID_EMAIL` and `APP_STORE_CONNECT_APP_ID` under both `submit.preview` and `submit.production`. The team id is already `S9T6GF59C6` in both places. Do not commit a password or an app-specific password. EAS asks for the Apple login in the terminal. Do not start a build until the Apple ID email and the App Store Connect app id are real.
+2. `eas.json` already has the Apple ID `tjc790@gmail.com`, the App Store Connect app id `6827214727`, and the team id `S9T6GF59C6` under both `submit.preview` and `submit.production`. Do not commit a password or an app-specific password. EAS asks for the Apple login in the terminal when a build or submit is actually run.
 
 ## Commands
 

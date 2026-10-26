@@ -32,15 +32,15 @@
   "submit": {
     "preview": {
       "ios": {
-        "appleId": "APPLE_ID_EMAIL",
-        "ascAppId": "APP_STORE_CONNECT_APP_ID",
+        "appleId": "tjc790@gmail.com",
+        "ascAppId": "6827214727",
         "appleTeamId": "S9T6GF59C6"
       }
     },
     "production": {
       "ios": {
-        "appleId": "APPLE_ID_EMAIL",
-        "ascAppId": "APP_STORE_CONNECT_APP_ID",
+        "appleId": "tjc790@gmail.com",
+        "ascAppId": "6827214727",
         "appleTeamId": "S9T6GF59C6"
       }
     }
