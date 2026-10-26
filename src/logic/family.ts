@@ -1,13 +1,23 @@
 import type { AgeBand } from '../content/types';
+import { normalizeLang, type LangCode } from '../i18n/lang';
 import { youngestBand } from './age';
+import { addDays, localIso } from './dates';
 
 export const ALL_CHILDREN = 'all';
 
 export type ReminderPref = 'none' | 'morning' | 'evening' | 'both';
 export type ContentAccess = 'age-matched' | 'all-ages';
 export type LectionaryYear = 'auto' | 'A' | 'B' | 'C';
-export type SubscriptionStatus = 'free' | 'active' | 'grace' | 'billing_error' | 'expired';
+export type SubscriptionStatus = 'free' | 'trial' | 'active' | 'grace' | 'billing_error' | 'expired';
 export type PlanTask = 'prayer' | 'learning' | 'virtue' | 'discussion';
+export type Appearance = 'system' | 'light' | 'dark';
+export type HouseholdRole = 'parent' | 'grandparent' | 'other';
+
+export type HouseholdMember = {
+  id: string;
+  displayName: string;
+  role: HouseholdRole;
+};
 
 export type ChildProfile = {
   id: string;
@@ -58,10 +68,66 @@ export type FamilyData = {
   previewDate: string | null;
   lectionaryYear?: LectionaryYear;
   onboarded: boolean;
+  appearance?: Appearance;
+  parentNotes?: Record<string, string>;
+  ownedPacks?: string[];
+  household?: HouseholdMember[];
 };
 
-export function premiumActive(family: FamilyData): boolean {
-  return family.subscription.status === 'active' || family.subscription.status === 'grace';
+export function familyAppearance(family: FamilyData): Appearance {
+  return family.appearance ?? 'system';
+}
+
+export function childNote(family: FamilyData, childId: string): string {
+  return family.parentNotes?.[childId] ?? '';
+}
+
+export function setChildNote(family: FamilyData, childId: string, note: string): FamilyData {
+  return {
+    ...family,
+    parentNotes: { ...(family.parentNotes ?? {}), [childId]: note.slice(0, 600) },
+  };
+}
+
+export function premiumActive(family: FamilyData, today = localIso()): boolean {
+  const { status, renewsOrExpiresOn } = family.subscription;
+  if (status === 'trial') {
+    if (!renewsOrExpiresOn) return true;
+    return renewsOrExpiresOn >= today;
+  }
+  return status === 'active' || status === 'grace';
+}
+
+export function startTrial(family: FamilyData, today = localIso(), days = 7): FamilyData {
+  if (family.subscription.status === 'active' || family.subscription.status === 'grace') return family;
+  return {
+    ...family,
+    subscription: { plan: 'annual', status: 'trial', renewsOrExpiresOn: addDays(today, days) },
+  };
+}
+
+export function subscribePlan(family: FamilyData, plan: 'annual' | 'monthly', today = localIso()): FamilyData {
+  const renewsOrExpiresOn = plan === 'annual' ? addDays(today, 365) : addDays(today, 30);
+  return { ...family, subscription: { plan, status: 'active', renewsOrExpiresOn } };
+}
+
+export function restoreEntitlement(family: FamilyData, today = localIso()): { family: FamilyData; restored: boolean } {
+  if (premiumActive(family, today) || (family.ownedPacks ?? []).length > 0) {
+    return { family, restored: true };
+  }
+  if (family.subscription.status === 'trial') {
+    return {
+      family: { ...family, subscription: { ...family.subscription, plan: 'free', status: 'expired' } },
+      restored: false,
+    };
+  }
+  return { family, restored: false };
+}
+
+export function grantPack(family: FamilyData, packId: string): FamilyData {
+  const owned = new Set(family.ownedPacks ?? []);
+  owned.add(packId);
+  return { ...family, ownedPacks: [...owned] };
 }
 
 export function progressKey(childId: string, kind: string, id: string): string {
@@ -108,7 +174,7 @@ export function createFamily(input: {
     parentName: cleanDisplayName(input.parentName) || 'Parent',
     email: input.email.trim().toLowerCase(),
     country: input.country,
-    language: input.language,
+    language: normalizeLang(input.language),
     goals: input.goals,
     reminder: input.reminder,
     sessionLengthMin: input.sessionLengthMin,
@@ -124,7 +190,15 @@ export function createFamily(input: {
     previewDate: null,
     lectionaryYear: 'auto',
     onboarded: true,
+    appearance: 'system',
+    parentNotes: {},
+    ownedPacks: [],
+    household: [],
   };
+}
+
+export function familyLanguage(family: FamilyData): LangCode {
+  return normalizeLang(family.language);
 }
 
 export function familyYear(family: FamilyData): LectionaryYear {

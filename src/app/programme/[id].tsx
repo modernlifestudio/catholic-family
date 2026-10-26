@@ -18,7 +18,7 @@ export default function ProgrammeScreen() {
       </Screen>
     );
   }
-  const locked = seasonLocked(season.id, isPremium);
+  const locked = seasonLocked(season.id, isPremium, family?.ownedPacks ?? []);
   const dated = Boolean(season.startDate && season.endDate);
   const days = dated ? sundays.filter((sunday) => sunday.date >= season.startDate && sunday.date <= season.endDate) : [];
   const access = family?.contentAccess ?? 'age-matched';

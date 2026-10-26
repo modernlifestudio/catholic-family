@@ -2,6 +2,9 @@ import { useLocalSearchParams } from 'expo-router';
 import { Image, View } from 'react-native';
 import { AppText, Banner, Button, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getPrayer, prayerLibraryNote, prompts } from '../../content/catalog';
+import { langLabel, normalizeLang } from '../../i18n/lang';
+import { translatedPrayer } from '../../i18n/prayers';
+import { useT } from '../../i18n/useT';
 import { prayerLocked } from '../../logic/premium';
 import { previewText } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
@@ -13,6 +16,8 @@ export default function PrayerScreen() {
   const prayer = id ? getPrayer(id) : null;
   const promptItem = prompt ? prompts.find((item) => item.id === prompt) : null;
   const { isPremium, saved, toggleSaved, markProgress, markTask, family } = useFamily();
+  const t = useT();
+  const lang = normalizeLang(family?.language);
   if (!prayer) {
     return (
       <Screen back title="Prayer">
@@ -21,6 +26,7 @@ export default function PrayerScreen() {
     );
   }
   const locked = prayerLocked(prayer.id, isPremium);
+  const overlay = translatedPrayer(prayer.id, lang);
   const isSaved = saved({ kind: 'prayer', id: prayer.id });
   return (
     <Screen back>
@@ -32,7 +38,11 @@ export default function PrayerScreen() {
       {locked ? (
         <PremiumPanel />
       ) : (
-        <AppText style={{ fontSize: 20, lineHeight: 32, color: colors.ink }}>{prayer.text}</AppText>
+        <View style={{ gap: 8 }}>
+          {overlay ? <AppText variant="label">{`${t('prayer_lang_label')} ${langLabel(lang)}`}</AppText> : null}
+          {!overlay && lang !== 'en' ? <AppText variant="small">{t('prayer_other_lang')}</AppText> : null}
+          <AppText style={{ fontSize: 20, lineHeight: 32, color: colors.ink }}>{overlay ?? prayer.text}</AppText>
+        </View>
       )}
       {!locked && promptItem ? (
         <View style={{ gap: 8 }}>
@@ -41,16 +51,16 @@ export default function PrayerScreen() {
           <AppText>{previewText(promptItem.reflection, 400)}</AppText>
         </View>
       ) : null}
-      <Banner text={prayer.libraryNote || prayerLibraryNote} />
+      {overlay ? null : <Banner text={prayer.libraryNote || prayerLibraryNote} />}
       <Button
-        label={isSaved ? 'Saved' : 'Save'}
+        label={isSaved ? t('saved') : t('save')}
         icon={isSaved ? 'heart' : 'heart-outline'}
         tone={isSaved ? 'primary' : 'secondary'}
         onPress={() => toggleSaved({ kind: 'prayer', id: prayer.id })}
       />
       {!locked ? (
         <Button
-          label="We prayed this"
+          label={t('we_prayed')}
           tone="secondary"
           onPress={() => {
             markProgress('prayer', prayer.id, 'completed');

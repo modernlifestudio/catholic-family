@@ -1,33 +1,29 @@
 import { router } from 'expo-router';
 import { AppText, Button, Card, Screen } from '../components/ui';
+import { SUPPORT_EMAIL } from '../config/offers';
+import { useT } from '../i18n/useT';
+import { contactSupport } from '../logic/deviceActions';
 
 export default function PrivacyScreen() {
+  const t = useT();
   return (
-    <Screen back title="Privacy and help" kicker="Draft for this demo">
+    <Screen back title={t('privacy_title')}>
       <Card>
-        <AppText variant="heading">What stays on this device</AppText>
-        <AppText>
-          A parent name, email, a password hash, children’s display names, age bands, country, goals, favourites, and progress. No date of birth, no photo, no precise location, and no child-to-child messaging.
-        </AppText>
+        <AppText variant="heading">{t('privacy_on_device')}</AppText>
+        <AppText>{t('privacy_on_device_body')}</AppText>
       </Card>
       <Card>
-        <AppText variant="heading">What this demo does not do</AppText>
-        <AppText>
-          It does not run a server, sell data, show ads, or track children. Account deletion removes the local record. Before a public launch, publish a privacy policy, complete a UK GDPR and Age Appropriate Design Code review, and move accounts off the device.
-        </AppText>
+        <AppText variant="heading">{t('privacy_faith')}</AppText>
+        <AppText>{t('privacy_faith_body')}</AppText>
       </Card>
       <Card>
-        <AppText variant="heading">Religious content</AppText>
-        <AppText>
-          Entries keep the review status from the library. Most are approved drafts pending human theological review. The app does not invent saint quotations. Where a prayer text points you to the Roman Missal, use the Missal.
-        </AppText>
+        <AppText variant="heading">{t('privacy_help')}</AppText>
+        <AppText>{t('privacy_help_body')}</AppText>
+        <AppText variant="small">{SUPPORT_EMAIL}</AppText>
+        <Button label={t('contact')} tone="secondary" onPress={() => void contactSupport()} />
       </Card>
-      <Card>
-        <AppText variant="heading">Help</AppText>
-        <AppText>A support email is not configured yet. Add one before release. For faith questions beyond the library, ask a priest or catechist.</AppText>
-      </Card>
-      <Button label="Export or delete in Settings" onPress={() => router.push('/settings')} />
-      <AppText variant="small">These controls are free. They are not part of the subscription.</AppText>
+      <Button label={t('privacy_settings')} onPress={() => router.push('/settings')} />
+      <AppText variant="small">{t('privacy_free')}</AppText>
     </Screen>
   );
 }

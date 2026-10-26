@@ -2,7 +2,19 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { answerQuestion, type AssistantIndex } from './assistant';
 import { addDays, daysBetween, formatFeastDate, formatLong, isIsoDate } from './dates';
-import { completionRatio, createFamily, passwordMaterial, toggleFavourite, toggleTask, validateEmail, validatePassword } from './family';
+import {
+  childNote,
+  completionRatio,
+  createFamily,
+  passwordMaterial,
+  premiumActive,
+  setChildNote,
+  startTrial,
+  toggleFavourite,
+  toggleTask,
+  validateEmail,
+  validatePassword,
+} from './family';
 import { memoryDeck, namePuzzle, orderIsCorrect, orderRound, whoAmIRound, mulberry32 } from './games';
 import { plainMarkdown } from './markdown';
 import { gameLineup, gamesBlurb } from './lineup';
@@ -10,12 +22,65 @@ import { displayFeastName, parentStance, prayerMatchesFilter, sheetKind } from '
 import { saintMark } from './saintArt';
 import { colouringSvg, packHtml, packKind } from './sheets';
 import { citationRound, virtueScene } from './games';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 import { buildDayPlan, type PlanSource } from './plan';
-import { isSafetyRoute, prayerLocked, storyLocked } from './premium';
+import { isSafetyRoute, prayerLocked, seasonLocked, storyLocked } from './premium';
+import { priceLine } from '../config/subscription';
+import { translatedPrayer } from '../i18n/prayers';
 import { searchDocs } from './search';
 import { extractQuestions, familyBody, reviewLabel } from './text';
 import type { Saint } from '../content/types';
+
+test('trial, prices, notes, and prayers', () => {
+  const family = createFamily({
+    parentName: 'Anne',
+    email: 'anne@example.com',
+    country: 'Ireland',
+    language: 'English',
+    goals: ['prayer'],
+    reminder: 'none',
+    sessionLengthMin: 10,
+    children: [{ displayName: 'Mae', ageBand: '15-18' }],
+  });
+  assert.equal(family.language, 'en');
+  const trial = startTrial(family, '2026-10-26', 7);
+  assert.equal(trial.subscription.renewsOrExpiresOn, '2026-11-02');
+  assert.equal(premiumActive(trial, '2026-11-02'), true);
+  assert.equal(premiumActive(trial, '2026-11-03'), false);
+  const noted = setChildNote(trial, trial.children[0].id, 'Ask about the Gospel');
+  assert.equal(childNote(noted, trial.children[0].id), 'Ask about the Gospel');
+  assert.match(priceLine(29.99, 'United Kingdom', 'year'), /£29\.99 per year · \$29\.99 per year/);
+  assert.match(priceLine(29.99, 'United States', 'year'), /£29\.99 per year · \$29\.99 per year/);
+  assert.match(priceLine(29.99, 'Ireland', 'year'), /€29\.99 per year/);
+  assert.match(translatedPrayer('our-father', 'la') ?? '', /Pater noster/);
+  assert.equal(translatedPrayer('our-father', 'en'), null);
+  assert.equal(seasonLocked('season-easter', false, []), true);
+  assert.equal(seasonLocked('season-easter', false, ['pack-easter']), false);
+  assert.equal(isSafetyRoute('/shop'), true);
+});
+
+test('screens do not show review chrome', () => {
+  const root = join(process.cwd(), 'src/app');
+  const banned = [/approved_draft/, /pending human/i, /review_status/, /Demo Premium/, /Content preview/];
+  const files: string[] = [];
+  const walk = (dir: string) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walk(full);
+      else if (name.endsWith('.tsx')) files.push(full);
+    }
+  };
+  walk(root);
+  const hits: string[] = [];
+  for (const file of files) {
+    const text = readFileSync(file, 'utf8');
+    for (const pattern of banned) {
+      if (pattern.test(text)) hits.push(`${file} ${pattern}`);
+    }
+  }
+  assert.deepEqual(hits, []);
+});
 
 test('dates format a civil calendar day', () => {
   assert.equal(isIsoDate('2026-11-29'), true);

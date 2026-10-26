@@ -46,17 +46,17 @@ npm run typecheck
 | `scripts/expand-years.mjs` | Writes Year A and Year C calendars, Mass companions, daily plans, and the age-specific libraries from the parsed USCCB Sundays. |
 | `CONTENT_STATUS.md` | Counts by age and Sunday cycle, with the sources and the limits of the draft. |
 
-Do not hand-edit `src/generated/`. Do not invent prayers, quotations, or feast dates in the UI. Screens quote the library and show each entry’s review status.
+Do not hand-edit `src/generated/`. Do not invent prayers, quotations, or feast dates in the UI. Screens quote the library. They do not show file status.
 
 Three USCCB Sunday cycles are included. **Year A** is 30 November 2025 – 22 November 2026, **Year B** is 29 November 2026 – 21 November 2027, and **Year C** is 28 November 2027 – 26 November 2028 (a 53-Sunday year). Settings chooses Auto, A, B, or C. Auto follows the device date or the preview date. 25 October 2026 is the Thirtieth Sunday in Ordinary Time in Year A. Dates between the cycles (23–28 November 2026, and 22–27 November 2027) are outside every published year. Fixed saint dates still come from `content/shared/saints-roster.json` (`MM-DD`).
 
 Mass companions, printables, parent guides, feast-day activities, season practices, and monthly challenges each have a page for every age band. Shared Year B masters stay in the library. Home and the lists prefer the page for the active child. See `CONTENT_STATUS.md` for the counts.
 
-Most entries are `approved_draft` and still need human theological review. Year B Mass companions stay `verified`. Settings can show the review label. Children’s pages do not. The app does not treat draft text as official Church teaching.
+The household UI does not show a review label. Year B Mass companions stay as filed. Scripture is cited, not pasted. The app does not treat the library as a replacement for the Lectionary or the Catechism.
 
 ## What this version does
 
-- Welcome, local sign-up and sign-in, and onboarding (country defaults to the United Kingdom, English library, children by display name and age band, goals, session length, reminder preference).
+- Welcome, local sign-up and sign-in, and onboarding (country defaults to the United Kingdom, language English, Spanish, Portuguese, Italian, or Latin, children by display name and age band, goals, session length, reminder preference).
 - Several child profiles on one family account. Switch child or choose Everyone (youngest reading level).
 - Tabs: Home, Games, Prayers, Resources, and More. Calendar, family, parent tips, and search stay in the app.
 - Home daily plan from the catalog: season, roster saint, weekly saint story, prayer prompt, Mass companion, Bible story, virtue, discussion, quiz, printable, and a four-part completion mark. No streaks.
@@ -66,9 +66,9 @@ Most entries are `approved_draft` and still need human theological review. Year 
 - Sunday Mass companion reader.
 - Printable packs by age. Ages 2–4 and 5–7 print an original colouring or trace plate. Ages 8–11 print a puzzle sheet. Ages 12–14 print a worksheet. Ages 15–18 print a prayer journal. “Make a PDF” builds that pack in the browser or as a file.
 - Favourites, in-progress and completed marks, and morning, mealtime, and bedtime prayer lists. Stored on the device.
-- Paywall with **£29.99 / year** and **£4.99 / month** (see `src/config/subscription.ts`). Premium is a local flag. Settings can turn the demo on. Privacy, deletion, notifications, and content-access controls are not locked.
+- Paywall with **£29.99 / year** and **$29.99 / year** (Ireland also shows **€29.99**), a 7-day trial, and **£4.99 / month** beside it (see `src/config/subscription.ts`). Until a signed store build is connected, the trial and the plan are stored on the device. Privacy, deletion, notifications, and content-access controls are not locked. Settings can restore that on-device record. Seasonal packs, charity links, and printable downloads live in Shop.
 - Parent assistant that searches the library and uses guided templates. It does not call a language model.
-- Read-only content preview (counts, review status, search). A publishing CMS is not in the app.
+- About the library (counts and search). A publishing CMS is not in the app. Appearance follows the phone, or Light / Dark in Settings.
 
 ## External services still to configure
 
@@ -79,11 +79,11 @@ Nothing below is required to run the demo.
 | Apple Developer Program | Signing, bundle id `com.catholicfamily.app`. |
 | Expo account and EAS | Set `extra.eas.projectId` and `owner` in `app.json`. `eas.json` is a stub for development, preview, and production builds and for App Store submit. |
 | App Store Connect | Create the app, then fill `appleId`, `ascAppId`, and `appleTeamId` in `eas.json`. |
-| StoreKit / RevenueCat or `expo-in-app-purchases` | Replace the local Premium flag. Digital content on iOS must use In-App Purchase, not a web checkout. Product ids in config: `catholic_family_annual`, `catholic_family_monthly`. Never store card numbers. |
+| StoreKit | Replace the on-device trial and plan. Digital content on iOS must use In-App Purchase. Product ids: `catholic_family_annual`, `catholic_family_monthly`, `pack-advent`, `pack-lent`, `pack-easter`. Never store card numbers. |
 | Real authentication | Replace the on-device SHA-256 hash (SecureStore when the platform allows it, otherwise AsyncStorage). Suggested later step: Sign in with Apple plus a private backend. The local salt is not a production password hash. |
 | Optional assistant model | Only behind a server you control. Do not ship an API key in the client, do not send children’s names, and do not let a model invent prayers or citations. Until then, templates and search stay on. |
 | Push notifications | Preference is stored. Scheduling needs a dev build and `expo-notifications`, which this Expo Go demo does not include. |
-| Support contact and privacy policy URL | Not invented here. Add them before a public release, with a UK GDPR and Age Appropriate Design Code review. |
+| Support contact | Defaults to `support@catholicfamily.app` in `src/config/offers.ts`. Change it before a public launch, and publish the privacy policy URL. |
 
 `eas.json` submit placeholders are literal strings (`APPLE_ID_EMAIL`, and so on). Replace them before `eas submit`.
 
@@ -96,7 +96,7 @@ Nothing below is required to run the demo.
 - Saint entries do not gain quotations that the file does not already contain.
 - No server, no sync between devices, no analytics, and no child messaging.
 - Free tier is a fixed sample (early weeks, eight basic prayers, two quizzes per age, Advent and Lent, four parent guides, the first printable). It is enforced in the client only.
-- Admin preview cannot create or publish content.
+- About the library cannot create or publish content.
 
 ## Design
 

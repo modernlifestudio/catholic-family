@@ -8,17 +8,25 @@ import {
   createFamily,
   isFavourite,
   premiumActive,
+  grantPack,
+  restoreEntitlement,
+  setChildNote,
   setProgress,
+  startTrial,
+  subscribePlan,
   toggleFavourite,
   toggleTask,
+  type Appearance,
   type ContentAccess,
   type FamilyData,
+  type HouseholdRole,
   type LectionaryYear,
   type Favourite,
   type PlanTask,
   type ReminderPref,
   type SubscriptionState,
 } from '../logic/family';
+import { normalizeLang } from '../i18n/lang';
 import { clearPasswordHash, deleteEverything, getPasswordHash, hashPassword, loadStore, saveStore, setPasswordHash } from './storage';
 
 type SignUpInput = {
@@ -58,6 +66,15 @@ type FamilyContextValue = {
   setContentAccess: (access: ContentAccess) => void;
   setSessionLength: (minutes: number) => void;
   setReminder: (reminder: ReminderPref, enabled: boolean) => void;
+  setAppearance: (appearance: Appearance) => void;
+  setLanguage: (language: string) => void;
+  setChildNote: (childId: string, note: string) => void;
+  addHouseholdMember: (displayName: string, role: HouseholdRole) => string | null;
+  removeHouseholdMember: (id: string) => void;
+  beginTrial: () => void;
+  purchasePlan: (plan: 'annual' | 'monthly') => void;
+  purchasePack: (packId: string) => void;
+  restorePurchases: () => boolean;
   exportPayload: () => string;
   deleteAccount: () => Promise<void>;
 };
@@ -186,6 +203,29 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       setSessionLength: (sessionLengthMin) => updateFamily((current) => ({ ...current, sessionLengthMin })),
       setReminder: (reminder, notificationsEnabled) =>
         updateFamily((current) => ({ ...current, reminder, notificationsEnabled })),
+      setAppearance: (appearance) => updateFamily((current) => ({ ...current, appearance })),
+      setLanguage: (language) => updateFamily((current) => ({ ...current, language: normalizeLang(language) })),
+      setChildNote: (childId, note) => updateFamily((current) => setChildNote(current, childId, note)),
+      addHouseholdMember: (displayName, role) => {
+        const name = cleanDisplayName(displayName);
+        if (!name || !family) return 'Enter a display name.';
+        updateFamily((current) => ({
+          ...current,
+          household: [...(current.household ?? []), { id: `house_${Math.random().toString(36).slice(2, 10)}`, displayName: name, role }],
+        }));
+        return null;
+      },
+      removeHouseholdMember: (id) =>
+        updateFamily((current) => ({ ...current, household: (current.household ?? []).filter((member) => member.id !== id) })),
+      beginTrial: () => updateFamily((current) => startTrial(current)),
+      purchasePlan: (plan) => updateFamily((current) => subscribePlan(current, plan)),
+      purchasePack: (packId) => updateFamily((current) => grantPack(current, packId)),
+      restorePurchases: () => {
+        if (!family) return false;
+        const result = restoreEntitlement(family);
+        updateFamily(() => result.family);
+        return result.restored;
+      },
       exportPayload: () =>
         JSON.stringify(
           {

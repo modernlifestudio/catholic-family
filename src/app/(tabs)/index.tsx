@@ -8,6 +8,7 @@ import { planSource, resolveCycle } from '../../content/catalog';
 import { activeChild, familyYear } from '../../logic/family';
 import { buildDayPlan } from '../../logic/plan';
 import { formatLong, localIso } from '../../logic/dates';
+import { useT } from '../../i18n/useT';
 import { useFamily } from '../../state/FamilyContext';
 import { art } from '../../theme/art';
 import { colors, tiles } from '../../theme/tokens';
@@ -15,12 +16,13 @@ import { colors, tiles } from '../../theme/tokens';
 export default function HomeScreen() {
   const fonts = useFontsReady();
   const { family, ageBand } = useFamily();
+  const t = useT();
   const today = localIso();
   const date = family?.previewDate ?? today;
   const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
   const plan = useMemo(() => buildDayPlan(date, ageBand, planSource(cycle)), [date, ageBand, cycle]);
   const child = family ? activeChild(family) : null;
-  const childName = child?.displayName ?? (family ? 'Everyone' : '');
+  const childName = child?.displayName ?? (family ? t('everyone') : '');
   const saintId = plan.saintIds[0] ?? plan.weekSaintId;
 
   if (!family) return null;
@@ -34,7 +36,7 @@ export default function HomeScreen() {
             Catholic Family
           </AppText>
           <AppText variant="small">
-            {childName} · ages {ageBand}
+            {childName} · {t('home_ages')} {ageBand}
           </AppText>
         </View>
         <Pressable
@@ -85,7 +87,7 @@ export default function HomeScreen() {
               textShadowRadius: 10,
             }}
           >
-            Growing together{'\n'}in faith
+            {t('home_growing')}
           </AppText>
           <MaterialCommunityIcons name="heart" size={16} color="#fffef8" style={{ marginTop: 2 }} />
         </View>
@@ -95,29 +97,29 @@ export default function HomeScreen() {
         <HomeTile
           color={tiles.games}
           icon="gamepad-variant"
-          title="Games"
-          subtitle="Play · Learn · Grow"
+          title={t('home_games')}
+          subtitle={t('home_games_sub')}
           onPress={() => router.push('/(tabs)/games')}
         />
         <HomeTile
           color={tiles.prayers}
           icon="hands-pray"
-          title="Prayers"
-          subtitle="For every moment"
+          title={t('home_prayers')}
+          subtitle={t('home_prayers_sub')}
           onPress={() => router.push('/(tabs)/prayers')}
         />
         <HomeTile
           color={tiles.printables}
           icon="printer"
-          title="Printable Resources"
-          subtitle="Activities · Crafts · More"
+          title={t('home_print')}
+          subtitle={t('home_print_sub')}
           onPress={() => router.push('/library/printables')}
         />
         <HomeTile
           color={tiles.saint}
           icon="church"
-          title="Saint of the Day"
-          subtitle="Meet the Saints"
+          title={t('home_saint')}
+          subtitle={t('home_saint_sub')}
           onPress={() =>
             saintId
               ? router.push({ pathname: '/saint/[id]', params: { id: saintId, ofDay: '1' } })
@@ -127,15 +129,15 @@ export default function HomeScreen() {
         <HomeTile
           color={tiles.calendar}
           icon="calendar-month"
-          title="Liturgical Calendar"
-          subtitle="Live the Church Year"
+          title={t('home_calendar')}
+          subtitle={t('home_calendar_sub')}
           onPress={() => router.push('/(tabs)/calendar')}
         />
         <HomeTile
           color={tiles.parent}
           icon="heart"
-          title="Parent Tips"
-          subtitle="Guidance · Support · Faith"
+          title={t('home_parent')}
+          subtitle={t('home_parent_sub')}
           onPress={() => router.push('/(tabs)/parent')}
         />
       </View>
@@ -147,9 +149,9 @@ export default function HomeScreen() {
 
       <Card onPress={() => router.push({ pathname: '/plan', params: { date: plan.date } })}>
         <AppText variant="label">
-          Today · Sunday cycle {cycle}
+          {t('home_today')} · {t('home_cycle')} {cycle}
         </AppText>
-        <AppText variant="heading">{plan.season ? `${plan.season.season} · ${plan.season.theme}` : 'Open today’s plan'}</AppText>
+        <AppText variant="heading">{plan.season ? `${plan.season.season} · ${plan.season.theme}` : t('home_open_plan')}</AppText>
         <AppText variant="small">
           {formatLong(plan.date)}
           {plan.virtue ? ` · ${plan.virtue.title}` : ''}

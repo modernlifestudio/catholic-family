@@ -144,7 +144,7 @@ export default function CalendarScreen() {
           <AppText variant="small">
             {formatShort(season.startDate)} – {formatShort(season.endDate)} · {season.theme}
           </AppText>
-          <AppText variant="small">{seasonLocked(season.id, isPremium) ? 'Part of the full library' : 'Open'}</AppText>
+          <AppText variant="small">{seasonLocked(season.id, isPremium, family?.ownedPacks ?? []) ? 'Part of the full library' : 'Open'}</AppText>
         </Card>
       ))}
       <AppText variant="heading">At home · ages {ageBand}</AppText>

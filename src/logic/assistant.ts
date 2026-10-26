@@ -33,7 +33,7 @@ export type AssistantReply = {
 };
 
 const CAUTION =
-  'This screen searches the bundled library and uses guided templates. It does not call a live language model, and it does not replace a priest, catechist, doctor, or therapist. Where a library entry is an approved draft, it is still waiting for human theological review.';
+  'This screen searches the bundled library and uses guided templates. It does not call a live language model, and it does not replace a priest, catechist, doctor, or therapist.';
 
 function findQuiz(index: AssistantIndex, pattern: RegExp): AssistantQuiz | undefined {
   return index.quizzes.find((quiz) => pattern.test(quiz.theme) || quiz.questions.some((q) => pattern.test(q.prompt)));

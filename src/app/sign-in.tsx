@@ -17,7 +17,7 @@ export default function SignIn() {
       return;
     }
     if (!validatePassword(password)) {
-      setError('Passwords on this demo are at least 8 characters.');
+      setError('Use a password of at least 8 characters.');
       return;
     }
     setBusy(true);

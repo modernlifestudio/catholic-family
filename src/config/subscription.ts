@@ -1,20 +1,30 @@
-/** Proposed prices. Change them here; the paywall reads this file. */
+/** Prices. The paywall reads this file. The same numeral is used in each currency shown. */
 export const SUBSCRIPTION = {
-  currency: 'GBP',
   annual: {
     id: 'catholic_family_annual',
     price: 29.99,
     period: 'year' as const,
-    label: '£29.99 per year',
   },
   monthly: {
     id: 'catholic_family_monthly',
     price: 4.99,
     period: 'month' as const,
-    label: '£4.99 per month',
   },
-  trialDays: 0,
+  trialDays: 7,
 };
+
+export function moneyParts(amount: number): { gbp: string; usd: string; eur: string } {
+  const numeral = amount.toFixed(2);
+  return { gbp: `£${numeral}`, usd: `$${numeral}`, eur: `€${numeral}` };
+}
+
+/** Always names sterling and dollars. Adds the euro when the household country is Ireland. */
+export function priceLine(amount: number, country: string, period: 'year' | 'month'): string {
+  const { gbp, usd, eur } = moneyParts(amount);
+  const unit = period === 'year' ? 'per year' : 'per month';
+  if (country === 'Ireland') return `${eur} ${unit} · ${gbp} ${unit} · ${usd} ${unit}`;
+  return `${gbp} ${unit} · ${usd} ${unit}`;
+}
 
 export const GOALS = [
   { id: 'prayer', label: 'Pray together most days' },

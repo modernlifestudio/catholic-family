@@ -3,58 +3,60 @@ import { useEffect, useState } from 'react';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
 import { YearSwitcher } from '../../components/YearSwitcher';
 import { AppText, Button, Card, Screen } from '../../components/ui';
+import { useT } from '../../i18n/useT';
 import { useFamily } from '../../state/FamilyContext';
 
 export default function MoreScreen() {
   const { family } = useFamily();
+  const t = useT();
   if (!family) return null;
   return (
-    <Screen title="More" kicker={family.parentName}>
+    <Screen title={t('tab_more')} kicker={family.parentName}>
       <ChildSwitcher />
-      <AppText variant="heading">Sunday cycle</AppText>
-      <AppText variant="small">
-        Auto follows the date you are viewing. Year A, Year B, and Year C are the three Sunday cycles in this library.
-      </AppText>
+      <AppText variant="heading">{t('more_sunday')}</AppText>
+      <AppText variant="small">{t('more_sunday_body')}</AppText>
       <YearSwitcher />
       <Card onPress={() => router.push('/(tabs)/family')}>
-        <AppText variant="heading">Family</AppText>
-        <AppText variant="small">Children, ages, and who is reading today.</AppText>
+        <AppText variant="heading">{t('more_family')}</AppText>
+        <AppText variant="small">{t('more_family_sub')}</AppText>
       </Card>
       <Card onPress={() => router.push('/plan')}>
-        <AppText variant="heading">Today’s plan</AppText>
-        <AppText variant="small">Prayer, Mass, a virtue, and something to talk about.</AppText>
+        <AppText variant="heading">{t('more_plan')}</AppText>
+        <AppText variant="small">{t('more_plan_sub')}</AppText>
       </Card>
       <Card onPress={() => router.push('/favourites')}>
-        <AppText variant="heading">Favourites</AppText>
-        <AppText variant="small">Prayers and stories you have saved.</AppText>
+        <AppText variant="heading">{t('more_fav')}</AppText>
+        <AppText variant="small">{t('more_fav_sub')}</AppText>
       </Card>
       <Card onPress={() => router.push('/progress')}>
-        <AppText variant="heading">Progress</AppText>
-        <AppText variant="small">What this child has already opened.</AppText>
+        <AppText variant="heading">{t('more_progress')}</AppText>
+        <AppText variant="small">{t('more_progress_sub')}</AppText>
       </Card>
       <Card onPress={() => router.push('/routines')}>
-        <AppText variant="heading">Routines</AppText>
-        <AppText variant="small">Morning, meals, and bedtime.</AppText>
+        <AppText variant="heading">{t('more_routines')}</AppText>
+        <AppText variant="small">{t('more_routines_sub')}</AppText>
       </Card>
       <Card onPress={() => router.push('/(tabs)/parent')}>
-        <AppText variant="heading">Parent tips</AppText>
-        <AppText variant="small">The same topics, coached for each age.</AppText>
+        <AppText variant="heading">{t('more_parent')}</AppText>
+        <AppText variant="small">{t('more_parent_sub')}</AppText>
+      </Card>
+      <Card onPress={() => router.push('/shop')}>
+        <AppText variant="heading">{t('more_shop')}</AppText>
+        <AppText variant="small">{t('more_shop_sub')}</AppText>
       </Card>
       <Card onPress={() => router.push('/(tabs)/discover')}>
-        <AppText variant="heading">Search the library</AppText>
-        <AppText variant="small">Saints, stories, Mass companions, and guides.</AppText>
+        <AppText variant="heading">{t('more_search')}</AppText>
+        <AppText variant="small">{t('more_search_sub')}</AppText>
       </Card>
-      <Button label="Settings" tone="secondary" onPress={() => router.push('/settings')} />
-      <Button label="Subscription" tone="secondary" onPress={() => router.push('/subscription')} />
+      <Button label={t('settings')} tone="secondary" onPress={() => router.push('/settings')} />
+      <Button label={t('subscription')} tone="secondary" onPress={() => router.push('/subscription')} />
       <SessionTimer minutes={family.sessionLengthMin} />
-      <AppText variant="small">
-        Years A and C are an approved draft in the library files. That note stays in Settings. It is not shown on the children’s pages.
-      </AppText>
     </Screen>
   );
 }
 
 function SessionTimer({ minutes }: { minutes: number }) {
+  const t = useT();
   const [left, setLeft] = useState<number | null>(null);
   useEffect(() => {
     if (left == null || left <= 0) return;
@@ -63,11 +65,11 @@ function SessionTimer({ minutes }: { minutes: number }) {
   }, [left]);
   return (
     <Card>
-      <AppText variant="label">Session</AppText>
+      <AppText variant="label">{t('session')}</AppText>
       {left == null ? (
-        <Button label={`Start a ${minutes}-minute pause timer`} tone="secondary" onPress={() => setLeft(minutes * 60)} />
+        <Button label={`${t('session_start')} · ${minutes}`} tone="secondary" onPress={() => setLeft(minutes * 60)} />
       ) : left <= 0 ? (
-        <AppText>Time for a pause. Stay if the conversation is still alive.</AppText>
+        <AppText>{t('session_pause')}</AppText>
       ) : (
         <AppText variant="heading">
           {Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}

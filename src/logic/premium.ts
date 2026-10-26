@@ -32,6 +32,7 @@ const SAFETY_PREFIXES = [
   '/notifications',
   '/paywall',
   '/subscription',
+  '/shop',
   '/welcome',
   '/sign-in',
   '/onboarding',
@@ -71,8 +72,16 @@ export function guideLocked(index: number, isPremium: boolean): boolean {
   return index > 4;
 }
 
-export function seasonLocked(id: string, isPremium: boolean): boolean {
+export function packOpensSeason(packId: string, seasonId: string): boolean {
+  if (packId === 'pack-advent') return /advent/i.test(seasonId);
+  if (packId === 'pack-lent') return /lent/i.test(seasonId);
+  if (packId === 'pack-easter') return /easter/i.test(seasonId);
+  return false;
+}
+
+export function seasonLocked(id: string, isPremium: boolean, ownedPacks: string[] = []): boolean {
   if (isPremium) return false;
+  if (ownedPacks.some((packId) => packOpensSeason(packId, id))) return false;
   if (FREE_SEASON_IDS.has(id)) return false;
   return !/advent|lent/i.test(id);
 }

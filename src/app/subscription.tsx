@@ -1,36 +1,49 @@
-import { AppText, Banner, Button, Card, Screen } from '../components/ui';
-import { SUBSCRIPTION } from '../config/subscription';
-import type { SubscriptionState } from '../logic/family';
+import { router } from 'expo-router';
+import { useState } from 'react';
+import { AppText, Button, Card, Screen } from '../components/ui';
+import { SUBSCRIPTION, priceLine } from '../config/subscription';
+import { useT } from '../i18n/useT';
 import { useFamily } from '../state/FamilyContext';
 
 export default function SubscriptionScreen() {
-  const { family, setSubscription } = useFamily();
+  const { family, restorePurchases, purchasePlan, setSubscription } = useFamily();
+  const t = useT();
+  const [note, setNote] = useState<string | null>(null);
   if (!family) return null;
   const { subscription } = family;
-  const apply = (next: SubscriptionState) => setSubscription(next);
+  const label =
+    subscription.status === 'trial'
+      ? t('sub_trial')
+      : subscription.plan === 'annual'
+        ? t('sub_annual')
+        : subscription.plan === 'monthly'
+          ? t('sub_monthly')
+          : t('sub_free');
   return (
-    <Screen back title="Subscription" kicker="Local demo states">
+    <Screen back title={t('sub_title')} kicker={t('sub_current')}>
       <Card>
-        <AppText variant="label">Current</AppText>
-        <AppText variant="heading">
-          {subscription.plan} · {subscription.status}
-        </AppText>
-        <AppText variant="small">
-          Configured prices: {SUBSCRIPTION.annual.label} or {SUBSCRIPTION.monthly.label}. Trial days: {SUBSCRIPTION.trialDays}.
-        </AppText>
+        <AppText variant="label">{t('sub_current')}</AppText>
+        <AppText variant="heading">{label}</AppText>
+        {subscription.renewsOrExpiresOn ? <AppText variant="small">{subscription.renewsOrExpiresOn}</AppText> : null}
+        <AppText variant="small">{priceLine(SUBSCRIPTION.annual.price, family.country, 'year')}</AppText>
+        <AppText variant="small">{priceLine(SUBSCRIPTION.monthly.price, family.country, 'month')}</AppText>
+        <AppText variant="small">{t('paywall_trial')}</AppText>
       </Card>
-      <Banner text="Restore, grace, billing errors, and expiry are simulated so the screens exist. No card data is collected. A real app must use StoreKit or Google Play Billing, not a web checkout, for digital content." />
-      <Button label="Restore purchases" tone="secondary" onPress={() => apply(subscription)} />
-      <AppText variant="small">
-        Restore checked this device only. There is no App Store receipt. Turn on demo Premium in Settings if you are reviewing the unlocked library.
-      </AppText>
-      <Button label="Simulate grace period" tone="secondary" onPress={() => apply({ ...subscription, plan: subscription.plan === 'free' ? 'annual' : subscription.plan, status: 'grace' })} />
-      <Button label="Simulate a billing problem" tone="secondary" onPress={() => apply({ ...subscription, status: 'billing_error' })} />
-      <Button label="Simulate expiry" tone="secondary" onPress={() => apply({ ...subscription, status: 'expired', plan: 'free' })} />
-      <Button label="Return to free" tone="ghost" onPress={() => apply({ plan: 'free', status: 'free', renewsOrExpiresOn: null })} />
-      <AppText variant="small">
-        When App Store billing is connected, families manage or cancel in iOS Settings → Apple ID → Subscriptions. Refunds are handled by Apple. This demo cannot cancel a store subscription because none exists.
-      </AppText>
+      <Button
+        testID="subscription-restore"
+        label={t('restore')}
+        onPress={() => setNote(restorePurchases() ? t('sub_restore_ok') : t('sub_restore_none'))}
+      />
+      <Button label={t('sub_manage')} tone="secondary" onPress={() => router.push('/paywall')} />
+      <AppText variant="small">{t('sub_store')}</AppText>
+      <AppText variant="heading">{t('sub_device')}</AppText>
+      <Button testID="device-library" label={t('sub_include')} tone="secondary" onPress={() => purchasePlan('annual')} />
+      <Button
+        label={t('sub_free_sample')}
+        tone="ghost"
+        onPress={() => setSubscription({ plan: 'free', status: 'free', renewsOrExpiresOn: null })}
+      />
+      {note ? <AppText>{note}</AppText> : null}
     </Screen>
   );
 }

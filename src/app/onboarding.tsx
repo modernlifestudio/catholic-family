@@ -3,6 +3,8 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { AGE_BANDS, type AgeBand } from '../content/types';
 import { COUNTRIES, GOALS, SESSION_LENGTHS } from '../config/subscription';
+import { LANG_OPTIONS, type LangCode } from '../i18n/lang';
+import { translate } from '../i18n/strings';
 import { AGE_LABELS } from '../logic/age';
 import { cleanDisplayName, validateEmail, validatePassword, type ReminderPref } from '../logic/family';
 import { useFamily } from '../state/FamilyContext';
@@ -17,6 +19,8 @@ export default function Onboarding() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [country, setCountry] = useState('United Kingdom');
+  const [language, setLanguage] = useState<LangCode>('en');
+  const t = (key: string) => translate(language, key);
   const [children, setChildren] = useState<DraftChild[]>([{ displayName: '', ageBand: '5-7' }]);
   const [goals, setGoals] = useState<string[]>(['prayer']);
   const [session, setSession] = useState(10);
@@ -24,7 +28,7 @@ export default function Onboarding() {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  const titles = ['Your account', 'Home country', 'Your children', 'What you hope for', 'Time together'];
+  const titles = [t('ob_account'), t('ob_country'), t('ob_children'), t('ob_hopes'), t('ob_time')];
 
   const next = async () => {
     setError(null);
@@ -49,7 +53,7 @@ export default function Onboarding() {
       email,
       password,
       country,
-      language: 'English',
+      language,
       goals,
       reminder,
       sessionLengthMin: session,
@@ -64,44 +68,51 @@ export default function Onboarding() {
   };
 
   return (
-    <Screen back title={titles[step]} kicker={`Step ${step + 1} of 5`}>
+    <Screen back title={titles[step]} kicker={`${t('ob_step')} ${step + 1} ${t('ob_of')} 5`}>
       {error ? <Banner tone="danger" text={error} /> : null}
       {step === 0 ? (
         <View style={{ gap: 12 }}>
-          <AppText>You are the account holder. Children do not get their own logins in this version.</AppText>
-          <Field label="Your name" value={parentName} onChangeText={setParentName} placeholder="How should we greet you?" />
-          <Field label="Email" value={email} onChangeText={setEmail} keyboard="email-address" placeholder="you@example.com" />
-          <Field label="Password" value={password} onChangeText={setPassword} secure placeholder="At least 8 characters" />
-          <AppText variant="small">
-            Sign-in is stored on this device (a local hash, not a live account). A later version can use a real auth service. See Settings for what that requires.
-          </AppText>
+          <AppText>{t('ob_intro')}</AppText>
+          <Field label={t('ob_name')} value={parentName} onChangeText={setParentName} placeholder={t('ob_name_ph')} />
+          <Field label={t('ob_email')} value={email} onChangeText={setEmail} keyboard="email-address" placeholder="you@example.com" />
+          <Field label={t('ob_password')} value={password} onChangeText={setPassword} secure placeholder={t('ob_password_ph')} />
+          <AppText variant="small">{t('ob_local')}</AppText>
         </View>
       ) : null}
       {step === 1 ? (
         <View style={{ gap: 12 }}>
-          <AppText>
-            The United Kingdom is the default. The liturgical dates in this library follow the USCCB calendar shipped with the content, not a separate England & Wales calculation. Confirm holy days with your diocese.
-          </AppText>
+          <AppText>{t('ob_country_body')}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
             {COUNTRIES.map((item) => (
               <Chip key={item} label={item} selected={country === item} onPress={() => setCountry(item)} />
             ))}
           </View>
-          <AppText variant="small">Language: English. The library is English only in this version.</AppText>
+          <AppText variant="label">{t('ob_language')}</AppText>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+            {LANG_OPTIONS.map((item) => (
+              <Chip
+                key={item.code}
+                testID={`onboarding-lang-${item.code}`}
+                label={item.label}
+                selected={language === item.code}
+                onPress={() => setLanguage(item.code)}
+              />
+            ))}
+          </View>
         </View>
       ) : null}
       {step === 2 ? (
         <View style={{ gap: 14 }}>
-          <AppText>Display names only. No dates of birth and no photos.</AppText>
+          <AppText>{t('ob_children_body')}</AppText>
           {children.map((child, index) => (
             <View key={index} style={{ gap: 8 }}>
               <Field
-                label={`Child ${index + 1}`}
+                label={`${t('ob_child')} ${index + 1}`}
                 value={child.displayName}
                 onChangeText={(value) =>
                   setChildren((current) => current.map((item, itemIndex) => (itemIndex === index ? { ...item, displayName: value } : item)))
                 }
-                placeholder="Name you use at home"
+                placeholder={t('ob_child_ph')}
               />
               <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
                 {AGE_BANDS.map((band) => (
@@ -118,7 +129,7 @@ export default function Onboarding() {
             </View>
           ))}
           <Button
-            label="Add another child"
+            label={t('ob_add_child')}
             tone="secondary"
             onPress={() => setChildren((current) => [...current, { displayName: '', ageBand: '5-7' }])}
           />
@@ -140,23 +151,21 @@ export default function Onboarding() {
       ) : null}
       {step === 4 ? (
         <View style={{ gap: 12 }}>
-          <AppText variant="label">Session length</AppText>
+          <AppText variant="label">{t('ob_session')}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
             {SESSION_LENGTHS.map((minutes) => (
-              <Chip key={minutes} label={`${minutes} min`} selected={session === minutes} onPress={() => setSession(minutes)} />
+              <Chip key={minutes} label={`${minutes} ${t('min')}`} selected={session === minutes} onPress={() => setSession(minutes)} />
             ))}
           </View>
-          <AppText variant="label">Reminder preference</AppText>
-          <AppText variant="small">
-            Saved on this device. Scheduled notifications need a development build; this demo stores the preference and does not send pushes.
-          </AppText>
+          <AppText variant="label">{t('ob_reminder')}</AppText>
+          <AppText variant="small">{t('ob_reminder_body')}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
             {(
               [
-                ['none', 'No reminder'],
-                ['morning', 'Morning'],
-                ['evening', 'Evening'],
-                ['both', 'Morning and evening'],
+                ['none', t('rem_none')],
+                ['morning', t('rem_morning')],
+                ['evening', t('rem_evening')],
+                ['both', t('rem_both')],
               ] as const
             ).map(([id, label]) => (
               <Chip key={id} label={label} selected={reminder === id} onPress={() => setReminder(id)} />
@@ -164,8 +173,8 @@ export default function Onboarding() {
           </View>
         </View>
       ) : null}
-      <Button testID="onboarding-next" label={step === 4 ? (busy ? 'Saving…' : 'Enter the house') : 'Continue'} onPress={next} disabled={busy} />
-      {step > 0 ? <Button label="Back" tone="ghost" onPress={() => setStep(step - 1)} /> : null}
+      <Button testID="onboarding-next" label={step === 4 ? (busy ? t('saving') : t('enter_house')) : t('continue')} onPress={next} disabled={busy} />
+      {step > 0 ? <Button label={t('back')} tone="ghost" onPress={() => setStep(step - 1)} /> : null}
     </Screen>
   );
 }

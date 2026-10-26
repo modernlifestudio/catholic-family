@@ -14,7 +14,7 @@ export default function NotificationsScreen() {
   if (!family) return null;
   return (
     <Screen back title="Notifications" kicker="Parent controlled">
-      <Banner text="The preference is saved on this device. Local scheduling needs a development build with expo-notifications, which is not included in this Expo Go demo, so nothing will buzz." />
+      <Banner text="The preference is saved on this device. Alerts are sent when the installed app is allowed to schedule them." />
       {OPTIONS.map((option) => (
         <Button
           key={option.id}

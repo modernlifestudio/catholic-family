@@ -1,53 +1,65 @@
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { AppText, Banner, Card, Screen, SearchField } from '../components/ui';
+import { AppText, Card, Screen, SearchField } from '../components/ui';
 import { contentStats, searchIndex } from '../content/catalog';
+import { useT } from '../i18n/useT';
 import { searchDocs } from '../logic/search';
 
-export default function AdminScreen() {
+const COUNT_LABELS: Record<string, string> = {
+  bibleStories: 'Bible stories',
+  saints: 'Saints',
+  saintProfiles: 'Saint pages',
+  prayers: 'Prayers',
+  prompts: 'Prayer prompts',
+  quizzes: 'Quizzes',
+  seasons: 'Seasons',
+  feastActivities: 'Feast activities',
+  dailyPlans: 'Daily plans',
+  massCompanions: 'Mass companions',
+  discussions: 'Discussions',
+  printables: 'Printables',
+  guides: 'Parent guides',
+  virtues: 'Virtue lessons',
+  monthly: 'Monthly challenges',
+  sundays: 'Sundays',
+};
+
+export default function AboutLibraryScreen() {
+  const t = useT();
   const [query, setQuery] = useState('');
-  const [status, setStatus] = useState<string | null>(null);
   const results = useMemo(() => (query.trim() ? searchDocs(searchIndex(), query, 25) : []), [query]);
   return (
-    <Screen back title="Content preview" kicker="Read only">
-      <Banner text="This is a preview of the bundled library, not a publishing CMS. Draft, review, and publish workflow for a web admin comes later. Nothing here is auto-published from a model." />
-      <AppText variant="small">Generated {contentStats.generatedAt}</AppText>
-      <AppText>
-        Year {contentStats.liturgicalYear}, {contentStats.range.start} to {contentStats.range.end}, Sunday cycle {contentStats.sundayCycle}.
+    <Screen back title={t('about_title')}>
+      <AppText>{t('about_body')}</AppText>
+      <AppText variant="small">
+        {contentStats.range.start} – {contentStats.range.end}
       </AppText>
       {(contentStats.years ?? []).map((year) => (
         <Card key={year.cycle}>
-          <AppText variant="heading">Cycle {year.cycle}</AppText>
+          <AppText variant="heading">
+            {year.cycle} · {year.liturgicalYear}
+          </AppText>
           <AppText variant="small">
-            {year.start} – {year.end} · {year.sundays} Sundays · {year.reviewStatus}
+            {year.start} – {year.end}
+          </AppText>
+          <AppText variant="small">
+            {year.sundays} Sundays · {year.majorFeasts} feasts
           </AppText>
         </Card>
       ))}
-      {Object.entries(contentStats.counts).map(([key, value]) => (
-        <Card key={key}>
-          <AppText variant="heading">{key}</AppText>
-          <AppText>{value}</AppText>
-        </Card>
-      ))}
-      <AppText variant="heading">Review status</AppText>
-      {Object.entries(contentStats.reviewStatus).map(([group, counts]) => (
-        <Card key={group} onPress={() => setStatus(group)}>
-          <AppText variant="heading">{group}</AppText>
-          <AppText variant="small">{Object.entries(counts).map(([name, count]) => `${name}: ${count}`).join(' · ')}</AppText>
-        </Card>
-      ))}
-      {status ? <AppText variant="small">Selected group: {status}. Open an item from search to read it at the child’s age in the normal screens.</AppText> : null}
-      <SearchField value={query} onChangeText={setQuery} placeholder="Find a title" />
+      {Object.entries(contentStats.counts)
+        .filter(([key]) => COUNT_LABELS[key])
+        .map(([key, value]) => (
+          <Card key={key}>
+            <AppText variant="heading">{COUNT_LABELS[key]}</AppText>
+            <AppText>{value}</AppText>
+          </Card>
+        ))}
+      <SearchField value={query} onChangeText={setQuery} placeholder={t('about_search')} />
       {results.map((doc) => (
         <Card key={`${doc.kind}-${doc.id}`} onPress={() => openDoc(doc.kind, doc.id)}>
-          <AppText variant="label">{doc.kind}</AppText>
           <AppText variant="heading">{doc.title}</AppText>
         </Card>
-      ))}
-      {Object.entries(contentStats.honesty).map(([key, value]) => (
-        <AppText key={key} variant="small">
-          {value}
-        </AppText>
       ))}
     </Screen>
   );

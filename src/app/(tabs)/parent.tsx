@@ -10,6 +10,7 @@ import { activeChild, familyYear } from '../../logic/family';
 import { guideLocked } from '../../logic/premium';
 import { AGE_CARDS, parentStance, topicLabel } from '../../logic/present';
 import { sundayOnOrBefore } from '../../logic/plan';
+import { useT } from '../../i18n/useT';
 import { useFamily } from '../../state/FamilyContext';
 import { AppText, Banner, Card, LockDot, Screen, SearchField } from '../../components/ui';
 import type { AgeBand } from '../../content/types';
@@ -17,6 +18,7 @@ import { colors } from '../../theme/tokens';
 
 export default function ParentScreen() {
   const { isPremium, ageBand, family, updateChild } = useFamily();
+  const t = useT();
   const [query, setQuery] = useState('');
   const [browse, setBrowse] = useState<AgeBand>(ageBand);
   useEffect(() => setBrowse(ageBand), [ageBand]);
@@ -87,6 +89,14 @@ export default function ParentScreen() {
       <Card>
         <AppText variant="label">How this age is coached</AppText>
         <AppText>{parentStance(browse)}</AppText>
+      </Card>
+      <Card onPress={() => router.push('/progress')}>
+        <AppText variant="heading">{t('parent_notes')}</AppText>
+        <AppText variant="small">{t('parent_notes_sub')}</AppText>
+      </Card>
+      <Card onPress={() => router.push('/shop')}>
+        <AppText variant="heading">{t('parent_shop')}</AppText>
+        <AppText variant="small">{t('shop_more_body')}</AppText>
       </Card>
       <YearSwitcher />
       <Card onPress={() => router.push('/assistant')}>

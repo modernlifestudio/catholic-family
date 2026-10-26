@@ -15,7 +15,9 @@ import {
   type ViewStyle,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useT } from '../i18n/useT';
 import { reviewLabel } from '../logic/text';
+import { useTheme } from '../theme/ThemeContext';
 import { colors, radius, space } from '../theme/tokens';
 
 export type FontSet = {
@@ -58,18 +60,19 @@ export function AppText({
   numberOfLines?: number;
 }) {
   const fonts = useFontsReady();
+  const { palette } = useTheme();
   const variantStyle: TextStyle =
     variant === 'display'
-      ? { fontFamily: fonts.display, fontSize: 32, lineHeight: 38, color: colors.ink }
+      ? { fontFamily: fonts.display, fontSize: 32, lineHeight: 38, color: palette.ink }
       : variant === 'title'
-        ? { fontFamily: fonts.display, fontSize: 26, lineHeight: 32, color: colors.ink }
+        ? { fontFamily: fonts.display, fontSize: 26, lineHeight: 32, color: palette.ink }
         : variant === 'heading'
-          ? { fontFamily: fonts.medium, fontSize: 18, lineHeight: 24, color: colors.ink }
+          ? { fontFamily: fonts.medium, fontSize: 18, lineHeight: 24, color: palette.ink }
           : variant === 'small'
-            ? { fontFamily: fonts.body, fontSize: 14, lineHeight: 20, color: colors.muted }
+            ? { fontFamily: fonts.body, fontSize: 14, lineHeight: 20, color: palette.muted }
             : variant === 'label'
-              ? { fontFamily: fonts.medium, fontSize: 13, lineHeight: 18, letterSpacing: 0.4, color: colors.gold }
-              : { fontFamily: fonts.body, fontSize: 16, lineHeight: 24, color: colors.inkSoft };
+              ? { fontFamily: fonts.medium, fontSize: 13, lineHeight: 18, letterSpacing: 0.4, color: palette.gold }
+              : { fontFamily: fonts.body, fontSize: 16, lineHeight: 24, color: palette.inkSoft };
   return (
     <Text numberOfLines={numberOfLines} style={[variantStyle, color ? { color } : null, style]}>
       {children}
@@ -94,6 +97,8 @@ export function Screen({
 }) {
   const insets = useSafeAreaInsets();
   const online = useOnline();
+  const { palette } = useTheme();
+  const t = useT();
   const body = (
     <View style={[styles.column, { paddingBottom: footer ? 12 : insets.bottom + 24 }]}>
       {title || back ? (
@@ -103,9 +108,9 @@ export function Screen({
               accessibilityRole="button"
               accessibilityLabel="Go back"
               onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
-              style={styles.back}
+              style={[styles.back, { backgroundColor: palette.surface, borderColor: palette.line }]}
             >
-              <Ionicons name="chevron-back" size={22} color={colors.ink} />
+              <Ionicons name="chevron-back" size={22} color={palette.ink} />
             </Pressable>
           ) : null}
           <View style={{ flex: 1 }}>
@@ -115,13 +120,13 @@ export function Screen({
         </View>
       ) : null}
       {!online ? (
-        <Banner tone="gold" text="You are offline. The library already on this device still opens." />
+        <Banner tone="gold" text={t('offline')} />
       ) : null}
       {children}
     </View>
   );
   return (
-    <View style={[styles.root, { paddingTop: insets.top }]}>
+    <View style={[styles.root, { backgroundColor: palette.bg, paddingTop: insets.top }]}>
       {scroll ? (
         <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
           {body}
@@ -146,14 +151,16 @@ function useOnline(): boolean {
 }
 
 export function Card({ children, style, onPress }: { children: ReactNode; style?: StyleProp<ViewStyle>; onPress?: () => void }) {
+  const { palette } = useTheme();
+  const surface = { backgroundColor: palette.surface, borderColor: palette.line };
   if (onPress) {
     return (
-      <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => [styles.card, style, pressed && { opacity: 0.92 }]}>
+      <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => [styles.card, surface, style, pressed && { opacity: 0.92 }]}>
         {children}
       </Pressable>
     );
   }
-  return <View style={[styles.card, style]}>{children}</View>;
+  return <View style={[styles.card, surface, style]}>{children}</View>;
 }
 
 export function Button({
@@ -171,14 +178,15 @@ export function Button({
   disabled?: boolean;
   testID?: string;
 }) {
+  const { palette: theme } = useTheme();
   const palette =
     tone === 'primary'
-      ? { bg: colors.ink, fg: '#F7F1E6', border: colors.ink }
+      ? { bg: theme.ink, fg: theme.bg, border: theme.ink }
       : tone === 'danger'
-        ? { bg: colors.dangerSoft, fg: colors.danger, border: colors.dangerSoft }
+        ? { bg: theme.dangerSoft, fg: theme.danger, border: theme.dangerSoft }
         : tone === 'ghost'
-          ? { bg: 'transparent', fg: colors.ink, border: 'transparent' }
-          : { bg: colors.surface, fg: colors.ink, border: colors.line };
+          ? { bg: 'transparent', fg: theme.ink, border: 'transparent' }
+          : { bg: theme.surface, fg: theme.ink, border: theme.line };
   return (
     <Pressable
       testID={testID}
@@ -203,19 +211,29 @@ export function Chip({
   label,
   selected,
   onPress,
+  testID,
 }: {
   label: string;
   selected?: boolean;
   onPress: () => void;
+  testID?: string;
 }) {
+  const { palette } = useTheme();
   return (
     <Pressable
+      testID={testID}
       accessibilityRole="button"
       accessibilityState={{ selected: !!selected }}
       onPress={onPress}
-      style={[styles.chip, selected && styles.chipOn]}
+      style={[
+        styles.chip,
+        {
+          backgroundColor: selected ? palette.ink : palette.surface,
+          borderColor: selected ? palette.ink : palette.line,
+        },
+      ]}
     >
-      <AppText variant="small" color={selected ? '#F7F1E6' : colors.ink} style={{ fontSize: 14 }}>
+      <AppText variant="small" color={selected ? palette.bg : palette.ink} style={{ fontSize: 14 }}>
         {label}
       </AppText>
     </Pressable>
@@ -223,15 +241,17 @@ export function Chip({
 }
 
 export function SearchField({ value, onChangeText, placeholder }: { value: string; onChangeText: (value: string) => void; placeholder: string }) {
+  const { palette } = useTheme();
+  const fonts = useFontsReady();
   return (
-    <View style={styles.search}>
-      <Ionicons name="search" size={18} color={colors.muted} />
+    <View style={[styles.search, { backgroundColor: palette.surface, borderColor: palette.line }]}>
+      <Ionicons name="search" size={18} color={palette.muted} />
       <TextInput
         value={value}
         onChangeText={onChangeText}
         placeholder={placeholder}
-        placeholderTextColor={colors.muted}
-        style={styles.searchInput}
+        placeholderTextColor={palette.muted}
+        style={[styles.searchInput, { color: palette.ink, fontFamily: fonts.body }]}
         autoCorrect={false}
         accessibilityLabel={placeholder}
       />
@@ -246,6 +266,8 @@ export function Field({
   placeholder,
   secure,
   keyboard,
+  multiline,
+  testID,
 }: {
   label: string;
   value: string;
@@ -253,20 +275,35 @@ export function Field({
   placeholder?: string;
   secure?: boolean;
   keyboard?: 'email-address' | 'default';
+  multiline?: boolean;
+  testID?: string;
 }) {
   const fonts = useFontsReady();
+  const { palette } = useTheme();
   return (
     <View style={{ gap: 6 }}>
       <AppText variant="label">{label}</AppText>
       <TextInput
+        testID={testID}
         value={value}
         onChangeText={onChangeText}
         placeholder={placeholder}
-        placeholderTextColor={colors.muted}
+        placeholderTextColor={palette.muted}
         secureTextEntry={secure}
+        multiline={multiline}
         autoCapitalize={keyboard === 'email-address' ? 'none' : 'words'}
         keyboardType={keyboard === 'email-address' ? 'email-address' : 'default'}
-        style={[styles.input, { fontFamily: fonts.body }]}
+        style={[
+          styles.input,
+          {
+            fontFamily: fonts.body,
+            color: palette.ink,
+            backgroundColor: palette.surface,
+            borderColor: palette.line,
+            minHeight: multiline ? 96 : 48,
+            textAlignVertical: multiline ? 'top' : 'center',
+          },
+        ]}
         accessibilityLabel={label}
       />
     </View>
@@ -274,10 +311,11 @@ export function Field({
 }
 
 export function Banner({ text, tone = 'sage' }: { text: string; tone?: 'sage' | 'gold' | 'danger' }) {
-  const background = tone === 'gold' ? colors.goldSoft : tone === 'danger' ? colors.dangerSoft : colors.sageSoft;
+  const { palette } = useTheme();
+  const background = tone === 'gold' ? palette.goldSoft : tone === 'danger' ? palette.dangerSoft : palette.sageSoft;
   return (
     <View style={[styles.banner, { backgroundColor: background }]}>
-      <AppText variant="small" color={colors.ink}>
+      <AppText variant="small" color={palette.ink}>
         {text}
       </AppText>
     </View>
@@ -301,13 +339,14 @@ export function EmptyState({ title, body, actionLabel, onAction }: { title: stri
 }
 
 export function PremiumPanel() {
+  const { palette } = useTheme();
   return (
-    <Card style={{ backgroundColor: colors.goldSoft, borderColor: colors.goldSoft }}>
+    <Card style={{ backgroundColor: palette.goldSoft, borderColor: palette.goldSoft }}>
       <AppText variant="label">Premium family library</AppText>
       <AppText variant="heading" style={{ marginTop: 4 }}>
         This piece is part of the full library
       </AppText>
-      <AppText variant="small" color={colors.ink} style={{ marginTop: 6 }}>
+      <AppText variant="small" color={palette.ink} style={{ marginTop: 6 }}>
         One subscription covers every child on the account. Privacy, account deletion, and parental controls stay free.
       </AppText>
       <View style={{ marginTop: 12 }}>

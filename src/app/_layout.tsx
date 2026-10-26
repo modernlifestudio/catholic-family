@@ -18,7 +18,7 @@ import { View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AppText, fallbackFonts, FontProvider } from '../components/ui';
 import { FamilyProvider } from '../state/FamilyContext';
-import { colors } from '../theme/tokens';
+import { ThemeProvider, useTheme } from '../theme/ThemeContext';
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
 
@@ -50,25 +50,36 @@ export default function RootLayout() {
 
   return (
     <SafeAreaProvider>
-      <StatusBar style="dark" />
       <FontProvider value={loaded ? loadedFonts : fallbackFonts}>
         <FamilyProvider>
-          <ErrorGuard>
-            <Stack
-              screenOptions={{
-                headerShown: false,
-                contentStyle: { backgroundColor: colors.bg },
-                animation: 'fade',
-              }}
-            />
-          </ErrorGuard>
+          <ThemeProvider>
+            <ThemedShell />
+          </ThemeProvider>
         </FamilyProvider>
       </FontProvider>
     </SafeAreaProvider>
   );
 }
 
-class ErrorGuard extends Component<{ children: ReactNode }, { message: string | null }> {
+function ThemedShell() {
+  const { palette, resolved } = useTheme();
+  return (
+    <>
+      <StatusBar style={resolved === 'dark' ? 'light' : 'dark'} />
+      <ErrorGuard background={palette.bg}>
+        <Stack
+          screenOptions={{
+            headerShown: false,
+            contentStyle: { backgroundColor: palette.bg },
+            animation: 'fade',
+          }}
+        />
+      </ErrorGuard>
+    </>
+  );
+}
+
+class ErrorGuard extends Component<{ children: ReactNode; background: string }, { message: string | null }> {
   state = { message: null as string | null };
 
   static getDerivedStateFromError(error: Error) {
@@ -78,7 +89,7 @@ class ErrorGuard extends Component<{ children: ReactNode }, { message: string | 
   render() {
     if (this.state.message) {
       return (
-        <View style={{ flex: 1, backgroundColor: colors.bg, padding: 28, justifyContent: 'center', gap: 10 }}>
+        <View style={{ flex: 1, backgroundColor: this.props.background, padding: 28, justifyContent: 'center', gap: 10 }}>
           <AppText variant="title">This screen could not open</AppText>
           <AppText>{this.state.message}</AppText>
           <AppText variant="small">Go back and try another item. The library on this device is unchanged.</AppText>

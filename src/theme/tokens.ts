@@ -1,4 +1,23 @@
-export const colors = {
+export type Palette = {
+  bg: string;
+  bgDeep: string;
+  surface: string;
+  surfaceAlt: string;
+  ink: string;
+  inkSoft: string;
+  muted: string;
+  gold: string;
+  goldSoft: string;
+  sage: string;
+  sageSoft: string;
+  danger: string;
+  dangerSoft: string;
+  line: string;
+  white: string;
+  locked: string;
+};
+
+export const lightColors: Palette = {
   bg: '#F7F2EA',
   bgDeep: '#E9E0D0',
   surface: '#FFFBF5',
@@ -16,6 +35,32 @@ export const colors = {
   white: '#FFFcf7',
   locked: '#A48A62',
 };
+
+export const darkColors: Palette = {
+  bg: '#12161E',
+  bgDeep: '#0C1016',
+  surface: '#1C2433',
+  surfaceAlt: '#243044',
+  ink: '#F6F1E8',
+  inkSoft: '#E4D8C6',
+  muted: '#C4B39A',
+  gold: '#E4C78A',
+  goldSoft: '#3C3426',
+  sage: '#A9C6AA',
+  sageSoft: '#243028',
+  danger: '#F0B4B0',
+  dangerSoft: '#3A2424',
+  line: '#334055',
+  white: '#F6F1E8',
+  locked: '#E4C78A',
+};
+
+/** Mutable palette. ThemeProvider copies light or dark into this object before children render. */
+export const colors: Palette = { ...lightColors };
+
+export function applyColors(next: Palette): void {
+  Object.assign(colors, next);
+}
 
 export const tiles = {
   games: '#3B82F6',

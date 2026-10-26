@@ -1,116 +1,145 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Share } from 'react-native';
-import { AppText, Banner, Button, Card, Chip, Field, Screen } from '../components/ui';
+import { AppText, Button, Card, Chip, Field, Screen } from '../components/ui';
 import { YearSwitcher } from '../components/YearSwitcher';
+import { SUPPORT_EMAIL } from '../config/offers';
 import { PREVIEW_DATES, SESSION_LENGTHS } from '../config/subscription';
+import { LANG_OPTIONS } from '../i18n/lang';
+import { useT } from '../i18n/useT';
 import { formatLong, isIsoDate } from '../logic/dates';
+import { contactSupport, reviewApp, shareApp } from '../logic/deviceActions';
+import { familyLanguage, type Appearance } from '../logic/family';
 import { useFamily } from '../state/FamilyContext';
 
 export default function SettingsScreen() {
   const {
     family,
     email,
-    isPremium,
-    setSubscription,
     setPreviewDate,
     setContentAccess,
     setSessionLength,
+    setAppearance,
+    setLanguage,
     signOut,
     exportPayload,
     deleteAccount,
+    restorePurchases,
   } = useFamily();
+  const t = useT();
   const [customDate, setCustomDate] = useState('');
   const [confirm, setConfirm] = useState('');
   const [note, setNote] = useState<string | null>(null);
   if (!family || !email) return null;
+  const appearance: Appearance = family.appearance ?? 'system';
+  const language = familyLanguage(family);
 
   return (
-    <Screen back title="Settings" kicker={email}>
+    <Screen back title={t('settings')} kicker={email}>
       <Card>
         <AppText variant="heading">{family.parentName}</AppText>
         <AppText variant="small">
-          {family.country} · {family.language} · {family.children.length} {family.children.length === 1 ? 'child' : 'children'}
+          {family.country} · {LANG_OPTIONS.find((item) => item.code === language)?.label} · {family.children.length}
         </AppText>
       </Card>
 
-      <AppText variant="heading">Lectionary year</AppText>
-      <AppText variant="small">
-        Auto follows the device date, or the preview date: Year A is 30 Nov 2025 – 22 Nov 2026, Year B is 29 Nov 2026 – 21 Nov 2027, Year C is 28 Nov 2027 – 26 Nov 2028. These are the USCCB Sunday cycles in this library.
-      </AppText>
-      <YearSwitcher />
-      <AppText variant="small">
-        Years A and C in this library are an approved draft, waiting for a human theological review. Children do not see that label. It stays here and in Content preview.
-      </AppText>
+      <AppText variant="heading">{t('appearance')}</AppText>
+      <Chip testID="appearance-system" label={t('appearance_system')} selected={appearance === 'system'} onPress={() => setAppearance('system')} />
+      <Chip testID="appearance-light" label={t('appearance_light')} selected={appearance === 'light'} onPress={() => setAppearance('light')} />
+      <Chip testID="appearance-dark" label={t('appearance_dark')} selected={appearance === 'dark'} onPress={() => setAppearance('dark')} />
 
-      <AppText variant="heading">Preview a library date</AppText>
-      <AppText variant="small">Pick a Sunday inside Year A, B, or C. Auto will follow that date.</AppText>
-      <Chip label="Use the device date" selected={!family.previewDate} onPress={() => setPreviewDate(null)} />
+      <AppText variant="heading">{t('language')}</AppText>
+      {LANG_OPTIONS.map((item) => (
+        <Chip key={item.code} testID={`lang-${item.code}`} label={item.label} selected={language === item.code} onPress={() => setLanguage(item.code)} />
+      ))}
+
+      <Button testID="settings-contact" label={t('contact')} onPress={() => void contactSupport()} />
+      <AppText variant="small">
+        {t('contact_body')} {SUPPORT_EMAIL}
+      </AppText>
+      <Button
+        testID="settings-share"
+        label={t('share_app')}
+        tone="secondary"
+        onPress={async () => {
+          const opened = await shareApp();
+          if (!opened) setNote(t('note_share'));
+        }}
+      />
+      <Button testID="settings-review" label={t('review_app')} tone="secondary" onPress={() => void reviewApp()} />
+      <AppText variant="small">{t('review_body')}</AppText>
+      <Button
+        testID="settings-restore"
+        label={t('restore')}
+        tone="secondary"
+        onPress={() => setNote(restorePurchases() ? t('sub_restore_ok') : t('sub_restore_none'))}
+      />
+
+      <AppText variant="heading">{t('settings_lectionary')}</AppText>
+      <AppText variant="small">{t('settings_lectionary_body')}</AppText>
+      <YearSwitcher />
+
+      <AppText variant="heading">{t('settings_preview')}</AppText>
+      <AppText variant="small">{t('settings_preview_body')}</AppText>
+      <Chip label={t('settings_device_date')} selected={!family.previewDate} onPress={() => setPreviewDate(null)} />
       {PREVIEW_DATES.map((item) => (
         <Chip key={item.id} label={item.label} selected={family.previewDate === item.id} onPress={() => setPreviewDate(item.id)} />
       ))}
-      <Field label="Custom date (YYYY-MM-DD)" value={customDate} onChangeText={setCustomDate} placeholder="2026-12-25" />
+      <Field label={t('settings_custom')} value={customDate} onChangeText={setCustomDate} placeholder="2026-12-25" />
       <Button
-        label="Use custom date"
+        label={t('settings_use_custom')}
         tone="secondary"
         onPress={() => {
           if (!isIsoDate(customDate)) {
-            setNote('Use a real calendar date in the form YYYY-MM-DD.');
+            setNote(t('note_bad_date'));
             return;
           }
           setPreviewDate(customDate);
-          setNote(`Preview set to ${formatLong(customDate)}.`);
+          setNote(`${t('note_preview')} ${formatLong(customDate)}.`);
         }}
       />
 
-      <AppText variant="heading">Demo Premium</AppText>
-      <Banner text="This switch does not bill anyone. It unlocks the library on this device so you can review Premium screens." />
-      <Button
-        label={isPremium ? 'Premium demo is on' : 'Turn on Premium demo'}
-        onPress={() =>
-          setSubscription(
-            isPremium
-              ? { plan: 'free', status: 'free', renewsOrExpiresOn: null }
-              : { plan: 'annual', status: 'active', renewsOrExpiresOn: null },
-          )
-        }
-      />
+      <AppText variant="heading">{t('content_access')}</AppText>
+      <Chip label={t('age_matched')} selected={family.contentAccess === 'age-matched'} onPress={() => setContentAccess('age-matched')} />
+      <Chip label={t('all_ages')} selected={family.contentAccess === 'all-ages'} onPress={() => setContentAccess('all-ages')} />
 
-      <AppText variant="heading">Content access</AppText>
-      <Chip label="Match the active child’s age" selected={family.contentAccess === 'age-matched'} onPress={() => setContentAccess('age-matched')} />
-      <Chip label="Show every age band" selected={family.contentAccess === 'all-ages'} onPress={() => setContentAccess('all-ages')} />
-
-      <AppText variant="heading">Session length</AppText>
+      <AppText variant="heading">{t('session_length')}</AppText>
       {SESSION_LENGTHS.map((minutes) => (
-        <Chip key={minutes} label={`${minutes} minutes`} selected={family.sessionLengthMin === minutes} onPress={() => setSessionLength(minutes)} />
+        <Chip
+          key={minutes}
+          label={`${minutes} ${t('minutes')}`}
+          selected={family.sessionLengthMin === minutes}
+          onPress={() => setSessionLength(minutes)}
+        />
       ))}
 
-      <Button label="Notifications" tone="secondary" onPress={() => router.push('/notifications')} />
-      <Button label="Subscription" tone="secondary" onPress={() => router.push('/subscription')} />
-      <Button label="Privacy, help, and deletion" tone="secondary" onPress={() => router.push('/privacy')} />
-      <Button label="Content preview" tone="secondary" onPress={() => router.push('/admin')} />
+      <Button label={t('notifications')} tone="secondary" onPress={() => router.push('/notifications')} />
+      <Button label={t('subscription')} tone="secondary" onPress={() => router.push('/subscription')} />
+      <Button label={t('shop')} tone="secondary" onPress={() => router.push('/shop')} />
+      <Button label={t('privacy')} tone="secondary" onPress={() => router.push('/privacy')} />
+      <Button label={t('about_library')} tone="secondary" onPress={() => router.push('/admin')} />
+      <Button label={t('more_family')} tone="secondary" onPress={() => router.push('/(tabs)/family')} />
 
       <Button
-        label="Export family data"
+        label={t('export')}
         tone="secondary"
         onPress={async () => {
-          const payload = exportPayload();
           try {
-            await Share.share({ message: payload, title: 'Catholic Family export' });
+            await Share.share({ message: exportPayload(), title: 'Catholic Family' });
           } catch {
-            setNote('Sharing is not available here. The export is ready, but this platform did not open a share sheet.');
+            setNote(t('note_share'));
           }
         }}
       />
-      <AppText variant="heading">Delete this account</AppText>
-      <AppText variant="small">Type DELETE to remove the family stored on this device. This does not contact a server.</AppText>
-      <Field label="Confirmation" value={confirm} onChangeText={setConfirm} placeholder="DELETE" />
+      <AppText variant="heading">{t('delete_title')}</AppText>
+      <AppText variant="small">{t('delete_body')}</AppText>
+      <Field label="DELETE" value={confirm} onChangeText={setConfirm} placeholder="DELETE" />
       <Button
-        label="Delete account"
+        label={t('delete_button')}
         tone="danger"
         onPress={async () => {
           if (confirm !== 'DELETE') {
-            setNote('Type DELETE in capitals to confirm.');
+            setNote(t('note_delete'));
             return;
           }
           await deleteAccount();
@@ -118,7 +147,7 @@ export default function SettingsScreen() {
         }}
       />
       <Button
-        label="Sign out"
+        label={t('sign_out')}
         tone="ghost"
         onPress={async () => {
           await signOut();
@@ -126,7 +155,7 @@ export default function SettingsScreen() {
         }}
       />
       {note ? <AppText>{note}</AppText> : null}
-      <AppText variant="small">Catholic Family 1.0.0 · library on device</AppText>
+      <AppText variant="small">Catholic Family 1.0.0</AppText>
     </Screen>
   );
 }

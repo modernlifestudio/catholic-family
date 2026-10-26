@@ -1,6 +1,6 @@
 import { StyleSheet, View } from 'react-native';
 import { parseMarkdown, type MdBlock } from '../logic/markdown';
-import { colors } from '../theme/tokens';
+import { useTheme } from '../theme/ThemeContext';
 import { AppText } from './ui';
 
 function Inline({ text, color }: { text: string; color?: string }) {
@@ -30,6 +30,7 @@ function Inline({ text, color }: { text: string; color?: string }) {
 }
 
 function BlockView({ block }: { block: MdBlock }) {
+  const { palette } = useTheme();
   if (block.type === 'heading') {
     return (
       <AppText variant={block.level === 1 ? 'title' : 'heading'} style={block.level > 2 ? { fontSize: 16 } : undefined}>
@@ -38,11 +39,11 @@ function BlockView({ block }: { block: MdBlock }) {
     );
   }
   if (block.type === 'rule') {
-    return <View style={styles.rule} />;
+    return <View style={[styles.rule, { backgroundColor: palette.line }]} />;
   }
   if (block.type === 'quote') {
     return (
-      <View style={styles.quote}>
+      <View style={[styles.quote, { borderLeftColor: palette.gold }]}>
         <Inline text={block.text} />
       </View>
     );
@@ -52,7 +53,7 @@ function BlockView({ block }: { block: MdBlock }) {
       <View style={{ gap: 6 }}>
         {block.items.map((item, index) => (
           <View key={index} style={styles.row}>
-            <AppText color={colors.gold}>{block.ordered ? `${index + 1}.` : '•'}</AppText>
+            <AppText color={palette.gold}>{block.ordered ? `${index + 1}.` : '•'}</AppText>
             <View style={{ flex: 1 }}>
               <Inline text={item} />
             </View>
@@ -81,9 +82,8 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', gap: 8, alignItems: 'flex-start' },
   quote: {
     borderLeftWidth: 3,
-    borderLeftColor: colors.gold,
     paddingLeft: 12,
     paddingVertical: 4,
   },
-  rule: { height: 1, backgroundColor: colors.line, marginVertical: 4 },
+  rule: { height: 1, marginVertical: 4 },
 });
