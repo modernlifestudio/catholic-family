@@ -1,6 +1,6 @@
 # TestFlight
 
-Catholic Family is ready to build once Tom fills the Apple and Expo placeholders. This file does not contain a real Apple ID, team id, App Store Connect app id, or Expo project id.
+Catholic Family is ready to build once Tom fills the Apple placeholders. The Expo owner and EAS project id are already set. This file does not contain a real Apple ID, team id, or App Store Connect app id.
 
 | Field | Value |
 | --- | --- |
@@ -9,8 +9,8 @@ Catholic Family is ready to build once Tom fills the Apple and Expo placeholders
 | Support email | hello@modernlife.studio |
 | Developer website | https://modernlife.studio |
 | Privacy policy URL | https://modernlife.studio |
-| Expo owner | `REPLACE_WITH_EXPO_ACCOUNT` in `app.json` |
-| EAS project id | `REPLACE_WITH_EAS_PROJECT_ID` in `app.json` |
+| Expo owner | `modern-life-studio` in `app.json` |
+| EAS project id | `f75da82b-bfd7-4f5d-ace6-3fa9ef5743db` in `app.json` |
 | Apple ID | `APPLE_ID_EMAIL` in `eas.json` |
 | App Store Connect app id | `APP_STORE_CONNECT_APP_ID` in `eas.json` |
 | Apple team id | `APPLE_TEAM_ID` in `eas.json` |
@@ -46,17 +46,15 @@ The binary still unlocks the trial and packs on the device until StoreKit is con
 
 ## What Tom does in Expo
 
-1. Create or choose the Expo account. Put its username in `app.json` as `owner`, replacing `REPLACE_WITH_EXPO_ACCOUNT`.
-2. From the project directory:
+The Expo owner is `modern-life-studio`. The EAS project id is `f75da82b-bfd7-4f5d-ace6-3fa9ef5743db`. Both are already in `app.json`. Do not run `eas init` again.
+
+1. From the project directory, sign in as that Expo account:
 
 ```bash
 npx eas-cli login
-npx eas-cli init
 ```
 
-`eas init` prints a project id. Put that id in `app.json` at `extra.eas.projectId`, replacing `REPLACE_WITH_EAS_PROJECT_ID`.
-
-3. In `eas.json`, replace `APPLE_ID_EMAIL`, `APP_STORE_CONNECT_APP_ID`, and `APPLE_TEAM_ID` under both `submit.preview` and `submit.production`. Use the same three values in both places. Do not commit a password or an app-specific password. EAS asks for the Apple login in the terminal.
+2. In `eas.json`, replace `APPLE_ID_EMAIL`, `APP_STORE_CONNECT_APP_ID`, and `APPLE_TEAM_ID` under both `submit.preview` and `submit.production`. Use the same three values in both places. Do not commit a password or an app-specific password. EAS asks for the Apple login in the terminal. Do not start a build until those three Apple fields are real.
 
 ## Commands
 

@@ -77,7 +77,7 @@ Nothing below is required to run the demo.
 | Service | Why |
 | --- | --- |
 | Apple Developer Program | Signing, bundle id `com.catholicfamily.app`. |
-| Expo account and EAS | Replace `REPLACE_WITH_EXPO_ACCOUNT` and `REPLACE_WITH_EAS_PROJECT_ID` in `app.json`. Commands are in `TESTFLIGHT.md`. |
+| Expo account and EAS | Owner `modern-life-studio`. Project id `f75da82b-bfd7-4f5d-ace6-3fa9ef5743db`. Commands are in `TESTFLIGHT.md`. |
 | App Store Connect | Create the app, then fill `appleId`, `ascAppId`, and `appleTeamId` in `eas.json`. |
 | StoreKit | Replace the on-device trial and plan. Digital content on iOS must use In-App Purchase. Product ids: `catholic_family_annual`, `catholic_family_monthly`, `pack-advent`, `pack-lent`, `pack-easter`. Never store card numbers. |
 | Real authentication | Replace the on-device SHA-256 hash (SecureStore when the platform allows it, otherwise AsyncStorage). Suggested later step: Sign in with Apple plus a private backend. The local salt is not a production password hash. |

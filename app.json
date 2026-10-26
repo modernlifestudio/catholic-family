@@ -48,12 +48,12 @@
     },
     "extra": {
       "eas": {
-        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+        "projectId": "f75da82b-bfd7-4f5d-ace6-3fa9ef5743db"
       },
       "supportEmail": "hello@modernlife.studio",
       "developerWebsite": "https://modernlife.studio",
       "privacyPolicyUrl": "https://modernlife.studio"
     },
-    "owner": "REPLACE_WITH_EXPO_ACCOUNT"
+    "owner": "modern-life-studio"
   }
 }
