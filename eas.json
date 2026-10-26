@@ -34,14 +34,20 @@
       "ios": {
         "appleId": "tjc790@gmail.com",
         "ascAppId": "6827214727",
-        "appleTeamId": "S9T6GF59C6"
+        "appleTeamId": "S9T6GF59C6",
+        "ascApiKeyPath": "./credentials/AuthKey_5VAJ24U9FG.p8",
+        "ascApiKeyId": "5VAJ24U9FG",
+        "ascApiKeyIssuerId": "becf87af-3bd2-42c3-9dc6-bdbda9b256b6"
       }
     },
     "production": {
       "ios": {
         "appleId": "tjc790@gmail.com",
         "ascAppId": "6827214727",
-        "appleTeamId": "S9T6GF59C6"
+        "appleTeamId": "S9T6GF59C6",
+        "ascApiKeyPath": "./credentials/AuthKey_5VAJ24U9FG.p8",
+        "ascApiKeyId": "5VAJ24U9FG",
+        "ascApiKeyIssuerId": "becf87af-3bd2-42c3-9dc6-bdbda9b256b6"
       }
     }
   }
