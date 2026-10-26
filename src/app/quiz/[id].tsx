@@ -105,7 +105,7 @@ export default function QuizScreen() {
           />
           {puzzleDone ? (
             <>
-              <AppText>The library’s answer is “{quiz.puzzle.answer}”.</AppText>
+              <AppText>The answer is “{quiz.puzzle.answer}”.</AppText>
               <Button label="Finish" onPress={() => setFinished(true)} />
             </>
           ) : null}

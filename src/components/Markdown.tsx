@@ -1,22 +1,22 @@
 import { StyleSheet, View } from 'react-native';
-import { familyBody } from '../logic/text';
+import { parseMarkdown, type MdBlock } from '../logic/markdown';
 import { colors } from '../theme/tokens';
 import { AppText } from './ui';
 
 function Inline({ text, color }: { text: string; color?: string }) {
-  const cleaned = text.replace(/`/g, '');
+  const cleaned = text.replace(/`/g, '').replace(/#/g, '');
   const parts = cleaned.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).filter(Boolean);
   return (
     <AppText color={color}>
       {parts.map((part, index) => {
-        if (part.startsWith('**') && part.endsWith('**')) {
+        if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
           return (
             <AppText key={index} variant="heading" color={color} style={{ fontSize: 16 }}>
               {part.slice(2, -2)}
             </AppText>
           );
         }
-        if (part.startsWith('*') && part.endsWith('*')) {
+        if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
           return (
             <AppText key={index} style={{ fontStyle: 'italic' }} color={color}>
               {part.slice(1, -1)}
@@ -29,48 +29,61 @@ function Inline({ text, color }: { text: string; color?: string }) {
   );
 }
 
-export function Markdown({ markdown, teaser }: { markdown: string; teaser?: boolean }) {
-  const source = familyBody(markdown);
-  const blocks = teaser ? source.split(/\n\s*\n/).slice(0, 2) : source.split(/\n\s*\n/);
-  return (
-    <View style={{ gap: 10 }}>
-      {blocks.map((block, index) => {
-        const lines = block.split('\n').filter((line) => line.trim().length > 0);
-        if (!lines.length) return null;
-        const heading = lines[0].match(/^(#{1,3})\s+(.*)/);
-        if (heading && lines.length === 1) {
-          const level = heading[1].length;
-          return (
-            <AppText key={index} variant={level === 1 ? 'title' : 'heading'} style={level > 2 ? { fontSize: 16 } : undefined}>
-              {heading[2]}
-            </AppText>
-          );
-        }
-        const bullets = lines.every((line) => /^[-*]\s+/.test(line.trim()) || /^\d+\.\s+/.test(line.trim()));
-        if (bullets) {
-          return (
-            <View key={index} style={{ gap: 6 }}>
-              {lines.map((line, lineIndex) => {
-                const text = line.trim().replace(/^[-*]\s+/, '').replace(/^\d+\.\s+/, '');
-                const number = line.trim().match(/^(\d+)\./)?.[1];
-                return (
-                  <View key={lineIndex} style={styles.row}>
-                    <AppText color={colors.gold}>{number ? `${number}.` : '•'}</AppText>
-                    <View style={{ flex: 1 }}>
-                      <Inline text={text} />
-                    </View>
-                  </View>
-                );
-              })}
+function BlockView({ block }: { block: MdBlock }) {
+  if (block.type === 'heading') {
+    return (
+      <AppText variant={block.level === 1 ? 'title' : 'heading'} style={block.level > 2 ? { fontSize: 16 } : undefined}>
+        {block.text}
+      </AppText>
+    );
+  }
+  if (block.type === 'rule') {
+    return <View style={styles.rule} />;
+  }
+  if (block.type === 'quote') {
+    return (
+      <View style={styles.quote}>
+        <Inline text={block.text} />
+      </View>
+    );
+  }
+  if (block.type === 'list') {
+    return (
+      <View style={{ gap: 6 }}>
+        {block.items.map((item, index) => (
+          <View key={index} style={styles.row}>
+            <AppText color={colors.gold}>{block.ordered ? `${index + 1}.` : '•'}</AppText>
+            <View style={{ flex: 1 }}>
+              <Inline text={item} />
             </View>
-          );
-        }
-        return <Inline key={index} text={lines.join(' ')} />;
-      })}
+          </View>
+        ))}
+      </View>
+    );
+  }
+  return <Inline text={block.text} />;
+}
+
+export function Markdown({ markdown, teaser }: { markdown: string; teaser?: boolean }) {
+  const blocks = parseMarkdown(markdown).filter((block) => block.type !== 'rule' || !teaser);
+  const visible = teaser ? blocks.filter((block) => block.type !== 'rule').slice(0, 2) : blocks;
+  if (!visible.length) return null;
+  return (
+    <View style={{ gap: 12 }}>
+      {visible.map((block, index) => (
+        <BlockView key={index} block={block} />
+      ))}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', gap: 8, alignItems: 'flex-start' },
+  quote: {
+    borderLeftWidth: 3,
+    borderLeftColor: colors.gold,
+    paddingLeft: 12,
+    paddingVertical: 4,
+  },
+  rule: { height: 1, backgroundColor: colors.line, marginVertical: 4 },
 });

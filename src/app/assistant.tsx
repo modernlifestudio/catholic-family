@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { answerQuestion, type AssistantIndex } from '../logic/assistant';
 import { feastActivities, guides, massCompanions, prayers, quizzes, saints, searchIndex } from '../content/catalog';
+import { displayFeastName } from '../logic/present';
 import { firstParagraph } from '../logic/text';
 import { AppText, Banner, Button, Card, Field, Screen } from '../components/ui';
 
@@ -23,7 +24,12 @@ export default function AssistantScreen() {
         .filter((quiz) => quiz.ageGroup === '8-11')
         .map((quiz) => ({ id: quiz.id, title: quiz.title, theme: quiz.theme, questions: quiz.questions })),
       guides: guides.map((guide) => ({ id: guide.id, title: guide.title, topic: guide.topic, excerpt: firstParagraph(guide.body) })),
-      feasts: feastActivities.map((feast) => ({ id: feast.id, title: feast.title, feastDate: feast.feastDate, excerpt: firstParagraph(feast.body) })),
+      feasts: feastActivities.map((feast) => ({
+        id: feast.id,
+        title: displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name),
+        feastDate: feast.feastDate,
+        excerpt: firstParagraph(feast.body),
+      })),
       saints: saints.map((saint) => ({ id: saint.id, name: saint.name, feastDate: saint.feastDate, role: saint.role })),
       masses: massCompanions
         .filter((mass) => mass.ageGroup === '8-11')

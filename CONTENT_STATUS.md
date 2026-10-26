@@ -70,3 +70,20 @@ Saint stories and profiles, Bible adaptations, the 365 × 5 prayer prompts, virt
 ## Still draft
 
 Year A and Year C citations were taken from the USCCB calendar PDFs and should be checked against the Lectionary book before anyone treats them as verified. The age coaching was written for this library and is not a substitute for a catechist or a priest.
+
+## UI polish
+
+Stories, prayers, Mass companions, guides, feast activities, and printables go through a line-based Markdown renderer. Headings, lists, and emphasis become ordinary type. Front matter, horizontal rules, backticks, and lines that are only a `review_status` (or similar) key are not shown. The words “approved draft” stay in Settings and in Content preview. They are not on the children’s pages.
+
+The tab bar is Home, Games, Prayers, Resources, and More. The liturgical calendar, parent tips, family profiles, and library search are still in the app. Home opens with the six tiles from the mockup: Games, Prayers, Printable Resources, Saint of the Day, Liturgical Calendar, and Parent Tips. The hero photograph carries the line “Growing together in faith” in the interface, so the caption stays readable on the picture. Today’s plan, the Sunday cycle, and the child switcher sit with that home screen. Saint pages open with the shared window-of-light illustration, the feast date, a quotation when the profile has one, a short life, and Learn more.
+
+Each age band still has 52 printables, 24 parent guides, 30 feast-day activities, and 104 quizzes. Games, Resources, and Parent Tips filter by the open child’s age. Ages 2–4 and 5–7 see those sheets as colouring pages. Ages 8–11, 12–14, and 15–18 see them as worksheets. The Crafts filter is that age’s feast-day activities. Colouring Fun on the Games tab is an on-screen cross to colour, not a picture file.
+
+## Remaining gaps
+
+- Printable files are still text outlines. There is no illustrated PDF and no separate colouring-page artwork. “Make a PDF” prints the outline.
+- Saint pages use one shared window of light. They do not pretend to be a portrait of a named saint.
+- Scripture is still cited, not pasted. The NABRE text is not in the app.
+- England and Wales obligations are not calculated.
+- Year A and Year C Mass pages, and the age-specific coaching, remain `approved_draft` in the files until a person reviews them.
+- A feast activity still names the sample date from the year it was written in, and asks you to confirm a transfer. That sentence is intentional.

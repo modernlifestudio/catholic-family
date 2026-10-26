@@ -1,71 +1,126 @@
 import { router } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { Pressable, View } from 'react-native';
+import { ChildSwitcher } from '../../components/ChildSwitcher';
 import { YearSwitcher } from '../../components/YearSwitcher';
 import { guides, massCompanions, resolveCycle, seasons, yearByCycle } from '../../content/catalog';
+import { AGE_LABELS, preferAgeItems } from '../../logic/age';
 import { localIso } from '../../logic/dates';
-import { familyYear } from '../../logic/family';
+import { activeChild, familyYear } from '../../logic/family';
 import { guideLocked } from '../../logic/premium';
-import { reviewLabel } from '../../logic/text';
-import { useFamily } from '../../state/FamilyContext';
-import { AppText, Banner, Card, Screen, SearchField } from '../../components/ui';
-import { preferAgeItems } from '../../logic/age';
+import { AGE_CARDS, topicLabel } from '../../logic/present';
 import { sundayOnOrBefore } from '../../logic/plan';
+import { useFamily } from '../../state/FamilyContext';
+import { AppText, Banner, Card, LockDot, Screen, SearchField } from '../../components/ui';
+import type { AgeBand } from '../../content/types';
+import { colors } from '../../theme/tokens';
 
 export default function ParentScreen() {
-  const { isPremium, ageBand, family } = useFamily();
+  const { isPremium, ageBand, family, updateChild } = useFamily();
   const [query, setQuery] = useState('');
+  const [browse, setBrowse] = useState<AgeBand>(ageBand);
+  useEffect(() => setBrowse(ageBand), [ageBand]);
   const access = family?.contentAccess ?? 'age-matched';
   const date = family?.previewDate ?? localIso();
   const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
   const year = yearByCycle(cycle);
+  const child = family ? activeChild(family) : null;
   const sunday = sundayOnOrBefore(year.sundays, date) ?? year.sundays[0] ?? null;
-  const list = preferAgeItems(guides, ageBand, access, (guide) => String(guide.index)).filter((guide) => {
+  const choose = (band: AgeBand) => {
+    setBrowse(band);
+    if (child) updateChild(child.id, child.displayName, band);
+  };
+  const list = preferAgeItems(guides, browse, access, (guide) => String(guide.index)).filter((guide) => {
     const blob = `${guide.title} ${guide.topic}`.toLowerCase();
     return !query.trim() || blob.includes(query.trim().toLowerCase());
   });
-  const mass = sunday ? massCompanions.find((item) => item.ageGroup === ageBand && item.sundayId === sunday.id && item.yearCycle === cycle) : null;
+  const mass = sunday
+    ? massCompanions.find((item) => item.ageGroup === browse && item.sundayId === sunday.id && item.yearCycle === cycle)
+    : null;
   const seasonPractice = preferAgeItems(
     seasons.filter((season) => season.ageGroup),
-    ageBand,
+    browse,
     access,
     (season) => season.season,
   );
 
   return (
-    <Screen title="Parent Hub" kicker={`Ages ${ageBand} · cycle ${cycle}`}>
+    <Screen back title="Parent Tips" kicker={child ? `${child.displayName} · ${AGE_LABELS[browse]}` : AGE_LABELS[browse]}>
+      <ChildSwitcher />
+      <Banner text="These pages are for parents. They do not replace a priest, a catechist, or another trusted adviser. The Church’s teaching stays the same. The coaching changes with the child’s age." />
+      <AppText variant="heading">Choose an age</AppText>
+      <View style={{ gap: 10 }}>
+        {AGE_CARDS.map((card) => {
+          const selected = browse === card.band;
+          return (
+            <Pressable
+              key={card.band}
+              accessibilityRole="button"
+              accessibilityState={{ selected }}
+              accessibilityLabel={`${card.title}. ${card.subtitle}`}
+              onPress={() => choose(card.band)}
+              style={{
+                minHeight: 76,
+                borderRadius: 22,
+                backgroundColor: selected ? colors.ink : colors.surface,
+                borderWidth: 1,
+                borderColor: selected ? colors.ink : colors.line,
+                padding: 14,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 12,
+              }}
+            >
+              <View style={{ width: 18, height: 48, borderRadius: 9, backgroundColor: card.tint }} />
+              <View style={{ flex: 1 }}>
+                <AppText variant="heading" color={selected ? '#F7F1E6' : colors.ink}>
+                  {card.title}
+                </AppText>
+                <AppText variant="small" color={selected ? '#E7D7B8' : colors.muted}>
+                  {card.subtitle}
+                </AppText>
+              </View>
+            </Pressable>
+          );
+        })}
+      </View>
       <YearSwitcher />
-      <Banner text="Guidance here is for parents. It does not replace a priest, catechist, or other trusted adviser. Nothing on this tab is a conversation for children. Age pages coach differently; they do not change the Church’s teaching." />
       <Card onPress={() => router.push('/assistant')}>
-        <AppText variant="label">Assistant</AppText>
-        <AppText variant="heading">Search the library</AppText>
-        <AppText variant="small">
-          No live language model is required. Questions use guided templates and the content already on the device.
-        </AppText>
+        <AppText variant="label">Ask the library</AppText>
+        <AppText variant="heading">Search what is already on this device</AppText>
+        <AppText variant="small">No live language model. Answers come from the guides and prayers stored here.</AppText>
       </Card>
       {mass ? (
         <Card onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: mass.id } })}>
-          <AppText variant="label">Sunday sample</AppText>
-          <AppText variant="heading">{mass.title}</AppText>
+          <AppText variant="label">This Sunday · {AGE_LABELS[browse]}</AppText>
+          <AppText variant="heading">{mass.title.replace(/^Mass Companion:\s*/i, '')}</AppText>
           <AppText variant="small">{mass.scriptureRefs.join(' · ')}</AppText>
-          <AppText variant="label">{reviewLabel(mass.reviewStatus)}</AppText>
         </Card>
       ) : null}
       {seasonPractice.map((season) => (
         <Card key={season.id} onPress={() => router.push({ pathname: '/programme/[id]', params: { id: season.id } })}>
-          <AppText variant="label">Season practice</AppText>
+          <AppText variant="label">Season at home</AppText>
           <AppText variant="heading">{season.title}</AppText>
-          <AppText variant="small">{reviewLabel(season.reviewStatus)}</AppText>
+          <AppText variant="small">{season.theme}</AppText>
         </Card>
       ))}
       <SearchField value={query} onChangeText={setQuery} placeholder="Search parent guides" />
+      <AppText variant="small">{list.length} guides for {AGE_LABELS[browse]}</AppText>
       {list.length === 0 ? <AppText>No guide matches that search.</AppText> : null}
-      {list.map((guide) => (
-        <Card key={guide.id} onPress={() => router.push({ pathname: '/guide/[id]', params: { id: guide.id } })}>
-          <AppText variant="label">{guide.topic}</AppText>
-          <AppText variant="heading">{guide.title}</AppText>
-          <AppText variant="small">{reviewLabel(guide.reviewStatus)}{guideLocked(guide.index, isPremium) ? ' · Premium' : ''}</AppText>
-        </Card>
-      ))}
+      {list.map((guide) => {
+        const locked = guideLocked(guide.index, isPremium);
+        return (
+          <Card key={guide.id} onPress={() => router.push({ pathname: '/guide/[id]', params: { id: guide.id } })}>
+            <AppText variant="label">{topicLabel(guide.topic)}</AppText>
+            <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center' }}>
+              <AppText variant="heading" style={{ flex: 1 }}>
+                {guide.title.replace(/\s*\(Ages[^)]*\)\s*/i, '')}
+              </AppText>
+              {locked ? <LockDot /> : null}
+            </View>
+          </Card>
+        );
+      })}
     </Screen>
   );
 }

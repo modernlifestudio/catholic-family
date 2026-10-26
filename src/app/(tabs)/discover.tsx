@@ -39,10 +39,10 @@ export default function DiscoverScreen() {
           {results.length === 0 ? <AppText>No library titles match that search.</AppText> : null}
           {results.map((doc) => (
             <Card key={`${doc.kind}-${doc.id}-${doc.ageGroup ?? ''}`} onPress={() => openDoc(doc.kind, doc.id)}>
-              <AppText variant="label">{doc.kind}</AppText>
+              <AppText variant="label">{kindLabel(doc.kind)}</AppText>
               <AppText variant="heading">{doc.title}</AppText>
               <AppText variant="small" numberOfLines={2}>
-                {doc.text}
+                {doc.text.replace(/[#`]/g, '')}
               </AppText>
             </Card>
           ))}
@@ -58,6 +58,19 @@ export default function DiscoverScreen() {
       )}
     </Screen>
   );
+}
+
+function kindLabel(kind: string): string {
+  if (kind === 'gospel') return 'Sunday Mass';
+  if (kind === 'story' || kind === 'bible') return 'Story';
+  if (kind === 'feast') return 'Feast day';
+  if (kind === 'guide') return 'Parent guide';
+  if (kind === 'printable') return 'Printable';
+  if (kind === 'quiz') return 'Quiz';
+  if (kind === 'saint') return 'Saint';
+  if (kind === 'prayer') return 'Prayer';
+  if (kind === 'virtue') return 'Virtue';
+  return 'Library';
 }
 
 function openDoc(kind: string, id: string) {

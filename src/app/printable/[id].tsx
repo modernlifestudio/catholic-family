@@ -6,7 +6,7 @@ import { Platform } from 'react-native';
 import { Markdown } from '../../components/Markdown';
 import { AppText, Banner, Button, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getPrintable } from '../../content/catalog';
-import { familyBody } from '../../logic/text';
+import { parseMarkdown, plainInline } from '../../logic/markdown';
 import { printableLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
 
@@ -24,7 +24,7 @@ export default function PrintableScreen() {
   }
   const locked = printableLocked(item.weekNumber, isPremium);
   const save = async () => {
-    const html = printableHtml(item.title, familyBody(item.body), item.materials);
+    const html = printableHtml(item.title, item.body, item.materials);
     if (Platform.OS === 'web') {
       const popup = window.open('', '_blank');
       if (!popup) {
@@ -55,15 +55,27 @@ export default function PrintableScreen() {
         tone="secondary"
         onPress={() => toggleSaved({ kind: 'printable', id: item.id })}
       />
-      <Sources scriptureRefs={item.scriptureRefs} cccRefs={item.cccRefs} sources={item.sources} status={item.reviewStatus} />
+      <Sources scriptureRefs={item.scriptureRefs} cccRefs={item.cccRefs} sources={item.sources} />
     </Screen>
   );
 }
 
+function escapeHtml(value: string): string {
+  return value.replace(/[&<>]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char] || char);
+}
+
 function printableHtml(title: string, body: string, materials: string[]): string {
-  const paragraphs = body
-    .split('\n')
-    .map((line) => `<p>${line.replace(/[&<>]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char] || char)}</p>`)
+  const paragraphs = parseMarkdown(body)
+    .map((block) => {
+      if (block.type === 'heading') return `<h2>${escapeHtml(block.text)}</h2>`;
+      if (block.type === 'list') {
+        const tag = block.ordered ? 'ol' : 'ul';
+        return `<${tag}>${block.items.map((item) => `<li>${escapeHtml(plainInline(item))}</li>`).join('')}</${tag}>`;
+      }
+      if (block.type === 'quote') return `<blockquote>${escapeHtml(block.text)}</blockquote>`;
+      if (block.type === 'rule') return '<hr>';
+      return `<p>${escapeHtml(plainInline(block.text))}</p>`;
+    })
     .join('');
   return `<!doctype html><html><head><meta charset="utf-8"><title>${title}</title>
     <style>
@@ -73,7 +85,7 @@ function printableHtml(title: string, body: string, materials: string[]): string
       .note { color: #6E6256; font-family: sans-serif; font-size: 13px; }
     </style></head><body>
     <p class="note">Catholic Family · print outline · not an illustrated worksheet file</p>
-    <h1>${title}</h1>
+    <h1>${escapeHtml(title)}</h1>
     <p class="note">Materials: ${materials.join(', ')}</p>
     ${paragraphs}
     </body></html>`;

@@ -39,6 +39,9 @@ export default function SettingsScreen() {
         Auto follows the device date, or the preview date: Year A is 30 Nov 2025 – 22 Nov 2026, Year B is 29 Nov 2026 – 21 Nov 2027, Year C is 28 Nov 2027 – 26 Nov 2028. These are the USCCB Sunday cycles in this library.
       </AppText>
       <YearSwitcher />
+      <AppText variant="small">
+        Years A and C in this library are an approved draft, waiting for a human theological review. Children do not see that label. It stays here and in Content preview.
+      </AppText>
 
       <AppText variant="heading">Preview a library date</AppText>
       <AppText variant="small">Pick a Sunday inside Year A, B, or C. Auto will follow that date.</AppText>

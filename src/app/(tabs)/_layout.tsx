@@ -1,10 +1,11 @@
-import { Ionicons } from '@expo/vector-icons';
+import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { Tabs } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { colors } from '../../theme/tokens';
 
 export default function TabLayout() {
   const insets = useSafeAreaInsets();
+  const tint = (color: unknown) => (typeof color === 'string' ? color : colors.ink);
   return (
     <Tabs
       screenOptions={{
@@ -14,7 +15,7 @@ export default function TabLayout() {
         tabBarStyle: {
           backgroundColor: colors.surface,
           borderTopColor: colors.line,
-          height: 60 + insets.bottom,
+          height: 64 + insets.bottom,
           paddingBottom: Math.max(insets.bottom, 8),
           paddingTop: 6,
         },
@@ -25,37 +26,41 @@ export default function TabLayout() {
         name="index"
         options={{
           title: 'Home',
-          tabBarIcon: ({ color, size }) => <Ionicons name="home-outline" color={typeof color === 'string' ? color : colors.ink} size={size} />,
+          tabBarIcon: ({ color, size }) => <Ionicons name="home" color={tint(color)} size={size} />,
         }}
       />
       <Tabs.Screen
-        name="discover"
+        name="games"
         options={{
-          title: 'Discover',
-          tabBarIcon: ({ color, size }) => <Ionicons name="compass-outline" color={typeof color === 'string' ? color : colors.ink} size={size} />,
+          title: 'Games',
+          tabBarIcon: ({ color, size }) => <Ionicons name="game-controller" color={tint(color)} size={size} />,
         }}
       />
       <Tabs.Screen
-        name="calendar"
+        name="prayers"
         options={{
-          title: 'Calendar',
-          tabBarIcon: ({ color, size }) => <Ionicons name="calendar-outline" color={typeof color === 'string' ? color : colors.ink} size={size} />,
+          title: 'Prayers',
+          tabBarIcon: ({ color, size }) => <MaterialCommunityIcons name="hands-pray" color={tint(color)} size={size} />,
         }}
       />
       <Tabs.Screen
-        name="family"
+        name="resources"
         options={{
-          title: 'My Family',
-          tabBarIcon: ({ color, size }) => <Ionicons name="people-outline" color={typeof color === 'string' ? color : colors.ink} size={size} />,
+          title: 'Resources',
+          tabBarIcon: ({ color, size }) => <Ionicons name="grid" color={tint(color)} size={size} />,
         }}
       />
       <Tabs.Screen
-        name="parent"
+        name="more"
         options={{
-          title: 'Parent Hub',
-          tabBarIcon: ({ color, size }) => <Ionicons name="book-outline" color={typeof color === 'string' ? color : colors.ink} size={size} />,
+          title: 'More',
+          tabBarIcon: ({ color, size }) => <Ionicons name="ellipsis-horizontal" color={tint(color)} size={size} />,
         }}
       />
+      <Tabs.Screen name="discover" options={{ title: 'Search', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
+      <Tabs.Screen name="calendar" options={{ title: 'Calendar', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
+      <Tabs.Screen name="family" options={{ title: 'Family', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
+      <Tabs.Screen name="parent" options={{ title: 'Parent Tips', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
     </Tabs>
   );
 }

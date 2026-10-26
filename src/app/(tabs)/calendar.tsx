@@ -3,14 +3,15 @@ import { useEffect, useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { YearSwitcher } from '../../components/YearSwitcher';
 import { AppText, Banner, Button, Card, Screen } from '../../components/ui';
-import { feastActivities, majorFeasts, monthlyChallenges, resolveCycle, saints, seasons, sundays, yearByCycle } from '../../content/catalog';
+import { feastActivities, getSaint, majorFeasts, monthlyChallenges, planSource, resolveCycle, saints, seasons, sundays, yearByCycle } from '../../content/catalog';
 import { preferAgeItems } from '../../logic/age';
 import { daysInMonth, formatLong, formatShort, localIso, monthLabel, weekdayIndex } from '../../logic/dates';
 import { familyYear } from '../../logic/family';
+import { buildDayPlan } from '../../logic/plan';
 import { monthlyLocked, seasonLocked } from '../../logic/premium';
-import { reviewLabel } from '../../logic/text';
+import { displayFeastName } from '../../logic/present';
 import { useFamily } from '../../state/FamilyContext';
-import { colors } from '../../theme/tokens';
+import { colors, tiles } from '../../theme/tokens';
 
 export default function CalendarScreen() {
   const { isPremium, family, ageBand } = useFamily();
@@ -19,8 +20,10 @@ export default function CalendarScreen() {
   const year = yearByCycle(cycle);
   const access = family?.contentAccess ?? 'age-matched';
   const [cursor, setCursor] = useState(() => monthOf(today));
+  const [selected, setSelected] = useState(today);
   useEffect(() => {
     setCursor(monthOf(today));
+    setSelected(today);
   }, [today]);
   const cells = useMemo(() => buildCells(cursor.year, cursor.month), [cursor]);
   const inMonth = (iso: string) => iso.startsWith(`${cursor.year}-${String(cursor.month).padStart(2, '0')}`);
@@ -29,14 +32,23 @@ export default function CalendarScreen() {
   const monthSundays = sundays.filter((sunday) => inMonth(sunday.date) && (sunday.yearCycle ?? cycle) === cycle);
   const monthMajor = majorFeasts.filter((feast) => inMonth(feast.date) && (feast.yearCycle ?? cycle) === cycle);
   const dateSeasons = seasons.filter((season) => !season.ageGroup && season.yearCycle === cycle && season.startDate);
-  const ageSeasons = preferAgeItems(seasons.filter((season) => season.ageGroup), ageBand, access, (season) => season.season);
-  const monthFeasts = preferAgeItems(feastActivities, ageBand, access, (feast) => feast.feastId).filter((feast) => feastTouchesMonth(feast, monthKey, cursor.month));
+  const ageSeasons = preferAgeItems(
+    seasons.filter((season) => season.ageGroup),
+    ageBand,
+    access,
+    (season) => season.season,
+  );
+  const monthFeasts = preferAgeItems(feastActivities, ageBand, access, (feast) => feast.feastId).filter((feast) =>
+    feastTouchesMonth(feast, monthKey, cursor.month),
+  );
   const monthChallenge = preferAgeItems(
     monthlyChallenges.filter((item) => item.year === cursor.year && item.month === cursor.month && (!item.yearCycle || item.yearCycle === cycle)),
     ageBand,
     access,
     (item) => `${item.year}-${item.month}`,
   );
+  const detail = useMemo(() => buildDayPlan(selected, ageBand, planSource(cycle)), [selected, ageBand, cycle]);
+  const daySaint = detail.saintIds[0] ? getSaint(detail.saintIds[0]) : null;
 
   const shift = (delta: number) => {
     const date = new Date(Date.UTC(cursor.year, cursor.month - 1 + delta, 1));
@@ -44,9 +56,9 @@ export default function CalendarScreen() {
   };
 
   return (
-    <Screen title="Calendar" kicker={`${year.meta.liturgicalYear} · Year ${cycle}`}>
+    <Screen back title="Liturgical Calendar" kicker={`Sunday cycle ${cycle}`}>
       <YearSwitcher />
-      <Banner text={`Movable feasts follow the USCCB calendar for cycle ${cycle} (${year.meta.start} to ${year.meta.end}). ${reviewLabel(year.meta.reviewStatus)}. England & Wales holy days of obligation can differ. Fixed saint dates come from the roster. Most U.S. provinces move the Ascension to Sunday; Boston, Hartford, New York, Omaha, and Philadelphia keep Thursday.`} />
+      <Banner text="Movable feasts follow the USCCB calendar for this Sunday cycle. England and Wales can differ. Most of the United States celebrates the Ascension on Sunday. Boston, Hartford, New York, Omaha, and Philadelphia keep Thursday." />
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
         <Button label="Earlier" tone="ghost" onPress={() => shift(-1)} />
         <AppText variant="heading">{monthLabel(cursor.year, cursor.month)}</AppText>
@@ -61,16 +73,16 @@ export default function CalendarScreen() {
       </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
         {cells.map((cell, index) => {
-          const marked = cell.iso ? hasMark(cell.iso) : false;
-          const selected = cell.iso === today;
+          const marked = cell.iso ? hasMark(cell.iso, cycle) : false;
+          const on = cell.iso === selected;
           return (
             <Pressable
               key={index}
               disabled={!cell.iso}
               accessibilityRole="button"
               accessibilityLabel={cell.iso ? formatLong(cell.iso) : 'Empty'}
-              onPress={() => cell.iso && router.push({ pathname: '/plan', params: { date: cell.iso } })}
-              style={{ width: '14.28%', minHeight: 44, alignItems: 'center', justifyContent: 'center' }}
+              onPress={() => cell.iso && setSelected(cell.iso)}
+              style={{ width: '14.28%', minHeight: 48, alignItems: 'center', justifyContent: 'center' }}
             >
               <View
                 style={{
@@ -79,10 +91,10 @@ export default function CalendarScreen() {
                   borderRadius: 18,
                   alignItems: 'center',
                   justifyContent: 'center',
-                  backgroundColor: selected ? colors.ink : 'transparent',
+                  backgroundColor: on ? tiles.calendar : 'transparent',
                 }}
               >
-                <AppText variant="small" color={selected ? '#F7F1E6' : colors.ink}>
+                <AppText variant="small" color={on ? '#F7F1E6' : colors.ink}>
                   {cell.day || ''}
                 </AppText>
               </View>
@@ -92,6 +104,39 @@ export default function CalendarScreen() {
         })}
       </View>
 
+      <Card>
+        <AppText variant="label">{formatLong(selected)}</AppText>
+        {detail.mass ? (
+          <>
+            <AppText variant="heading">{detail.mass.title.replace(/^Mass Companion:\s*/i, '')}</AppText>
+            <AppText variant="small">{detail.mass.scriptureRefs.join(' · ')}</AppText>
+            <Button
+              label="Mass readings"
+              tone="secondary"
+              onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: detail.mass!.id } })}
+            />
+          </>
+        ) : detail.sunday ? (
+          <>
+            <AppText variant="heading">{detail.sunday.title}</AppText>
+            <AppText variant="small">Gospel {detail.sunday.readings?.gospel}</AppText>
+          </>
+        ) : (
+          <AppText variant="heading">{detail.season ? detail.season.season : 'A day in the household plan'}</AppText>
+        )}
+        {daySaint ? (
+          <Button
+            label={daySaint.name}
+            tone="secondary"
+            onPress={() => router.push({ pathname: '/saint/[id]', params: { id: daySaint.id, ofDay: '1' } })}
+          />
+        ) : (
+          <AppText variant="small">No saint in the roster uses this month and day.</AppText>
+        )}
+        {detail.virtue ? <AppText variant="small">Reflection · {detail.virtue.title}</AppText> : null}
+        <Button label="Read the reflection" onPress={() => router.push({ pathname: '/plan', params: { date: selected } })} />
+      </Card>
+
       <AppText variant="heading">Seasons in cycle {cycle}</AppText>
       {dateSeasons.map((season) => (
         <Card key={season.id} onPress={() => router.push({ pathname: '/programme/[id]', params: { id: season.id } })}>
@@ -99,48 +144,53 @@ export default function CalendarScreen() {
           <AppText variant="small">
             {formatShort(season.startDate)} – {formatShort(season.endDate)} · {season.theme}
           </AppText>
-          <AppText variant="label">{seasonLocked(season.id, isPremium) ? 'Premium sample lock' : 'Open sample'} · {reviewLabel(season.reviewStatus)}</AppText>
+          <AppText variant="small">{seasonLocked(season.id, isPremium) ? 'Part of the full library' : 'Open'}</AppText>
         </Card>
       ))}
-      <AppText variant="heading">Household practice · ages {ageBand}</AppText>
+      <AppText variant="heading">At home · ages {ageBand}</AppText>
       {ageSeasons.map((season) => (
         <Card key={season.id} onPress={() => router.push({ pathname: '/programme/[id]', params: { id: season.id } })}>
           <AppText variant="heading">{season.title}</AppText>
-          <AppText variant="small">{season.theme} · {reviewLabel(season.reviewStatus)}</AppText>
+          <AppText variant="small">{season.theme}</AppText>
         </Card>
       ))}
 
-      <AppText variant="heading">This month</AppText>
+      <AppText variant="heading">Sundays this month</AppText>
       {monthSundays.map((sunday) => (
-        <Card key={sunday.id} onPress={() => router.push({ pathname: '/plan', params: { date: sunday.date } })}>
-          <AppText variant="label">{sunday.season} · {sunday.color}</AppText>
+        <Card key={sunday.id} onPress={() => setSelected(sunday.date)}>
+          <AppText variant="label">{sunday.season}</AppText>
           <AppText variant="heading">{sunday.title}</AppText>
-          <AppText variant="small">{formatLong(sunday.date)} · Gospel {sunday.readings?.gospel}</AppText>
+          <AppText variant="small">
+            {formatLong(sunday.date)}
+            {sunday.readings?.gospel ? ` · Gospel ${sunday.readings.gospel}` : ''}
+          </AppText>
         </Card>
       ))}
       {monthMajor.map((feast) => (
-        <Card key={feast.id}>
-          <AppText variant="label">{feast.rank || 'Feast'}{feast.holy_day ? ' · marked holy day in this USCCB file' : ''}</AppText>
+        <Card key={feast.id} onPress={() => setSelected(feast.date)}>
+          <AppText variant="label">{feast.rank || 'Feast'}</AppText>
           <AppText variant="heading">{feast.title}</AppText>
           <AppText variant="small">{formatLong(feast.date)}</AppText>
         </Card>
       ))}
-      {monthSaints.slice(0, 12).map((saint) => (
+      {monthSaints.slice(0, 8).map((saint) => (
         <Card key={saint.id} onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.id } })}>
           <AppText variant="heading">{saint.name}</AppText>
-          <AppText variant="small">{saint.feastDate} · {saint.role}</AppText>
+          <AppText variant="small">{saint.role}</AppText>
         </Card>
       ))}
-      {monthSaints.length > 12 ? <AppText variant="small">{monthSaints.length - 12} more saints this month are in the Saints library.</AppText> : null}
 
       <AppText variant="heading">Feast-day activities</AppText>
-      {monthFeasts.length === 0 ? <AppText variant="small">No feast-day activity in the library is dated in this month.</AppText> : null}
-      {monthFeasts.map((feast) => (
-        <Card key={feast.id} onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}>
-          <AppText variant="heading">{feast.title}</AppText>
-          <AppText variant="small">{feast.feastDate} · {reviewLabel(feast.reviewStatus)}</AppText>
-        </Card>
-      ))}
+      {monthFeasts.length === 0 ? <AppText variant="small">No feast-day activity is dated in this month for this age.</AppText> : null}
+      {monthFeasts.map((feast) => {
+        const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
+        return (
+          <Card key={feast.id} onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}>
+            <AppText variant="heading">{name}</AppText>
+            <AppText variant="small">{formatLong(feast.feastDate)}</AppText>
+          </Card>
+        );
+      })}
 
       <AppText variant="heading">Monthly challenge</AppText>
       {monthChallenge.length === 0 ? <AppText variant="small">No monthly challenge is filed for this month in cycle {cycle}.</AppText> : null}
@@ -149,7 +199,7 @@ export default function CalendarScreen() {
           <AppText variant="heading">{item.title}</AppText>
           <AppText variant="small">
             {item.theme}
-            {monthlyLocked(item.year, item.month, isPremium) ? ' · Premium' : ' · Sample open'} · {reviewLabel(item.reviewStatus)}
+            {monthlyLocked(item.year, item.month, isPremium) ? ' · Full library' : ''}
           </AppText>
         </Card>
       ))}
@@ -174,12 +224,12 @@ function buildCells(year: number, month: number): { day: number | null; iso: str
   return cells;
 }
 
-function hasMark(iso: string): boolean {
+function hasMark(iso: string, cycle: string): boolean {
   const md = iso.slice(5);
   return (
     saints.some((saint) => saint.feastDate === md) ||
-    sundays.some((sunday) => sunday.date === iso) ||
-    majorFeasts.some((feast) => feast.date === iso)
+    sundays.some((sunday) => sunday.date === iso && (sunday.yearCycle ?? cycle) === cycle) ||
+    majorFeasts.some((feast) => feast.date === iso && (feast.yearCycle ?? cycle) === cycle)
   );
 }
 

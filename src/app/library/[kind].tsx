@@ -1,12 +1,14 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
+import { Ionicons } from '@expo/vector-icons';
 import { View } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
-import { guides, massCompanions, prayers, printables, quizzes, resolveCycle, saints, storyCards, STORY_FILTERS } from '../../content/catalog';
-import { itemMatchesAge, preferAgeItems } from '../../logic/age';
-import { localIso } from '../../logic/dates';
+import { feastActivities, guides, massCompanions, prayers, printables, quizzes, resolveCycle, saints, storyCards, STORY_FILTERS } from '../../content/catalog';
+import { AGE_LABELS, itemMatchesAge, preferAgeItems } from '../../logic/age';
+import { formatFeastDate, formatLong, localIso } from '../../logic/dates';
 import { familyYear } from '../../logic/family';
-import { reviewLabel } from '../../logic/text';
+import { displayFeastName, printableTitle, sheetKind, topicLabel } from '../../logic/present';
+import { colors } from '../../theme/tokens';
 import {
   gameLocked,
   guideLocked,
@@ -18,15 +20,19 @@ import {
   storyLocked,
 } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
+import type { AgeBand } from '../../content/types';
+import type { ContentAccess } from '../../logic/family';
 
 const GAME_KINDS = [
-  { id: 'who-am-i', title: 'Who am I?', body: 'Clues use only the saints roster: role, feast date, and patronage.' },
-  { id: 'memory', title: 'Memory cards', body: 'Match a saint’s name to the patronage listed in the roster.' },
-  { id: 'order', title: 'Bible story order', body: 'Restore the weekly order from the Bible story roster.' },
-  { id: 'match', title: 'Saint matching', body: 'Pair saints with the patronage stored beside them.' },
-  { id: 'calendar', title: 'Liturgical challenge', body: 'Questions drawn from liturgical quizzes in the library.' },
-  { id: 'symbols', title: 'Symbol cards', body: 'Quiz prompts about church objects, sacraments, and colours.' },
-  { id: 'virtue', title: 'Virtue challenge', body: 'Practise the virtue lesson already in this week’s plan.' },
+  { id: 'match', title: 'Saints Match', body: 'Pair each saint with a care they are known for.' },
+  { id: 'bible', title: 'Bible Quiz', body: 'Put the Bible stories back in the order this library tells them.' },
+  { id: 'puzzle', title: 'Faith Puzzles', body: 'Unscramble a name from the calendar of the saints.' },
+  { id: 'colouring', title: 'Colouring Fun', body: 'Colour a cross, then keep a short prayer.' },
+  { id: 'who-am-i', title: 'Who am I?', body: 'Feast day, role, and patronage — nothing invented.' },
+  { id: 'memory', title: 'Memory cards', body: 'Match a saint’s name to a patronage.' },
+  { id: 'calendar', title: 'Church year', body: 'Questions from the liturgical quizzes for this age.' },
+  { id: 'symbols', title: 'Symbol cards', body: 'Church objects, sacraments, and colours.' },
+  { id: 'virtue', title: 'Virtue challenge', body: 'Practise the virtue already in this week’s plan.' },
 ];
 
 export default function LibraryScreen() {
@@ -38,6 +44,7 @@ export default function LibraryScreen() {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
   const [shelf, setShelf] = useState('All');
+  const [activity, setActivity] = useState<'All' | 'Colouring' | 'Crafts' | 'Worksheets'>('All');
   const needle = query.trim().toLowerCase();
 
   const title =
@@ -48,9 +55,11 @@ export default function LibraryScreen() {
         : kind === 'games'
           ? 'Games and quizzes'
           : kind === 'printables'
-            ? 'Printables'
+            ? 'Printable Resources'
       : kind === 'guides'
         ? 'Parent guides'
+        : kind === 'feasts'
+          ? 'Feast days'
         : kind === 'mass'
           ? 'Sunday Mass'
           : 'Stories';
@@ -100,7 +109,7 @@ export default function LibraryScreen() {
               <Card key={saint.id} onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.id } })}>
                 <RowTitle title={saint.name} locked={saintBodyLocked({ weekNumber: saint.master?.weekNumber ?? null, isSaintOfDay: false, isPremium })} />
                 <AppText variant="small">
-                  {saint.feastDate} · {saint.role || 'See the roster entry'}
+                  {formatFeastDate(saint.feastDate)} · {saint.role || 'See the calendar entry'}
                 </AppText>
               </Card>
             ))
@@ -119,17 +128,32 @@ export default function LibraryScreen() {
             ))
         : null}
 
-      {kind === 'printables'
-        ? preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber))
-            .filter((item) => !needle || item.title.toLowerCase().includes(needle))
-            .map((item) => (
-              <Card key={item.id} onPress={() => router.push({ pathname: '/printable/[id]', params: { id: item.id } })}>
-                <RowTitle title={item.title} locked={printableLocked(item.weekNumber, isPremium)} />
-                <AppText variant="small">
-                  Week {item.weekNumber} · {item.ageGroup ? `ages ${item.ageGroup}` : 'shared outline'} · {reviewLabel(item.reviewStatus)}
-                </AppText>
-              </Card>
-            ))
+      {kind === 'printables' ? (
+        <PrintableGrid
+          ageBand={ageBand}
+          access={access}
+          needle={needle}
+          activity={activity}
+          setActivity={setActivity}
+          isPremium={isPremium}
+        />
+      ) : null}
+
+      {kind === 'feasts'
+        ? preferAgeItems(feastActivities, ageBand, access, (feast) => feast.feastId)
+            .filter((feast) => {
+              const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
+              return !needle || name.toLowerCase().includes(needle);
+            })
+            .map((feast) => {
+              const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
+              return (
+                <Card key={feast.id} onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}>
+                  <AppText variant="heading">{name}</AppText>
+                  <AppText variant="small">{formatLong(feast.feastDate)} · {AGE_LABELS[ageBand]}</AppText>
+                </Card>
+              );
+            })
         : null}
 
       {kind === 'guides'
@@ -137,10 +161,8 @@ export default function LibraryScreen() {
             .filter((guide) => !needle || `${guide.title} ${guide.topic}`.toLowerCase().includes(needle))
             .map((guide) => (
               <Card key={guide.id} onPress={() => router.push({ pathname: '/guide/[id]', params: { id: guide.id } })}>
-                <RowTitle title={guide.title} locked={guideLocked(guide.index, isPremium)} />
-                <AppText variant="small">
-                  {guide.topic} · {guide.ageGroup ? `ages ${guide.ageGroup}` : 'shared'} · {reviewLabel(guide.reviewStatus)}
-                </AppText>
+                <RowTitle title={guide.title.replace(/\s*\(Ages[^)]*\)\s*/i, '')} locked={guideLocked(guide.index, isPremium)} />
+                <AppText variant="small">{topicLabel(guide.topic)}</AppText>
               </Card>
             ))
         : null}
@@ -153,9 +175,8 @@ export default function LibraryScreen() {
               <Card key={item.id} onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: item.id } })}>
                 <RowTitle title={item.title} locked={massLocked({ season: item.season, sundayId: item.sundayId, isPremium })} />
                 <AppText variant="small">
-                  {item.date} · Lectionary {item.lectionary ?? '—'} · {item.scriptureRefs.join(' · ')}
+                  {formatLong(item.date)} · Lectionary {item.lectionary ?? '—'} · {item.scriptureRefs.join(' · ')}
                 </AppText>
-                <AppText variant="label">{reviewLabel(item.reviewStatus)}</AppText>
               </Card>
             ))
         : null}
@@ -191,6 +212,85 @@ function RowTitle({ title, locked }: { title: string; locked: boolean }) {
         {title}
       </AppText>
       {locked ? <LockDot /> : null}
+    </View>
+  );
+}
+
+function PrintableGrid({
+  ageBand,
+  access,
+  needle,
+  activity,
+  setActivity,
+  isPremium,
+}: {
+  ageBand: AgeBand;
+  access: ContentAccess;
+  needle: string;
+  activity: 'All' | 'Colouring' | 'Crafts' | 'Worksheets';
+  setActivity: (value: 'All' | 'Colouring' | 'Crafts' | 'Worksheets') => void;
+  isPremium: boolean;
+}) {
+  const sheets = preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber)).filter(
+    (item) => !needle || `${item.title} ${item.theme}`.toLowerCase().includes(needle),
+  );
+  const feasts = preferAgeItems(feastActivities, ageBand, access, (item) => item.feastId);
+  const colouring = sheets.filter((item) => sheetKind(item.ageGroup) === 'colouring');
+  const worksheets = sheets.filter((item) => sheetKind(item.ageGroup) === 'worksheets');
+  return (
+    <View style={{ gap: 12 }}>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        {(['All', 'Colouring', 'Crafts', 'Worksheets'] as const).map((label) => (
+          <Chip key={label} label={label} selected={activity === label} onPress={() => setActivity(label)} />
+        ))}
+      </View>
+      <AppText variant="small">
+        {sheets.length} printable activities for {AGE_LABELS[ageBand]}. Colouring sheets are for ages 2–4 and 5–7. Worksheets are for ages 8–18. Crafts are the {feasts.length} feast-day activities.
+      </AppText>
+      {activity === 'Crafts' ? (
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+          {feasts.map((feast) => {
+            const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
+            return (
+              <Card
+                key={feast.id}
+                onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}
+                style={{ width: '48%', flexGrow: 1, flexBasis: '46%', minHeight: 120 }}
+              >
+                <AppText variant="heading">{name}</AppText>
+                <AppText variant="small">{formatLong(feast.feastDate)}</AppText>
+              </Card>
+            );
+          })}
+        </View>
+      ) : null}
+      {activity === 'Colouring' && colouring.length === 0 ? (
+        <AppText>Colouring pages in this library are written for ages 2–4 and 5–7. Open Worksheets for {AGE_LABELS[ageBand]}, or change the child’s age.</AppText>
+      ) : null}
+      {activity === 'Worksheets' && worksheets.length === 0 ? (
+        <AppText>Worksheets in this library are written for ages 8–11, 12–14, and 15–18. Open Colouring for {AGE_LABELS[ageBand]}, or change the child’s age.</AppText>
+      ) : null}
+      {activity !== 'Crafts' ? (
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+          {(activity === 'Colouring' ? colouring : activity === 'Worksheets' ? worksheets : sheets).map((item) => {
+            const locked = printableLocked(item.weekNumber, isPremium);
+            return (
+              <Card
+                key={item.id}
+                onPress={() => router.push({ pathname: '/printable/[id]', params: { id: item.id } })}
+                style={{ width: '48%', flexGrow: 1, flexBasis: '46%', minHeight: 128 }}
+              >
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+                  <AppText variant="label">{sheetKind(item.ageGroup) === 'colouring' ? 'Colouring' : 'Worksheet'}</AppText>
+                  <Ionicons name="download-outline" size={20} color={colors.ink} />
+                </View>
+                <AppText variant="heading">{printableTitle(item.title) || item.theme}</AppText>
+                <AppText variant="small">Week {item.weekNumber ?? '—'}{locked ? ' · Full library' : ''}</AppText>
+              </Card>
+            );
+          })}
+        </View>
+      ) : null}
     </View>
   );
 }

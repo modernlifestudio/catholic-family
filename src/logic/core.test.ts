@@ -3,7 +3,10 @@ import test from 'node:test';
 import { answerQuestion, type AssistantIndex } from './assistant';
 import { addDays, daysBetween, formatFeastDate, formatLong, isIsoDate } from './dates';
 import { completionRatio, createFamily, passwordMaterial, toggleFavourite, toggleTask, validateEmail, validatePassword } from './family';
-import { memoryDeck, orderIsCorrect, orderRound, whoAmIRound, mulberry32 } from './games';
+import { memoryDeck, namePuzzle, orderIsCorrect, orderRound, whoAmIRound, mulberry32 } from './games';
+import { plainMarkdown } from './markdown';
+import { displayFeastName, prayerMatchesFilter } from './present';
+import { readFileSync } from 'node:fs';
 import { buildDayPlan, type PlanSource } from './plan';
 import { isSafetyRoute, prayerLocked, storyLocked } from './premium';
 import { searchDocs } from './search';
@@ -82,8 +85,13 @@ test('games use only supplied roster fields', () => {
   const saints = [sampleSaint('nicholas', 'Saint Nicholas'), sampleSaint('lucy', 'Saint Lucy')];
   const round = whoAmIRound(saints, '5-7', mulberry32(3));
   assert.ok(round);
-  assert.ok(round.clues.every((clue) => /roster/i.test(clue)));
+  assert.ok(round.clues.some((clue) => /calendar/i.test(clue)));
   assert.equal(round.clues.some((clue) => clue.includes('Bishop')), true);
+  const puzzle = namePuzzle(saints, mulberry32(4));
+  assert.ok(puzzle);
+  const shown = puzzle.prompt.split(': ')[1] ?? '';
+  assert.notEqual(shown, puzzle.answer);
+  assert.equal(shown.split('').sort().join(''), puzzle.answer.split('').sort().join(''));
   const deck = memoryDeck(saints, 2, mulberry32(1));
   assert.equal(deck.length, 4);
   const ordered = orderRound(
@@ -97,6 +105,24 @@ test('games use only supplied roster fields', () => {
   );
   assert.ok(ordered);
   assert.equal(orderIsCorrect([...ordered.items].sort((a, b) => a.weekNumber - b.weekNumber)), true);
+});
+
+test('family prose hides markdown, frontmatter, and review keys', () => {
+  const glued = '# THIRTIETH SUNDAY\n**Date:** 2026-10-25\n## Readings\nGospel: Mt 22:34-40\n---\n`review_status: approved_draft`\n';
+  const plain = plainMarkdown(glued);
+  assert.match(plain, /THIRTIETH SUNDAY/);
+  assert.match(plain, /Readings/);
+  assert.match(plain, /Mt 22:34-40/);
+  assert.doesNotMatch(plain, /[#`]|review_status/);
+  const file = readFileSync('content/content/mass-companions/2-4/ot-30-2026.md', 'utf8');
+  const fromFile = plainMarkdown(file);
+  assert.match(fromFile, /For ages 2-4/);
+  assert.match(fromFile, /Mt 22:34-40/);
+  assert.doesNotMatch(fromFile, /[#`]|review_status|approved_draft|sunday_id/);
+  assert.equal(displayFeastName('nicholas', 'Saint Nicholas'), 'Saint Nicholas');
+  assert.equal(displayFeastName('therese', null), 'Saint Thérèse of Lisieux');
+  assert.equal(prayerMatchesFilter({ shelf: 'Bedtime', title: 'Night prayer', text: 'Watch over us.' }, 'Evening'), true);
+  assert.equal(prayerMatchesFilter({ shelf: 'Traditional', title: 'Glory Be', text: 'Glory be to the Father.' }, 'Healing'), false);
 });
 
 test('assistant quotes the library and does not pretend to be a model', () => {

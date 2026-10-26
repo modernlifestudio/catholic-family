@@ -3,6 +3,7 @@ import {
   LibreBaskerville_400Regular_Italic,
   LibreBaskerville_700Bold,
 } from '@expo-google-fonts/libre-baskerville';
+import { GreatVibes_400Regular } from '@expo-google-fonts/great-vibes';
 import {
   SourceSans3_400Regular,
   SourceSans3_600SemiBold,
@@ -24,6 +25,7 @@ SplashScreen.preventAutoHideAsync().catch(() => undefined);
 const loadedFonts = {
   display: 'LibreBaskerville_700Bold',
   italic: 'LibreBaskerville_400Regular_Italic',
+  script: 'GreatVibes_400Regular',
   body: 'SourceSans3_400Regular',
   medium: 'SourceSans3_600SemiBold',
   bold: 'SourceSans3_700Bold',
@@ -34,6 +36,7 @@ export default function RootLayout() {
     LibreBaskerville_400Regular,
     LibreBaskerville_400Regular_Italic,
     LibreBaskerville_700Bold,
+    GreatVibes_400Regular,
     SourceSans3_400Regular,
     SourceSans3_600SemiBold,
     SourceSans3_700Bold,

@@ -45,10 +45,10 @@ export type WhoAmIRound = {
 
 function cluesFor(saint: Saint): string[] {
   const clues: string[] = [];
-  if (saint.role.trim()) clues.push(`Role recorded in the saints roster: ${saint.role.trim()}.`);
-  if (saint.feastDate) clues.push(`Feast date recorded in the roster: ${formatFeastDate(saint.feastDate)}.`);
+  if (saint.role.trim()) clues.push(`Remembered in the Church’s calendar as ${saint.role.trim()}.`);
+  if (saint.feastDate) clues.push(`Feast day: ${formatFeastDate(saint.feastDate)}.`);
   if (saint.patronage.length) {
-    clues.push(`Patronage listed in the roster: ${saint.patronage.join(', ')}.`);
+    clues.push(`People ask this saint’s prayers especially for ${saint.patronage.join(', ')}.`);
   }
   return clues;
 }
@@ -122,8 +122,7 @@ export function orderRound(
   const start = pick(starts, rng);
   const slice = ordered.slice(start.index, start.index + count);
   return {
-    prompt:
-      'Put these Bible stories in the weekly order used by this library. That order follows the story roster, not a claim about the calendar date of each event.',
+    prompt: 'Put these Bible stories in the order this library tells them through the year.',
     items: shuffle(slice, rng),
   };
 }
@@ -137,6 +136,38 @@ export function orderIsCorrect(items: { weekNumber: number }[]): boolean {
 
 export type MatchPair = { id: string; name: string; patronage: string };
 
+export type NamePuzzle = { prompt: string; answer: string; hint: string };
+
+export function puzzleWord(name: string): string {
+  const rest = name.replace(/^(Saint|St\.?|Blessed|Pope|The)\s+/i, '').trim();
+  const word = rest.split(/\s+/)[0] ?? rest;
+  return word
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^A-Za-z]/g, '')
+    .toUpperCase();
+}
+
+export function namePuzzle(saints: Saint[], rng: Rng): NamePuzzle | null {
+  const usable = saints.filter((saint) => {
+    const word = puzzleWord(saint.name);
+    return word.length >= 4 && word.length <= 14;
+  });
+  if (!usable.length) return null;
+  const saint = pick(usable, rng);
+  const answer = puzzleWord(saint.name);
+  let scrambled = answer;
+  for (let attempt = 0; attempt < 8 && scrambled === answer; attempt += 1) {
+    scrambled = shuffle(answer.split(''), rng).join('');
+  }
+  if (scrambled === answer) scrambled = `${answer.slice(1)}${answer[0]}`;
+  return {
+    prompt: `Unscramble this saint’s name: ${scrambled}`,
+    answer,
+    hint: `${formatFeastDate(saint.feastDate)}${saint.role ? ` · ${saint.role}` : ''}`,
+  };
+}
+
 export function matchRound(saints: Saint[], count: number, rng: Rng): MatchPair[] {
   return shuffle(
     saints.filter((saint) => saint.patronage[0]),
@@ -148,9 +179,10 @@ export function matchRound(saints: Saint[], count: number, rng: Rng): MatchPair[
 
 const LITURGICAL_THEME = /advent|lent|easter|holy day|liturgical|pentecost|mass|colour|color/i;
 const SYMBOL_THEME = /altar|sacrament|rosary|eucharist|liturgical color|church building|baptism|vestment/i;
+const BIBLE_THEME = /bible|gospel|creation|beatitude|covenant|scripture/i;
 
-export function questionsFromQuizzes(quizzes: Quiz[], theme: 'liturgical' | 'symbol', count: number, rng: Rng) {
-  const pattern = theme === 'liturgical' ? LITURGICAL_THEME : SYMBOL_THEME;
+export function questionsFromQuizzes(quizzes: Quiz[], theme: 'liturgical' | 'symbol' | 'bible', count: number, rng: Rng) {
+  const pattern = theme === 'liturgical' ? LITURGICAL_THEME : theme === 'bible' ? BIBLE_THEME : SYMBOL_THEME;
   const pool = quizzes.flatMap((quiz) =>
     pattern.test(quiz.theme)
       ? quiz.questions.map((question) => ({

@@ -5,7 +5,6 @@ import { getSeason, monthlyChallenges, sundays } from '../../content/catalog';
 import { preferAgeItems } from '../../logic/age';
 import { formatLong } from '../../logic/dates';
 import { seasonLocked } from '../../logic/premium';
-import { reviewLabel } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
 
 export default function ProgrammeScreen() {
@@ -31,9 +30,7 @@ export default function ProgrammeScreen() {
       locked={locked}
       meta={{ cccRefs: season.cccRefs, sources: season.sources, status: season.reviewStatus }}
     >
-      <AppText variant="small">
-        Theme recorded in the library: {season.theme}. {reviewLabel(season.reviewStatus)}
-      </AppText>
+      <AppText variant="small">Theme: {season.theme}</AppText>
       {!locked
         ? days.map((sunday) => (
             <Card key={sunday.id} onPress={() => router.push({ pathname: '/plan', params: { date: sunday.date } })}>

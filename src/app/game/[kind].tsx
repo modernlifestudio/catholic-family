@@ -1,13 +1,13 @@
-import { useLocalSearchParams } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Pressable, View } from 'react-native';
-import { AppText, Button, Card, EmptyState, PremiumPanel, Screen } from '../../components/ui';
+import { Image, Pressable, View } from 'react-native';
+import { AppText, Button, Card, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
 import { bibleStories, planSource, quizzes, resolveCycle, saints, virtueLessons } from '../../content/catalog';
-import { buildDayPlan } from '../../logic/plan';
 import {
   matchRound,
   memoryDeck,
   mulberry32,
+  namePuzzle,
   orderIsCorrect,
   orderRound,
   questionsFromQuizzes,
@@ -16,12 +16,15 @@ import {
   whoAmIRound,
   type MemoryCard,
 } from '../../logic/games';
+import { plainMarkdown } from '../../logic/markdown';
+import { buildDayPlan } from '../../logic/plan';
+import { familyYear } from '../../logic/family';
 import { gameLocked } from '../../logic/premium';
 import { localIso } from '../../logic/dates';
-import { familyYear } from '../../logic/family';
 import type { AgeBand } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
-import { colors } from '../../theme/tokens';
+import { art } from '../../theme/art';
+import { colors, tiles } from '../../theme/tokens';
 
 export default function GameScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
@@ -41,8 +44,10 @@ export default function GameScreen() {
 
   if (kind === 'who-am-i') return <Who key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
   if (kind === 'memory') return <Memory key={seed} rng={rng} age={ageBand} />;
-  if (kind === 'order') return <Order key={seed} rng={rng} age={ageBand} />;
-  if (kind === 'match') return <Match key={seed} rng={rng} />;
+  if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title={kind === 'bible' ? 'Bible quiz' : 'Bible story order'} />;
+  if (kind === 'match') return <Match key={seed} rng={rng} age={ageBand} />;
+  if (kind === 'puzzle') return <FaithPuzzle key={seed} rng={rng} onNext={() => setRound(round + 1)} />;
+  if (kind === 'colouring') return <Colouring age={ageBand} />;
   if (kind === 'calendar' || kind === 'symbols') return <QuestionGame key={seed} rng={rng} theme={kind === 'calendar' ? 'liturgical' : 'symbol'} age={ageBand} />;
   if (kind === 'virtue') {
     const date = family?.previewDate ?? localIso();
@@ -53,7 +58,7 @@ export default function GameScreen() {
         {lesson ? (
           <Card>
             <AppText variant="heading">{lesson.title}</AppText>
-            <AppText>{lesson.body.replace(/[#*]/g, '')}</AppText>
+            <AppText>{plainMarkdown(lesson.body)}</AppText>
             <Button
               label="We practised this today"
               onPress={() => family?.previewDate && markTask(family.previewDate, 'virtue')}
@@ -67,7 +72,7 @@ export default function GameScreen() {
   }
   return (
     <Screen back title="Game">
-      <EmptyState title="Unknown game" body="Choose a game from Discover." />
+      <EmptyState title="Unknown game" body="Choose a game from the Games tab." />
     </Screen>
   );
 }
@@ -78,8 +83,8 @@ function Who({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: ()
   const [result, setResult] = useState<string | null>(null);
   if (!round) return <EmptyState title="Not enough roster clues" body="The saints roster did not yield a round." />;
   return (
-    <Screen back title="Who am I?" kicker="Roster clues only">
-      <AppText variant="small">These sentences use the role, feast date, and patronage fields. They are not a biography.</AppText>
+    <Screen back title="Who am I?" kicker="Faith puzzles">
+      <AppText variant="small">The clues are the feast day, the role, and who asks this saint’s prayers. They are not a made-up biography.</AppText>
       {round.clues.slice(0, shown).map((clue) => (
         <Card key={clue}>
           <AppText>{clue}</AppText>
@@ -91,7 +96,7 @@ function Who({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: ()
           key={choice.id}
           label={choice.name}
           tone="secondary"
-          onPress={() => setResult(choice.id === round.saintId ? 'That is the roster entry.' : `The roster entry is ${round.name}.`)}
+          onPress={() => setResult(choice.id === round.saintId ? 'Yes. That is the saint.' : `The saint is ${round.name}.`)}
         />
       ))}
       {result ? <AppText>{result}</AppText> : null}
@@ -121,7 +126,7 @@ function Memory({ rng, age }: { rng: () => number; age: string }) {
   const won = known.length * 2 === deck.length && deck.length > 0;
   return (
     <Screen back title="Memory cards" kicker="Name and patronage">
-      <AppText variant="small">Pairs come from the saints roster. The second card is the first patronage listed.</AppText>
+      <AppText variant="small">Turn two cards. Match a saint’s name with a care they are known for.</AppText>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {deck.map((card) => {
           const open = up.includes(card.key) || known.includes(card.pairId);
@@ -155,7 +160,7 @@ function Memory({ rng, age }: { rng: () => number; age: string }) {
   );
 }
 
-function Order({ rng, age }: { rng: () => number; age: string }) {
+function Order({ rng, age, title = 'Bible story order' }: { rng: () => number; age: string; title?: string }) {
   const count = age === '2-4' ? 3 : 4;
   const stories = bibleStories.filter((story) => story.kind === 'bible-story' && story.ageGroup === age);
   const round = useMemo(() => orderRound(stories, count, rng), [stories, count, rng]);
@@ -163,8 +168,8 @@ function Order({ rng, age }: { rng: () => number; age: string }) {
   const [message, setMessage] = useState<string | null>(null);
   if (!round) {
     return (
-      <Screen back title="Story order">
-        <EmptyState title="Not enough stories" body="This age band does not have a consecutive run in the roster." />
+      <Screen back title={title}>
+        <EmptyState title="Not enough stories" body="This age does not have enough stories in a row yet." />
       </Screen>
     );
   }
@@ -176,7 +181,7 @@ function Order({ rng, age }: { rng: () => number; age: string }) {
     setItems(next);
   };
   return (
-    <Screen back title="Bible story order" kicker="Weekly roster order">
+    <Screen back title={title} kicker="From the Bible stories">
       <AppText>{round.prompt}</AppText>
       {items.map((item, index) => (
         <Card key={item.id}>
@@ -194,8 +199,8 @@ function Order({ rng, age }: { rng: () => number; age: string }) {
         onPress={() =>
           setMessage(
             orderIsCorrect(items)
-              ? 'That matches the library’s weekly order.'
-              : 'Not yet. The library’s order follows the week numbers on the story roster.',
+              ? 'Yes. That is the order these stories are told.'
+              : 'Not yet. Move them until the earliest story is first.',
           )
         }
       />
@@ -204,8 +209,9 @@ function Order({ rng, age }: { rng: () => number; age: string }) {
   );
 }
 
-function Match({ rng }: { rng: () => number }) {
-  const pairs = useMemo(() => matchRound(saints, 4, rng), [rng]);
+function Match({ rng, age }: { rng: () => number; age: string }) {
+  const count = age === '2-4' ? 3 : 4;
+  const pairs = useMemo(() => matchRound(saints, count, rng), [rng, count]);
   const patrons = useMemo(() => shuffle(pairs.map((pair) => pair.patronage), rng), [pairs, rng]);
   const [left, setLeft] = useState<string | null>(null);
   const [done, setDone] = useState<string[]>([]);
@@ -215,21 +221,159 @@ function Match({ rng }: { rng: () => number }) {
     const pair = pairs.find((item) => item.id === left);
     if (pair && pair.patronage === patronage) {
       setDone((current) => [...current, left]);
-      setNote('That patronage is the one stored for this saint.');
-    } else setNote('Those two fields are not paired in the roster.');
+      setNote(`Yes. People ask ${pair.name}’s prayers for ${patronage}.`);
+    } else setNote('Not this time. Try the care listed for that saint.');
     setLeft(null);
   };
   return (
-    <Screen back title="Saint matching" kicker="Roster fields">
-      <AppText variant="small">Tap a name, then the patronage listed for that saint.</AppText>
-      {pairs.map((pair) => (
-        <Button key={pair.id} label={done.includes(pair.id) ? `${pair.name} ✓` : pair.name} tone={left === pair.id ? 'primary' : 'secondary'} onPress={() => setLeft(pair.id)} disabled={done.includes(pair.id)} />
-      ))}
-      {patrons.map((patronage) => (
-        <Button key={patronage} label={patronage} tone="ghost" onPress={() => choosePatron(patronage)} />
-      ))}
+    <Screen back title="Saints Match" kicker="Names and patronage">
+      <Image source={art.saints} accessibilityLabel="Saints matching cards" style={{ width: '100%', height: 150, borderRadius: 22 }} resizeMode="cover" />
+      <AppText>Tap a saint, then the care they are known for.</AppText>
+      <View style={{ flexDirection: 'row', gap: 10 }}>
+        <View style={{ flex: 1, gap: 8 }}>
+          {pairs.map((pair) => {
+            const matched = done.includes(pair.id);
+            const selected = left === pair.id;
+            return (
+              <Pressable
+                key={pair.id}
+                accessibilityRole="button"
+                accessibilityLabel={pair.name}
+                disabled={matched}
+                onPress={() => setLeft(pair.id)}
+                style={{
+                  minHeight: 64,
+                  borderRadius: 16,
+                  padding: 10,
+                  justifyContent: 'center',
+                  backgroundColor: matched ? '#E3EBE3' : selected ? tiles.games : colors.surface,
+                  borderWidth: 1,
+                  borderColor: selected ? tiles.games : colors.line,
+                }}
+              >
+                <AppText color={selected && !matched ? '#ffffff' : colors.ink} style={{ textAlign: 'center' }}>
+                  {pair.name}
+                </AppText>
+              </Pressable>
+            );
+          })}
+        </View>
+        <View style={{ flex: 1, gap: 8 }}>
+          {patrons.map((patronage, index) => (
+            <Pressable
+              key={`${patronage}-${index}`}
+              accessibilityRole="button"
+              accessibilityLabel={patronage}
+              onPress={() => choosePatron(patronage)}
+              style={{
+                minHeight: 64,
+                borderRadius: 16,
+                padding: 10,
+                justifyContent: 'center',
+                backgroundColor: tiles.saint,
+              }}
+            >
+              <AppText color="#ffffff" style={{ textAlign: 'center' }}>
+                {patronage}
+              </AppText>
+            </Pressable>
+          ))}
+        </View>
+      </View>
       {note ? <AppText>{note}</AppText> : null}
-      {done.length === pairs.length ? <AppText variant="heading">All four pairs match the roster.</AppText> : null}
+      {done.length === pairs.length && pairs.length > 0 ? <AppText variant="heading">Every pair is found.</AppText> : null}
+    </Screen>
+  );
+}
+
+function FaithPuzzle({ rng, onNext }: { rng: () => number; onNext: () => void }) {
+  const puzzle = useMemo(() => namePuzzle(saints, rng), [rng]);
+  const [value, setValue] = useState('');
+  const [note, setNote] = useState<string | null>(null);
+  const [hint, setHint] = useState(false);
+  if (!puzzle) {
+    return (
+      <Screen back title="Faith puzzle">
+        <EmptyState title="No name to unscramble" body="The calendar did not yield a name for this round." />
+      </Screen>
+    );
+  }
+  const solved = note === 'Yes. That is the name.';
+  return (
+    <Screen back title="Faith puzzle" kicker="A name from the calendar">
+      <Image source={art.puzzle} accessibilityLabel="Puzzle pieces" style={{ width: '100%', height: 160, borderRadius: 22 }} resizeMode="cover" />
+      <AppText variant="heading">{puzzle.prompt.replace(/^Unscramble this saint’s name:\s*/i, '')}</AppText>
+      <AppText variant="small">Unscramble the letters. The name is one word from the calendar of the saints.</AppText>
+      <Field label="Your letters" value={value} onChangeText={setValue} placeholder="Type the name" />
+      <Button
+        label="Check"
+        onPress={() => setNote(value.trim().toUpperCase() === puzzle.answer ? 'Yes. That is the name.' : 'Not yet. Look at the letters again.')}
+      />
+      <Button label="Show a clue" tone="secondary" onPress={() => setHint(true)} />
+      {hint ? <AppText>{puzzle.hint}</AppText> : null}
+      {note ? <AppText>{note}</AppText> : null}
+      {solved ? <Button label="Another name" onPress={onNext} /> : null}
+    </Screen>
+  );
+}
+
+const CROSS = new Set([1, 3, 4, 5, 7, 10]);
+const PALETTE = ['#E85A8C', '#3B82F6', '#2FAE6A', '#F0A04B', '#7C5CDB', '#14A3A3'];
+
+function Colouring({ age }: { age: string }) {
+  const { family, ageBand } = useFamily();
+  const [ink, setInk] = useState(PALETTE[1]);
+  const [fills, setFills] = useState<Record<number, string>>({});
+  const older = age === '12-14' || age === '15-18';
+  const date = family?.previewDate ?? localIso();
+  const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
+  return (
+    <Screen back title="Colouring Fun" kicker={older ? 'A quiet cross' : 'Tap a colour, then the cross'}>
+      <Image source={art.colour} accessibilityLabel="A cross to colour" style={{ width: '100%', height: 140, borderRadius: 22 }} resizeMode="cover" />
+      <AppText>{older ? 'Colour the cross, then open this week’s written page if you want the longer reflection.' : 'Choose a colour. Tap each part of the cross.'}</AppText>
+      <View style={{ flexDirection: 'row', gap: 8 }}>
+        {PALETTE.map((color) => (
+          <Pressable
+            key={color}
+            accessibilityRole="button"
+            accessibilityLabel={`Colour ${color}`}
+            onPress={() => setInk(color)}
+            style={{
+              width: 42,
+              height: 42,
+              borderRadius: 21,
+              backgroundColor: color,
+              borderWidth: ink === color ? 3 : 0,
+              borderColor: colors.ink,
+            }}
+          />
+        ))}
+      </View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', width: 240, alignSelf: 'center', gap: 8 }}>
+        {Array.from({ length: 12 }, (_, index) => {
+          const part = CROSS.has(index);
+          return (
+            <Pressable
+              key={index}
+              accessibilityRole="button"
+              accessibilityLabel={part ? 'Cross piece' : 'Empty'}
+              disabled={!part}
+              onPress={() => setFills((current) => ({ ...current, [index]: ink }))}
+              style={{
+                width: 72,
+                height: 72,
+                borderRadius: 16,
+                backgroundColor: part ? fills[index] ?? colors.surface : 'transparent',
+                borderWidth: part ? 2 : 0,
+                borderColor: colors.ink,
+              }}
+            />
+          );
+        })}
+      </View>
+      {plan.printableId ? (
+        <Button label="Open this week’s page" tone="secondary" onPress={() => router.push({ pathname: '/printable/[id]', params: { id: plan.printableId! } })} />
+      ) : null}
     </Screen>
   );
 }

@@ -9,7 +9,7 @@ export const FREE_PRAYER_IDS = new Set([
   'act-of-contrition-simple',
 ]);
 
-export const FREE_GAME_KINDS = new Set(['who-am-i', 'memory', 'order', 'match']);
+export const FREE_GAME_KINDS = new Set(['who-am-i', 'memory', 'order', 'match', 'bible', 'puzzle', 'colouring']);
 
 export const FREE_SEASON_IDS = new Set(['season-advent', 'season-lent']);
 

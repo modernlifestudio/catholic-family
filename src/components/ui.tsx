@@ -21,6 +21,7 @@ import { colors, radius, space } from '../theme/tokens';
 export type FontSet = {
   display: string | undefined;
   italic: string | undefined;
+  script: string | undefined;
   body: string | undefined;
   medium: string | undefined;
   bold: string | undefined;
@@ -29,6 +30,7 @@ export type FontSet = {
 export const fallbackFonts: FontSet = {
   display: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
   italic: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
+  script: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
   body: Platform.select({ android: 'sans-serif', default: undefined }),
   medium: Platform.select({ android: 'sans-serif-medium', default: undefined }),
   bold: Platform.select({ android: 'sans-serif-medium', default: undefined }),
@@ -320,15 +322,17 @@ export function Sources({
   cccRefs,
   sources,
   status,
+  showReview,
 }: {
   scriptureRefs?: string[];
   cccRefs?: string[];
   sources?: string[];
   status?: string;
+  showReview?: boolean;
 }) {
   return (
     <View style={{ gap: 6, marginTop: 8 }}>
-      {status ? <AppText variant="label">{reviewLabel(status)}</AppText> : null}
+      {showReview && status ? <AppText variant="label">{reviewLabel(status)}</AppText> : null}
       {scriptureRefs?.length ? <AppText variant="small">Scripture cited: {scriptureRefs.join(' · ')}</AppText> : null}
       {cccRefs?.length ? <AppText variant="small">Catechism cited: {cccRefs.join(' · ')}</AppText> : null}
       {sources?.length ? <AppText variant="small">Sources in this entry: {sources.join('; ')}</AppText> : null}

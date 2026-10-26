@@ -1,7 +1,8 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, type ReactNode } from 'react';
-import { View } from 'react-native';
+import { Image, View } from 'react-native';
 import { AppText, Banner, Button, Card, Screen } from '../components/ui';
+import { art } from '../theme/art';
 import { getBibleStory, getSaint, planSource, resolveCycle } from '../content/catalog';
 import { formatLong, isIsoDate, localIso } from '../logic/dates';
 import { familyYear, tasksFor, type PlanTask } from '../logic/family';
@@ -23,9 +24,15 @@ export default function PlanScreen() {
     if (plan.inLibrary) markTask(plan.date, task);
   };
   return (
-    <Screen back title={formatLong(plan.date)} kicker={plan.season?.season ?? 'Outside the included year'}>
+    <Screen back title={formatLong(plan.date)} kicker={plan.season ? `${plan.season.season} · Sunday cycle ${cycle}` : 'Outside the included year'}>
+      <Image source={art.prayer} accessibilityLabel="A quiet place to pray" style={{ width: '100%', height: 180, borderRadius: 26 }} resizeMode="cover" />
       {plan.notice ? <Banner text={plan.notice} /> : null}
-      {plan.daily ? <AppText>{familyPlanNotes(plan.daily.body)}</AppText> : null}
+      {plan.virtue ? (
+        <AppText style={{ fontSize: 18, lineHeight: 28 }}>
+          {plan.virtue.title}
+          {plan.action ? `. ${plan.action}` : ''}
+        </AppText>
+      ) : null}
       {plan.prompt ? (
         <Card>
           <AppText variant="label">Prayer {done.includes('prayer') ? '· marked' : ''}</AppText>
@@ -97,20 +104,4 @@ export default function PlanScreen() {
 
 function Row({ children }: { children: ReactNode }) {
   return <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 8 }}>{children}</View>;
-}
-
-/** Drop repository paths and the internal Links section. The cards below are the family-facing records. */
-function familyPlanNotes(body: string): string {
-  const cut = body.split(/^## Links/m)[0] ?? body;
-  return cut
-    .replace(/`[^`\n]*`/g, '')
-    .replace(/see\s+[\w./-]+\/?/gi, '')
-    .replace(/^#+\s*/gm, '')
-    .replace(/[*]/g, '')
-    .replace(/[ \t]{2,}/g, ' ')
-    .replace(/\s+from\s+or\s+/g, ' or ')
-    .replace(/\s+—\s*(?=\n|$)/g, '')
-    .replace(/[ \t]+\n/g, '\n')
-    .replace(/\n{3,}/g, '\n\n')
-    .trim();
 }

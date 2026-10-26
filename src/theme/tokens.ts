@@ -1,5 +1,5 @@
 export const colors = {
-  bg: '#F4EFE4',
+  bg: '#F7F2EA',
   bgDeep: '#E9E0D0',
   surface: '#FFFBF5',
   surfaceAlt: '#F7F1E6',
@@ -15,6 +15,15 @@ export const colors = {
   line: '#E3D8C6',
   white: '#FFFcf7',
   locked: '#A48A62',
+};
+
+export const tiles = {
+  games: '#3B82F6',
+  prayers: '#2FAE6A',
+  printables: '#7C5CDB',
+  saint: '#F0A04B',
+  calendar: '#14A3A3',
+  parent: '#E85A8C',
 };
 
 export const space = {
