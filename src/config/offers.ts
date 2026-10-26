@@ -1,10 +1,19 @@
 /** Places Tom can change without hunting through screens. */
-export const SUPPORT_EMAIL = 'support@catholicfamily.app';
+export const SUPPORT_EMAIL = 'hello@modernlife.studio';
+
+export const DEVELOPER_WEBSITE = 'https://modernlife.studio';
+
+/** App Store Connect privacy field uses this until a dedicated policy page exists. */
+export const PRIVACY_POLICY_URL = 'https://modernlife.studio';
 
 export const SHARE_MESSAGE =
-  'Catholic Family — a short daily plan for praying and learning at home. https://catholicfamily.app';
+  'Catholic Family — a short daily plan for praying and learning at home. https://modernlife.studio';
 
-export const STORE_LISTING_URL = 'https://apps.apple.com/app/catholic-family';
+/**
+ * Store review falls back here until App Store Connect has a product page.
+ * Replace with the apps.apple.com link after the app record exists.
+ */
+export const STORE_LISTING_URL = 'https://modernlife.studio';
 
 export const SEASONAL_PACKS = [
   {
@@ -45,12 +54,12 @@ export const CHARITIES = [
 export const MORE_FROM_US = [
   {
     title: 'Pocket prayer book',
-    url: 'https://catholicfamily.app/prayer-book',
+    url: 'https://modernlife.studio',
     blurb: 'A printed companion for the prayers in this household.',
   },
   {
     title: 'Another app from Tom',
-    url: 'https://catholicfamily.app/apps',
+    url: 'https://modernlife.studio',
     blurb: 'More from the same maker, when you want it.',
   },
 ] as const;

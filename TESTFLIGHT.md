@@ -1,0 +1,85 @@
+# TestFlight
+
+Catholic Family is ready to build once Tom fills the Apple and Expo placeholders. This file does not contain a real Apple ID, team id, App Store Connect app id, or Expo project id.
+
+| Field | Value |
+| --- | --- |
+| App name | Catholic Family |
+| Bundle id | `com.catholicfamily.app` |
+| Support email | hello@modernlife.studio |
+| Developer website | https://modernlife.studio |
+| Privacy policy URL | https://modernlife.studio |
+| Expo owner | `REPLACE_WITH_EXPO_ACCOUNT` in `app.json` |
+| EAS project id | `REPLACE_WITH_EAS_PROJECT_ID` in `app.json` |
+| Apple ID | `APPLE_ID_EMAIL` in `eas.json` |
+| App Store Connect app id | `APP_STORE_CONNECT_APP_ID` in `eas.json` |
+| Apple team id | `APPLE_TEAM_ID` in `eas.json` |
+
+`preview` and `production` are store builds (`distribution: "store"`), which is what TestFlight accepts. `development` is a simulator client and is not a TestFlight build.
+
+## What Tom does in Apple Developer
+
+1. Sign in at https://developer.apple.com/account with the Apple Developer Program membership.
+2. Identifiers → add an explicit App ID with bundle id `com.catholicfamily.app`.
+3. Enable In-App Purchase on that App ID.
+4. Note the team id (Membership details). It replaces `APPLE_TEAM_ID`.
+
+## What Tom does in App Store Connect
+
+1. My Apps → add an iOS app named **Catholic Family**, bundle id `com.catholicfamily.app`, SKU of his choosing.
+2. Copy the Apple ID of that app (a number). It replaces `APP_STORE_CONNECT_APP_ID`.
+3. App Information: privacy policy URL `https://modernlife.studio`. Support URL `https://modernlife.studio`.
+4. App Review information: contact email `hello@modernlife.studio`.
+5. In-App Purchases, create these products before a build that should sell them. Prices in the app are £29.99 / $29.99 a year, £4.99 / $4.99 a month, and £4.99 / $4.99 for a season pack. The store’s own price tiers are what customers pay.
+
+| Product id | Kind |
+| --- | --- |
+| `catholic_family_annual` | Auto-renewable subscription, one year, 7-day free trial |
+| `catholic_family_monthly` | Auto-renewable subscription, one month |
+| `pack-advent` | Non-consumable |
+| `pack-lent` | Non-consumable |
+| `pack-easter` | Non-consumable |
+
+The binary still unlocks the trial and packs on the device until StoreKit is connected. Do not describe that local unlock as a completed purchase in the App Review notes.
+
+6. TestFlight → Internal Testing, after the first build has finished processing.
+
+## What Tom does in Expo
+
+1. Create or choose the Expo account. Put its username in `app.json` as `owner`, replacing `REPLACE_WITH_EXPO_ACCOUNT`.
+2. From the project directory:
+
+```bash
+npx eas-cli login
+npx eas-cli init
+```
+
+`eas init` prints a project id. Put that id in `app.json` at `extra.eas.projectId`, replacing `REPLACE_WITH_EAS_PROJECT_ID`.
+
+3. In `eas.json`, replace `APPLE_ID_EMAIL`, `APP_STORE_CONNECT_APP_ID`, and `APPLE_TEAM_ID` under both `submit.preview` and `submit.production`. Use the same three values in both places. Do not commit a password or an app-specific password. EAS asks for the Apple login in the terminal.
+
+## Commands
+
+Preview build, then send that build to TestFlight:
+
+```bash
+npx eas-cli build --platform ios --profile preview
+npx eas-cli submit --platform ios --profile preview
+```
+
+Production build, then send that build to TestFlight or the App Store:
+
+```bash
+npx eas-cli build --platform ios --profile production
+npx eas-cli submit --platform ios --profile production
+```
+
+Build and submit in one step, after the placeholders above are real:
+
+```bash
+npx eas-cli build --platform ios --profile production --auto-submit
+```
+
+Version numbers come from EAS (`appVersionSource` is `remote`). The marketing version in `app.json` is `1.0.0`.
+
+After App Store Connect has a product page, set `STORE_LISTING_URL` in `src/config/offers.ts` to that `apps.apple.com` address. Until then, Review the app opens the store sheet when the phone offers it, and otherwise opens https://modernlife.studio.

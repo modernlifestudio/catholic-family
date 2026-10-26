@@ -60,10 +60,4 @@ Screens and behaviour in this build. The master prompt remains the target; this 
 
 ## Next steps for TestFlight and the App Store
 
-1. Apple Developer account, bundle id `com.catholicfamily.app`, and an App Store Connect record.
-2. `npx eas-cli login`, set the Expo owner and project id, then `npx eas-cli build --platform ios --profile production`.
-3. Replace submit placeholders in `eas.json` and run `npx eas-cli submit --platform ios --profile production`.
-4. Add the two subscription products in App Store Connect and a small native entitlement module. Keep the paywall copy, and stop treating the Settings switch as the source of truth.
-5. Human theological review of `approved_draft` entries before they are described as verified.
-6. Privacy policy URL, support contact, and Age Appropriate Design Code notes in the App Store questionnaire. The app does not use encryption beyond HTTPS later; `ITSAppUsesNonExemptEncryption` is false for this build.
-7. Confirm holy days for the countries you actually ship. Do not present the USCCB year file as the calendar of England and Wales.
+Follow `TESTFLIGHT.md`. Support is hello@modernlife.studio and the developer site is https://modernlife.studio. Leave the Expo and Apple placeholders until the real ids exist.

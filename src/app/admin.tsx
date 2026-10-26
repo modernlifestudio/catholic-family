@@ -1,7 +1,9 @@
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { AppText, Card, Screen, SearchField } from '../components/ui';
+import { AppText, Button, Card, Screen, SearchField } from '../components/ui';
+import { DEVELOPER_WEBSITE, SUPPORT_EMAIL } from '../config/offers';
 import { contentStats, searchIndex } from '../content/catalog';
+import { openExternal } from '../logic/deviceActions';
 import { useT } from '../i18n/useT';
 import { searchDocs } from '../logic/search';
 
@@ -30,6 +32,12 @@ export default function AboutLibraryScreen() {
   const results = useMemo(() => (query.trim() ? searchDocs(searchIndex(), query, 25) : []), [query]);
   return (
     <Screen back title={t('about_title')}>
+      <Card>
+        <AppText variant="heading">Catholic Family</AppText>
+        <AppText variant="small">{SUPPORT_EMAIL}</AppText>
+        <AppText variant="small">{DEVELOPER_WEBSITE}</AppText>
+        <Button label={t('website')} tone="secondary" onPress={() => void openExternal(DEVELOPER_WEBSITE)} />
+      </Card>
       <AppText>{t('about_body')}</AppText>
       <AppText variant="small">
         {contentStats.range.start} – {contentStats.range.end}

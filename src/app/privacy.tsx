@@ -1,8 +1,8 @@
 import { router } from 'expo-router';
 import { AppText, Button, Card, Screen } from '../components/ui';
-import { SUPPORT_EMAIL } from '../config/offers';
+import { DEVELOPER_WEBSITE, PRIVACY_POLICY_URL, SUPPORT_EMAIL } from '../config/offers';
 import { useT } from '../i18n/useT';
-import { contactSupport } from '../logic/deviceActions';
+import { contactSupport, openExternal } from '../logic/deviceActions';
 
 export default function PrivacyScreen() {
   const t = useT();
@@ -20,7 +20,10 @@ export default function PrivacyScreen() {
         <AppText variant="heading">{t('privacy_help')}</AppText>
         <AppText>{t('privacy_help_body')}</AppText>
         <AppText variant="small">{SUPPORT_EMAIL}</AppText>
+        <AppText variant="small">{DEVELOPER_WEBSITE}</AppText>
+        <AppText variant="small">{PRIVACY_POLICY_URL}</AppText>
         <Button label={t('contact')} tone="secondary" onPress={() => void contactSupport()} />
+        <Button label={t('website')} tone="secondary" onPress={() => void openExternal(DEVELOPER_WEBSITE)} />
       </Card>
       <Button label={t('privacy_settings')} onPress={() => router.push('/settings')} />
       <AppText variant="small">{t('privacy_free')}</AppText>

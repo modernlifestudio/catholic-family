@@ -77,13 +77,13 @@ Nothing below is required to run the demo.
 | Service | Why |
 | --- | --- |
 | Apple Developer Program | Signing, bundle id `com.catholicfamily.app`. |
-| Expo account and EAS | Set `extra.eas.projectId` and `owner` in `app.json`. `eas.json` is a stub for development, preview, and production builds and for App Store submit. |
+| Expo account and EAS | Replace `REPLACE_WITH_EXPO_ACCOUNT` and `REPLACE_WITH_EAS_PROJECT_ID` in `app.json`. Commands are in `TESTFLIGHT.md`. |
 | App Store Connect | Create the app, then fill `appleId`, `ascAppId`, and `appleTeamId` in `eas.json`. |
 | StoreKit | Replace the on-device trial and plan. Digital content on iOS must use In-App Purchase. Product ids: `catholic_family_annual`, `catholic_family_monthly`, `pack-advent`, `pack-lent`, `pack-easter`. Never store card numbers. |
 | Real authentication | Replace the on-device SHA-256 hash (SecureStore when the platform allows it, otherwise AsyncStorage). Suggested later step: Sign in with Apple plus a private backend. The local salt is not a production password hash. |
 | Optional assistant model | Only behind a server you control. Do not ship an API key in the client, do not send children’s names, and do not let a model invent prayers or citations. Until then, templates and search stay on. |
 | Push notifications | Preference is stored. Scheduling needs a dev build and `expo-notifications`, which this Expo Go demo does not include. |
-| Support contact | Defaults to `support@catholicfamily.app` in `src/config/offers.ts`. Change it before a public launch, and publish the privacy policy URL. |
+| Support contact | hello@modernlife.studio. Developer site and privacy URL: https://modernlife.studio. TestFlight steps are in `TESTFLIGHT.md`. |
 
 `eas.json` submit placeholders are literal strings (`APPLE_ID_EMAIL`, and so on). Replace them before `eas submit`.
 

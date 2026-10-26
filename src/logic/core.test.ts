@@ -27,6 +27,7 @@ import { join } from 'node:path';
 import { buildDayPlan, type PlanSource } from './plan';
 import { isSafetyRoute, prayerLocked, seasonLocked, storyLocked } from './premium';
 import { priceLine } from '../config/subscription';
+import { DEVELOPER_WEBSITE, mailtoSupport, SUPPORT_EMAIL } from '../config/offers';
 import { translatedPrayer } from '../i18n/prayers';
 import { searchDocs } from './search';
 import { extractQuestions, familyBody, reviewLabel } from './text';
@@ -58,6 +59,9 @@ test('trial, prices, notes, and prayers', () => {
   assert.equal(seasonLocked('season-easter', false, []), true);
   assert.equal(seasonLocked('season-easter', false, ['pack-easter']), false);
   assert.equal(isSafetyRoute('/shop'), true);
+  assert.equal(SUPPORT_EMAIL, 'hello@modernlife.studio');
+  assert.equal(DEVELOPER_WEBSITE, 'https://modernlife.studio');
+  assert.match(mailtoSupport(), /^mailto:hello@modernlife\.studio\?subject=/);
 });
 
 test('screens do not show review chrome', () => {

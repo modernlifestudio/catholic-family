@@ -3,12 +3,12 @@ import { useState } from 'react';
 import { Share } from 'react-native';
 import { AppText, Button, Card, Chip, Field, Screen } from '../components/ui';
 import { YearSwitcher } from '../components/YearSwitcher';
-import { SUPPORT_EMAIL } from '../config/offers';
+import { DEVELOPER_WEBSITE, SUPPORT_EMAIL } from '../config/offers';
 import { PREVIEW_DATES, SESSION_LENGTHS } from '../config/subscription';
 import { LANG_OPTIONS } from '../i18n/lang';
 import { useT } from '../i18n/useT';
 import { formatLong, isIsoDate } from '../logic/dates';
-import { contactSupport, reviewApp, shareApp } from '../logic/deviceActions';
+import { contactSupport, openExternal, reviewApp, shareApp } from '../logic/deviceActions';
 import { familyLanguage, type Appearance } from '../logic/family';
 import { useFamily } from '../state/FamilyContext';
 
@@ -57,6 +57,8 @@ export default function SettingsScreen() {
       <AppText variant="small">
         {t('contact_body')} {SUPPORT_EMAIL}
       </AppText>
+      <Button testID="settings-website" label={t('website')} tone="secondary" onPress={() => void openExternal(DEVELOPER_WEBSITE)} />
+      <AppText variant="small">{DEVELOPER_WEBSITE}</AppText>
       <Button
         testID="settings-share"
         label={t('share_app')}
