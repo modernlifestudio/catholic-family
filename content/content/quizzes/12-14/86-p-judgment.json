@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Particular Judgment",
   "theme": "Particular Judgment",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "At death we face particular",
+      "prompt": "Exam question on Particular Judgment. At death we face particular Choose the answer you could show a catechist.",
       "choices": [
+        "a talent",
         "judgment",
-        "vacation",
-        "party",
-        "void"
+        "void",
+        "a mood"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Exam question on Particular Judgment. Christ is the just Choose the answer you could show a catechist.",
+      "choices": [
+        "Judge",
+        "myth",
+        "accident",
+        "Peace"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Christ is the just",
+      "prompt": "Study note on Particular Judgment. Which line matches the Church’s teaching?",
       "choices": [
-        "Judge",
-        "hobby",
-        "accident",
-        "myth"
+        "judgment",
+        "a talent",
+        "void",
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Particular Judgment”? The verse stays in the Bible.",
+      "choices": [
+        "Rom 8:24-25",
+        "Heb 5:1-4",
+        "Heb 9:27",
+        "Mt 28:19"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: DGEJU",
-    "answer": "JUDGE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Heb 9:27"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Particular Judgment for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Particular Judgment for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

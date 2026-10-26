@@ -9,9 +9,9 @@
       "prompt": "Thanksgiving and praise are forms of",
       "choices": [
         "prayer",
-        "sports",
-        "taxes",
-        "shopping"
+        "a mood",
+        "a talent",
+        "a preference"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -20,9 +20,9 @@
       "prompt": "Highest prayer of the Church is",
       "choices": [
         "Eucharist",
-        "games",
+        "Peace",
         "argument",
-        "gossip"
+        "Creed"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

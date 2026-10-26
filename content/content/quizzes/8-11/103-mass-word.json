@@ -9,9 +9,9 @@
       "prompt": "We hear",
       "choices": [
         "Sacred Scripture",
-        "ads",
-        "recipes",
-        "scores"
+        "a symbol with no further meaning",
+        "optional for Catholics",
+        "the Father alone"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -20,9 +20,9 @@
       "prompt": "We stand for the",
       "choices": [
         "Gospel",
-        "weather",
-        "credits",
-        "never"
+        "Peace",
+        "Creed",
+        "Gloria"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

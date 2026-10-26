@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Liturgy of the Word",
   "theme": "Liturgy of the Word",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "We hear",
+      "prompt": "Exam question on Liturgy of the Word. We hear Choose the answer you could show a catechist.",
       "choices": [
+        "optional for Catholics",
         "Sacred Scripture",
-        "ads",
-        "recipes",
-        "scores"
+        "a symbol with no further meaning",
+        "the Father alone"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "We stand for the",
+      "prompt": "Exam question on Liturgy of the Word. We stand for the Choose the answer you could show a catechist.",
       "choices": [
+        "Peace",
         "Gospel",
-        "weather",
-        "credits",
-        "never"
+        "Gloria",
+        "Creed"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Liturgy of the Word. Which line matches the Church’s teaching?",
+      "choices": [
+        "a symbol with no further meaning",
+        "Sacred Scripture",
+        "the Father alone",
+        "optional for Catholics"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Liturgy of the Word”? The verse stays in the Bible.",
+      "choices": [
+        "Lk 4:16-21",
+        "Mic 6:8",
+        "1 Cor 13:13",
+        "Mt 18:10"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: RDWO",
-    "answer": "WORD"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Lk 4:16-21"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Liturgy of the Word for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Liturgy of the Word for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

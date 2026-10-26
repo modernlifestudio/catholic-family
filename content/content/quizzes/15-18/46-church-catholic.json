@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Church is Catholic",
   "theme": "Church is Catholic",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Catholic means",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Church is Catholic, answer them. Catholic means",
       "choices": [
         "universal",
+        "temporary",
         "tiny",
-        "secret",
-        "temporary"
+        "secret"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "The Church is sent to all",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Church is Catholic, answer them. The Church is sent to all",
       "choices": [
-        "nations",
-        "one city",
         "animals",
-        "buildings"
+        "one city",
+        "buildings",
+        "nations"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Church is Catholic. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "tiny",
+        "secret",
+        "temporary",
+        "universal"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Church is Catholic” in this library? Do not copy the verse.",
+      "choices": [
+        "Mt 6:9-13",
+        "Jn 14:2-3",
+        "Mt 25:35",
+        "Mt 28:19"
+      ],
+      "answer_index": 3,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: RLDWO",
-    "answer": "WORLD"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mt 28:19"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Church is Catholic for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Church is Catholic for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

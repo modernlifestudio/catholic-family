@@ -11,7 +11,7 @@
         "mercy",
         "waste",
         "fear",
-        "sports"
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -20,9 +20,9 @@
       "prompt": "Offer Masses for the",
       "choices": [
         "faithful departed",
-        "pets",
-        "weather",
-        "scores"
+        "invented",
+        "guessed",
+        "withheld"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

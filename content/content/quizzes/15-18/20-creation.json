@@ -3,36 +3,43 @@
   "age_group": "15-18",
   "title": "Quiz: Creation & Stewardship",
   "theme": "Creation & Stewardship",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "God created the world and called it:",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Creation & Stewardship, answer them. God created the world and called it:",
       "choices": [
+        "boring",
         "useless",
-        "good",
         "a mistake",
-        "boring"
+        "good"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Care for creation is part of respecting God the:",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Creation & Stewardship, answer them. Care for creation is part of respecting God the:",
       "choices": [
-        "Creator",
-        "weather app",
         "emperor",
-        "inventor of screens only"
+        "inventor of screens only",
+        "Peace",
+        "Creator"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Creation & Stewardship. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "useless",
+        "boring",
+        "a mistake",
+        "good"
+      ],
+      "answer_index": 3,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Creation & Stewardship for ages 15-18."
+  "body": "Discussion quiz on Creation & Stewardship for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

@@ -5,7 +5,11 @@ import { addDays, daysBetween, formatFeastDate, formatLong, isIsoDate } from './
 import { completionRatio, createFamily, passwordMaterial, toggleFavourite, toggleTask, validateEmail, validatePassword } from './family';
 import { memoryDeck, namePuzzle, orderIsCorrect, orderRound, whoAmIRound, mulberry32 } from './games';
 import { plainMarkdown } from './markdown';
-import { displayFeastName, prayerMatchesFilter } from './present';
+import { gameLineup, gamesBlurb } from './lineup';
+import { displayFeastName, parentStance, prayerMatchesFilter, sheetKind } from './present';
+import { saintMark } from './saintArt';
+import { colouringSvg, packHtml, packKind } from './sheets';
+import { citationRound, virtueScene } from './games';
 import { readFileSync } from 'node:fs';
 import { buildDayPlan, type PlanSource } from './plan';
 import { isSafetyRoute, prayerLocked, storyLocked } from './premium';
@@ -116,13 +120,82 @@ test('family prose hides markdown, frontmatter, and review keys', () => {
   assert.doesNotMatch(plain, /[#`]|review_status/);
   const file = readFileSync('content/content/mass-companions/2-4/ot-30-2026.md', 'utf8');
   const fromFile = plainMarkdown(file);
-  assert.match(fromFile, /For ages 2-4/);
+  assert.match(fromFile, /Ages 2–4/);
   assert.match(fromFile, /Mt 22:34-40/);
   assert.doesNotMatch(fromFile, /[#`]|review_status|approved_draft|sunday_id/);
+  const teenMass = plainMarkdown(readFileSync('content/content/mass-companions/15-18/ot-30-2026.md', 'utf8'));
+  const middleMass = plainMarkdown(readFileSync('content/content/mass-companions/8-11/ot-30-2026.md', 'utf8'));
+  assert.match(teenMass, /Mass-preparation card/);
+  assert.match(middleMass, /three-line card/);
+  assert.notEqual(fromFile, teenMass);
+  assert.doesNotMatch(teenMass, /hand over hand/);
   assert.equal(displayFeastName('nicholas', 'Saint Nicholas'), 'Saint Nicholas');
   assert.equal(displayFeastName('therese', null), 'Saint Thérèse of Lisieux');
   assert.equal(prayerMatchesFilter({ shelf: 'Bedtime', title: 'Night prayer', text: 'Watch over us.' }, 'Evening'), true);
   assert.equal(prayerMatchesFilter({ shelf: 'Traditional', title: 'Glory Be', text: 'Glory be to the Father.' }, 'Healing'), false);
+});
+
+test('age packs, games, and saint marks are not the same activity', () => {
+  assert.equal(packKind('2-4'), 'colouring');
+  assert.equal(packKind('5-7'), 'trace');
+  assert.equal(packKind('8-11'), 'puzzle');
+  assert.equal(packKind('12-14'), 'exam');
+  assert.equal(packKind('15-18'), 'journal');
+  assert.equal(sheetKind('15-18'), 'journal');
+  assert.ok(gameLineup('2-4').some((game) => game.kind === 'colouring'));
+  assert.ok(gameLineup('5-7').some((game) => game.kind === 'colouring'));
+  assert.ok(gameLineup('8-11').every((game) => game.kind !== 'colouring'));
+  assert.ok(gameLineup('12-14').every((game) => game.kind !== 'colouring'));
+  assert.ok(gameLineup('15-18').every((game) => game.kind !== 'colouring'));
+  assert.match(gamesBlurb('15-18', 104), /No colouring/);
+  assert.doesNotMatch(gamesBlurb('2-4', 104), /No colouring/);
+  const youngSheet = packHtml({ title: 'Hope', theme: 'Hope', age: '2-4', scripture: '1 Pt 1:3', ccc: '1817' });
+  const teenSheet = packHtml({ title: 'Hope', theme: 'Hope', age: '15-18', scripture: '1 Pt 1:3', ccc: '1817' });
+  assert.match(youngSheet, /<svg/);
+  assert.match(teenSheet, /Prayer journal/);
+  assert.doesNotMatch(teenSheet, /Colouring plate/);
+  assert.doesNotMatch(youngSheet, /text outline/);
+  const rose = saintMark({ id: 'therese-lisieux', name: 'Saint Thérèse of Lisieux', role: 'virgin', patronage: ['missions'] });
+  const bird = saintMark({ id: 'francis-assisi', name: 'Saint Francis of Assisi', role: 'founder', patronage: ['animals'] });
+  assert.equal(rose.symbol, 'rose');
+  assert.equal(bird.symbol, 'bird');
+  assert.notEqual(rose.caption, bird.caption);
+  assert.match(colouringSvg('cross', 'Hope'), /<svg/);
+  assert.match(parentStance('2-4'), /floor/);
+  assert.match(parentStance('15-18'), /Catechism/);
+  assert.notEqual(parentStance('2-4'), parentStance('15-18'));
+  const scene = virtueScene('15-18', 'Charity');
+  assert.notEqual(scene.prompt, virtueScene('5-7', 'Charity').prompt);
+  const cited = citationRound(
+    [
+      { id: 'a', ageGroup: '15-18', title: 'A', theme: 'Faith', quizType: 'multiple_choice', order: 1, questions: [], puzzle: null, scriptureRefs: ['Heb 11:1'], cccRefs: [], sources: [], reviewStatus: 'approved_draft', body: '' },
+      { id: 'b', ageGroup: '15-18', title: 'B', theme: 'Hope', quizType: 'multiple_choice', order: 2, questions: [], puzzle: null, scriptureRefs: ['Rom 8:24'], cccRefs: [], sources: [], reviewStatus: 'approved_draft', body: '' },
+      { id: 'c', ageGroup: '15-18', title: 'C', theme: 'Love', quizType: 'multiple_choice', order: 3, questions: [], puzzle: null, scriptureRefs: ['1 Cor 13:13'], cccRefs: [], sources: [], reviewStatus: 'approved_draft', body: '' },
+      { id: 'd', ageGroup: '15-18', title: 'D', theme: 'Prudence', quizType: 'multiple_choice', order: 4, questions: [], puzzle: null, scriptureRefs: ['Prov 14:15'], cccRefs: [], sources: [], reviewStatus: 'approved_draft', body: '' },
+    ],
+    () => 0.1,
+  );
+  assert.ok(cited);
+  assert.equal(cited?.choices.includes(cited.answer), true);
+  const feastYoung = readFileSync('content/content/feast-days/2-4/28-therese.md', 'utf8');
+  const feastTeen = readFileSync('content/content/feast-days/15-18/28-therese.md', 'utf8');
+  assert.match(feastYoung, /flower/);
+  assert.match(feastTeen, /vocation/);
+  assert.notEqual(feastYoung, feastTeen);
+  const printableTeen = readFileSync('content/content/printables/15-18/01-hope.md', 'utf8');
+  assert.doesNotMatch(printableTeen, /Art is not included|color the word|Colour the word/i);
+  assert.match(printableTeen, /journal/i);
+  const youngQuiz = JSON.parse(readFileSync('content/content/quizzes/2-4/01-sign-cross.json', 'utf8'));
+  const teenQuiz = JSON.parse(readFileSync('content/content/quizzes/15-18/01-sign-cross.json', 'utf8'));
+  const workbook = JSON.parse(readFileSync('content/content/quizzes/12-14/01-sign-cross.json', 'utf8'));
+  assert.notEqual(youngQuiz.questions[0].prompt, teenQuiz.questions[0].prompt);
+  assert.notEqual(workbook.questions[0].prompt, teenQuiz.questions[0].prompt);
+  assert.match(teenQuiz.questions[0].prompt, /classmate/);
+  assert.match(workbook.questions[0].prompt, /Exam question/);
+  assert.equal(teenQuiz.questions[0].choices[teenQuiz.questions[0].answer_index], 'Three');
+  assert.doesNotMatch(JSON.stringify(teenQuiz.questions), /joked|donut|coffee|moon/i);
+  assert.match(virtueScene('15-18', 'Gentleness / Meekness').prompt, /group/);
+  assert.match(virtueScene('2-4', 'Gentleness / Meekness').prompt, /toy/);
 });
 
 test('assistant quotes the library and does not pretend to be a model', () => {

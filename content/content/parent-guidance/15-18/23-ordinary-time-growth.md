@@ -9,19 +9,15 @@ ccc_refs: ["1168-1173"]
 sources: ["Universal Norms on the Liturgical Year; CCC 1163-1173","Age-specific parent coaching; approved_draft"]
 review_status: "approved_draft"
 ---
-
 # Growing in Ordinary Time
 
-For parents of Ages 15–18. The shared article remains in the library. This page changes the coaching, not the doctrine.
+For parents of Ages 15–18. The doctrine is the same at every age. The way you sit with them is not.
 
-## What to do at this age
+## Give them the sources
 Use Ordinary Time for a slow read of one Gospel, beside the Sunday citations, rather than a burst before a feast.
 
-## How to sit with them
-1. Give them the citation and the Catechism numbers. Trust them to read.
-2. Leave room for a real objection. Answer from the Church’s teaching, not from anxiety.
-3. Talk about vocation, friendship, and conscience (CCC 1776–1794) only as far as the theme requires.
-4. Do not force a share. Offer a priest, a catechist, or a parent as a next conversation.
+## When to stop talking
+Leave room for a real objection. Answer from the Church’s teaching, not from anxiety. If they ask for a priest, help them find one. It worked if they can name the Catechism numbers on this page and one choice they will make about Growing in Ordinary Time.
 
 ## Stay inside the Church’s teaching
-The Catechism numbers on the shared article still govern this page: 1168-1173. If a question goes past them, say so and ask a priest or catechist. This app does not replace them.
+The Catechism numbers on the shared article still govern this page: 1168-1173. If a question goes past them, say so and ask a priest or catechist. This page does not replace them.

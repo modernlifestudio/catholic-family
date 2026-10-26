@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Virtue of Charity",
   "theme": "Virtue of Charity",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Greatest theological virtue is",
+      "prompt": "Exam question on Virtue of Charity. Greatest theological virtue is Choose the answer you could show a catechist.",
       "choices": [
-        "charity",
+        "wrath",
         "pride",
         "envy",
-        "wrath"
+        "charity"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Love God and neighbor as",
+      "prompt": "Exam question on Virtue of Charity. Love God and neighbor as Choose the answer you could show a catechist.",
       "choices": [
-        "yourself",
-        "enemy to crush",
         "object",
-        "tool"
+        "enemy to crush",
+        "tool",
+        "yourself"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Virtue of Charity. Which line matches the Church’s teaching?",
+      "choices": [
+        "wrath",
+        "envy",
+        "pride",
+        "charity"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Virtue of Charity”? The verse stays in the Bible.",
+      "choices": [
+        "Ti 2:11-12",
+        "1 Cor 13:13",
+        "Rev 12:1",
+        "Lk 1:43"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: VELO",
-    "answer": "LOVE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "1 Cor 13:13"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Virtue of Charity for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Virtue of Charity for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

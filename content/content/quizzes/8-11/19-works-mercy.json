@@ -9,9 +9,9 @@
       "prompt": "Feeding the hungry is a ____ work of mercy.",
       "choices": [
         "corporal",
-        "invisible",
+        "a mood",
         "optional myth",
-        "musical"
+        "a talent"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

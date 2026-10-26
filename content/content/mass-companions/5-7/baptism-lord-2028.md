@@ -13,24 +13,22 @@ ccc_refs: ["525-526"]
 sources: ["USCCB Liturgical Calendar 2028","https://www.usccb.org/resources/2028cal.pdf"]
 review_status: "approved_draft"
 ---
-
 # THE BAPTISM OF THE LORD
 **Date:** 2028-01-09 (Sunday Year C)
-**Color:** white
+**Colour:** white
 **Lectionary:** 21
 ## Readings
 These are citations from the USCCB calendar, not the text of Scripture.
-1st: Is 40:1-5, 9-11 | 2nd: Ti 2:11-14; 3:4-7 | Gospel: Lk 3:15-16, 21-22
-The responsorial psalm is the one appointed in this Lectionary number. It is not reprinted here.
-## For ages 5-7
-The Gospel citation is Lk 3:15-16, 21-22. After Mass, ask what the child saw or heard. Do not retell the passage as if it were a quotation.
-## Family activity
-Draw one person or one object from the Gospel citation (Lk 3:15-16, 21-22) after you have heard it. The drawing is the child’s, not a test.
-## Discuss
-- What did we hear at Mass, in your own words?
-- What is one way our house can live this Sunday before next week?
+First: Is 40:1-5, 9-11 · Second: Ti 2:11-14; 3:4-7 · Gospel: Lk 3:15-16, 21-22
+The responsorial psalm is the one appointed under Lectionary 21. It is not reprinted here.
+## For Ages 5–7
+Before you leave home, say the Gospel citation once: Lk 3:15-16, 21-22. After Mass, ask what the child saw. Do not turn their answer into a quotation of the reading.
+## At home after Mass
+On a half sheet, the child writes or copies only the Gospel citation (Lk 3:15-16, 21-22) and draws one object in the liturgical colour white. The drawing is not a test and not a retelling.
+## Talk
+- Can you say the Gospel citation we practised (Lk 3:15-16, 21-22)?
+- What will we do at home before next Sunday?
 ## Prayer
-Close with the Sign of the Cross and the Our Father from this app’s prayer library. Do not replace them with a newly written prayer.
+Close with the Hail Mary from the prayer library, said slowly enough for the child to join the last line.
 ## Calendar
-England & Wales holy days of obligation can differ from this USCCB listing. Confirm the obligation with your diocese.
-Most of the United States transfers the Ascension to Sunday. The provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep it on Thursday.
+England and Wales may keep a different obligation. These dates follow the USCCB calendar. Confirm a holy day with your diocese.

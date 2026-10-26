@@ -8,10 +8,10 @@
     {
       "prompt": "Saints in heaven ____ for us.",
       "choices": [
-        "charge money",
+        "a mood",
         "intercede / pray",
-        "forget us",
-        "compete"
+        "a talent",
+        "a preference"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
@@ -21,7 +21,7 @@
       "choices": [
         "Nov 1",
         "Dec 25",
-        "Feb 14",
+        "a symbol with no further meaning",
         "Aug 1"
       ],
       "answer_index": 0,

@@ -10,18 +10,17 @@ ccc_refs: ["1168-1173"]
 sources: ["USCCB Liturgical Calendar 2027","General Roman Calendar","USCCB calendars 2026, 2027, and 2028 where the date moves"]
 review_status: "approved_draft"
 ---
-
-# Feast Day Activity: ash-wednesday
+# Ash Wednesday
 
 USCCB dates: Year A 2026-02-18; Year B 2027-02-10; Year C 2028-03-01.
 
 ## For Ages 5–7
-1. Tell the aim in one sentence before you begin.
-2. Let the child do the marking, coloring, or choosing. You hold the teaching.
-3. Ask only one question, and accept a short answer.
-4. End with a traditional prayer from the library, said slowly enough to join.
+Choose one small thing to wait for during Lent: a sweet, a screen, or a complaint. Draw it and cross it lightly.
+
+## Prayer
+Close with the Hail Mary from the prayer library, said slowly enough for the child to join the last line.
 
 ## Keep
-Use the prayer texts already in the library. If this feast remembers a martyr, say that they died for Christ and omit wounds and blood, especially under age 12.
+Use prayers already in the library. Do not paste a new text.
 
-England & Wales may keep a different obligation or transfer. The dates above are the U.S. calendar.
+England and Wales may keep a different obligation or transfer. The dates in this file follow the U.S. calendar.

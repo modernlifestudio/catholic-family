@@ -3,36 +3,43 @@
   "age_group": "12-14",
   "title": "Quiz: Baptism",
   "theme": "Baptism",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism makes us:",
+      "prompt": "Exam question on Baptism. Baptism makes us: Choose the answer you could show a catechist.",
       "choices": [
-        "members of the Church / children of God",
-        "popes",
+        "a mood",
         "angels",
-        "invisible"
+        "members of the Church / children of God",
+        "a talent"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     },
     {
-      "prompt": "The ordinary minister of Baptism is a:",
+      "prompt": "Exam question on Baptism. The ordinary minister of Baptism is a: Choose the answer you could show a catechist.",
       "choices": [
-        "only a parent",
+        "a mood",
         "bishop, priest, or deacon",
-        "only a saint",
+        "a talent",
         "teacher"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Baptism. Which line matches the Church’s teaching?",
+      "choices": [
+        "angels",
+        "members of the Church / children of God",
+        "a talent",
+        "a mood"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Baptism for ages 12-14."
+  "body": "Worksheet quiz on Baptism for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

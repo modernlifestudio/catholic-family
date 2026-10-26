@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Church is Catholic",
   "theme": "Church is Catholic",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Catholic means",
+      "prompt": "Exam question on Church is Catholic. Catholic means Choose the answer you could show a catechist.",
       "choices": [
-        "universal",
+        "temporary",
         "tiny",
-        "secret",
-        "temporary"
+        "universal",
+        "secret"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     },
     {
-      "prompt": "The Church is sent to all",
+      "prompt": "Exam question on Church is Catholic. The Church is sent to all Choose the answer you could show a catechist.",
       "choices": [
-        "nations",
         "one city",
+        "nations",
         "animals",
         "buildings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Church is Catholic. Which line matches the Church’s teaching?",
+      "choices": [
+        "temporary",
+        "universal",
+        "secret",
+        "tiny"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Church is Catholic”? The verse stays in the Bible.",
+      "choices": [
+        "Mt 28:19",
+        "Mk 14:32-42",
+        "Jn 6:51",
+        "Ex 20:2-5"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: RLDWO",
-    "answer": "WORLD"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mt 28:19"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Church is Catholic for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Church is Catholic for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Fortitude",
   "theme": "Fortitude",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fortitude gives firmness in",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Fortitude, answer them. Fortitude gives firmness in",
       "choices": [
-        "difficulties",
+        "quitting",
         "comfort only",
         "complaining",
-        "quitting"
+        "difficulties"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Martyrs show fortitude for",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Fortitude, answer them. Martyrs show fortitude for",
       "choices": [
-        "Christ",
-        "fame",
         "wealth",
-        "hobbies"
+        "hobbies",
+        "Christ",
+        "Peace"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Fortitude. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "quitting",
+        "difficulties",
+        "complaining",
+        "comfort only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Fortitude” in this library? Do not copy the verse.",
+      "choices": [
+        "Jn 16:33",
+        "Jas 5:14-15",
+        "Mic 6:8",
+        "2 Mc 12:46"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: AVEBR",
-    "answer": "BRAVE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 16:33"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Fortitude for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Fortitude for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

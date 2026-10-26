@@ -1,14 +1,14 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
-import { Image, View } from 'react-native';
+import { View } from 'react-native';
 import { Markdown } from '../../components/Markdown';
+import { SaintMark } from '../../components/SaintMark';
 import { AppText, Button, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getSaint } from '../../content/catalog';
 import { formatFeastDate } from '../../logic/dates';
 import { saintBodyLocked } from '../../logic/premium';
 import { extractLabeled, extractQuotations, firstParagraph, plainInline } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
-import { art } from '../../theme/art';
 import { colors } from '../../theme/tokens';
 
 export default function SaintScreen() {
@@ -39,22 +39,7 @@ export default function SaintScreen() {
 
   return (
     <Screen back>
-      <View
-        style={{
-          borderRadius: 26,
-          overflow: 'hidden',
-          borderWidth: 1,
-          borderColor: colors.goldSoft,
-          backgroundColor: colors.surface,
-        }}
-      >
-        <Image
-          source={art.sacred}
-          accessibilityLabel={`Sacred art for the feast of ${saint.name}`}
-          style={{ width: '100%', height: 260 }}
-          resizeMode="cover"
-        />
-      </View>
+      <SaintMark saint={saint} />
       <AppText variant="label">{formatFeastDate(saint.feastDate)}</AppText>
       <AppText variant="title">{saint.name}</AppText>
       {saint.role ? <AppText>{saint.role}</AppText> : null}

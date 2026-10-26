@@ -3,36 +3,43 @@
   "age_group": "12-14",
   "title": "Quiz: Parts of the Mass",
   "theme": "Parts of the Mass",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The two main parts of the Mass are Liturgy of the ____ and Liturgy of the ____.",
+      "prompt": "Worksheet on Parts of the Mass. Finish the sentence in the Church’s terms: The two main parts of the Mass are Liturgy of the ____ and Liturgy of the ____.",
       "choices": [
         "Word / Eucharist",
-        "Songs / Announcements",
-        "Coffee / Donuts",
-        "Old / New"
+        "the Father alone",
+        "a symbol with no further meaning",
+        "optional for Catholics"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "We stand for the reading of the:",
+      "prompt": "Exam question on Parts of the Mass. We stand for the reading of the: Choose the answer you could show a catechist.",
       "choices": [
-        "bulletin",
-        "Gospel",
+        "Creed",
+        "Peace",
         "weather report",
-        "credits"
+        "Gospel"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Parts of the Mass. Which line matches the Church’s teaching?",
+      "choices": [
+        "Word / Eucharist",
+        "optional for Catholics",
+        "the Father alone",
+        "a symbol with no further meaning"
+      ],
+      "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Parts of the Mass for ages 12-14."
+  "body": "Worksheet quiz on Parts of the Mass for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

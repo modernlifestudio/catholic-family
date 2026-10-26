@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Virtue of Charity",
   "theme": "Virtue of Charity",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Greatest theological virtue is",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Virtue of Charity, answer them. Greatest theological virtue is",
       "choices": [
-        "charity",
-        "pride",
+        "wrath",
         "envy",
-        "wrath"
+        "charity",
+        "pride"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Love God and neighbor as",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Virtue of Charity, answer them. Love God and neighbor as",
       "choices": [
-        "yourself",
         "enemy to crush",
-        "object",
-        "tool"
+        "tool",
+        "yourself",
+        "object"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Virtue of Charity. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "wrath",
+        "envy",
+        "charity",
+        "pride"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Virtue of Charity” in this library? Do not copy the verse.",
+      "choices": [
+        "Ps 100",
+        "1 Cor 13:13",
+        "Mt 25:41-46",
+        "Gal 5:22-23"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: VELO",
-    "answer": "LOVE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "1 Cor 13:13"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Virtue of Charity for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Virtue of Charity for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

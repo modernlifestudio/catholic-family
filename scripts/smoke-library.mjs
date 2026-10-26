@@ -85,7 +85,7 @@ if (young.mass?.id === older.mass?.id) throw new Error('age bands must not share
 if (!young.mass?.body.includes('Ages 2–4') && !young.mass?.body.includes('ages 2-4') && !/For ages 2-4/.test(young.mass?.body ?? '')) {
   throw new Error('young companion missing age section');
 }
-if (!/15-18/.test(older.mass?.body ?? '')) throw new Error('older companion missing age section');
+if (!/15[-–]18/.test(older.mass?.body ?? '')) throw new Error('older companion missing age section');
 
 const yearC = buildDayPlan('2027-11-28', '15-18', sourceFor('C'));
 if (!yearC.inLibrary) throw new Error('Advent 2027 should be inside Year C');
@@ -126,6 +126,32 @@ const teen = formation.guides.find((guide) => guide.ageGroup === '15-18' && guid
 if (!exam?.body.includes('Confession comes later')) throw new Error('young examination coaching');
 if (!teen?.body.includes('seal')) throw new Error('older examination coaching');
 if (exam.body === teen.body) throw new Error('guide ages must not be duplicates');
+
+const hopeYoung = formation.printables.find((item) => item.ageGroup === '2-4' && item.theme === 'Hope');
+const hopeTeen = formation.printables.find((item) => item.ageGroup === '15-18' && item.theme === 'Hope');
+if (!hopeYoung?.body?.toLowerCase().includes('colour')) throw new Error('young printable should be a colouring pack');
+if (!/journal/i.test(hopeTeen?.body || '')) throw new Error('teen printable should be a journal');
+if (hopeYoung.body === hopeTeen.body) throw new Error('printable ages must differ');
+const feastYoung = calendar.feastActivities.find((item) => item.ageGroup === '2-4' && item.feastId === 'therese');
+const feastTeen = calendar.feastActivities.find((item) => item.ageGroup === '15-18' && item.feastId === 'therese');
+if (!feastYoung || !feastTeen || feastYoung.body === feastTeen.body) throw new Error('feast ages must differ');
+for (const age of ages) {
+  const quizzes = read('quizzes.json').filter((quiz) => quiz.ageGroup === age);
+  assert.equal(quizzes.length, 104, `quizzes ${age}`);
+}
+const teenQuiz = read('quizzes.json').find((quiz) => quiz.ageGroup === '15-18' && /faith/i.test(quiz.theme));
+const blob = JSON.stringify(teenQuiz?.questions || []);
+if (/donut|coffee|joked/i.test(blob)) throw new Error('teen quiz still has joke choices');
+const youngQuiz = read('quizzes.json').find((quiz) => quiz.ageGroup === '2-4' && quiz.theme === 'Sign of the Cross');
+const olderQuiz = read('quizzes.json').find((quiz) => quiz.ageGroup === '15-18' && quiz.theme === 'Sign of the Cross');
+const middleQuiz = read('quizzes.json').find((quiz) => quiz.ageGroup === '8-11' && quiz.theme === 'Sign of the Cross');
+if (!youngQuiz || !olderQuiz || !middleQuiz) throw new Error('sign of the cross quiz missing');
+if (youngQuiz.questions[0].prompt === olderQuiz.questions[0].prompt) throw new Error('teen quiz repeats the toddler prompt');
+if (!/classmate|challenge|Exam|Worksheet/i.test(olderQuiz.questions.map((question) => question.prompt).join(' '))) {
+  throw new Error('teen quiz did not change the task');
+}
+if (!middleQuiz.puzzle) throw new Error('ages 8–11 should keep a puzzle');
+if (olderQuiz.puzzle) throw new Error('ages 15–18 should not unscramble as the main quiz');
 
 const palm = calendar.years.find((year) => year.meta.sundayCycle === 'A').sundays.find((sunday) => sunday.id === 'palm-sunday-2026');
 if (palm?.readings?.procession !== 'Mt 21:1-11') throw new Error(`palm procession ${palm?.readings?.procession}`);

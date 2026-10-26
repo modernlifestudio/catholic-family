@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Heaven",
   "theme": "Heaven",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Heaven is life with the",
+      "prompt": "Exam question on Heaven. Heaven is life with the Choose the answer you could show a catechist.",
       "choices": [
-        "Holy Trinity",
-        "internet",
         "money",
-        "fame"
+        "a symbol with no further meaning",
+        "Holy Trinity",
+        "optional for Catholics"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Exam question on Heaven. Blessed see God in beatific Choose the answer you could show a catechist.",
+      "choices": [
+        "vision",
+        "confusion",
+        "argument",
+        "nightmare"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Blessed see God in beatific",
+      "prompt": "Study note on Heaven. Which line matches the Church’s teaching?",
       "choices": [
-        "vision",
-        "confusion",
-        "nightmare",
-        "argument"
+        "Holy Trinity",
+        "money",
+        "a symbol with no further meaning",
+        "optional for Catholics"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Heaven”? The verse stays in the Bible.",
+      "choices": [
+        "Jn 14:2-3",
+        "Jn 20:1-9",
+        "Mt 6:1-18",
+        "Mt 6:14-15"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ORYGL",
-    "answer": "GLORY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 14:2-3"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Heaven for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Heaven for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

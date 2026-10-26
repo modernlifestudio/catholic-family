@@ -19,10 +19,10 @@
     {
       "prompt": "'Hallowed' means:",
       "choices": [
-        "hollow",
-        "made fun of",
+        "a mood",
+        "a talent",
         "holy / honored as holy",
-        "hungry"
+        "a preference"
       ],
       "answer_index": 2,
       "type": "multiple_choice"

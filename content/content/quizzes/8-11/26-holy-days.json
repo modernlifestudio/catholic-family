@@ -9,9 +9,9 @@
       "prompt": "Christmas is a holy day celebrating",
       "choices": [
         "Jesus' birth",
-        "Halloween",
-        "summer",
-        "taxes"
+        "a symbol with no further meaning",
+        "optional for Catholics",
+        "the Father alone"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

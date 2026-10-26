@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Particular Judgment",
   "theme": "Particular Judgment",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "At death we face particular",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Particular Judgment, answer them. At death we face particular",
       "choices": [
         "judgment",
-        "vacation",
-        "party",
-        "void"
+        "void",
+        "a mood",
+        "a talent"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Christ is the just",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Particular Judgment, answer them. Christ is the just",
       "choices": [
         "Judge",
-        "hobby",
-        "accident",
-        "myth"
+        "Peace",
+        "myth",
+        "accident"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Particular Judgment. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "void",
+        "judgment",
+        "a mood",
+        "a talent"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Particular Judgment” in this library? Do not copy the verse.",
+      "choices": [
+        "Jn 6:51",
+        "Heb 9:27",
+        "Lk 1:28",
+        "Mk 14:32-42"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: DGEJU",
-    "answer": "JUDGE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Heb 9:27"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Particular Judgment for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Particular Judgment for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

@@ -8,10 +8,10 @@
     {
       "prompt": "In Confession we tell sins to the priest who acts in the person of:",
       "choices": [
-        "a coach",
+        "Peace",
         "Christ",
-        "a judge only",
-        "a king"
+        "Creed",
+        "Gloria"
       ],
       "answer_index": 1,
       "type": "multiple_choice"

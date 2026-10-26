@@ -3,36 +3,43 @@
   "age_group": "12-14",
   "title": "Quiz: Communion of Saints",
   "theme": "Communion of Saints",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Saints in heaven ____ for us.",
+      "prompt": "Worksheet on Communion of Saints. Finish the sentence in the Church’s terms: Saints in heaven ____ for us.",
       "choices": [
-        "charge money",
+        "a mood",
         "intercede / pray",
-        "forget us",
-        "compete"
+        "a talent",
+        "a preference"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "All Saints Day is:",
+      "prompt": "Exam question on Communion of Saints. All Saints Day is: Choose the answer you could show a catechist.",
       "choices": [
+        "Aug 1",
         "Nov 1",
-        "Dec 25",
-        "Feb 14",
-        "Aug 1"
+        "a symbol with no further meaning",
+        "Dec 25"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Communion of Saints. Which line matches the Church’s teaching?",
+      "choices": [
+        "a preference",
+        "a talent",
+        "intercede / pray",
+        "a mood"
+      ],
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Communion of Saints for ages 12-14."
+  "body": "Worksheet quiz on Communion of Saints for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

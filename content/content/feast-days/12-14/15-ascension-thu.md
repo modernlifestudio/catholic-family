@@ -10,18 +10,17 @@ ccc_refs: ["1168-1173"]
 sources: ["USCCB Liturgical Calendar 2027","General Roman Calendar","USCCB calendars 2026, 2027, and 2028 where the date moves"]
 review_status: "approved_draft"
 ---
-
-# Feast Day Activity: ascension-thu
+# The Ascension (Thursday)
 
 USCCB dates: Year A 2026-05-14; Year B 2027-05-06; Year C 2028-05-25.
 
 ## For Ages 12–14
-1. Offer the work as a conversation, not a worksheet to be graded.
-2. Name the hard part of the theme honestly, without graphic detail and without sarcasm.
-3. Ask what they think the Church is protecting, then listen before you correct.
-4. Agree one private act for the week. Do not announce it to siblings.
+Discuss why obedience to a local calendar is part of being Catholic, not a quirk.
+
+## Prayer
+Close with the Act of Contrition (simple) or the Evening prayer already in the prayer library. Do not invent a new text.
 
 ## Keep
-Use the prayer texts already in the library. If this feast remembers a martyr, say that they died for Christ and omit wounds and blood, especially under age 12.
+Use prayers already in the library. Do not paste a new text.
 
-England & Wales may keep a different obligation or transfer. The dates above are the U.S. calendar.
+England and Wales may keep a different obligation or transfer. The dates in this file follow the U.S. calendar.

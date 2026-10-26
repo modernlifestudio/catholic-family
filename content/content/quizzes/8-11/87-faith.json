@@ -9,9 +9,9 @@
       "prompt": "Faith believes what God has",
       "choices": [
         "revealed",
-        "joked",
-        "hidden forever",
-        "never spoken"
+        "invented",
+        "guessed",
+        "withheld"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -20,9 +20,9 @@
       "prompt": "Faith is a theological",
       "choices": [
         "virtue",
-        "sport",
-        "app",
-        "tax"
+        "a mood",
+        "a talent",
+        "a preference"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

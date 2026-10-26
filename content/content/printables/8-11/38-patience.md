@@ -11,23 +11,20 @@ ccc_refs: ["1832"]
 sources: ["shared/virtues.json","Age adaptation of the shared printable outline"]
 review_status: "approved_draft"
 ---
-
 # Patience — Ages 8–11
 
-Week 38. Citation to read, not a quotation pasted here: Mk 4:26-29. Catechism: 1832.
+Week 38. Citation to read in a Bible, not a quotation pasted here: Mk 4:26-29. Catechism: 1832.
 
-This sheet is only for Ages 8–11. It is not a copy of the other age bands.
+This pack is only for Ages 8–11. The other ages receive a different kind of page for the same virtue.
 
-## Before you begin
-1. Read the scripture citation aloud from a Bible. Do not ask the child to invent the verse.
-2. Give a five-minute task with a clear finish: three sentences, one picture, or one list.
-3. Invite a question and say when you do not know. Look it up later in the Catechism number cited here.
-4. Connect the task to Sunday Mass in a single concrete way.
+## The sheet
+A puzzle worksheet, not a colouring page. Three lines to match: what Patience is, where I saw it, what I will do. A reference line for the citation Mk 4:26-29, copied as a reference only.
 
-## The page
-Three boxes: what Patience is, where I saw it, what I will do. Copy the citation Mk 4:26-29 as a reference line, not as a memory verse you invent.
+## How to use it
+Five minutes. Read the citation from a Bible in the house. Connect one line to Sunday Mass.
+
+## Do not
+Do not hand them a toddler colouring plate as the main work.
 
 ## Close
-Name one practice of Patience before next Sunday. End with a Glory Be from the prayer library.
-
-Art is not included. This is a text outline for a parent to print.
+Close with the Glory Be from the prayer library, then one intention the child names in a single sentence.

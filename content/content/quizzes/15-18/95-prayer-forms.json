@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Forms of Prayer",
   "theme": "Forms of Prayer",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Thanksgiving and praise are forms of",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Forms of Prayer, answer them. Thanksgiving and praise are forms of",
+      "choices": [
+        "a mood",
+        "a talent",
+        "prayer",
+        "a preference"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Forms of Prayer, answer them. Highest prayer of the Church is",
+      "choices": [
+        "Creed",
+        "Eucharist",
+        "argument",
+        "Peace"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Forms of Prayer. Which line would you say, and then be willing to look up?",
       "choices": [
         "prayer",
-        "sports",
-        "taxes",
-        "shopping"
+        "a talent",
+        "a preference",
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Highest prayer of the Church is",
+      "prompt": "Mass prep. Which citation belongs to “Forms of Prayer” in this library? Do not copy the verse.",
       "choices": [
-        "Eucharist",
-        "games",
-        "argument",
-        "gossip"
+        "Ps 95",
+        "Mk 13:33-37",
+        "Eph 5:25-27",
+        "Ex 20:13"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: AYPR",
-    "answer": "PRAY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ps 95"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Forms of Prayer for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Forms of Prayer for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

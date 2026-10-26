@@ -11,7 +11,7 @@ export default function Paywall() {
       <Banner text="This build does not contact the App Store. Prices are configuration, and Premium here is a local flag for demos and review." />
       <Card>
         <AppText variant="heading">Free</AppText>
-        <AppText>Early stories and saint notes, eight basic prayers, two quizzes for each age, four games, the Advent and Lent samples, four parent guides, and the first printable outline.</AppText>
+        <AppText>Early stories and saint notes, eight basic prayers, two quizzes for each age, four games, the Advent and Lent samples, four parent guides, and the first printable pack.</AppText>
         <AppText variant="small">Privacy, deletion, and parental controls are never locked.</AppText>
       </Card>
       <Card>

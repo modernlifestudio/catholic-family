@@ -20,8 +20,8 @@ export default function GospelScreen() {
   return (
     <Reader
       kicker={`${mass.date} · ${mass.color}`}
-      title={mass.title}
-      body={mass.body}
+      title={mass.title.replace(/^Mass Companion:\s*/i, '')}
+      body={mass.body.replace(/^#\s+[^\n]+\n+/, '')}
       locked={locked}
       saved={saved({ kind: 'gospel', id: mass.id })}
       onToggleSaved={() => toggleSaved({ kind: 'gospel', id: mass.id })}

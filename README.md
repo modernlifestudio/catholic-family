@@ -52,19 +52,19 @@ Three USCCB Sunday cycles are included. **Year A** is 30 November 2025 – 22 No
 
 Mass companions, printables, parent guides, feast-day activities, season practices, and monthly challenges each have a page for every age band. Shared Year B masters stay in the library. Home and the lists prefer the page for the active child. See `CONTENT_STATUS.md` for the counts.
 
-Most entries are `approved_draft` and still need human theological review. A few seasonal and Mass items are marked `verified` in the files. The app shows that label. It does not treat draft text as official Church teaching.
+Most entries are `approved_draft` and still need human theological review. Year B Mass companions stay `verified`. Settings can show the review label. Children’s pages do not. The app does not treat draft text as official Church teaching.
 
 ## What this version does
 
 - Welcome, local sign-up and sign-in, and onboarding (country defaults to the United Kingdom, English library, children by display name and age band, goals, session length, reminder preference).
 - Several child profiles on one family account. Switch child or choose Everyone (youngest reading level).
-- Tabs: Home, Discover, Calendar, My Family, Parent Hub.
+- Tabs: Home, Games, Prayers, Resources, and More. Calendar, family, parent tips, and search stay in the app.
 - Home daily plan from the catalog: season, roster saint, weekly saint story, prayer prompt, Mass companion, Bible story, virtue, discussion, quiz, printable, and a four-part completion mark. No streaks.
 - Discover search and libraries for Sunday Mass (the active cycle and age), stories, saints, prayers, games, printables, and parent guides.
-- Games: library quizzes, Who am I?, memory cards, Bible-story order, saint matching, a liturgical quiz, and symbol cards. Clues and pairs use roster fields only.
+- Games follow the child’s age. Ages 2–4 and 5–7 get colouring, matching, and short order games. Ages 8–11 get memory, story order, and a name puzzle. Ages 12–14 and 15–18 get virtue scenarios, citation quizzes, Mass prep, reflection cards, and a prayer journal, not colouring. Clues and pairs use roster fields only.
 - Calendar month, seasons, Sundays, major feasts, feast activities, and monthly challenges. Advent and Lent programmes are the open samples.
 - Sunday Mass companion reader.
-- Printable preview. There are no illustrated PDF files in the library. The app builds a PDF (or a browser print view) from the outline.
+- Printable packs by age. Ages 2–4 and 5–7 print an original colouring or trace plate. Ages 8–11 print a puzzle sheet. Ages 12–14 print a worksheet. Ages 15–18 print a prayer journal. “Make a PDF” builds that pack in the browser or as a file.
 - Favourites, in-progress and completed marks, and morning, mealtime, and bedtime prayer lists. Stored on the device.
 - Paywall with **£29.99 / year** and **£4.99 / month** (see `src/config/subscription.ts`). Premium is a local flag. Settings can turn the demo on. Privacy, deletion, notifications, and content-access controls are not locked.
 - Parent assistant that searches the library and uses guided templates. It does not call a language model.
@@ -89,7 +89,7 @@ Nothing below is required to run the demo.
 
 ## Known limits
 
-- One liturgical year, and it follows the USCCB file. England & Wales obligations are not calculated. The calendar screen says so.
+- Three USCCB Sunday cycles are included. England & Wales obligations are not calculated. The calendar screen says so. Scripture is cited, not pasted.
 - Prayer “shelves” (Morning, Marian, Lent, and the rest) are browsing groups added by the catalog script. They are not a ranking from the Church.
 - Story shelves (Old Testament, Life of Jesus, Mary, Apostles, Saints, Virtues) are labels on ids already in the roster. There is no separate illustrated set for angels, Church history, or sacraments; those themes appear in prayers, quizzes, and parent guides.
 - Nicene Creed text in the library points families to the Roman Missal instead of reproducing it.

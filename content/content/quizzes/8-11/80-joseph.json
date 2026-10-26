@@ -9,9 +9,9 @@
       "prompt": "Joseph is patron of the universal",
       "choices": [
         "Church",
-        "weather",
-        "internet",
-        "olympics"
+        "Peace",
+        "Creed",
+        "Gloria"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -22,7 +22,7 @@
         "foster father",
         "enemy",
         "stranger",
-        "tax man"
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

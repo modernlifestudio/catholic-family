@@ -9,9 +9,9 @@
       "prompt": "Hell is separation from",
       "choices": [
         "God",
-        "homework",
-        "sports",
-        "weather"
+        "Peace",
+        "Creed",
+        "Gloria"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -21,7 +21,7 @@
       "choices": [
         "freedom",
         "forced love",
-        "robots",
+        "a mood",
         "chance"
       ],
       "answer_index": 0,

@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Mary Mother of God",
   "theme": "Mary Mother of God",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mother of God protects truth about",
+      "prompt": "Exam question on Mary Mother of God. Mother of God protects truth about Choose the answer you could show a catechist.",
       "choices": [
-        "Jesus",
-        "weather",
-        "sports",
-        "taxes"
+        "Peace",
+        "Creed",
+        "Gloria",
+        "Jesus"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Theotokos means God-",
+      "prompt": "Exam question on Mary Mother of God. Theotokos means God- Choose the answer you could show a catechist.",
       "choices": [
-        "bearer",
         "denier",
+        "bearer",
         "forgetter",
         "builder"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Mary Mother of God. Which line matches the Church’s teaching?",
+      "choices": [
+        "Creed",
+        "Gloria",
+        "Jesus",
+        "Peace"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Mary Mother of God”? The verse stays in the Bible.",
+      "choices": [
+        "Mt 5:7",
+        "Ex 20:13",
+        "Rom 6:3-4",
+        "Lk 1:43"
+      ],
+      "answer_index": 3,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: RYMA",
-    "answer": "MARY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Lk 1:43"
   ],
@@ -46,5 +64,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Mary Mother of God for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Mary Mother of God for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

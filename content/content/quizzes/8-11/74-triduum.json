@@ -9,7 +9,7 @@
       "prompt": "Triduum includes Thursday, Friday, and",
       "choices": [
         "Easter Vigil",
-        "Halloween",
+        "a symbol with no further meaning",
         "Ash Wednesday",
         "Pentecost only"
       ],
@@ -21,7 +21,7 @@
       "choices": [
         "Last Supper",
         "census",
-        "Olympics",
+        "a symbol with no further meaning",
         "harvest"
       ],
       "answer_index": 0,

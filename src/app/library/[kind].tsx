@@ -1,5 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Ionicons } from '@expo/vector-icons';
 import { View } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
@@ -7,7 +7,9 @@ import { feastActivities, guides, massCompanions, prayers, printables, quizzes, 
 import { AGE_LABELS, itemMatchesAge, preferAgeItems } from '../../logic/age';
 import { formatFeastDate, formatLong, localIso } from '../../logic/dates';
 import { familyYear } from '../../logic/family';
-import { displayFeastName, printableTitle, sheetKind, topicLabel } from '../../logic/present';
+import { gameLineup } from '../../logic/lineup';
+import { displayFeastName, printableTitle, topicLabel } from '../../logic/present';
+import { packKind } from '../../logic/sheets';
 import { colors } from '../../theme/tokens';
 import {
   gameLocked,
@@ -23,18 +25,6 @@ import { useFamily } from '../../state/FamilyContext';
 import type { AgeBand } from '../../content/types';
 import type { ContentAccess } from '../../logic/family';
 
-const GAME_KINDS = [
-  { id: 'match', title: 'Saints Match', body: 'Pair each saint with a care they are known for.' },
-  { id: 'bible', title: 'Bible Quiz', body: 'Put the Bible stories back in the order this library tells them.' },
-  { id: 'puzzle', title: 'Faith Puzzles', body: 'Unscramble a name from the calendar of the saints.' },
-  { id: 'colouring', title: 'Colouring Fun', body: 'Colour a cross, then keep a short prayer.' },
-  { id: 'who-am-i', title: 'Who am I?', body: 'Feast day, role, and patronage — nothing invented.' },
-  { id: 'memory', title: 'Memory cards', body: 'Match a saint’s name to a patronage.' },
-  { id: 'calendar', title: 'Church year', body: 'Questions from the liturgical quizzes for this age.' },
-  { id: 'symbols', title: 'Symbol cards', body: 'Church objects, sacraments, and colours.' },
-  { id: 'virtue', title: 'Virtue challenge', body: 'Practise the virtue already in this week’s plan.' },
-];
-
 export default function LibraryScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
   const { ageBand, family, isPremium } = useFamily();
@@ -44,7 +34,8 @@ export default function LibraryScreen() {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
   const [shelf, setShelf] = useState('All');
-  const [activity, setActivity] = useState<'All' | 'Colouring' | 'Crafts' | 'Worksheets'>('All');
+  const [activity, setActivity] = useState('All');
+  useEffect(() => setActivity('All'), [ageBand]);
   const needle = query.trim().toLowerCase();
 
   const title =
@@ -183,10 +174,10 @@ export default function LibraryScreen() {
 
       {kind === 'games' ? (
         <>
-          {GAME_KINDS.map((game) => (
-            <Card key={game.id} onPress={() => router.push({ pathname: '/game/[kind]', params: { kind: game.id } })}>
-              <RowTitle title={game.title} locked={gameLocked(game.id, isPremium)} />
-              <AppText variant="small">{game.body}</AppText>
+          {gameLineup(ageBand).map((game) => (
+            <Card key={game.kind} onPress={() => router.push({ pathname: '/game/[kind]', params: { kind: game.kind } })}>
+              <RowTitle title={game.title} locked={gameLocked(game.kind, isPremium)} />
+              <AppText variant="small">{game.subtitle}</AppText>
             </Card>
           ))}
           <AppText variant="heading">Quizzes for ages {ageBand}</AppText>
@@ -216,6 +207,20 @@ function RowTitle({ title, locked }: { title: string; locked: boolean }) {
   );
 }
 
+const PACK_LABEL: Record<string, string> = {
+  colouring: 'Colouring',
+  trace: 'Trace',
+  puzzle: 'Puzzle',
+  exam: 'Worksheet',
+  journal: 'Journal',
+};
+
+function filtersFor(age: AgeBand): string[] {
+  if (age === '2-4' || age === '5-7') return ['All', 'Colouring', 'Feast crafts'];
+  if (age === '8-11') return ['All', 'Puzzles', 'Feast days'];
+  return ['All', 'Worksheets', 'Journals', 'Feast days'];
+}
+
 function PrintableGrid({
   ageBand,
   access,
@@ -227,27 +232,35 @@ function PrintableGrid({
   ageBand: AgeBand;
   access: ContentAccess;
   needle: string;
-  activity: 'All' | 'Colouring' | 'Crafts' | 'Worksheets';
-  setActivity: (value: 'All' | 'Colouring' | 'Crafts' | 'Worksheets') => void;
+  activity: string;
+  setActivity: (value: string) => void;
   isPremium: boolean;
 }) {
   const sheets = preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber)).filter(
     (item) => !needle || `${item.title} ${item.theme}`.toLowerCase().includes(needle),
   );
   const feasts = preferAgeItems(feastActivities, ageBand, access, (item) => item.feastId);
-  const colouring = sheets.filter((item) => sheetKind(item.ageGroup) === 'colouring');
-  const worksheets = sheets.filter((item) => sheetKind(item.ageGroup) === 'worksheets');
+  const feastFilter = activity === 'Feast crafts' || activity === 'Feast days';
+  const visible = sheets.filter((item) => {
+    const kind = packKind(item.ageGroup);
+    if (activity === 'All' || feastFilter) return true;
+    if (activity === 'Colouring') return kind === 'colouring' || kind === 'trace';
+    if (activity === 'Puzzles') return kind === 'puzzle';
+    if (activity === 'Worksheets') return kind === 'exam';
+    if (activity === 'Journals') return kind === 'journal';
+    return true;
+  });
   return (
     <View style={{ gap: 12 }}>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-        {(['All', 'Colouring', 'Crafts', 'Worksheets'] as const).map((label) => (
+        {filtersFor(ageBand).map((label) => (
           <Chip key={label} label={label} selected={activity === label} onPress={() => setActivity(label)} />
         ))}
       </View>
       <AppText variant="small">
-        {sheets.length} printable activities for {AGE_LABELS[ageBand]}. Colouring sheets are for ages 2–4 and 5–7. Worksheets are for ages 8–18. Crafts are the {feasts.length} feast-day activities.
+        {sheets.length} packs for {AGE_LABELS[ageBand]}, plus {feasts.length} feast-day activities. {packKind(ageBand) === 'colouring' ? 'This age colours a plate.' : packKind(ageBand) === 'trace' ? 'This age traces a word and draws.' : packKind(ageBand) === 'puzzle' ? 'This age gets puzzle sheets, not a colouring book.' : packKind(ageBand) === 'exam' ? 'This age gets worksheets and discussion sheets.' : 'This age gets prayer journals and exam-style sheets. No colouring pages.'}
       </AppText>
-      {activity === 'Crafts' ? (
+      {feastFilter ? (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
           {feasts.map((feast) => {
             const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
@@ -263,16 +276,9 @@ function PrintableGrid({
             );
           })}
         </View>
-      ) : null}
-      {activity === 'Colouring' && colouring.length === 0 ? (
-        <AppText>Colouring pages in this library are written for ages 2–4 and 5–7. Open Worksheets for {AGE_LABELS[ageBand]}, or change the child’s age.</AppText>
-      ) : null}
-      {activity === 'Worksheets' && worksheets.length === 0 ? (
-        <AppText>Worksheets in this library are written for ages 8–11, 12–14, and 15–18. Open Colouring for {AGE_LABELS[ageBand]}, or change the child’s age.</AppText>
-      ) : null}
-      {activity !== 'Crafts' ? (
+      ) : (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
-          {(activity === 'Colouring' ? colouring : activity === 'Worksheets' ? worksheets : sheets).map((item) => {
+          {visible.map((item) => {
             const locked = printableLocked(item.weekNumber, isPremium);
             return (
               <Card
@@ -281,7 +287,7 @@ function PrintableGrid({
                 style={{ width: '48%', flexGrow: 1, flexBasis: '46%', minHeight: 128 }}
               >
                 <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-                  <AppText variant="label">{sheetKind(item.ageGroup) === 'colouring' ? 'Colouring' : 'Worksheet'}</AppText>
+                  <AppText variant="label">{PACK_LABEL[packKind(item.ageGroup)] ?? 'Sheet'}</AppText>
                   <Ionicons name="download-outline" size={20} color={colors.ink} />
                 </View>
                 <AppText variant="heading">{printableTitle(item.title) || item.theme}</AppText>
@@ -290,7 +296,7 @@ function PrintableGrid({
             );
           })}
         </View>
-      ) : null}
+      )}
     </View>
   );
 }

@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Holy Orders",
   "theme": "Holy Orders",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Orders configures a man to Christ the",
+      "prompt": "Exam question on Holy Orders. Holy Orders configures a man to Christ the Choose the answer you could show a catechist.",
       "choices": [
+        "celebrity",
         "Priest",
         "athlete",
-        "celebrity",
         "hobbyist"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Exam question on Holy Orders. Degrees include bishop, priest, and Choose the answer you could show a catechist.",
+      "choices": [
+        "deacon",
+        "pilot",
+        "mayor",
+        "chef"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Degrees include bishop, priest, and",
+      "prompt": "Study note on Holy Orders. Which line matches the Church’s teaching?",
       "choices": [
-        "deacon",
-        "mayor",
-        "chef",
-        "pilot"
+        "hobbyist",
+        "celebrity",
+        "Priest",
+        "athlete"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Holy Orders”? The verse stays in the Bible.",
+      "choices": [
+        "Mt 1:20-21",
+        "Heb 5:1-4",
+        "Jn 20:22-23",
+        "Mk 1:1"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: DEROR",
-    "answer": "ORDER"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Heb 5:1-4"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Holy Orders for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Holy Orders for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

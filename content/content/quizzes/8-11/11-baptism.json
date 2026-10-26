@@ -9,9 +9,9 @@
       "prompt": "Baptism makes us:",
       "choices": [
         "members of the Church / children of God",
-        "popes",
+        "a mood",
         "angels",
-        "invisible"
+        "a talent"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -19,9 +19,9 @@
     {
       "prompt": "The ordinary minister of Baptism is a:",
       "choices": [
-        "only a parent",
+        "a mood",
         "bishop, priest, or deacon",
-        "only a saint",
+        "a talent",
         "teacher"
       ],
       "answer_index": 1,

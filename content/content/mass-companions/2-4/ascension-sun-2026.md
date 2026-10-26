@@ -13,25 +13,23 @@ ccc_refs: ["1168-1170"]
 sources: ["USCCB Liturgical Calendar 2026","https://www.usccb.org/resources/2026cal.pdf"]
 review_status: "approved_draft"
 ---
-
 # The Ascension of the Lord
 **Date:** 2026-05-17 (Sunday Year A)
-**Color:** white
+**Colour:** white
 **Lectionary:** 58
 ## Readings
 These are citations from the USCCB calendar, not the text of Scripture.
-1st: Acts 1:1-11 | 2nd: Eph 1:17-23 | Gospel: Mt 28:16-20
-The responsorial psalm is the one appointed in this Lectionary number. It is not reprinted here.
+First: Acts 1:1-11 · Second: Eph 1:17-23 · Gospel: Mt 28:16-20
+The responsorial psalm is the one appointed under Lectionary 58. It is not reprinted here.
 **Calendar note:** Most U.S. provinces transfer the Ascension to this Sunday. The ecclesiastical provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep the Ascension on Thursday and use the Seventh Sunday of Easter on this date (see the same USCCB calendar row).
-## For ages 2-4
-The Gospel citation is Mt 28:16-20. Listen for Jesus’ name. One sentence is enough.
-## Family activity
-Say “Alleluia” three times and ring a bell or clap softly. Keep the empty tomb as good news, not a frightening story.
-## Discuss
-- Can you show me how we make the Sign of the Cross?
-- What is one way our house can live this Sunday before next week?
+## For Ages 2–4
+The Gospel citation is Mt 28:16-20. Listen for Jesus’ name. One sentence from a parent is enough. Do not retell the passage.
+## At home after Mass
+Say “Alleluia” three times and clap softly or ring a bell. Keep the news glad.
+## Talk
+- Where did you see the church’s colour today?
+- Can you make the Sign of the Cross with me?
 ## Prayer
-Close with the Sign of the Cross and the Our Father from this app’s prayer library. Do not replace them with a newly written prayer.
+Close with the Sign of the Cross, hand over hand, from the prayer library. One Hail Mary only if the child is still willing.
 ## Calendar
-England & Wales holy days of obligation can differ from this USCCB listing. Confirm the obligation with your diocese.
-Most of the United States transfers the Ascension to Sunday. The provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep it on Thursday.
+England and Wales may keep a different obligation. These dates follow the USCCB calendar. Confirm a holy day with your diocese.

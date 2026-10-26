@@ -10,7 +10,7 @@
       "choices": [
         "Our Father",
         "weather report",
-        "cheer",
+        "a symbol with no further meaning",
         "nothing"
       ],
       "answer_index": 0,
@@ -21,7 +21,7 @@
       "choices": [
         "grace",
         "revenge",
-        "gossip",
+        "a mood",
         "pride"
       ],
       "answer_index": 0,

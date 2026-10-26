@@ -13,24 +13,22 @@ ccc_refs: ["524","1095"]
 sources: ["USCCB Liturgical Calendar 2028","https://www.usccb.org/resources/2028cal.pdf"]
 review_status: "approved_draft"
 ---
-
 # FOURTH SUNDAY OF ADVENT
 **Date:** 2027-12-19 (Sunday Year C)
-**Color:** violet
+**Colour:** violet
 **Lectionary:** 12
 ## Readings
 These are citations from the USCCB calendar, not the text of Scripture.
-1st: Mi 5:1-4a | 2nd: Heb 10:5-10 | Gospel: Lk 1:39-45
-The responsorial psalm is the one appointed in this Lectionary number. It is not reprinted here.
-## For ages 15-18
-Open a Catholic edition at Lk 1:39-45 (with Mi 5:1-4a and Heb 10:5-10). The citation is not reproduced here. Ask what question this Sunday leaves for an adult faith, and what the Church’s celebration of it protects.
-## Family activity
-Spend ten minutes with the Gospel citation and CCC 1324–1327 (the Eucharist as source and summit). Note one implication for study, work, or friendship. Bring a real question to a parent or a priest if you want to.
-## Discuss
-- What did we hear at Mass, in your own words?
-- What would you want a homily on this Sunday to face honestly?
+First: Mi 5:1-4a · Second: Heb 10:5-10 · Gospel: Lk 1:39-45
+The responsorial psalm is the one appointed under Lectionary 12. It is not reprinted here.
+## For Ages 15–18
+Open a Catholic edition at Lk 1:39-45, with Mi 5:1-4a and Heb 10:5-10. The text is not in this app. Ask what question an adult faith still has after the homily, and what this Sunday’s celebration protects.
+## At home after Mass
+A Mass-preparation card: Lectionary 12, the three citations, and one sentence on what an adult might bring to the Eucharist. Do not transcribe the readings. If a homily line seems to fight the Catechism number on this page, ask a priest rather than settling it in the car.
+## Talk
+- What question are you willing to take to a priest or a parent?
+- Where does this Sunday ask something of study, work, or friendship?
 ## Prayer
-Close with the Sign of the Cross and the Our Father from this app’s prayer library. Do not replace them with a newly written prayer.
+Close with a night examen in your own words: thanks, a failure you will not hide, a request for mercy. Then the Our Father from the prayer library.
 ## Calendar
-England & Wales holy days of obligation can differ from this USCCB listing. Confirm the obligation with your diocese.
-Most of the United States transfers the Ascension to Sunday. The provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep it on Thursday.
+England and Wales may keep a different obligation. These dates follow the USCCB calendar. Confirm a holy day with your diocese.

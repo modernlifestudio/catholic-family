@@ -9,9 +9,9 @@
       "prompt": "Mass opens with Sign of Cross and often",
       "choices": [
         "Penitential Act",
-        "sports",
-        "weather",
-        "credits"
+        "a symbol with no further meaning",
+        "optional for Catholics",
+        "the Father alone"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -20,8 +20,8 @@
       "prompt": "We confess sins before sacred",
       "choices": [
         "mysteries",
-        "gossip",
-        "ads",
+        "a mood",
+        "a talent",
         "nothing"
       ],
       "answer_index": 0,

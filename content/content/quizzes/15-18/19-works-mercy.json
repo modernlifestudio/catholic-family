@@ -3,36 +3,43 @@
   "age_group": "15-18",
   "title": "Quiz: Works of Mercy",
   "theme": "Works of Mercy",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Feeding the hungry is a ____ work of mercy.",
+      "prompt": "A classmate calls this a children’s version of Works of Mercy. Finish it in language you would defend: Feeding the hungry is a ____ work of mercy.",
       "choices": [
+        "a talent",
         "corporal",
-        "invisible",
         "optional myth",
-        "musical"
+        "a mood"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "A classmate calls this a children’s version of Works of Mercy. Finish it in language you would defend: Praying for the living and the dead is a ____ work of mercy.",
+      "choices": [
+        "spiritual",
+        "athletic",
+        "financial only",
+        "corporal"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Praying for the living and the dead is a ____ work of mercy.",
+      "prompt": "You are challenged on Works of Mercy. Which line would you say, and then be willing to look up?",
       "choices": [
         "corporal",
-        "spiritual",
-        "athletic",
-        "financial only"
+        "a talent",
+        "optional myth",
+        "a mood"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Works of Mercy for ages 15-18."
+  "body": "Discussion quiz on Works of Mercy for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

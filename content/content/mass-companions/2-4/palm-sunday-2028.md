@@ -13,26 +13,24 @@ ccc_refs: ["540","1438"]
 sources: ["USCCB Liturgical Calendar 2028","https://www.usccb.org/resources/2028cal.pdf"]
 review_status: "approved_draft"
 ---
-
 # PALM SUNDAY OF THE PASSION OF THE LORD
 **Date:** 2028-04-09 (Sunday Year C)
-**Color:** red
+**Colour:** red
 **Lectionary:** 38
 ## Readings
 These are citations from the USCCB calendar, not the text of Scripture.
-1st: Is 50:4-7 | 2nd: Phil 2:6-11 | Gospel: Lk 22:14—23:56 or 23:1-49
+First: Is 50:4-7 · Second: Phil 2:6-11 · Gospel: Lk 22:14—23:56 or 23:1-49
 Procession Gospel: Lk 19:28-40
-The responsorial psalm is the one appointed in this Lectionary number. It is not reprinted here.
+The responsorial psalm is the one appointed under Lectionary 38. It is not reprinted here.
 **Calendar note:** Procession Gospel is Lectionary 37.
-## For ages 2-4
-The Gospel tells of Jesus going to Jerusalem and of his suffering. With this age, do not describe the violence. A parent can say, “Jesus loves us, and on Sunday we walk with him.”
-## Family activity
-Put a small stone or a purple cloth on the prayer table. The child can bring it to the table as a sign of “we are getting ready.”
-## Discuss
-- Can you show me how we make the Sign of the Cross?
-- What is one way our house can live this Sunday before next week?
+## For Ages 2–4
+The Gospel citation is Lk 22:14—23:56 or 23:1-49. With young children, do not describe violence. A parent may say, “Jesus loves us, and we walk with him today.” The Passion text is not printed here.
+## At home after Mass
+Walk slowly to the prayer table. The child carries a small cross or a palm if you have one. No picture of suffering.
+## Talk
+- Where did you see the church’s colour today?
+- Can you make the Sign of the Cross with me?
 ## Prayer
-Close with the Sign of the Cross and the Our Father from this app’s prayer library. Do not replace them with a newly written prayer.
+Close with the Sign of the Cross, hand over hand, from the prayer library. One Hail Mary only if the child is still willing.
 ## Calendar
-England & Wales holy days of obligation can differ from this USCCB listing. Confirm the obligation with your diocese.
-Most of the United States transfers the Ascension to Sunday. The provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep it on Thursday.
+England and Wales may keep a different obligation. These dates follow the USCCB calendar. Confirm a holy day with your diocese.

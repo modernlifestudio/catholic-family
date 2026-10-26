@@ -17,6 +17,7 @@ import {
 import { AGE_LABELS, itemMatchesAge, preferAgeItems } from '../../logic/age';
 import { localIso } from '../../logic/dates';
 import { activeChild, familyYear } from '../../logic/family';
+import { packKind } from '../../logic/sheets';
 import { useFamily } from '../../state/FamilyContext';
 import { tiles } from '../../theme/tokens';
 
@@ -46,7 +47,7 @@ export default function ResourcesScreen() {
   ).length;
 
   const rows = [
-    { title: 'Printable activities', body: `${printableCount} sheets for ${AGE_LABELS[ageBand]}`, tint: tiles.printables, icon: 'printer' as const, href: '/library/printables' },
+    { title: 'Printable activities', body: `${printableCount} ${packKind(ageBand) === 'colouring' ? 'colouring packs' : packKind(ageBand) === 'trace' ? 'trace packs' : packKind(ageBand) === 'puzzle' ? 'puzzle sheets' : packKind(ageBand) === 'exam' ? 'worksheets' : 'prayer journals'} for ${AGE_LABELS[ageBand]}`, tint: tiles.printables, icon: 'printer' as const, href: '/library/printables' },
     { title: 'Feast-day activities', body: `${feastCount} celebrations for ${AGE_LABELS[ageBand]}`, tint: tiles.saint, icon: 'candle' as const, href: '/library/feasts' },
     { title: 'Parent guides', body: `${guideCount} age-by-age conversations`, tint: tiles.parent, icon: 'account-heart' as const, href: '/(tabs)/parent' },
     { title: 'Games and quizzes', body: `${quizCount} quizzes for ${AGE_LABELS[ageBand]}`, tint: tiles.games, icon: 'gamepad-variant' as const, href: '/(tabs)/games' },

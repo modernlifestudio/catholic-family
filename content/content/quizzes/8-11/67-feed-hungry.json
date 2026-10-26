@@ -11,7 +11,7 @@
         "mercy",
         "magic",
         "music",
-        "math"
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -21,7 +21,7 @@
       "choices": [
         "Jesus",
         "no one",
-        "Caesar",
+        "Peace",
         "self only"
       ],
       "answer_index": 0,

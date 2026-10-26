@@ -3,36 +3,43 @@
   "age_group": "12-14",
   "title": "Quiz: Holy Spirit",
   "theme": "Holy Spirit",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Holy Spirit came upon the Church at:",
+      "prompt": "Exam question on Holy Spirit. The Holy Spirit came upon the Church at: Choose the answer you could show a catechist.",
       "choices": [
+        "Ash Wednesday",
+        "Peace",
         "Christmas",
-        "Pentecost",
-        "Halloween",
-        "Ash Wednesday"
+        "Pentecost"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Confirmation seals us with the gift of the:",
+      "prompt": "Exam question on Holy Spirit. Confirmation seals us with the gift of the: Choose the answer you could show a catechist.",
       "choices": [
-        "Holy Spirit",
-        "internet",
-        "sports trophy",
-        "driver license"
+        "a symbol with no further meaning",
+        "optional for Catholics",
+        "driver license",
+        "Holy Spirit"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Holy Spirit. Which line matches the Church’s teaching?",
+      "choices": [
+        "Pentecost",
+        "Christmas",
+        "Ash Wednesday",
+        "Peace"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Holy Spirit for ages 12-14."
+  "body": "Worksheet quiz on Holy Spirit for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

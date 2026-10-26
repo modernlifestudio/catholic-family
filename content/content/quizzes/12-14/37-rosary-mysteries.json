@@ -6,14 +6,25 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Joyful Mysteries include the",
+      "prompt": "Exam question on Rosary Mysteries. The Joyful Mysteries include the Choose the answer you could show a catechist.",
       "choices": [
-        "Annunciation",
-        "Crucifixion only",
+        "none",
         "Pentecost only",
-        "none"
+        "Annunciation",
+        "Crucifixion only"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Rosary Mysteries. Which line matches the Church’s teaching?",
+      "choices": [
+        "Crucifixion only",
+        "none",
+        "Annunciation",
+        "Pentecost only"
+      ],
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
@@ -25,5 +36,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Rosary Mysteries"
+  "body": "Worksheet quiz on Rosary Mysteries for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "puzzle": null
 }

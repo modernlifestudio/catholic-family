@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Temperance",
   "theme": "Temperance",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Temperance moderates",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Temperance, answer them. Temperance moderates",
       "choices": [
-        "pleasures",
+        "charity",
         "prayer",
-        "hope",
-        "charity"
+        "pleasures",
+        "hope"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Temperance, answer them. Fasting trains",
+      "choices": [
+        "temperance",
+        "envy",
+        "greed",
+        "hatred"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Fasting trains",
+      "prompt": "You are challenged on Temperance. Which line would you say, and then be willing to look up?",
       "choices": [
-        "temperance",
-        "hatred",
-        "greed",
-        "envy"
+        "prayer",
+        "hope",
+        "pleasures",
+        "charity"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Temperance” in this library? Do not copy the verse.",
+      "choices": [
+        "Jn 16:33",
+        "Ti 2:11-12",
+        "Mt 5:7",
+        "Lk 1:28"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: BERSO",
-    "answer": "SOBER"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ti 2:11-12"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Temperance for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Temperance for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

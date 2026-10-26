@@ -13,25 +13,23 @@ ccc_refs: ["1168-1170"]
 sources: ["USCCB Liturgical Calendar 2026","https://www.usccb.org/resources/2026cal.pdf"]
 review_status: "approved_draft"
 ---
-
 # The Ascension of the Lord
 **Date:** 2026-05-17 (Sunday Year A)
-**Color:** white
+**Colour:** white
 **Lectionary:** 58
 ## Readings
 These are citations from the USCCB calendar, not the text of Scripture.
-1st: Acts 1:1-11 | 2nd: Eph 1:17-23 | Gospel: Mt 28:16-20
-The responsorial psalm is the one appointed in this Lectionary number. It is not reprinted here.
+First: Acts 1:1-11 · Second: Eph 1:17-23 · Gospel: Mt 28:16-20
+The responsorial psalm is the one appointed under Lectionary 58. It is not reprinted here.
 **Calendar note:** Most U.S. provinces transfer the Ascension to this Sunday. The ecclesiastical provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep the Ascension on Thursday and use the Seventh Sunday of Easter on this date (see the same USCCB calendar row).
-## For ages 5-7
-The Gospel citation is Mt 28:16-20. After Mass, ask what the child saw or heard. Do not retell the passage as if it were a quotation.
-## Family activity
-Draw one person or one object from the Gospel citation (Mt 28:16-20) after you have heard it. The drawing is the child’s, not a test.
-## Discuss
-- What did we hear at Mass, in your own words?
-- What is one way our house can live this Sunday before next week?
+## For Ages 5–7
+Before you leave home, say the Gospel citation once: Mt 28:16-20. After Mass, ask what the child saw. Do not turn their answer into a quotation of the reading.
+## At home after Mass
+On a half sheet, the child writes or copies only the Gospel citation (Mt 28:16-20) and draws one object in the liturgical colour white. The drawing is not a test and not a retelling.
+## Talk
+- Can you say the Gospel citation we practised (Mt 28:16-20)?
+- What will we do at home before next Sunday?
 ## Prayer
-Close with the Sign of the Cross and the Our Father from this app’s prayer library. Do not replace them with a newly written prayer.
+Close with the Hail Mary from the prayer library, said slowly enough for the child to join the last line.
 ## Calendar
-England & Wales holy days of obligation can differ from this USCCB listing. Confirm the obligation with your diocese.
-Most of the United States transfers the Ascension to Sunday. The provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep it on Thursday.
+England and Wales may keep a different obligation. These dates follow the USCCB calendar. Confirm a holy day with your diocese.

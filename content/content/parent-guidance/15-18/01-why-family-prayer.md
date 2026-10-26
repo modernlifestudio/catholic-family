@@ -9,19 +9,15 @@ ccc_refs: ["1666","2204-2206","2221-2231","2558-2565"]
 sources: ["CCC Part Four; CCC 1655-1658 Domestic Church","Age-specific parent coaching; approved_draft"]
 review_status: "approved_draft"
 ---
-
 # Why Family Prayer Matters
 
-For parents of Ages 15–18. The shared article remains in the library. This page changes the coaching, not the doctrine.
+For parents of Ages 15–18. The doctrine is the same at every age. The way you sit with them is not.
 
-## What to do at this age
+## Give them the sources
 Offer the Liturgy of the Hours or a night examen as an adult form, not a children’s prayer dressed up. Respect a request to pray some of it alone.
 
-## How to sit with them
-1. Give them the citation and the Catechism numbers. Trust them to read.
-2. Leave room for a real objection. Answer from the Church’s teaching, not from anxiety.
-3. Talk about vocation, friendship, and conscience (CCC 1776–1794) only as far as the theme requires.
-4. Do not force a share. Offer a priest, a catechist, or a parent as a next conversation.
+## When to stop talking
+Leave room for a real objection. Answer from the Church’s teaching, not from anxiety. If they ask for a priest, help them find one. It worked if they can name the Catechism numbers on this page and one choice they will make about Why Family Prayer Matters.
 
 ## Stay inside the Church’s teaching
-The Catechism numbers on the shared article still govern this page: 1666, 2204-2206, 2221-2231, 2558-2565. If a question goes past them, say so and ask a priest or catechist. This app does not replace them.
+The Catechism numbers on the shared article still govern this page: 1666, 2204-2206, 2221-2231, 2558-2565. If a question goes past them, say so and ask a priest or catechist. This page does not replace them.

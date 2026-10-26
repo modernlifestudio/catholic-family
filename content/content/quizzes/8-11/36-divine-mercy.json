@@ -10,8 +10,8 @@
       "choices": [
         "Second Sunday of Easter",
         "First Sunday of Advent",
-        "Halloween",
-        "never"
+        "a symbol with no further meaning",
+        "optional for Catholics"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

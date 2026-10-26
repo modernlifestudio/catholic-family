@@ -9,7 +9,6 @@ ccc_refs: ["1163-1173"]
 sources: ["Universal Norms on the Liturgical Year and the Calendar","USCCB calendars 2026, 2027, 2028"]
 review_status: "approved_draft"
 ---
-
 # Easter — Ages 12–14
 
 **Theme:** The Lord is risen
@@ -19,15 +18,12 @@ Dates from the USCCB calendars in this library:
 - Year B: 2027-03-28 to 2027-05-16
 - Year C: 2028-04-16 to 2028-06-04
 
-The sample dates on the shared season file (2027-03-28 → 2027-05-16) are Year B. Open the year in Settings to follow another cycle.
+## This age, this season
+One work of mercy each week of Easter, told to God and maybe one parent, not to a group chat.
 
-## Household practice
-1. Offer the work as a conversation, not a worksheet to be graded.
-2. Name the hard part of the theme honestly, without graphic detail and without sarcasm.
-3. Ask what they think the Church is protecting, then listen before you correct.
-4. Agree one private act for the week. Do not announce it to siblings.
+The other ages do not receive this same practice. Open the child’s age before you print or plan.
 
-## Each week
-Go to Sunday Mass. Read that Sunday’s Mass companion for this age. One virtue act. One traditional prayer from the library.
+## Each Sunday
+Go to Mass. Open that Sunday’s Mass companion for Ages 12–14. One virtue act. Close with the Act of Contrition (simple) or the Evening prayer already in the prayer library. Do not invent a new text.
 
-England & Wales may observe different obligations. These spans are the U.S. calendar.
+England and Wales may observe different obligations. These spans are the U.S. calendar.

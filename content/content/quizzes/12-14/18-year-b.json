@@ -3,36 +3,43 @@
   "age_group": "12-14",
   "title": "Quiz: Liturgical Year B",
   "theme": "Liturgical Year B",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "In Year B, Sundays often feature the Gospel of:",
+      "prompt": "Exam question on Liturgical Year B. In Year B, Sundays often feature the Gospel of: Choose the answer you could show a catechist.",
       "choices": [
-        "Matthew",
+        "Thomas",
         "Mark",
-        "only John always",
-        "Thomas"
+        "Matthew",
+        "only John always"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Our app year begins Advent:",
+      "prompt": "Exam question on Liturgical Year B. Our app year begins Advent: Choose the answer you could show a catechist.",
       "choices": [
         "2025",
-        "2026",
         "2030",
+        "2026",
         "2010"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Liturgical Year B. Which line matches the Church’s teaching?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "Thomas",
+        "only John always"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Liturgical Year B for ages 12-14."
+  "body": "Worksheet quiz on Liturgical Year B for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

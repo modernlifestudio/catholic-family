@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Paschal Mystery",
   "theme": "Paschal Mystery",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Paschal Mystery ends with the",
+      "prompt": "Exam question on Paschal Mystery. The Paschal Mystery ends with the Choose the answer you could show a catechist.",
       "choices": [
         "Resurrection",
-        "vacation",
-        "party",
-        "invention"
+        "Peace",
+        "invention",
+        "Creed"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "We celebrate it especially at",
+      "prompt": "Exam question on Paschal Mystery. We celebrate it especially at Choose the answer you could show a catechist.",
       "choices": [
-        "Mass",
         "mall",
-        "recess",
-        "nap"
+        "nap",
+        "Mass",
+        "recess"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Paschal Mystery. Which line matches the Church’s teaching?",
+      "choices": [
+        "Creed",
+        "Peace",
+        "invention",
+        "Resurrection"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Paschal Mystery”? The verse stays in the Bible.",
+      "choices": [
+        "1 Cor 15:3-4",
+        "Heb 11:1",
+        "Lk 4:16-21",
+        "Mt 28:19"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: TEREAS",
-    "answer": "EASTER"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "1 Cor 15:3-4"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Paschal Mystery for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Paschal Mystery for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

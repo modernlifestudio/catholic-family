@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Sacred Triduum",
   "theme": "Sacred Triduum",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Triduum includes Thursday, Friday, and",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Sacred Triduum, answer them. Triduum includes Thursday, Friday, and",
       "choices": [
+        "a symbol with no further meaning",
         "Easter Vigil",
-        "Halloween",
         "Ash Wednesday",
         "Pentecost only"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Holy Thursday recalls the",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Sacred Triduum, answer them. Holy Thursday recalls the",
       "choices": [
-        "Last Supper",
+        "harvest",
+        "a symbol with no further meaning",
         "census",
-        "Olympics",
-        "harvest"
+        "Last Supper"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Sacred Triduum. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "a symbol with no further meaning",
+        "Easter Vigil",
+        "Ash Wednesday",
+        "Pentecost only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Sacred Triduum” in this library? Do not copy the verse.",
+      "choices": [
+        "2 Mc 12:46",
+        "Ex 20:13",
+        "Jn 13:1-15",
+        "Jn 14:2-3"
+      ],
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: REETH",
-    "answer": "THREE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 13:1-15"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Sacred Triduum for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Sacred Triduum for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

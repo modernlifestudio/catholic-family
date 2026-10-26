@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Liturgical Year",
   "theme": "Liturgical Year",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgical year begins with",
+      "prompt": "Exam question on Liturgical Year. Liturgical year begins with Choose the answer you could show a catechist.",
       "choices": [
         "Advent",
-        "Halloween",
-        "summer",
-        "tax day"
+        "Peace",
+        "Creed",
+        "Gloria"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Ordinary Time focuses on Jesus",
+      "prompt": "Exam question on Liturgical Year. Ordinary Time focuses on Jesus Choose the answer you could show a catechist.",
       "choices": [
+        "a talent",
         "ministry",
-        "vacation",
-        "shopping",
-        "silence"
+        "silence",
+        "a mood"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Liturgical Year. Which line matches the Church’s teaching?",
+      "choices": [
+        "Creed",
+        "Peace",
+        "Advent",
+        "Gloria"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Liturgical Year”? The verse stays in the Bible.",
+      "choices": [
+        "Jn 20:22-23",
+        "Lk 4:16-21",
+        "Mt 25:41-46",
+        "Ex 20:8-11"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ARYE",
-    "answer": "YEAR"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Lk 4:16-21"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Liturgical Year for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Liturgical Year for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

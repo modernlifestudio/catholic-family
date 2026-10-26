@@ -3,36 +3,43 @@
   "age_group": "15-18",
   "title": "Quiz: Baptism",
   "theme": "Baptism",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism makes us:",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Baptism, answer them. Baptism makes us:",
       "choices": [
         "members of the Church / children of God",
-        "popes",
+        "a mood",
         "angels",
-        "invisible"
+        "a talent"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "The ordinary minister of Baptism is a:",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Baptism, answer them. The ordinary minister of Baptism is a:",
       "choices": [
-        "only a parent",
         "bishop, priest, or deacon",
-        "only a saint",
-        "teacher"
+        "teacher",
+        "a mood",
+        "a talent"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Baptism. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "angels",
+        "members of the Church / children of God",
+        "a talent",
+        "a mood"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Baptism for ages 15-18."
+  "body": "Discussion quiz on Baptism for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

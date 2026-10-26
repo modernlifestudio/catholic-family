@@ -2,8 +2,11 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Image, Pressable, View } from 'react-native';
 import { AppText, Button, Card, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
-import { bibleStories, planSource, quizzes, resolveCycle, saints, virtueLessons } from '../../content/catalog';
+import { bibleStories, discussions, planSource, quizzes, resolveCycle, saints, virtueLessons } from '../../content/catalog';
 import {
+  MASS_PARTS,
+  citationRound,
+  massOrderIsCorrect,
   matchRound,
   memoryDeck,
   mulberry32,
@@ -13,10 +16,11 @@ import {
   questionsFromQuizzes,
   seedFrom,
   shuffle,
+  virtueScene,
   whoAmIRound,
   type MemoryCard,
 } from '../../logic/games';
-import { plainMarkdown } from '../../logic/markdown';
+import { extractQuestions } from '../../logic/text';
 import { buildDayPlan } from '../../logic/plan';
 import { familyYear } from '../../logic/family';
 import { gameLocked } from '../../logic/premium';
@@ -47,28 +51,27 @@ export default function GameScreen() {
   if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title={kind === 'bible' ? 'Bible quiz' : 'Bible story order'} />;
   if (kind === 'match') return <Match key={seed} rng={rng} age={ageBand} />;
   if (kind === 'puzzle') return <FaithPuzzle key={seed} rng={rng} onNext={() => setRound(round + 1)} />;
-  if (kind === 'colouring') return <Colouring age={ageBand} />;
+  if (kind === 'colouring') {
+    if (ageBand === '12-14' || ageBand === '15-18') {
+      return (
+        <Screen back title="Colouring">
+          <EmptyState title="Not this age’s game" body="Colouring is for ages 2–4 and 5–7. Open citation practice, Mass prep, or a virtue scenario." />
+        </Screen>
+      );
+    }
+    return <Colouring age={ageBand} />;
+  }
+  if (kind === 'citation') return <Citation key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
+  if (kind === 'mass-prep') return <MassPrep key={seed} rng={rng} age={ageBand} />;
+  if (kind === 'journal') return <Journal age={ageBand} />;
+  if (kind === 'reflection') return <Reflection key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
   if (kind === 'calendar' || kind === 'symbols') return <QuestionGame key={seed} rng={rng} theme={kind === 'calendar' ? 'liturgical' : 'symbol'} age={ageBand} />;
   if (kind === 'virtue') {
     const date = family?.previewDate ?? localIso();
     const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
     const lesson = plan.virtueLesson ?? virtueLessons.find((item) => item.ageGroup === ageBand && item.weekNumber === 1);
-    return (
-      <Screen back title="Virtue challenge" kicker="From the virtue lessons">
-        {lesson ? (
-          <Card>
-            <AppText variant="heading">{lesson.title}</AppText>
-            <AppText>{plainMarkdown(lesson.body)}</AppText>
-            <Button
-              label="We practised this today"
-              onPress={() => family?.previewDate && markTask(family.previewDate, 'virtue')}
-            />
-          </Card>
-        ) : (
-          <EmptyState title="No lesson for this age" body="Open a library date in Settings, then come back." />
-        )}
-      </Screen>
-    );
+    const title = lesson?.title || plan.virtue?.title || 'this week’s virtue';
+    return <VirtuePlay age={ageBand} virtueTitle={title} onDone={() => family?.previewDate && markTask(family.previewDate, 'virtue')} />;
   }
   return (
     <Screen back title="Game">
@@ -426,6 +429,191 @@ function QuestionGame({ rng, theme, age }: { rng: () => number; theme: 'liturgic
         </>
       ) : null}
       {index >= questions.length ? <AppText>That is the end of this set.</AppText> : null}
+    </Screen>
+  );
+}
+
+function Citation({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: () => void }) {
+  const round = useMemo(() => citationRound(quizzes.filter((quiz) => quiz.ageGroup === age), rng), [age, rng]);
+  const [note, setNote] = useState<string | null>(null);
+  if (!round) {
+    return (
+      <Screen back title="Citation quiz">
+        <EmptyState title="Not enough citations" body="This age does not have enough scripture references on its quizzes yet." />
+      </Screen>
+    );
+  }
+  return (
+    <Screen back title="Citation quiz" kicker="The verse stays in the Bible">
+      <AppText variant="heading">{round.prompt}</AppText>
+      {round.choices.map((choice) => (
+        <Button
+          key={choice}
+          label={choice}
+          tone="secondary"
+          onPress={() => setNote(choice === round.answer ? 'Yes. That is the citation on the quiz.' : `The library cites ${round.answer}.`)}
+        />
+      ))}
+      {note ? <AppText>{note}</AppText> : null}
+      {note ? <Button label="Another theme" onPress={onNext} /> : null}
+    </Screen>
+  );
+}
+
+function MassPrep({ rng, age }: { rng: () => number; age: AgeBand }) {
+  const { family } = useFamily();
+  const date = family?.previewDate ?? localIso();
+  const plan = buildDayPlan(date, age, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
+  const gospel = plan.mass?.scriptureRefs?.[2] || plan.sunday?.readings?.gospel || '';
+  const [items, setItems] = useState(() => shuffle([...MASS_PARTS], rng));
+  const [message, setMessage] = useState<string | null>(null);
+  const [pickedGospel, setPickedGospel] = useState<string | null>(null);
+  const move = (index: number, delta: number) => {
+    const next = [...items];
+    const target = index + delta;
+    if (target < 0 || target >= next.length) return;
+    [next[index], next[target]] = [next[target], next[index]];
+    setItems(next);
+  };
+  const refs = (plan.mass?.scriptureRefs ?? []).filter(Boolean);
+  return (
+    <Screen back title="Mass prep" kicker="The shape of the Mass">
+      <AppText>Put the four principal parts in the order the Roman Rite keeps them.</AppText>
+      {items.map((item, index) => (
+        <Card key={item}>
+          <AppText variant="heading">
+            {index + 1}. {item}
+          </AppText>
+          <View style={{ flexDirection: 'row', gap: 8 }}>
+            <Button label="Up" tone="secondary" onPress={() => move(index, -1)} />
+            <Button label="Down" tone="secondary" onPress={() => move(index, 1)} />
+          </View>
+        </Card>
+      ))}
+      <Button
+        label="Check the order"
+        onPress={() => setMessage(massOrderIsCorrect(items) ? 'Yes. That is the order.' : 'Not yet. The Word comes before the Eucharist.')}
+      />
+      {message ? <AppText>{message}</AppText> : null}
+      {gospel && refs.length > 1 ? (
+        <Card>
+          <AppText variant="heading">Which citation is the Gospel this Sunday? The text is not here.</AppText>
+          {refs.map((ref) => (
+            <Button
+              key={ref}
+              label={ref}
+              tone="secondary"
+              onPress={() => setPickedGospel(ref === gospel ? 'Yes. That is the Gospel citation.' : `The Gospel citation is ${gospel}.`)}
+            />
+          ))}
+          {pickedGospel ? <AppText>{pickedGospel}</AppText> : null}
+        </Card>
+      ) : (
+        <AppText variant="small">Open a Sunday in the library to practise the Gospel citation for that Mass.</AppText>
+      )}
+    </Screen>
+  );
+}
+
+function Journal({ age }: { age: AgeBand }) {
+  const { family, markProgress } = useFamily();
+  const date = family?.previewDate ?? localIso();
+  const plan = buildDayPlan(date, age, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
+  const virtue = plan.virtue?.title || 'this week’s virtue';
+  const [line, setLine] = useState('');
+  const [kept, setKept] = useState(false);
+  const prompts =
+    age === '15-18'
+      ? [
+          `Where does ${virtue} ask something of work, study, or friendship?`,
+          'What will you not post about this?',
+          'What question would you take to a priest?',
+        ]
+      : [`Where is ${virtue} costly this week?`, 'What private act will you choose?', 'What will you not announce?'];
+  return (
+    <Screen back title="Prayer journal" kicker="Kept on this device">
+      {prompts.map((prompt) => (
+        <Card key={prompt}>
+          <AppText>{prompt}</AppText>
+        </Card>
+      ))}
+      <Field label="One honest line" value={line} onChangeText={setLine} placeholder="Write it here" />
+      <Button
+        label={kept ? 'Kept' : 'Keep this line'}
+        onPress={() => {
+          if (!line.trim()) return;
+          markProgress('journal', `${date}:${virtue}`, 'completed');
+          setKept(true);
+        }}
+      />
+      {kept ? <AppText variant="small">Saved with your progress on this device. It is not sent anywhere.</AppText> : null}
+    </Screen>
+  );
+}
+
+function Reflection({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: () => void }) {
+  const card = useMemo(() => {
+    const pool = discussions.filter((item) => item.ageGroup === age);
+    if (!pool.length) return null;
+    return pool[Math.floor(rng() * pool.length)] ?? null;
+  }, [age, rng]);
+  const questions = card ? extractQuestions(card.body) : [];
+  const [index, setIndex] = useState(0);
+  if (!card) {
+    return (
+      <Screen back title="Reflection">
+        <EmptyState title="No discussion for this age" body="The discussion library has no card for this band." />
+      </Screen>
+    );
+  }
+  const question = questions[index] ?? card.title.replace(/^Family Discussion:\s*/i, '');
+  const coaching =
+    age === '2-4'
+      ? 'One question. A parent answers with the child. Stop when they wander.'
+      : age === '5-7'
+        ? 'Let the child answer in one sentence. You hold the rest.'
+        : age === '8-11'
+          ? 'Five minutes. One question, then the citation if you have a Bible.'
+          : age === '12-14'
+            ? 'Talk it through. There is no score, and no need to perform the answer.'
+            : 'Say what you think. Then open the Catechism number on the card if you want a source.';
+  return (
+    <Screen back title={card.title.replace(/^Family Discussion:\s*/i, '')} kicker={`${index + 1} of ${Math.max(questions.length, 1)}`}>
+      <Card>
+        <AppText variant="heading">{question}</AppText>
+      </Card>
+      <AppText variant="small">{coaching}</AppText>
+      {questions.length > 1 ? (
+        <Button
+          label={index + 1 < questions.length ? 'Next question' : 'Another card'}
+          onPress={() => {
+            if (index + 1 < questions.length) setIndex(index + 1);
+            else onNext();
+          }}
+        />
+      ) : (
+        <Button label="Another card" onPress={onNext} />
+      )}
+    </Screen>
+  );
+}
+
+function VirtuePlay({ age, virtueTitle, onDone }: { age: AgeBand; virtueTitle: string; onDone: () => void }) {
+  const scene = virtueScene(age, virtueTitle);
+  const [note, setNote] = useState<string | null>(null);
+  return (
+    <Screen back title="Virtue scenario" kicker={virtueTitle}>
+      <AppText variant="heading">{scene.prompt}</AppText>
+      {scene.choices.map((choice) => (
+        <Button
+          key={choice.label}
+          label={choice.label}
+          tone="secondary"
+          onPress={() => setNote(choice.fit ? scene.note : 'That may be understandable. The virtue points another way.')}
+        />
+      ))}
+      {note ? <AppText>{note}</AppText> : null}
+      {note ? <Button label="We practised this" onPress={onDone} /> : null}
     </Screen>
   );
 }

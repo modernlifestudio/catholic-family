@@ -9,19 +9,15 @@ ccc_refs: ["1168-1173"]
 sources: ["Universal Norms on the Liturgical Year; CCC 1163-1173","Age-specific parent coaching; approved_draft"]
 review_status: "approved_draft"
 ---
-
 # Growing in Ordinary Time
 
-For parents of Ages 5–7. The shared article remains in the library. This page changes the coaching, not the doctrine.
+For parents of Ages 5–7. The doctrine is the same at every age. The way you sit with them is not.
 
-## What to do at this age
+## One job for the child
 One Gospel story a week from the app, the same night each week.
 
-## How to sit with them
-1. Tell the aim in one sentence before you begin.
-2. Let the child do the marking, coloring, or choosing. You hold the teaching.
-3. Ask only one question, and accept a short answer.
-4. End with a traditional prayer from the library, said slowly enough to join.
+## You hold the teaching
+They may choose, repeat, or draw one thing. Ask a single question and accept a short answer. It worked if they can do their one job without you explaining Growing in Ordinary Time as a doctrine.
 
 ## Stay inside the Church’s teaching
-The Catechism numbers on the shared article still govern this page: 1168-1173. If a question goes past them, say so and ask a priest or catechist. This app does not replace them.
+The Catechism numbers on the shared article still govern this page: 1168-1173. If a question goes past them, say so and ask a priest or catechist. This page does not replace them.

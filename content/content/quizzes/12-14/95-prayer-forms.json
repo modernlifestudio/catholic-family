@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Forms of Prayer",
   "theme": "Forms of Prayer",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Thanksgiving and praise are forms of",
+      "prompt": "Exam question on Forms of Prayer. Thanksgiving and praise are forms of Choose the answer you could show a catechist.",
       "choices": [
+        "a mood",
+        "a preference",
         "prayer",
-        "sports",
-        "taxes",
-        "shopping"
+        "a talent"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Highest prayer of the Church is",
+      "prompt": "Exam question on Forms of Prayer. Highest prayer of the Church is Choose the answer you could show a catechist.",
       "choices": [
+        "Creed",
         "Eucharist",
-        "games",
         "argument",
-        "gossip"
+        "Peace"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Forms of Prayer. Which line matches the Church’s teaching?",
+      "choices": [
+        "a talent",
+        "a mood",
+        "a preference",
+        "prayer"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Forms of Prayer”? The verse stays in the Bible.",
+      "choices": [
+        "Ps 95",
+        "Eph 5:25-27",
+        "Rev 12:1",
+        "Mt 1:20-21"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: AYPR",
-    "answer": "PRAY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ps 95"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Forms of Prayer for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Forms of Prayer for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

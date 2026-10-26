@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Year B / Mark",
   "theme": "Year B / Mark",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Year B Gospels often from",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Year B / Mark, answer them. Year B Gospels often from",
       "choices": [
         "Mark",
         "Thomas only",
-        "phone book",
-        "nowhere"
+        "Peace",
+        "Creed"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Advent 2026-2027 is Year",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Year B / Mark, answer them. Advent 2026-2027 is Year",
       "choices": [
-        "B",
         "Z",
         "X",
+        "B",
         "none"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Year B / Mark. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "Creed",
+        "Mark",
+        "Peace",
+        "Thomas only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Year B / Mark” in this library? Do not copy the verse.",
+      "choices": [
+        "Jn 14:2-3",
+        "Ex 20:16",
+        "Mk 1:1",
+        "Acts 2:1-11"
+      ],
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: RKMA",
-    "answer": "MARK"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mk 1:1"
   ],
@@ -43,5 +61,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Year B / Mark for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Year B / Mark for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

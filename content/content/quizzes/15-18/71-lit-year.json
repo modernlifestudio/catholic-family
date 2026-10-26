@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Liturgical Year",
   "theme": "Liturgical Year",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgical year begins with",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgical Year, answer them. Liturgical year begins with",
       "choices": [
+        "Peace",
         "Advent",
-        "Halloween",
-        "summer",
-        "tax day"
+        "Gloria",
+        "Creed"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgical Year, answer them. Ordinary Time focuses on Jesus",
+      "choices": [
+        "ministry",
+        "a talent",
+        "silence",
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Ordinary Time focuses on Jesus",
+      "prompt": "You are challenged on Liturgical Year. Which line would you say, and then be willing to look up?",
       "choices": [
-        "ministry",
-        "vacation",
-        "shopping",
-        "silence"
+        "Gloria",
+        "Advent",
+        "Creed",
+        "Peace"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Liturgical Year” in this library? Do not copy the verse.",
+      "choices": [
+        "Ex 20:14",
+        "Lk 4:16-21",
+        "Jn 1:14",
+        "Lk 1:43"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ARYE",
-    "answer": "YEAR"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Lk 4:16-21"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Liturgical Year for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Liturgical Year for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

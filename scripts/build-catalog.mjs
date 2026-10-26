@@ -624,7 +624,7 @@ function main() {
       virtues: virtuesJson.sources,
     },
     honesty: {
-      printables: 'Text outlines only. No PDF artwork files are in the library. The app can generate a print-ready PDF from the outline.',
+      printables: 'Each age has its own pack. Ages 2–4 and 5–7 print an original colouring or trace plate. Ages 8–11 print a puzzle sheet. Ages 12–14 print a worksheet. Ages 15–18 print a prayer journal. The plates are original marks, not third-party illustrations. Scripture is cited, not pasted.',
       niceneCreed: 'The Nicene Creed entry points families to the Roman Missal text rather than reproducing it.',
       theologicalReview: 'New Year A and Year C material, and the age-specific printables, guides, feasts, seasons, and monthly challenges, are approved_draft. Year B items keep the review status already in their files. Nothing here is a substitute for the Lectionary or the Catechism.',
       calendarScope: 'Sunday cycles A (30 Nov 2025 – 22 Nov 2026), B (29 Nov 2026 – 21 Nov 2027), and C (28 Nov 2027 – 26 Nov 2028) follow the USCCB calendars. Citations only; no NABRE text. Responsorial psalms are not stored. England & Wales obligations are not calculated. The Ascension is Thursday in Boston, Hartford, New York, Omaha, and Philadelphia, and Sunday elsewhere in the United States.',

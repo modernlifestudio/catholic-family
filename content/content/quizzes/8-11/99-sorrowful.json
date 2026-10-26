@@ -9,7 +9,7 @@
       "prompt": "Includes Agony in the",
       "choices": [
         "Garden",
-        "stadium",
+        "Peace",
         "market",
         "desert only"
       ],
@@ -20,8 +20,8 @@
       "prompt": "Meditate on Christs",
       "choices": [
         "Passion",
-        "vacation",
-        "jokes",
+        "Peace",
+        "Creed",
         "census"
       ],
       "answer_index": 0,

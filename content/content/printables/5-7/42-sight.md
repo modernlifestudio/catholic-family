@@ -11,23 +11,20 @@ ccc_refs: ["1151"]
 sources: ["shared/virtues.json","Age adaptation of the shared printable outline"]
 review_status: "approved_draft"
 ---
-
 # Spiritual Sight — Ages 5–7
 
-Week 42. Citation to read, not a quotation pasted here: Mk 10:46-52. Catechism: 1151.
+Week 42. Citation to read in a Bible, not a quotation pasted here: Mk 10:46-52. Catechism: 1151.
 
-This sheet is only for Ages 5–7. It is not a copy of the other age bands.
+This pack is only for Ages 5–7. The other ages receive a different kind of page for the same virtue.
 
-## Before you begin
-1. Tell the aim in one sentence before you begin.
-2. Let the child do the marking, coloring, or choosing. You hold the teaching.
-3. Ask only one question, and accept a short answer.
-4. End with a traditional prayer from the library, said slowly enough to join.
+## The sheet
+Trace the word Spiritual Sight. Colour the same plate if they want. One box says “I can do this” and the child draws a single action.
 
-## The page
-Trace the word Spiritual Sight. Draw one way to live it today. A single box: “I can do this.”
+## How to use it
+Tell the aim in one sentence. The child marks the page. You hold the teaching. Ask only one question.
+
+## Do not
+Do not grade the drawing. Do not treat colouring as the whole of an older child’s faith.
 
 ## Close
-Name one practice of Spiritual Sight before next Sunday. End with a Glory Be from the prayer library.
-
-Art is not included. This is a text outline for a parent to print.
+Close with the Hail Mary from the prayer library, said slowly enough for the child to join the last line.

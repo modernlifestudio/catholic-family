@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Church is Holy",
   "theme": "Church is Holy",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Church is holy because of",
+      "prompt": "Exam question on Church is Holy. The Church is holy because of Choose the answer you could show a catechist.",
       "choices": [
         "Christ",
+        "Peace",
         "our perfection",
-        "angels",
-        "robots"
+        "angels"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Holiness is",
+      "prompt": "Exam question on Church is Holy. Holiness is Choose the answer you could show a catechist.",
       "choices": [
         "possible by grace",
-        "impossible",
         "clergy only",
-        "a game"
+        "a mood",
+        "impossible"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Church is Holy. Which line matches the Church’s teaching?",
+      "choices": [
+        "Christ",
+        "our perfection",
+        "angels",
+        "Peace"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Church is Holy”? The verse stays in the Bible.",
+      "choices": [
+        "Eph 5:25-27",
+        "Ex 20:12",
+        "Ex 20:16",
+        "Mt 6:1-18"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: LYHO",
-    "answer": "HOLY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Eph 5:25-27"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Church is Holy for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Church is Holy for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

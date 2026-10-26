@@ -11,23 +11,20 @@ ccc_refs: ["2840-2845"]
 sources: ["shared/virtues.json","Age adaptation of the shared printable outline"]
 review_status: "approved_draft"
 ---
-
 # Forgiveness — Ages 5–7
 
-Week 26. Citation to read, not a quotation pasted here: Jn 20:22-23. Catechism: 2840-2845.
+Week 26. Citation to read in a Bible, not a quotation pasted here: Jn 20:22-23. Catechism: 2840-2845.
 
-This sheet is only for Ages 5–7. It is not a copy of the other age bands.
+This pack is only for Ages 5–7. The other ages receive a different kind of page for the same virtue.
 
-## Before you begin
-1. Tell the aim in one sentence before you begin.
-2. Let the child do the marking, coloring, or choosing. You hold the teaching.
-3. Ask only one question, and accept a short answer.
-4. End with a traditional prayer from the library, said slowly enough to join.
+## The sheet
+Trace the word Forgiveness. Colour the same plate if they want. One box says “I can do this” and the child draws a single action.
 
-## The page
-Trace the word Forgiveness. Draw one way to live it today. A single box: “I can do this.”
+## How to use it
+Tell the aim in one sentence. The child marks the page. You hold the teaching. Ask only one question.
+
+## Do not
+Do not grade the drawing. Do not treat colouring as the whole of an older child’s faith.
 
 ## Close
-Name one practice of Forgiveness before next Sunday. End with a Glory Be from the prayer library.
-
-Art is not included. This is a text outline for a parent to print.
+Close with the Hail Mary from the prayer library, said slowly enough for the child to join the last line.

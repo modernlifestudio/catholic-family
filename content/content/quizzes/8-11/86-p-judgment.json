@@ -9,8 +9,8 @@
       "prompt": "At death we face particular",
       "choices": [
         "judgment",
-        "vacation",
-        "party",
+        "a mood",
+        "a talent",
         "void"
       ],
       "answer_index": 0,
@@ -20,7 +20,7 @@
       "prompt": "Christ is the just",
       "choices": [
         "Judge",
-        "hobby",
+        "Peace",
         "accident",
         "myth"
       ],

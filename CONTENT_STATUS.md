@@ -71,19 +71,36 @@ Saint stories and profiles, Bible adaptations, the 365 × 5 prayer prompts, virt
 
 Year A and Year C citations were taken from the USCCB calendar PDFs and should be checked against the Lectionary book before anyone treats them as verified. The age coaching was written for this library and is not a substitute for a catechist or a priest.
 
+## Age differentiation
+
+The five bands do not share one activity with a new label.
+
+| Age | Games on the hub | Printable pack | Quizzes |
+| --- | --- | --- | --- |
+| 2–4 | Colouring, two-card match, two-choice “who is this?”, three-story order | Colouring plate | Short recall, two or three choices |
+| 5–7 | Match, story order, memory, colouring last and optional | Trace a word, then one drawing | Short recall |
+| 8–11 | Memory, story order, name puzzle, saints match. No colouring tile | Puzzle sheet | The same facts, without joke choices, plus an unscramble |
+| 12–14 | Virtue scenario, “who am I?”, citation quiz, Mass prep | Worksheet | Exam wording. Taught answer unchanged. Citation question when the file already names a scripture or a specific Catechism paragraph |
+| 15–18 | Reflection cards, prayer journal, citation quiz, Mass prep. The hub says there are no colouring pages | Prayer journal | A challenge to answer, then the citation. No word scramble |
+
+Parent guides keep one doctrine and change the coaching. Ages 2–4 are told to stay on the floor. Ages 15–18 are given the sources, including the seal of confession on the examination page. Feast activities, season practices, and monthly challenges are written separately for each age. Mass companions for Years A and C are written separately for each age. Year B companions stay `verified` and were not rewritten.
+
+Saint pages use an original mark: a letter, a symbol chosen from the saint’s name and patronage (a rose for Thérèse, a bird for Francis, keys for Peter), and a colour from the saint’s id. The caption says it is not a portrait. No third-party image is embedded, so there is no image licence to track.
+
+“Make a PDF” prints that age’s pack. Ages 2–4 and 5–7 get an original SVG plate. Older ages get lined prompts and no colouring plate.
+
 ## UI polish
 
 Stories, prayers, Mass companions, guides, feast activities, and printables go through a line-based Markdown renderer. Headings, lists, and emphasis become ordinary type. Front matter, horizontal rules, backticks, and lines that are only a `review_status` (or similar) key are not shown. The words “approved draft” stay in Settings and in Content preview. They are not on the children’s pages.
 
-The tab bar is Home, Games, Prayers, Resources, and More. The liturgical calendar, parent tips, family profiles, and library search are still in the app. Home opens with the six tiles from the mockup: Games, Prayers, Printable Resources, Saint of the Day, Liturgical Calendar, and Parent Tips. The hero photograph carries the line “Growing together in faith” in the interface, so the caption stays readable on the picture. Today’s plan, the Sunday cycle, and the child switcher sit with that home screen. Saint pages open with the shared window-of-light illustration, the feast date, a quotation when the profile has one, a short life, and Learn more.
-
-Each age band still has 52 printables, 24 parent guides, 30 feast-day activities, and 104 quizzes. Games, Resources, and Parent Tips filter by the open child’s age. Ages 2–4 and 5–7 see those sheets as colouring pages. Ages 8–11, 12–14, and 15–18 see them as worksheets. The Crafts filter is that age’s feast-day activities. Colouring Fun on the Games tab is an on-screen cross to colour, not a picture file.
+The tab bar is Home, Games, Prayers, Resources, and More. Home opens with the six tiles from the mockup. The hero carries “Growing together in faith”. Games, Resources, and Parent Tips follow the open child’s age. Reflection cards show one discussion question at a time. The daily plan names the sheet for that age (colouring pack, puzzle sheet, worksheet, or prayer journal) and keeps the Gospel as a citation.
 
 ## Remaining gaps
 
-- Printable files are still text outlines. There is no illustrated PDF and no separate colouring-page artwork. “Make a PDF” prints the outline.
-- Saint pages use one shared window of light. They do not pretend to be a portrait of a named saint.
-- Scripture is still cited, not pasted. The NABRE text is not in the app.
+- Scripture is cited, not pasted. The NABRE text is not in the app.
 - England and Wales obligations are not calculated.
-- Year A and Year C Mass pages, and the age-specific coaching, remain `approved_draft` in the files until a person reviews them.
+- Year A and Year C Mass pages, the age coaching, and the rewritten quizzes remain `approved_draft` until a person reviews them. The 260 Year B Mass companions stay `verified`.
+- Saint marks are original symbols, not portraits and not public-domain paintings. A named portrait would need its own licence check.
+- Shared printable masters at the root of `content/content/printables/` are still the older outlines. An age-matched child does not see them. All-ages access can.
 - A feast activity still names the sample date from the year it was written in, and asks you to confirm a transfer. That sentence is intentional.
+- Daily plans between 22 and 27 November 2027 sit outside every Sunday cycle. The screen says so.

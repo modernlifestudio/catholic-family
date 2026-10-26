@@ -8,7 +8,7 @@ import { AGE_LABELS, preferAgeItems } from '../../logic/age';
 import { localIso } from '../../logic/dates';
 import { activeChild, familyYear } from '../../logic/family';
 import { guideLocked } from '../../logic/premium';
-import { AGE_CARDS, topicLabel } from '../../logic/present';
+import { AGE_CARDS, parentStance, topicLabel } from '../../logic/present';
 import { sundayOnOrBefore } from '../../logic/plan';
 import { useFamily } from '../../state/FamilyContext';
 import { AppText, Banner, Card, LockDot, Screen, SearchField } from '../../components/ui';
@@ -84,6 +84,10 @@ export default function ParentScreen() {
           );
         })}
       </View>
+      <Card>
+        <AppText variant="label">How this age is coached</AppText>
+        <AppText>{parentStance(browse)}</AppText>
+      </Card>
       <YearSwitcher />
       <Card onPress={() => router.push('/assistant')}>
         <AppText variant="label">Ask the library</AppText>

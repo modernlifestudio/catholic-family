@@ -9,9 +9,9 @@
       "prompt": "Liturgical year begins with",
       "choices": [
         "Advent",
-        "Halloween",
-        "summer",
-        "tax day"
+        "Peace",
+        "Creed",
+        "Gloria"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -20,8 +20,8 @@
       "prompt": "Ordinary Time focuses on Jesus",
       "choices": [
         "ministry",
-        "vacation",
-        "shopping",
+        "a mood",
+        "a talent",
         "silence"
       ],
       "answer_index": 0,

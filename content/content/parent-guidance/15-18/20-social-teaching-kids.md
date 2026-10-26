@@ -9,19 +9,15 @@ ccc_refs: ["1700","2419-2425","2415-2418","2443-2449"]
 sources: ["CCC 1877-1948; 2401-2463; Compendium of the Social Doctrine of the Church","Age-specific parent coaching; approved_draft"]
 review_status: "approved_draft"
 ---
-
 # Catholic Social Teaching for Families
 
-For parents of Ages 15–18. The shared article remains in the library. This page changes the coaching, not the doctrine.
+For parents of Ages 15–18. The doctrine is the same at every age. The way you sit with them is not.
 
-## What to do at this age
+## Give them the sources
 Read CCC 2401–2463 on the human vocation and economic life if they are ready. Ask where your own household spends money.
 
-## How to sit with them
-1. Give them the citation and the Catechism numbers. Trust them to read.
-2. Leave room for a real objection. Answer from the Church’s teaching, not from anxiety.
-3. Talk about vocation, friendship, and conscience (CCC 1776–1794) only as far as the theme requires.
-4. Do not force a share. Offer a priest, a catechist, or a parent as a next conversation.
+## When to stop talking
+Leave room for a real objection. Answer from the Church’s teaching, not from anxiety. If they ask for a priest, help them find one. It worked if they can name the Catechism numbers on this page and one choice they will make about Catholic Social Teaching for Families.
 
 ## Stay inside the Church’s teaching
-The Catechism numbers on the shared article still govern this page: 1700, 2419-2425, 2415-2418, 2443-2449. If a question goes past them, say so and ask a priest or catechist. This app does not replace them.
+The Catechism numbers on the shared article still govern this page: 1700, 2419-2425, 2415-2418, 2443-2449. If a question goes past them, say so and ask a priest or catechist. This page does not replace them.

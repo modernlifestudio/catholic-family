@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Luminous Mysteries",
   "theme": "Luminous Mysteries",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Includes Wedding at",
+      "prompt": "Exam question on Luminous Mysteries. Includes Wedding at Choose the answer you could show a catechist.",
       "choices": [
-        "Cana",
-        "Jericho",
         "Babel",
+        "Jericho",
+        "Cana",
         "Eden dance"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Exam question on Luminous Mysteries. Proposed by St. John Paul Choose the answer you could show a catechist.",
+      "choices": [
+        "II",
+        "Peace",
+        "XXIII only",
+        "I only"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Proposed by St. John Paul",
+      "prompt": "Study note on Luminous Mysteries. Which line matches the Church’s teaching?",
       "choices": [
-        "II",
-        "I only",
-        "XXIII only",
-        "never"
+        "Eden dance",
+        "Jericho",
+        "Cana",
+        "Babel"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Luminous Mysteries”? The verse stays in the Bible.",
+      "choices": [
+        "Ex 20:16",
+        "Jn 2:1-11",
+        "2 Mc 12:46",
+        "Ex 20:12"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: GHTLI",
-    "answer": "LIGHT"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 2:1-11"
   ],
@@ -43,5 +61,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Luminous Mysteries for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Luminous Mysteries for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

@@ -11,23 +11,20 @@ ccc_refs: ["2083"]
 sources: ["shared/virtues.json","Age adaptation of the shared printable outline"]
 review_status: "approved_draft"
 ---
-
 # Love of God with Whole Heart — Ages 2–4
 
-Week 43. Citation to read, not a quotation pasted here: Mk 12:28-34. Catechism: 2083.
+Week 43. Citation to read in a Bible, not a quotation pasted here: Mk 12:28-34. Catechism: 2083.
 
-This sheet is only for Ages 2–4. It is not a copy of the other age bands.
+This pack is only for Ages 2–4. The other ages receive a different kind of page for the same virtue.
 
-## Before you begin
-1. Keep the time under three minutes. Sit on the floor so you are at the child’s height.
-2. Use one object they can touch: a candle you hold, a cross, or the page itself.
-3. Say one short true sentence. Do not ask them to explain a doctrine.
-4. Stop while they are still willing. The win is that prayer felt safe.
+## The sheet
+A colouring plate of a simple sacred shape, with the word “Love of God with Whole Heart” in large letters. One box is for a parent to write a word the child says. There is no scene of suffering.
 
-## The page
-A large word “Love of God with Whole Heart” to color. One box where the parent writes the child’s own words. No scary picture.
+## How to use it
+Sit on the floor. Offer two crayons. Stop while they are still willing. The win is a calm page, not a finished picture.
+
+## Do not
+Do not ask a toddler to explain Love of God with Whole Heart. Do not use this sheet with a teenager as if it were their work.
 
 ## Close
-Name one practice of Love of God with Whole Heart before next Sunday. End with a Glory Be from the prayer library.
-
-Art is not included. This is a text outline for a parent to print.
+Close with the Sign of the Cross, hand over hand, from the prayer library. One Hail Mary only if the child is still willing.

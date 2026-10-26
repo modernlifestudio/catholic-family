@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Feed the Hungry",
   "theme": "Feed the Hungry",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Feeding hungry is a corporal work of",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Feed the Hungry, answer them. Feeding hungry is a corporal work of",
       "choices": [
-        "mercy",
         "magic",
+        "mercy",
         "music",
-        "math"
+        "a mood"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Done to the least is done to",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Feed the Hungry, answer them. Done to the least is done to",
       "choices": [
-        "Jesus",
         "no one",
-        "Caesar",
-        "self only"
+        "self only",
+        "Jesus",
+        "Peace"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Feed the Hungry. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "a mood",
+        "magic",
+        "mercy",
+        "music"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Feed the Hungry” in this library? Do not copy the verse.",
+      "choices": [
+        "Ex 20:7",
+        "Mt 6:9-13",
+        "Mt 25:35",
+        "Ps 100"
+      ],
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ODFO",
-    "answer": "FOOD"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mt 25:35"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Feed the Hungry for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Feed the Hungry for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

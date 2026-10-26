@@ -26,7 +26,7 @@ export default function DiscoverScreen() {
     { title: 'Saints', body: 'Roster of 313 commemorations, with age-band profiles where the library has them.', href: '/library/saints' as const, count: saints.length },
     { title: 'Prayers', body: 'Traditional prayers from the shared prayer library.', href: '/library/prayers' as const, count: prayers.length },
     { title: 'Games and quizzes', body: 'Quizzes from the library, plus games built only from roster and story order.', href: '/library/games' as const, count: quizzes.filter((item) => itemMatchesAge({ ageGroup: item.ageGroup }, ageBand, access)).length },
-    { title: 'Printables', body: 'One outline for each virtue week, written for this age. Text only — no illustrated PDF is in the library.', href: '/library/printables' as const, count: preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber)).length },
+    { title: 'Printables', body: 'One pack for each virtue week, made for this age: colouring and crafts for the youngest, puzzle sheets for 8–11, worksheets and journals for teens.', href: '/library/printables' as const, count: preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber)).length },
     { title: 'Parent guides', body: 'The same topics, with coaching written for this age.', href: '/library/guides' as const, count: preferAgeItems(guides, ageBand, access, (item) => String(item.index)).length },
   ];
 

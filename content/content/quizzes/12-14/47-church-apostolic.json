@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Church is Apostolic",
   "theme": "Church is Apostolic",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Apostolic means built on the",
+      "prompt": "Exam question on Church is Apostolic. Apostolic means built on the Choose the answer you could show a catechist.",
       "choices": [
         "Apostles",
+        "inventors",
         "athletes",
-        "emperors",
-        "inventors"
+        "emperors"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Bishops succeed the",
+      "prompt": "Exam question on Church is Apostolic. Bishops succeed the Choose the answer you could show a catechist.",
       "choices": [
+        "Olympians",
         "Apostles",
         "Senate",
-        "Olympians",
         "pharaohs"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Church is Apostolic. Which line matches the Church’s teaching?",
+      "choices": [
+        "Apostles",
+        "athletes",
+        "inventors",
+        "emperors"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Church is Apostolic”? The verse stays in the Bible.",
+      "choices": [
+        "Eph 5:25-27",
+        "Lk 4:16-21",
+        "Eph 2:20",
+        "Mt 18:10"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: HOPBIS",
-    "answer": "BISHOP"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Eph 2:20"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Church is Apostolic for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Church is Apostolic for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

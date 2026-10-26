@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: 5th Commandment",
   "theme": "5th Commandment",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "You shall not",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 5th Commandment, answer them. You shall not",
       "choices": [
+        "rest",
         "kill",
         "pray",
+        "share"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 5th Commandment, answer them. Life is sacred from conception to",
+      "choices": [
+        "a mood",
+        "graduation",
+        "natural death",
+        "Friday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on 5th Commandment. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "kill",
         "share",
+        "pray",
         "rest"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Life is sacred from conception to",
+      "prompt": "Mass prep. Which citation belongs to “5th Commandment” in this library? Do not copy the verse.",
       "choices": [
-        "natural death",
-        "fame",
-        "graduation",
-        "Friday"
+        "Mt 6:14-15",
+        "Mt 19:4-6",
+        "Ex 20:13",
+        "Mt 7:24"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: FELI",
-    "answer": "LIFE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ex 20:13"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on 5th Commandment for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on 5th Commandment for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

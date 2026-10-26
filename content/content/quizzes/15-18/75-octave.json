@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Easter Octave",
   "theme": "Easter Octave",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "First eight Easter days have special",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Easter Octave, answer them. First eight Easter days have special",
       "choices": [
-        "solemnity",
-        "sadness",
+        "a mood",
         "silence",
-        "boredom"
+        "solemnity",
+        "sadness"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Alleluia is the song of",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Easter Octave, answer them. Alleluia is the song of",
       "choices": [
-        "Easter",
         "Lent only",
         "Advent only",
+        "Easter",
         "Good Friday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Easter Octave. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "silence",
+        "a mood",
+        "solemnity",
+        "sadness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Easter Octave” in this library? Do not copy the verse.",
+      "choices": [
+        "Jn 20:1-9",
+        "Mt 1:20-21",
+        "Mk 14:32-42",
+        "Lk 1:43"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: OYJ",
-    "answer": "JOY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 20:1-9"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Easter Octave for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Easter Octave for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

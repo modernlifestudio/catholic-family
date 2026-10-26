@@ -11,23 +11,20 @@ ccc_refs: ["1640"]
 sources: ["shared/virtues.json","Age adaptation of the shared printable outline"]
 review_status: "approved_draft"
 ---
-
 # Fidelity — Ages 15–18
 
-Week 39. Citation to read, not a quotation pasted here: Mk 10:2-12. Catechism: 1640.
+Week 39. Citation to read in a Bible, not a quotation pasted here: Mk 10:2-12. Catechism: 1640.
 
-This sheet is only for Ages 15–18. It is not a copy of the other age bands.
+This pack is only for Ages 15–18. The other ages receive a different kind of page for the same virtue.
 
-## Before you begin
-1. Give them the citation and the Catechism numbers. Trust them to read.
-2. Leave room for a real objection. Answer from the Church’s teaching, not from anxiety.
-3. Talk about vocation, friendship, and conscience (CCC 1776–1794) only as far as the theme requires.
-4. Do not force a share. Offer a priest, a catechist, or a parent as a next conversation.
+## The sheet
+A prayer journal and a family discussion sheet. Not a colouring page. Examen on Fidelity: gratitude, a failure I will not hide, a request for mercy, a resolution. Then two discussion lines a household can use without anyone performing.
 
-## The page
-An examen on Fidelity: gratitude, a failure I will not hide, a request for mercy, and a resolution. Optional: one paragraph I might show a trusted adult.
+## How to use it
+Give them the citation Mk 10:2-12 and CCC 1640. Trust them to read the Bible themselves. Leave room for a real objection.
+
+## Do not
+Do not force a share. Offer a priest, a catechist, or a parent as the next conversation.
 
 ## Close
-Name one practice of Fidelity before next Sunday. End with a Glory Be from the prayer library.
-
-Art is not included. This is a text outline for a parent to print.
+Close with a night examen in your own words: thanks, a failure you will not hide, a request for mercy. Then the Our Father from the prayer library.

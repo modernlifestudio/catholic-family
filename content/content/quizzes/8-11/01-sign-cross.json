@@ -19,10 +19,10 @@
     {
       "prompt": "We begin prayers with the Sign of the ____.",
       "choices": [
-        "Star",
+        "Peace",
         "Cross",
-        "Moon",
-        "Fish"
+        "Creed",
+        "Gloria"
       ],
       "answer_index": 1,
       "type": "multiple_choice"

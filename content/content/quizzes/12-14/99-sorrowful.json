@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Sorrowful Mysteries",
   "theme": "Sorrowful Mysteries",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Includes Agony in the",
+      "prompt": "Exam question on Sorrowful Mysteries. Includes Agony in the Choose the answer you could show a catechist.",
       "choices": [
         "Garden",
-        "stadium",
         "market",
-        "desert only"
+        "desert only",
+        "Peace"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Meditate on Christs",
+      "prompt": "Exam question on Sorrowful Mysteries. Meditate on Christs Choose the answer you could show a catechist.",
       "choices": [
         "Passion",
-        "vacation",
-        "jokes",
-        "census"
+        "Creed",
+        "census",
+        "Peace"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Sorrowful Mysteries. Which line matches the Church’s teaching?",
+      "choices": [
+        "desert only",
+        "Garden",
+        "Peace",
+        "market"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Sorrowful Mysteries”? The verse stays in the Bible.",
+      "choices": [
+        "Rom 6:3-4",
+        "Acts 8:14-17",
+        "Mk 14:32-42",
+        "Ex 20:13"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: OSSCR",
-    "answer": "CROSS"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mk 14:32-42"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Sorrowful Mysteries for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Sorrowful Mysteries for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

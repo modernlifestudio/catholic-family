@@ -6,14 +6,25 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The altar is where we celebrate the",
+      "prompt": "Exam question on Church Building. The altar is where we celebrate the Choose the answer you could show a catechist.",
       "choices": [
-        "Eucharist",
         "birthday party only",
-        "sports",
-        "sleep"
+        "sleep",
+        "Eucharist",
+        "Peace"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Church Building. Which line matches the Church’s teaching?",
+      "choices": [
+        "Peace",
+        "sleep",
+        "birthday party only",
+        "Eucharist"
+      ],
+      "answer_index": 3,
       "type": "multiple_choice"
     }
   ],
@@ -25,5 +36,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Church Building"
+  "body": "Worksheet quiz on Church Building for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "puzzle": null
 }

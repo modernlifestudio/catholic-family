@@ -10,18 +10,17 @@ ccc_refs: ["1168-1173"]
 sources: ["USCCB Liturgical Calendar 2027","General Roman Calendar","USCCB calendars 2026, 2027, and 2028 where the date moves"]
 review_status: "approved_draft"
 ---
-
-# Feast Day Activity: ascension-sun
+# The Ascension (Sunday)
 
 USCCB dates: Year A 2026-05-17; Year B 2027-05-09; Year C 2028-05-28.
 
 ## For Ages 15–18
-1. Give them the citation and the Catechism numbers. Trust them to read.
-2. Leave room for a real objection. Answer from the Church’s teaching, not from anxiety.
-3. Talk about vocation, friendship, and conscience (CCC 1776–1794) only as far as the theme requires.
-4. Do not force a share. Offer a priest, a catechist, or a parent as a next conversation.
+Journal “go into the whole world” as a citation to look up, not as a slogan. Name one real sending: a skill, a friendship, a parish job.
+
+## Prayer
+Close with a night examen in your own words: thanks, a failure you will not hide, a request for mercy. Then the Our Father from the prayer library.
 
 ## Keep
-Use the prayer texts already in the library. If this feast remembers a martyr, say that they died for Christ and omit wounds and blood, especially under age 12.
+Use prayers already in the library. Do not paste a new text.
 
-England & Wales may keep a different obligation or transfer. The dates above are the U.S. calendar.
+England and Wales may keep a different obligation or transfer. The dates in this file follow the U.S. calendar.

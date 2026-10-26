@@ -9,7 +9,6 @@ ccc_refs: ["1163-1173"]
 sources: ["Universal Norms on the Liturgical Year and the Calendar","USCCB calendars 2026, 2027, 2028"]
 review_status: "approved_draft"
 ---
-
 # Lent — Ages 5–7
 
 **Theme:** Turn back to the Lord
@@ -19,15 +18,12 @@ Dates from the USCCB calendars in this library:
 - Year B: 2027-02-10 to 2027-03-27
 - Year C: 2028-03-01 to 2028-04-15
 
-The sample dates on the shared season file (2027-02-10 → 2027-03-27) are Year B. Open the year in Settings to follow another cycle.
+## This age, this season
+Three jars drawn on paper: prayer, kindness, waiting. A mark in one jar each day you really did it.
 
-## Household practice
-1. Tell the aim in one sentence before you begin.
-2. Let the child do the marking, coloring, or choosing. You hold the teaching.
-3. Ask only one question, and accept a short answer.
-4. End with a traditional prayer from the library, said slowly enough to join.
+The other ages do not receive this same practice. Open the child’s age before you print or plan.
 
-## Each week
-Go to Sunday Mass. Read that Sunday’s Mass companion for this age. One virtue act. One traditional prayer from the library.
+## Each Sunday
+Go to Mass. Open that Sunday’s Mass companion for Ages 5–7. One virtue act. Close with the Hail Mary from the prayer library, said slowly enough for the child to join the last line.
 
-England & Wales may observe different obligations. These spans are the U.S. calendar.
+England and Wales may observe different obligations. These spans are the U.S. calendar.

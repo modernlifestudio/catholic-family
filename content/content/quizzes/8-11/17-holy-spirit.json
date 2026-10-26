@@ -10,7 +10,7 @@
       "choices": [
         "Christmas",
         "Pentecost",
-        "Halloween",
+        "Peace",
         "Ash Wednesday"
       ],
       "answer_index": 1,
@@ -20,8 +20,8 @@
       "prompt": "Confirmation seals us with the gift of the:",
       "choices": [
         "Holy Spirit",
-        "internet",
-        "sports trophy",
+        "a symbol with no further meaning",
+        "optional for Catholics",
         "driver license"
       ],
       "answer_index": 0,

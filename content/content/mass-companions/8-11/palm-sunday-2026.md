@@ -13,26 +13,24 @@ ccc_refs: ["540","1438"]
 sources: ["USCCB Liturgical Calendar 2026","https://www.usccb.org/resources/2026cal.pdf"]
 review_status: "approved_draft"
 ---
-
 # PALM SUNDAY OF THE PASSION OF THE LORD
 **Date:** 2026-03-29 (Sunday Year A)
-**Color:** red
+**Colour:** red
 **Lectionary:** 38
 ## Readings
 These are citations from the USCCB calendar, not the text of Scripture.
-1st: Is 50:4-7 | 2nd: Phil 2:6-11 | Gospel: Mt 26:14—27:66 or 27:11-54
+First: Is 50:4-7 · Second: Phil 2:6-11 · Gospel: Mt 26:14—27:66 or 27:11-54
 Procession Gospel: Mt 21:1-11
-The responsorial psalm is the one appointed in this Lectionary number. It is not reprinted here.
+The responsorial psalm is the one appointed under Lectionary 38. It is not reprinted here.
 **Calendar note:** Procession Gospel is Lectionary 37.
-## For ages 8-11
-Read the citations in a Catholic Bible or children’s Bible, not from memory: Is 50:4-7; Phil 2:6-11; Mt 26:14—27:66 or 27:11-54. Ask what one of them shows about Jesus.
-## Family activity
-On the way home, each person names one concrete act for the week that fits this Sunday’s season. Write it where you will see it.
-## Discuss
-- What did we hear at Mass, in your own words?
-- What is one way our house can live this Sunday before next week?
+## For Ages 8–11
+Read from a Catholic Bible at home, not from memory: Is 50:4-7; Phil 2:6-11; Mt 26:14—27:66 or 27:11-54. Ask which citation was new. Do not copy the verses onto a sheet.
+## At home after Mass
+Make a three-line card: Lectionary 38. Gospel citation Mt 26:14—27:66 or 27:11-54. One act this week. Read the citation from a Bible. Leave the verses in the book.
+## Talk
+- Which citation was new to you?
+- What act did we write on the card?
 ## Prayer
-Close with the Sign of the Cross and the Our Father from this app’s prayer library. Do not replace them with a newly written prayer.
+Close with the Glory Be from the prayer library, then one intention the child names in a single sentence.
 ## Calendar
-England & Wales holy days of obligation can differ from this USCCB listing. Confirm the obligation with your diocese.
-Most of the United States transfers the Ascension to Sunday. The provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep it on Thursday.
+England and Wales may keep a different obligation. These dates follow the USCCB calendar. Confirm a holy day with your diocese.

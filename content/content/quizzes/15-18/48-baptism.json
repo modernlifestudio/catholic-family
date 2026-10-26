@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Baptism Effects",
   "theme": "Baptism Effects",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism makes us",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Baptism Effects, answer them. Baptism makes us",
       "choices": [
+        "rich",
+        "a mood",
         "children of God",
-        "automatic popes",
-        "invisible",
-        "rich"
+        "automatic popes"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Baptism joins us to",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Baptism Effects, answer them. Baptism joins us to",
       "choices": [
-        "Christ and the Church",
         "a club",
         "a team",
-        "nowhere"
+        "Christ and the Church",
+        "a symbol with no further meaning"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Baptism Effects. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "automatic popes",
+        "children of God",
+        "a mood",
+        "rich"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Baptism Effects” in this library? Do not copy the verse.",
+      "choices": [
+        "Acts 2:1-11",
+        "Rom 6:3-4",
+        "Ex 20:14",
+        "Mt 28:1-10"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: TERWA",
-    "answer": "WATER"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Rom 6:3-4"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Baptism Effects for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Baptism Effects for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

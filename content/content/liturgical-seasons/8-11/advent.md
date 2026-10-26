@@ -9,7 +9,6 @@ ccc_refs: ["1163-1173"]
 sources: ["Universal Norms on the Liturgical Year and the Calendar","USCCB calendars 2026, 2027, 2028"]
 review_status: "approved_draft"
 ---
-
 # Advent — Ages 8–11
 
 **Theme:** Watch and prepare
@@ -19,15 +18,12 @@ Dates from the USCCB calendars in this library:
 - Year B: 2026-11-29 to 2026-12-24
 - Year C: 2027-11-28 to 2027-12-24
 
-The sample dates on the shared season file (2026-11-29 → 2026-12-24) are Year B. Open the year in Settings to follow another cycle.
+## This age, this season
+Four Sunday cards. Each card has that Sunday’s Gospel citation, copied as a reference, and one sentence heard at Mass. The verses stay in the Bible.
 
-## Household practice
-1. Read the scripture citation aloud from a Bible. Do not ask the child to invent the verse.
-2. Give a five-minute task with a clear finish: three sentences, one picture, or one list.
-3. Invite a question and say when you do not know. Look it up later in the Catechism number cited here.
-4. Connect the task to Sunday Mass in a single concrete way.
+The other ages do not receive this same practice. Open the child’s age before you print or plan.
 
-## Each week
-Go to Sunday Mass. Read that Sunday’s Mass companion for this age. One virtue act. One traditional prayer from the library.
+## Each Sunday
+Go to Mass. Open that Sunday’s Mass companion for Ages 8–11. One virtue act. Close with the Glory Be from the prayer library, then one intention the child names in a single sentence.
 
-England & Wales may observe different obligations. These spans are the U.S. calendar.
+England and Wales may observe different obligations. These spans are the U.S. calendar.

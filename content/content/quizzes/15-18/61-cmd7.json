@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: 7th Commandment",
   "theme": "7th Commandment",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "You shall not",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 7th Commandment, answer them. You shall not",
       "choices": [
-        "steal",
-        "pray",
+        "love",
         "hope",
-        "love"
+        "steal",
+        "pray"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 7th Commandment, answer them. Justice respects others",
+      "choices": [
+        "property",
+        "right to lie",
+        "right to hate",
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Justice respects others",
+      "prompt": "You are challenged on 7th Commandment. Which line would you say, and then be willing to look up?",
       "choices": [
-        "property",
-        "right to lie",
-        "right to hate",
-        "fame"
+        "love",
+        "hope",
+        "steal",
+        "pray"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “7th Commandment” in this library? Do not copy the verse.",
+      "choices": [
+        "Mt 25:41-46",
+        "Jn 14:2-3",
+        "Mt 5:3",
+        "Ex 20:15"
+      ],
+      "answer_index": 3,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: IEFTH",
-    "answer": "THIEF"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ex 20:15"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on 7th Commandment for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on 7th Commandment for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

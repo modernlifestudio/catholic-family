@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Penance",
   "theme": "Penance",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confession needs sorrow, confession, and",
+      "prompt": "Exam question on Penance. Confession needs sorrow, confession, and Choose the answer you could show a catechist.",
       "choices": [
         "penance",
         "bribe",
-        "hiding",
-        "forgetting"
+        "forgetting",
+        "hiding"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Priests absolve in the person of",
+      "prompt": "Exam question on Penance. Priests absolve in the person of Choose the answer you could show a catechist.",
       "choices": [
-        "Christ",
         "themselves alone",
-        "Caesar",
-        "a coach"
+        "Christ",
+        "Creed",
+        "Peace"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Penance. Which line matches the Church’s teaching?",
+      "choices": [
+        "bribe",
+        "hiding",
+        "penance",
+        "forgetting"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Penance”? The verse stays in the Bible.",
+      "choices": [
+        "Ti 2:11-12",
+        "Jn 20:22-23",
+        "Ps 100",
+        "Lk 1:26-38"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: RCYME",
-    "answer": "MERCY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 20:22-23"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Penance for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Penance for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Confirmation",
   "theme": "Confirmation",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confirmation seals the gift of the",
+      "prompt": "Exam question on Confirmation. Confirmation seals the gift of the Choose the answer you could show a catechist.",
       "choices": [
+        "license",
         "Holy Spirit",
-        "internet",
-        "trophy",
-        "license"
+        "optional for Catholics",
+        "a symbol with no further meaning"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Traditional number of Spirit gifts",
+      "prompt": "Exam question on Confirmation. Traditional number of Spirit gifts Choose the answer you could show a catechist.",
       "choices": [
-        "3",
         "5",
         "7",
+        "3",
         "12"
       ],
-      "answer_index": 2,
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Confirmation. Which line matches the Church’s teaching?",
+      "choices": [
+        "a symbol with no further meaning",
+        "Holy Spirit",
+        "license",
+        "optional for Catholics"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Confirmation”? The verse stays in the Bible.",
+      "choices": [
+        "Acts 8:14-17",
+        "Gal 5:22-23",
+        "Ex 20:7",
+        "Lk 1:28"
+      ],
+      "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: RITSPI",
-    "answer": "SPIRIT"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Acts 8:14-17"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Confirmation for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Confirmation for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

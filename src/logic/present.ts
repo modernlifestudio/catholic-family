@@ -31,7 +31,8 @@ export function displayFeastName(feastId: string, saintName?: string | null): st
 }
 
 export function presentFeastBody(body: string, title: string): string {
-  return body.replace(/^#\s+Feast Day Activity:\s*.+$/m, `# ${title}`);
+  const titled = body.replace(/^#\s+Feast Day Activity:\s*.+$/m, `# ${title}`);
+  return titled.replace(/^#\s+.+\n+/, '');
 }
 
 export function printableTitle(title: string): string {
@@ -55,11 +56,22 @@ export function prayerMatchesFilter(
   return prayer.shelf === 'Forgiveness' || /\bheal|\bsick\b|mercy|contrition|forgiv/.test(blob);
 }
 
-export type SheetKind = 'colouring' | 'worksheets';
+export type SheetKind = 'colouring' | 'trace' | 'puzzle' | 'exam' | 'journal';
 
 export function sheetKind(ageGroup?: string | null): SheetKind {
-  if (ageGroup === '2-4' || ageGroup === '5-7') return 'colouring';
-  return 'worksheets';
+  if (ageGroup === '2-4') return 'colouring';
+  if (ageGroup === '5-7') return 'trace';
+  if (ageGroup === '8-11') return 'puzzle';
+  if (ageGroup === '12-14') return 'exam';
+  return 'journal';
+}
+
+export function parentStance(age: AgeBand): string {
+  if (age === '2-4') return 'Three minutes on the floor. One object they can touch. Stop while they are willing. Do not ask them to explain a doctrine.';
+  if (age === '5-7') return 'One job for the child: choose, repeat, or draw. You hold the teaching and ask a single question.';
+  if (age === '8-11') return 'Five minutes with a clear finish. Read the citation from a Bible. Connect one line to Sunday Mass.';
+  if (age === '12-14') return 'A conversation, not a grade. One private act they will not announce to siblings.';
+  return 'Give them the citation and the Catechism numbers. Leave room for a real objection. Help them find a priest when they ask.';
 }
 
 const TOPIC_LABELS: Record<string, string> = {

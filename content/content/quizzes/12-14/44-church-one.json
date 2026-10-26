@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Church is One",
   "theme": "Church is One",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Church is one in Lord, faith, and",
+      "prompt": "Exam question on Church is One. The Church is one in Lord, faith, and Choose the answer you could show a catechist.",
+      "choices": [
+        "nation",
+        "Peace",
+        "dialect",
+        "Baptism"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Exam question on Church is One. Jesus prayed that His followers be Choose the answer you could show a catechist.",
+      "choices": [
+        "rich",
+        "hidden",
+        "one",
+        "famous"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Church is One. Which line matches the Church’s teaching?",
       "choices": [
         "Baptism",
-        "hobby",
         "dialect",
-        "nation"
+        "nation",
+        "Peace"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Jesus prayed that His followers be",
+      "prompt": "Which citation does this quiz attach to “Church is One”? The verse stays in the Bible.",
       "choices": [
-        "one",
-        "rich",
-        "famous",
-        "hidden"
+        "Jn 14:2-3",
+        "Mt 6:9-13",
+        "Jn 17:21",
+        "Acts 8:14-17"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ITYUN",
-    "answer": "UNITY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 17:21"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Church is One for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Church is One for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

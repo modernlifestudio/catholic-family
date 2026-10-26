@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Matrimony",
   "theme": "Matrimony",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Marriage serves spouses and",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Matrimony, answer them. Marriage serves spouses and",
       "choices": [
         "children",
-        "fame",
-        "taxes",
-        "sports"
+        "a mood",
+        "a talent",
+        "a preference"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Christian marriage is a",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Matrimony, answer them. Christian marriage is a",
       "choices": [
+        "club",
         "sacrament",
-        "hobby",
-        "temp contract",
-        "club"
+        "a mood",
+        "temp contract"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Matrimony. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "a talent",
+        "a preference",
+        "a mood",
+        "children"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Matrimony” in this library? Do not copy the verse.",
+      "choices": [
+        "Mt 19:4-6",
+        "Jn 1:14",
+        "Jas 5:14-15",
+        "Rom 8:24-25"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: WSVO",
-    "answer": "VOWS"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mt 19:4-6"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Matrimony for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Matrimony for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

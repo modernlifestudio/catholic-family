@@ -3,36 +3,43 @@
   "age_group": "12-14",
   "title": "Quiz: Advent",
   "theme": "Advent",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Advent prepares us for:",
+      "prompt": "Exam question on Advent. Advent prepares us for: Choose the answer you could show a catechist.",
       "choices": [
-        "Halloween",
+        "optional for Catholics",
         "Christmas and Christ's return",
-        "Summer",
-        "Only school"
+        "the Father alone",
+        "a symbol with no further meaning"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Gaudete Sunday is the ____ Sunday of Advent.",
+      "prompt": "Worksheet on Advent. Finish the sentence in the Church’s terms: Gaudete Sunday is the ____ Sunday of Advent.",
       "choices": [
         "First",
-        "Second",
         "Third",
-        "Fourth"
+        "Fourth",
+        "Second"
       ],
-      "answer_index": 2,
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Advent. Which line matches the Church’s teaching?",
+      "choices": [
+        "the Father alone",
+        "Christmas and Christ's return",
+        "optional for Catholics",
+        "a symbol with no further meaning"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Advent for ages 12-14."
+  "body": "Worksheet quiz on Advent for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

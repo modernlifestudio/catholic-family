@@ -8,10 +8,10 @@
     {
       "prompt": "Advent prepares us for:",
       "choices": [
-        "Halloween",
+        "a symbol with no further meaning",
         "Christmas and Christ's return",
-        "Summer",
-        "Only school"
+        "optional for Catholics",
+        "the Father alone"
       ],
       "answer_index": 1,
       "type": "multiple_choice"

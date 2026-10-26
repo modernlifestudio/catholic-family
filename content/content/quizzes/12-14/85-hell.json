@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Hell",
   "theme": "Hell",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Hell is separation from",
+      "prompt": "Exam question on Hell. Hell is separation from Choose the answer you could show a catechist.",
       "choices": [
+        "Creed",
         "God",
-        "homework",
-        "sports",
-        "weather"
+        "Gloria",
+        "Peace"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "God respects human",
+      "prompt": "Exam question on Hell. God respects human Choose the answer you could show a catechist.",
       "choices": [
-        "freedom",
+        "a mood",
         "forced love",
-        "robots",
-        "chance"
+        "chance",
+        "freedom"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Hell. Which line matches the Church’s teaching?",
+      "choices": [
+        "Gloria",
+        "God",
+        "Creed",
+        "Peace"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Hell”? The verse stays in the Bible.",
+      "choices": [
+        "Ps 100",
+        "Mt 25:41-46",
+        "Jn 6:51",
+        "Mt 28:1-10"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: OSECHO",
-    "answer": "CHOOSE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mt 25:41-46"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Hell for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Hell for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

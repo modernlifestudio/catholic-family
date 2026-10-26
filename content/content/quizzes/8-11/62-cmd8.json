@@ -21,7 +21,7 @@
       "choices": [
         "trust",
         "trees only",
-        "weather",
+        "a mood",
         "nothing"
       ],
       "answer_index": 0,

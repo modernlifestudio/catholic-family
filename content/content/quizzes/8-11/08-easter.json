@@ -8,10 +8,10 @@
     {
       "prompt": "On Easter we celebrate that Jesus:",
       "choices": [
-        "went on a trip",
+        "a mood",
         "rose from the dead",
-        "became an angel",
-        "wrote a book"
+        "a talent",
+        "a preference"
       ],
       "answer_index": 1,
       "type": "multiple_choice"

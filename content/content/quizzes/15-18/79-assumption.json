@@ -3,21 +3,21 @@
   "age_group": "15-18",
   "title": "Quiz: Assumption",
   "theme": "Assumption",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mary assumed into",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Assumption, answer them. Mary assumed into",
       "choices": [
+        "a mood",
         "heaven",
-        "sea",
         "museum",
-        "nowhere"
+        "sea"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Points to our hope of",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Assumption, answer them. Points to our hope of",
       "choices": [
         "resurrection",
         "forgetting God",
@@ -26,13 +26,31 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Assumption. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "heaven",
+        "museum",
+        "sea",
+        "a mood"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Assumption” in this library? Do not copy the verse.",
+      "choices": [
+        "Rev 12:1",
+        "Mt 28:19",
+        "Jn 6:51",
+        "1 Cor 13:13"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: OWNCR",
-    "answer": "CROWN"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Rev 12:1"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Assumption for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Assumption for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

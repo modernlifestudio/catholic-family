@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Pray for the Dead",
   "theme": "Pray for the Dead",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Praying for the dead is a spiritual work of",
+      "prompt": "Exam question on Pray for the Dead. Praying for the dead is a spiritual work of Choose the answer you could show a catechist.",
       "choices": [
+        "a mood",
         "mercy",
-        "waste",
         "fear",
-        "sports"
+        "waste"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Offer Masses for the",
+      "prompt": "Exam question on Pray for the Dead. Offer Masses for the Choose the answer you could show a catechist.",
       "choices": [
+        "invented",
+        "guessed",
         "faithful departed",
-        "pets",
-        "weather",
-        "scores"
+        "withheld"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Pray for the Dead. Which line matches the Church’s teaching?",
+      "choices": [
+        "waste",
+        "mercy",
+        "fear",
+        "a mood"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Pray for the Dead”? The verse stays in the Bible.",
+      "choices": [
+        "2 Mc 12:46",
+        "Jas 5:14-15",
+        "Eph 2:20",
+        "Mic 6:8"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ADDE",
-    "answer": "DEAD"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "2 Mc 12:46"
   ],
@@ -46,5 +64,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Pray for the Dead for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Pray for the Dead for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

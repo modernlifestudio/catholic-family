@@ -9,9 +9,9 @@
       "prompt": "Marriage serves spouses and",
       "choices": [
         "children",
-        "fame",
-        "taxes",
-        "sports"
+        "a mood",
+        "a talent",
+        "a preference"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -20,7 +20,7 @@
       "prompt": "Christian marriage is a",
       "choices": [
         "sacrament",
-        "hobby",
+        "a mood",
         "temp contract",
         "club"
       ],

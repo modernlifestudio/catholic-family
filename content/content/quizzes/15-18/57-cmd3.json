@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: 3rd Commandment",
   "theme": "3rd Commandment",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Keep holy the",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 3rd Commandment, answer them. Keep holy the",
       "choices": [
         "Lords Day",
-        "party night",
         "Monday only",
-        "never"
+        "party night",
+        "a symbol with no further meaning"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Sunday Mass binds Catholics who are",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 3rd Commandment, answer them. Sunday Mass binds Catholics who are",
       "choices": [
-        "able",
+        "a talent",
         "always asleep",
-        "pets",
-        "robots"
+        "able",
+        "a mood"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on 3rd Commandment. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "a symbol with no further meaning",
+        "Lords Day",
+        "party night",
+        "Monday only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “3rd Commandment” in this library? Do not copy the verse.",
+      "choices": [
+        "Mt 19:4-6",
+        "Mt 28:1-10",
+        "Ex 20:8-11",
+        "Jn 17:21"
+      ],
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: STRE",
-    "answer": "REST"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ex 20:8-11"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on 3rd Commandment for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on 3rd Commandment for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

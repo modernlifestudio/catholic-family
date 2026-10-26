@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Joyful Mysteries",
   "theme": "Joyful Mysteries",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "First Joyful Mystery is the",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Joyful Mysteries, answer them. First Joyful Mystery is the",
       "choices": [
-        "Annunciation",
         "Crucifixion",
-        "Pentecost",
-        "Ascension"
+        "Annunciation",
+        "Ascension",
+        "Pentecost"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Joyful Mysteries focus on Christs early life with",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Joyful Mysteries, answer them. Joyful Mysteries focus on Christs early life with",
       "choices": [
         "Mary",
-        "Caesar",
+        "Peace",
         "Pilate",
         "Herod only"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Joyful Mysteries. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "Pentecost",
+        "Annunciation",
+        "Crucifixion",
+        "Ascension"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Joyful Mysteries” in this library? Do not copy the verse.",
+      "choices": [
+        "Ex 20:2-5",
+        "2 Mc 12:46",
+        "Lk 1:26-38",
+        "Mt 28:1-10"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: FULJOY",
-    "answer": "JOYFUL"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Lk 1:26-38"
   ],
@@ -46,5 +64,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Joyful Mysteries for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Joyful Mysteries for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

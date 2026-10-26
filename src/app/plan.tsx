@@ -7,6 +7,7 @@ import { getBibleStory, getSaint, planSource, resolveCycle } from '../content/ca
 import { formatLong, isIsoDate, localIso } from '../logic/dates';
 import { familyYear, tasksFor, type PlanTask } from '../logic/family';
 import { buildDayPlan } from '../logic/plan';
+import { packKind } from '../logic/sheets';
 import { extractQuestions } from '../logic/text';
 import { useFamily } from '../state/FamilyContext';
 
@@ -96,7 +97,21 @@ export default function PlanScreen() {
       )}
       {plan.quiz ? <Button label={plan.quiz.title} tone="secondary" onPress={() => router.push({ pathname: '/quiz/[id]', params: { id: plan.quiz!.id } })} /> : null}
       {plan.printableId ? (
-        <Button label="Open the printable outline" tone="secondary" onPress={() => router.push({ pathname: '/printable/[id]', params: { id: plan.printableId! } })} />
+        <Button
+          label={
+            packKind(ageBand) === 'colouring'
+              ? 'Open the colouring pack'
+              : packKind(ageBand) === 'trace'
+                ? 'Open the trace pack'
+                : packKind(ageBand) === 'puzzle'
+                  ? 'Open the puzzle sheet'
+                  : packKind(ageBand) === 'exam'
+                    ? 'Open the worksheet'
+                    : 'Open the prayer journal'
+          }
+          tone="secondary"
+          onPress={() => router.push({ pathname: '/printable/[id]', params: { id: plan.printableId! } })}
+        />
       ) : null}
     </Screen>
   );

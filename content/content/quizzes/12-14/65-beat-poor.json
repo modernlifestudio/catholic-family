@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Poor in Spirit",
   "theme": "Poor in Spirit",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Poor in spirit trusts God over",
+      "prompt": "Exam question on Poor in Spirit. Poor in spirit trusts God over Choose the answer you could show a catechist.",
+      "choices": [
+        "sharing",
+        "breathing",
+        "riches",
+        "prayer"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Exam question on Poor in Spirit. Beatitudes are central to Jesus Choose the answer you could show a catechist.",
+      "choices": [
+        "a talent",
+        "teaching",
+        "a mood",
+        "silence"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Poor in Spirit. Which line matches the Church’s teaching?",
       "choices": [
         "riches",
-        "breathing",
         "prayer",
-        "sharing"
+        "sharing",
+        "breathing"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Beatitudes are central to Jesus",
+      "prompt": "Which citation does this quiz attach to “Poor in Spirit”? The verse stays in the Bible.",
       "choices": [
-        "teaching",
-        "jokes",
-        "silence",
-        "taxes"
+        "Mt 5:3",
+        "Ex 20:16",
+        "Lk 1:26-38",
+        "Ex 20:7"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ORPO",
-    "answer": "POOR"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mt 5:3"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Poor in Spirit for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Poor in Spirit for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

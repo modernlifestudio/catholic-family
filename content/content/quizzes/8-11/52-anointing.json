@@ -21,8 +21,8 @@
       "choices": [
         "healing",
         "guaranteed riches",
-        "fame",
-        "phones"
+        "a mood",
+        "a talent"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

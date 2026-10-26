@@ -3,36 +3,54 @@
   "age_group": "15-18",
   "title": "Quiz: Liturgy of the Eucharist",
   "theme": "Liturgy of the Eucharist",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Consecration makes bread and wine",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgy of the Eucharist, answer them. Consecration makes bread and wine",
       "choices": [
-        "Christs Body and Blood",
         "symbols only",
         "plain food",
+        "Christs Body and Blood",
         "nothing"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgy of the Eucharist, answer them. Amen means",
+      "choices": [
+        "I believe",
+        "a symbol with no further meaning",
+        "the Father alone",
+        "optional for Catholics"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Amen means",
+      "prompt": "You are challenged on Liturgy of the Eucharist. Which line would you say, and then be willing to look up?",
       "choices": [
-        "I believe",
-        "maybe",
-        "never",
-        "goodbye"
+        "plain food",
+        "nothing",
+        "Christs Body and Blood",
+        "symbols only"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Mass prep. Which citation belongs to “Liturgy of the Eucharist” in this library? Do not copy the verse.",
+      "choices": [
+        "Mk 1:1",
+        "Lk 22:19-20",
+        "Mk 13:33-37",
+        "Ex 20:13"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: ENAM",
-    "answer": "AMEN"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Lk 22:19-20"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Liturgy of the Eucharist for ages 15-18. Reflect: How does this truth form your conscience this week?"
+  "body": "Discussion quiz on Liturgy of the Eucharist for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
 }

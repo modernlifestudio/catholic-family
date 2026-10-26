@@ -9,19 +9,15 @@ ccc_refs: ["1700","2419-2425","2415-2418","2443-2449"]
 sources: ["CCC 1877-1948; 2401-2463; Compendium of the Social Doctrine of the Church","Age-specific parent coaching; approved_draft"]
 review_status: "approved_draft"
 ---
-
 # Catholic Social Teaching for Families
 
-For parents of Ages 2–4. The shared article remains in the library. This page changes the coaching, not the doctrine.
+For parents of Ages 2–4. The doctrine is the same at every age. The way you sit with them is not.
 
-## What to do at this age
+## On the floor
 Share a snack on purpose. Name it as kindness.
 
-## How to sit with them
-1. Keep the time under three minutes. Sit on the floor so you are at the child’s height.
-2. Use one object they can touch: a candle you hold, a cross, or the page itself.
-3. Say one short true sentence. Do not ask them to explain a doctrine.
-4. Stop while they are still willing. The win is that prayer felt safe.
+## When it is finished
+Three minutes is the whole lesson. If they wander off, stop. It worked if “Catholic Social Teaching for Families” ended with a calm child, not a finished explanation.
 
 ## Stay inside the Church’s teaching
-The Catechism numbers on the shared article still govern this page: 1700, 2419-2425, 2415-2418, 2443-2449. If a question goes past them, say so and ask a priest or catechist. This app does not replace them.
+The Catechism numbers on the shared article still govern this page: 1700, 2419-2425, 2415-2418, 2443-2449. If a question goes past them, say so and ask a priest or catechist. This page does not replace them.

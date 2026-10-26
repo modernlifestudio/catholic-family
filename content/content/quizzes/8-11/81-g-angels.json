@@ -21,8 +21,8 @@
       "choices": [
         "Oct 2",
         "Dec 25 only",
-        "never",
-        "July 4"
+        "a symbol with no further meaning",
+        "optional for Catholics"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

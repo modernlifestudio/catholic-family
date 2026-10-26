@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: 6th Commandment",
   "theme": "6th Commandment",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Protects",
+      "prompt": "Exam question on 6th Commandment. Protects Choose the answer you could show a catechist.",
       "choices": [
+        "laziness",
         "chastity",
-        "gossip",
-        "theft",
-        "laziness"
+        "a mood",
+        "theft"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Chastity is for",
+      "prompt": "Exam question on 6th Commandment. Chastity is for Choose the answer you could show a catechist.",
       "choices": [
-        "all states of life",
         "no one",
         "monks only",
+        "all states of life",
         "kids only"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on 6th Commandment. Which line matches the Church’s teaching?",
+      "choices": [
+        "laziness",
+        "a mood",
+        "chastity",
+        "theft"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “6th Commandment”? The verse stays in the Bible.",
+      "choices": [
+        "Ex 20:17",
+        "Ex 20:12",
+        "Ex 20:14",
+        "Jn 2:1-11"
+      ],
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: REPU",
-    "answer": "PURE"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ex 20:14"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on 6th Commandment for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on 6th Commandment for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

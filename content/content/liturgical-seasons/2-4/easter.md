@@ -9,7 +9,6 @@ ccc_refs: ["1163-1173"]
 sources: ["Universal Norms on the Liturgical Year and the Calendar","USCCB calendars 2026, 2027, 2028"]
 review_status: "approved_draft"
 ---
-
 # Easter — Ages 2–4
 
 **Theme:** The Lord is risen
@@ -19,15 +18,12 @@ Dates from the USCCB calendars in this library:
 - Year B: 2027-03-28 to 2027-05-16
 - Year C: 2028-04-16 to 2028-06-04
 
-The sample dates on the shared season file (2027-03-28 → 2027-05-16) are Year B. Open the year in Settings to follow another cycle.
+## This age, this season
+Alleluia at the prayer table every Sunday of the season. Clap. Keep the news short and glad.
 
-## Household practice
-1. Keep the time under three minutes. Sit on the floor so you are at the child’s height.
-2. Use one object they can touch: a candle you hold, a cross, or the page itself.
-3. Say one short true sentence. Do not ask them to explain a doctrine.
-4. Stop while they are still willing. The win is that prayer felt safe.
+The other ages do not receive this same practice. Open the child’s age before you print or plan.
 
-## Each week
-Go to Sunday Mass. Read that Sunday’s Mass companion for this age. One virtue act. One traditional prayer from the library.
+## Each Sunday
+Go to Mass. Open that Sunday’s Mass companion for Ages 2–4. One virtue act. Close with the Sign of the Cross, hand over hand, from the prayer library. One Hail Mary only if the child is still willing.
 
-England & Wales may observe different obligations. These spans are the U.S. calendar.
+England and Wales may observe different obligations. These spans are the U.S. calendar.

@@ -10,7 +10,7 @@
       "choices": [
         "heart",
         "shoes",
-        "phones",
+        "a mood",
         "schedules"
       ],
       "answer_index": 0,
@@ -21,8 +21,8 @@
       "choices": [
         "persons",
         "money",
-        "scores",
-        "apps"
+        "a mood",
+        "a talent"
       ],
       "answer_index": 0,
       "type": "multiple_choice"

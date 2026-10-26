@@ -11,23 +11,20 @@ ccc_refs: ["813-822"]
 sources: ["shared/virtues.json","Age adaptation of the shared printable outline"]
 review_status: "approved_draft"
 ---
-
 # Unity — Ages 8–11
 
-Week 31. Citation to read, not a quotation pasted here: Jn 17:11. Catechism: 813-822.
+Week 31. Citation to read in a Bible, not a quotation pasted here: Jn 17:11. Catechism: 813-822.
 
-This sheet is only for Ages 8–11. It is not a copy of the other age bands.
+This pack is only for Ages 8–11. The other ages receive a different kind of page for the same virtue.
 
-## Before you begin
-1. Read the scripture citation aloud from a Bible. Do not ask the child to invent the verse.
-2. Give a five-minute task with a clear finish: three sentences, one picture, or one list.
-3. Invite a question and say when you do not know. Look it up later in the Catechism number cited here.
-4. Connect the task to Sunday Mass in a single concrete way.
+## The sheet
+A puzzle worksheet, not a colouring page. Three lines to match: what Unity is, where I saw it, what I will do. A reference line for the citation Jn 17:11, copied as a reference only.
 
-## The page
-Three boxes: what Unity is, where I saw it, what I will do. Copy the citation Jn 17:11 as a reference line, not as a memory verse you invent.
+## How to use it
+Five minutes. Read the citation from a Bible in the house. Connect one line to Sunday Mass.
+
+## Do not
+Do not hand them a toddler colouring plate as the main work.
 
 ## Close
-Name one practice of Unity before next Sunday. End with a Glory Be from the prayer library.
-
-Art is not included. This is a text outline for a parent to print.
+Close with the Glory Be from the prayer library, then one intention the child names in a single sentence.

@@ -13,25 +13,23 @@ ccc_refs: ["1168-1170"]
 sources: ["USCCB Liturgical Calendar 2028","https://www.usccb.org/resources/2028cal.pdf"]
 review_status: "approved_draft"
 ---
-
 # THE ASCENSION OF THE LORD
 **Date:** 2028-05-28 (Sunday Year C)
-**Color:** white
+**Colour:** white
 **Lectionary:** 58
 ## Readings
 These are citations from the USCCB calendar, not the text of Scripture.
-1st: Acts 1:1-11 | 2nd: Eph 1:17-23 or Heb 9:24-28; 10:19-23 | Gospel: Lk 24:46-53
-The responsorial psalm is the one appointed in this Lectionary number. It is not reprinted here.
+First: Acts 1:1-11 · Second: Eph 1:17-23 or Heb 9:24-28; 10:19-23 · Gospel: Lk 24:46-53
+The responsorial psalm is the one appointed under Lectionary 58. It is not reprinted here.
 **Calendar note:** Where the Ascension is kept on Thursday, this Sunday is SEVENTH SUNDAY OF EASTER (Lectionary 61): Acts 7:55-60 / Rv 22:12-14, 16-17, 20 / Jn 17:20-26. Provinces of Boston, Hartford, New York, Omaha, and Philadelphia.
-## For ages 8-11
-Read the citations in a Catholic Bible or children’s Bible, not from memory: Acts 1:1-11; Eph 1:17-23 or Heb 9:24-28; 10:19-23; Lk 24:46-53. Ask what one of them shows about Jesus.
-## Family activity
-On the way home, each person names one concrete act for the week that fits this Sunday’s season. Write it where you will see it.
-## Discuss
-- What did we hear at Mass, in your own words?
-- What is one way our house can live this Sunday before next week?
+## For Ages 8–11
+Read from a Catholic Bible at home, not from memory: Acts 1:1-11; Eph 1:17-23 or Heb 9:24-28; 10:19-23; Lk 24:46-53. Ask which citation was new. Do not copy the verses onto a sheet.
+## At home after Mass
+Make a three-line card: Lectionary 58. Gospel citation Lk 24:46-53. One act this week. Read the citation from a Bible. Leave the verses in the book.
+## Talk
+- Which citation was new to you?
+- What act did we write on the card?
 ## Prayer
-Close with the Sign of the Cross and the Our Father from this app’s prayer library. Do not replace them with a newly written prayer.
+Close with the Glory Be from the prayer library, then one intention the child names in a single sentence.
 ## Calendar
-England & Wales holy days of obligation can differ from this USCCB listing. Confirm the obligation with your diocese.
-Most of the United States transfers the Ascension to Sunday. The provinces of Boston, Hartford, New York, Omaha, and Philadelphia keep it on Thursday.
+England and Wales may keep a different obligation. These dates follow the USCCB calendar. Confirm a holy day with your diocese.

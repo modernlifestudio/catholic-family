@@ -6,14 +6,25 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Angel of God is a prayer to",
+      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Guardian Angel, answer them. Angel of God is a prayer to",
       "choices": [
         "my guardian angel",
-        "a ghost",
+        "a celebrity",
         "the weather",
-        "a celebrity"
+        "a ghost"
       ],
       "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "You are challenged on Guardian Angel. Which line would you say, and then be willing to look up?",
+      "choices": [
+        "the weather",
+        "my guardian angel",
+        "a ghost",
+        "a celebrity"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
@@ -25,5 +36,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Guardian Angel"
+  "body": "Discussion quiz on Guardian Angel for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted.",
+  "puzzle": null
 }

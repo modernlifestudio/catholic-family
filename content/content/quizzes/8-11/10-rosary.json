@@ -19,10 +19,10 @@
     {
       "prompt": "The Rosary helps us meditate on the mysteries of:",
       "choices": [
-        "sports scores",
+        "a symbol with no further meaning",
         "Christ's life",
-        "weather",
-        "math"
+        "optional for Catholics",
+        "the Father alone"
       ],
       "answer_index": 1,
       "type": "multiple_choice"

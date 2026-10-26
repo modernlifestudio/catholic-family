@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: 3rd Commandment",
   "theme": "3rd Commandment",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Keep holy the",
+      "prompt": "Exam question on 3rd Commandment. Keep holy the Choose the answer you could show a catechist.",
       "choices": [
-        "Lords Day",
         "party night",
+        "a symbol with no further meaning",
         "Monday only",
-        "never"
+        "Lords Day"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Sunday Mass binds Catholics who are",
+      "prompt": "Exam question on 3rd Commandment. Sunday Mass binds Catholics who are Choose the answer you could show a catechist.",
       "choices": [
-        "able",
+        "a mood",
         "always asleep",
-        "pets",
-        "robots"
+        "able",
+        "a talent"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on 3rd Commandment. Which line matches the Church’s teaching?",
+      "choices": [
+        "a symbol with no further meaning",
+        "Lords Day",
+        "party night",
+        "Monday only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “3rd Commandment”? The verse stays in the Bible.",
+      "choices": [
+        "Mt 6:14-15",
+        "Ex 20:8-11",
+        "Heb 5:1-4",
+        "Rev 12:1"
+      ],
+      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: STRE",
-    "answer": "REST"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Ex 20:8-11"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on 3rd Commandment for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on 3rd Commandment for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

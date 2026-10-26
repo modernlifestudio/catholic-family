@@ -8,10 +8,10 @@
     {
       "prompt": "Lent's three pillars include prayer, fasting, and:",
       "choices": [
-        "shopping",
+        "a mood",
         "almsgiving",
-        "sleeping in",
-        "video games"
+        "a talent",
+        "a preference"
       ],
       "answer_index": 1,
       "type": "multiple_choice"

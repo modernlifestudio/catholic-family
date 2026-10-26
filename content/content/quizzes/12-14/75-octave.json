@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Easter Octave",
   "theme": "Easter Octave",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "First eight Easter days have special",
+      "prompt": "Exam question on Easter Octave. First eight Easter days have special Choose the answer you could show a catechist.",
       "choices": [
         "solemnity",
         "sadness",
-        "silence",
-        "boredom"
+        "a mood",
+        "silence"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Alleluia is the song of",
+      "prompt": "Exam question on Easter Octave. Alleluia is the song of Choose the answer you could show a catechist.",
       "choices": [
-        "Easter",
+        "Good Friday",
         "Lent only",
-        "Advent only",
-        "Good Friday"
+        "Easter",
+        "Advent only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Easter Octave. Which line matches the Church’s teaching?",
+      "choices": [
+        "solemnity",
+        "sadness",
+        "a mood",
+        "silence"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Easter Octave”? The verse stays in the Bible.",
+      "choices": [
+        "Jn 20:1-9",
+        "Mt 1:20-21",
+        "Eph 2:20",
+        "Ex 20:15"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: OYJ",
-    "answer": "JOY"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Jn 20:1-9"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Easter Octave for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Easter Octave for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

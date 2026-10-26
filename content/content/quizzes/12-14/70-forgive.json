@@ -3,36 +3,54 @@
   "age_group": "12-14",
   "title": "Quiz: Forgive Injuries",
   "theme": "Forgive Injuries",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Forgiveness is taught in the",
+      "prompt": "Exam question on Forgive Injuries. Forgiveness is taught in the Choose the answer you could show a catechist.",
       "choices": [
         "Our Father",
-        "weather report",
-        "cheer",
-        "nothing"
+        "nothing",
+        "a symbol with no further meaning",
+        "weather report"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     },
     {
-      "prompt": "Forgiveness needs Gods",
+      "prompt": "Exam question on Forgive Injuries. Forgiveness needs Gods Choose the answer you could show a catechist.",
       "choices": [
-        "grace",
+        "pride",
         "revenge",
-        "gossip",
-        "pride"
+        "grace",
+        "a mood"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on Forgive Injuries. Which line matches the Church’s teaching?",
+      "choices": [
+        "a symbol with no further meaning",
+        "weather report",
+        "Our Father",
+        "nothing"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which citation does this quiz attach to “Forgive Injuries”? The verse stays in the Bible.",
+      "choices": [
+        "Mt 6:14-15",
+        "Mt 18:10",
+        "Jn 14:2-3",
+        "Ex 20:16"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: DONPAR",
-    "answer": "PARDON"
-  },
+  "puzzle": null,
   "scripture_refs": [
     "Mt 6:14-15"
   ],
@@ -45,5 +63,5 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Forgive Injuries for ages 12-14. Challenge: Explain one answer to a younger sibling."
+  "body": "Worksheet quiz on Forgive Injuries for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

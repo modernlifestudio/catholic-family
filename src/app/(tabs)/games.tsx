@@ -10,21 +10,11 @@ import { itemMatchesAge } from '../../logic/age';
 import { activeChild } from '../../logic/family';
 import { quizLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
+import { gameLineup, gamesBlurb } from '../../logic/lineup';
 import { art } from '../../theme/art';
 import { colors } from '../../theme/tokens';
 
-const FEATURES: {
-  title: string;
-  subtitle: string;
-  image: number;
-  kind: string;
-  youngKind?: string;
-}[] = [
-  { title: 'Saints Match', subtitle: 'Pair each saint with a care they are known for', image: art.saints, kind: 'match' },
-  { title: 'Bible Quiz', subtitle: 'Put the Bible stories back in order', image: art.bible, kind: 'bible' },
-  { title: 'Faith Puzzles', subtitle: 'Unscramble a saint’s name', image: art.puzzle, kind: 'puzzle', youngKind: 'who-am-i' },
-  { title: 'Colouring Fun', subtitle: 'Colour a cross, then keep the prayer', image: art.colour, kind: 'colouring' },
-];
+const ART = { saints: art.saints, bible: art.bible, puzzle: art.puzzle, colour: art.colour } as const;
 
 export default function GamesScreen() {
   const { ageBand, family, isPremium, updateChild } = useFamily();
@@ -39,7 +29,7 @@ export default function GamesScreen() {
     if (child) updateChild(child.id, child.displayName, band);
   };
 
-  const young = browse === '2-4' || browse === '5-7';
+  const features = gameLineup(browse);
   const list = quizzes
     .filter((quiz) => itemMatchesAge({ ageGroup: quiz.ageGroup }, browse, access))
     .filter((quiz) => !query.trim() || `${quiz.title} ${quiz.theme}`.toLowerCase().includes(query.trim().toLowerCase()));
@@ -52,19 +42,15 @@ export default function GamesScreen() {
           <Chip key={band} label={AGE_LABELS[band]} selected={browse === band} onPress={() => chooseAge(band)} />
         ))}
       </View>
-      <AppText variant="small">
-        {list.length} quizzes for {AGE_LABELS[browse]}, plus matching, story order, puzzles, and colouring.
-      </AppText>
+      <AppText variant="small">{gamesBlurb(browse, list.length)}</AppText>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
-        {FEATURES.map((feature) => {
-          const kind = young && feature.youngKind ? feature.youngKind : feature.kind;
-          const subtitle = kind === 'who-am-i' ? 'Guess the saint from feast-day clues' : feature.subtitle;
+        {features.map((feature) => {
           return (
             <Pressable
-              key={feature.title}
+              key={feature.kind}
               accessibilityRole="button"
-              accessibilityLabel={`${feature.title}. ${subtitle}`}
-              onPress={() => router.push({ pathname: '/game/[kind]', params: { kind } })}
+              accessibilityLabel={`${feature.title}. ${feature.subtitle}`}
+              onPress={() => router.push({ pathname: '/game/[kind]', params: { kind: feature.kind } })}
               style={({ pressed }) => ({
                 width: '48%',
                 flexGrow: 1,
@@ -77,12 +63,12 @@ export default function GamesScreen() {
                 opacity: pressed ? 0.94 : 1,
               })}
             >
-              <Image source={feature.image} style={{ width: '100%', height: 120 }} resizeMode="cover" />
+              <Image source={ART[feature.art]} style={{ width: '100%', height: 120 }} resizeMode="cover" />
               <View style={{ padding: 12, gap: 4, minHeight: 84 }}>
                 <AppText variant="heading" style={{ fontSize: 16 }}>
                   {feature.title}
                 </AppText>
-                <AppText variant="small">{subtitle}</AppText>
+                <AppText variant="small">{feature.subtitle}</AppText>
               </View>
             </Pressable>
           );

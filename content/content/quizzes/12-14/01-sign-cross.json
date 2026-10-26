@@ -3,36 +3,43 @@
   "age_group": "12-14",
   "title": "Quiz: Sign of the Cross",
   "theme": "Sign of the Cross",
-  "quiz_type": "multiple_choice+puzzle",
+  "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "How many Persons are in the Holy Trinity?",
+      "prompt": "Exam question on Sign of the Cross. How many Persons are in the Holy Trinity? Choose the answer you could show a catechist.",
       "choices": [
-        "One",
-        "Two",
+        "Four",
         "Three",
-        "Four"
+        "Two",
+        "One"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Worksheet on Sign of the Cross. Finish the sentence in the Church’s terms: We begin prayers with the Sign of the ____.",
+      "choices": [
+        "Gloria",
+        "Peace",
+        "Cross",
+        "Creed"
       ],
       "answer_index": 2,
       "type": "multiple_choice"
     },
     {
-      "prompt": "We begin prayers with the Sign of the ____.",
+      "prompt": "Study note on Sign of the Cross. Which line matches the Church’s teaching?",
       "choices": [
-        "Star",
-        "Cross",
-        "Moon",
-        "Fish"
+        "Four",
+        "Two",
+        "Three",
+        "One"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
-  "puzzle": {
-    "type": "unscramble",
-    "prompt": "Unscramble: SUSEJ",
-    "answer": "JESUS"
-  },
+  "puzzle": null,
   "scripture_refs": [],
   "ccc_refs": [
     "26"
@@ -41,5 +48,5 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Sign of the Cross for ages 12-14."
+  "body": "Worksheet quiz on Sign of the Cross for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
 }

@@ -6,12 +6,23 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "May 1 honors St Joseph as",
+      "prompt": "Exam question on St Joseph the Worker. May 1 honors St Joseph as Choose the answer you could show a catechist.",
       "choices": [
         "worker",
         "astronaut",
-        "inventor of phones",
+        "a mood",
         "pilot only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice"
+    },
+    {
+      "prompt": "Study note on St Joseph the Worker. Which line matches the Church’s teaching?",
+      "choices": [
+        "worker",
+        "pilot only",
+        "astronaut",
+        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -25,5 +36,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on St Joseph the Worker"
+  "body": "Worksheet quiz on St Joseph the Worker for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "puzzle": null
 }
