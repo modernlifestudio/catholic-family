@@ -212,11 +212,14 @@ export function Chip({
   selected,
   onPress,
   testID,
+  block,
 }: {
   label: string;
   selected?: boolean;
   onPress: () => void;
   testID?: string;
+  /** Stretch to the parent so a wrapped row shares one column width. */
+  block?: boolean;
 }) {
   const { palette } = useTheme();
   return (
@@ -227,13 +230,18 @@ export function Chip({
       onPress={onPress}
       style={[
         styles.chip,
+        block ? { alignSelf: 'stretch', width: '100%', minHeight: 48, paddingVertical: 8 } : null,
         {
           backgroundColor: selected ? palette.ink : palette.surface,
           borderColor: selected ? palette.ink : palette.line,
         },
       ]}
     >
-      <AppText variant="small" color={selected ? palette.bg : palette.ink} style={{ fontSize: 14 }}>
+      <AppText
+        variant="small"
+        color={selected ? palette.bg : palette.ink}
+        style={[{ fontSize: 14 }, block ? { textAlign: 'center' } : null]}
+      >
         {label}
       </AppText>
     </Pressable>

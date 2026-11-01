@@ -27,6 +27,7 @@ import { join } from 'node:path';
 import { buildDayPlan, type PlanSource } from './plan';
 import { isSafetyRoute, prayerLocked, seasonLocked, storyLocked } from './premium';
 import { priceLine } from '../config/subscription';
+import { isSecureStoreKey, legacyPasswordStorageKey, passwordStorageKey } from './storageKey';
 import { DEVELOPER_WEBSITE, mailtoSupport, SUPPORT_EMAIL } from '../config/offers';
 import { translatedPrayer } from '../i18n/prayers';
 import { searchDocs } from './search';
@@ -135,6 +136,14 @@ test('favourites, tasks, and local password material', () => {
   assert.equal(validateEmail('a@b.co'), true);
   assert.equal(validatePassword('short'), false);
   assert.match(passwordMaterial('A@B.co', 'secret-pass'), /a@b.co:secret-pass:catholic-family-local-v1/);
+  const key = passwordStorageKey('Tom@Family.org');
+  assert.equal(isSecureStoreKey(key), true);
+  assert.equal(key.includes('@'), false);
+  assert.equal(passwordStorageKey('Tom@Family.org'), passwordStorageKey('tom@family.org'));
+  assert.notEqual(passwordStorageKey('a@b.co'), passwordStorageKey('a_b.co'));
+  const legacy = legacyPasswordStorageKey('Tom@Family.org');
+  assert.equal(legacy, 'cf-auth-tom@family.org');
+  assert.equal(isSecureStoreKey(legacy), false);
 });
 
 test('day plan outside the library does not invent a season', () => {

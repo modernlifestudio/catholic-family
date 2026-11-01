@@ -21,13 +21,18 @@ export default function SignIn() {
       return;
     }
     setBusy(true);
-    const message = await signIn(email, password);
-    setBusy(false);
-    if (message) {
-      setError(message);
-      return;
+    try {
+      const message = await signIn(email, password);
+      if (message) {
+        setError(message);
+        return;
+      }
+      router.replace('/');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not sign in. Try again.');
+    } finally {
+      setBusy(false);
     }
-    router.replace('/');
   };
 
   return (

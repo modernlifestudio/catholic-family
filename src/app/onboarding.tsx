@@ -48,23 +48,28 @@ export default function Onboarding() {
       return;
     }
     setBusy(true);
-    const message = await signUp({
-      parentName,
-      email,
-      password,
-      country,
-      language,
-      goals,
-      reminder,
-      sessionLengthMin: session,
-      children: children.filter((child) => cleanDisplayName(child.displayName)),
-    });
-    setBusy(false);
-    if (message) {
-      setError(message);
-      return;
+    try {
+      const message = await signUp({
+        parentName,
+        email,
+        password,
+        country,
+        language,
+        goals,
+        reminder,
+        sessionLengthMin: session,
+        children: children.filter((child) => cleanDisplayName(child.displayName)),
+      });
+      if (message) {
+        setError(message);
+        return;
+      }
+      router.replace('/(tabs)');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not finish setup. Try again.');
+    } finally {
+      setBusy(false);
     }
-    router.replace('/(tabs)');
   };
 
   return (
@@ -136,16 +141,18 @@ export default function Onboarding() {
         </View>
       ) : null}
       {step === 3 ? (
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginHorizontal: -4 }}>
           {GOALS.map((goal) => (
-            <Chip
-              key={goal.id}
-              label={goal.label}
-              selected={goals.includes(goal.id)}
-              onPress={() =>
-                setGoals((current) => (current.includes(goal.id) ? current.filter((id) => id !== goal.id) : [...current, goal.id]))
-              }
-            />
+            <View key={goal.id} style={{ width: '50%', padding: 4 }}>
+              <Chip
+                block
+                label={goal.label}
+                selected={goals.includes(goal.id)}
+                onPress={() =>
+                  setGoals((current) => (current.includes(goal.id) ? current.filter((id) => id !== goal.id) : [...current, goal.id]))
+                }
+              />
+            </View>
           ))}
         </View>
       ) : null}

@@ -139,11 +139,20 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         if (accounts[normalised]) return 'An account with that email is already on this device. Sign in instead.';
         const names = input.children.map((childProfile) => cleanDisplayName(childProfile.displayName)).filter(Boolean);
         if (!names.length) return 'Add at least one child. A display name is enough.';
-        const nextFamily = createFamily({ ...input, email: normalised });
-        const hash = await hashPassword(normalised, input.password);
-        await setPasswordHash(normalised, hash);
-        persist(normalised, { ...accounts, [normalised]: nextFamily });
-        return null;
+        try {
+          const nextFamily = createFamily({ ...input, email: normalised });
+          const hash = await hashPassword(normalised, input.password);
+          await setPasswordHash(normalised, hash);
+          const nextAccounts = { ...accounts, [normalised]: nextFamily };
+          await saveStore({ sessionEmail: normalised, accounts: nextAccounts });
+          setEmail(normalised);
+          setAccounts(nextAccounts);
+          return null;
+        } catch (error) {
+          const detail = error instanceof Error ? error.message : '';
+          if (/timed out/i.test(detail)) return 'Saving took too long. Try again in a moment.';
+          return 'Could not save this household on this phone. Try again.';
+        }
       },
       signIn: async (rawEmail, password) => {
         const normalised = rawEmail.trim().toLowerCase();
