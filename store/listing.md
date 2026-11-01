@@ -166,7 +166,18 @@ Contact: Tom Cox, hello@modernlife.studio
 
 ## Screenshots
 
-Files are in `store/screenshots/`. Each screen is the real app, with a short caption, at 1290×2796 and 1242×2688. The 1024 icon is `store/icon-1024.png`, copied from `assets/icon.png`.
+Each screen is the real app, with a short caption. 1290×2796 is in `store/screenshots/6.9-inch/`. 1242×2688 is in `store/screenshots/6.5-inch/`. The 1024 icon is `store/icon-1024.png`, the same image as `assets/icon.png`.
+
+| Screen | Caption | 6.9-inch | 6.5-inch |
+| --- | --- | --- | --- |
+| Home | A short plan you can keep | `store/screenshots/6.9-inch/01-home.png` | `store/screenshots/6.5-inch/01-home.png` |
+| Today | Today, shaped to their age | `store/screenshots/6.9-inch/02-today.png` | `store/screenshots/6.5-inch/02-today.png` |
+| Stories | Stories, saints, and virtues | `store/screenshots/6.9-inch/03-stories.png` | `store/screenshots/6.5-inch/03-stories.png` |
+| Prayers | Prayers for the household | `store/screenshots/6.9-inch/04-prayers.png` | `store/screenshots/6.5-inch/04-prayers.png` |
+| Games | Games that match the age | `store/screenshots/6.9-inch/05-games.png` | `store/screenshots/6.5-inch/05-games.png` |
+| Parent | Guidance for the parent | `store/screenshots/6.9-inch/06-parent.png` | `store/screenshots/6.5-inch/06-parent.png` |
+| Paywall | Seven days free, then the year | `store/screenshots/6.9-inch/07-paywall.png` | `store/screenshots/6.5-inch/07-paywall.png` |
+| Family | One account, every child | `store/screenshots/6.9-inch/08-family.png` | `store/screenshots/6.5-inch/08-family.png` |
 
 ## Do not do yet
 
