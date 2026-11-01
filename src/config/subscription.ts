@@ -1,4 +1,4 @@
-/** Prices. The paywall reads this file. The same numeral is used in each currency shown. */
+/** Store prices. Sterling and dollars are exact. Euros are the App Store price points chosen from £29.99 and £4.99. */
 export const SUBSCRIPTION = {
   annual: {
     id: 'catholic_family_annual',
@@ -13,17 +13,21 @@ export const SUBSCRIPTION = {
   trialDays: 7,
 };
 
-export function moneyParts(amount: number): { gbp: string; usd: string; eur: string } {
-  const numeral = amount.toFixed(2);
-  return { gbp: `£${numeral}`, usd: `$${numeral}`, eur: `€${numeral}` };
-}
+export const CATALOG_PRICES = {
+  annual: { gbp: '£29.99', usd: '$29.99', eur: '€35.99' },
+  monthly: { gbp: '£4.99', usd: '$4.99', eur: '€5.99' },
+  pack: { gbp: '£4.99', usd: '$6.99', eur: '€5.99' },
+} as const;
 
-/** Always names sterling and dollars. Adds the euro when the household country is Ireland. */
-export function priceLine(amount: number, country: string, period: 'year' | 'month'): string {
-  const { gbp, usd, eur } = moneyParts(amount);
-  const unit = period === 'year' ? 'per year' : 'per month';
-  if (country === 'Ireland') return `${eur} ${unit} · ${gbp} ${unit} · ${usd} ${unit}`;
-  return `${gbp} ${unit} · ${usd} ${unit}`;
+export type PriceKind = keyof typeof CATALOG_PRICES;
+
+/** Sterling and dollars, plus the euro when the household country is Ireland. */
+export function priceLine(kind: PriceKind, country: string): string {
+  const prices = CATALOG_PRICES[kind];
+  const unit = kind === 'annual' ? 'per year' : kind === 'monthly' ? 'per month' : '';
+  const suffix = unit ? ` ${unit}` : '';
+  if (country === 'Ireland') return `${prices.eur}${suffix} · ${prices.gbp}${suffix} · ${prices.usd}${suffix}`;
+  return `${prices.gbp}${suffix} · ${prices.usd}${suffix}`;
 }
 
 export const GOALS = [

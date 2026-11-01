@@ -1,12 +1,14 @@
 import { router } from 'expo-router';
 import { AppText, Button, Card, Screen } from '../components/ui';
 import { SUBSCRIPTION, priceLine } from '../config/subscription';
+import { useStorePrices } from '../logic/storePrices';
 import { useT } from '../i18n/useT';
 import { premiumActive } from '../logic/family';
 import { useFamily } from '../state/FamilyContext';
 
 export default function Paywall() {
   const { family, beginTrial, purchasePlan } = useFamily();
+  const storePrices = useStorePrices();
   const t = useT();
   if (!family) return null;
   const country = family.country;
@@ -21,7 +23,7 @@ export default function Paywall() {
       </Card>
       <Card>
         <AppText variant="label">{t('paywall_annual')}</AppText>
-        <AppText variant="title">{priceLine(SUBSCRIPTION.annual.price, country, 'year')}</AppText>
+        <AppText variant="title">{storePrices[SUBSCRIPTION.annual.id] ? `${storePrices[SUBSCRIPTION.annual.id]} per year` : priceLine('annual', country)}</AppText>
         <AppText>{t('paywall_hero')}</AppText>
         {trial && family.subscription.renewsOrExpiresOn ? (
           <AppText variant="small">
@@ -34,7 +36,7 @@ export default function Paywall() {
       </Card>
       <Card>
         <AppText variant="label">{t('paywall_monthly')}</AppText>
-        <AppText variant="heading">{priceLine(SUBSCRIPTION.monthly.price, country, 'month')}</AppText>
+        <AppText variant="heading">{storePrices[SUBSCRIPTION.monthly.id] ? `${storePrices[SUBSCRIPTION.monthly.id]} per month` : priceLine('monthly', country)}</AppText>
         <Button label={t('paywall_monthly')} tone="secondary" onPress={() => purchasePlan('monthly')} />
       </Card>
       <Button label={t('paywall_seasons')} tone="secondary" onPress={() => router.push('/shop')} />

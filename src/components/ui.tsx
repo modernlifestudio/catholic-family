@@ -9,6 +9,7 @@ import {
   StyleSheet,
   Text,
   TextInput,
+  useWindowDimensions,
   View,
   type StyleProp,
   type TextStyle,
@@ -96,11 +97,13 @@ export function Screen({
   footer?: ReactNode;
 }) {
   const insets = useSafeAreaInsets();
+  const { width } = useWindowDimensions();
   const online = useOnline();
   const { palette } = useTheme();
   const t = useT();
+  const columnMax = width >= 768 ? Math.min(1040, width - 48) : 760;
   const body = (
-    <View style={[styles.column, { paddingBottom: footer ? 12 : insets.bottom + 24 }]}>
+    <View style={[styles.column, { maxWidth: columnMax, paddingBottom: footer ? 12 : insets.bottom + 24 }]}>
       {title || back ? (
         <View style={styles.header}>
           {back ? (

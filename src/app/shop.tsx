@@ -1,14 +1,17 @@
 import { router } from 'expo-router';
 import { AppText, Button, Card, Screen } from '../components/ui';
 import { CHARITIES, MORE_FROM_US, SEASONAL_PACKS } from '../config/offers';
-import { moneyParts } from '../config/subscription';
+import { CATALOG_PRICES } from '../config/subscription';
+import { useStorePrices } from '../logic/storePrices';
 import { useT } from '../i18n/useT';
 import { openExternal } from '../logic/deviceActions';
 import { useFamily } from '../state/FamilyContext';
 
 export default function ShopScreen() {
   const { family, purchasePack } = useFamily();
+  const storePrices = useStorePrices();
   const t = useT();
+  const packPrice = CATALOG_PRICES.pack;
   if (!family) return null;
   const owned = new Set(family.ownedPacks ?? []);
   return (
@@ -22,10 +25,10 @@ export default function ShopScreen() {
             <AppText variant="heading">{pack.title}</AppText>
             <AppText variant="small">{pack.blurb}</AppText>
             <AppText>
-              {moneyParts(pack.price).gbp}
-              {' · '}
-              {moneyParts(pack.price).usd}
-              {family.country === 'Ireland' ? ` · ${moneyParts(pack.price).eur}` : ''}
+              {storePrices[pack.id] ??
+                (family.country === 'Ireland'
+                  ? `${packPrice.eur} · ${packPrice.gbp} · ${packPrice.usd}`
+                  : `${packPrice.gbp} · ${packPrice.usd}`)}
             </AppText>
             {has ? <AppText variant="label">{t('shop_owned')}</AppText> : null}
             <Button

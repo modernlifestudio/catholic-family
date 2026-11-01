@@ -17,19 +17,19 @@ export const STORE_LISTING_URL = 'https://modernlife.studio';
 
 export const SEASONAL_PACKS = [
   {
-    id: 'pack-advent',
+    id: 'pack_advent',
     price: 4.99,
     title: 'Advent at home',
     blurb: 'The Advent programme, the household practices, and the printables for the weeks of waiting.',
   },
   {
-    id: 'pack-lent',
+    id: 'pack_lent',
     price: 4.99,
     title: 'Lent at home',
     blurb: 'The Lenten programme and the practices that go with the Sundays of Lent.',
   },
   {
-    id: 'pack-easter',
+    id: 'pack_easter',
     price: 4.99,
     title: 'Easter at home',
     blurb: 'The Easter season programme, from the Vigil through Pentecost.',

@@ -2,11 +2,13 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { AppText, Button, Card, Screen } from '../components/ui';
 import { SUBSCRIPTION, priceLine } from '../config/subscription';
+import { useStorePrices } from '../logic/storePrices';
 import { useT } from '../i18n/useT';
 import { useFamily } from '../state/FamilyContext';
 
 export default function SubscriptionScreen() {
   const { family, restorePurchases, purchasePlan, setSubscription } = useFamily();
+  const storePrices = useStorePrices();
   const t = useT();
   const [note, setNote] = useState<string | null>(null);
   if (!family) return null;
@@ -25,8 +27,8 @@ export default function SubscriptionScreen() {
         <AppText variant="label">{t('sub_current')}</AppText>
         <AppText variant="heading">{label}</AppText>
         {subscription.renewsOrExpiresOn ? <AppText variant="small">{subscription.renewsOrExpiresOn}</AppText> : null}
-        <AppText variant="small">{priceLine(SUBSCRIPTION.annual.price, family.country, 'year')}</AppText>
-        <AppText variant="small">{priceLine(SUBSCRIPTION.monthly.price, family.country, 'month')}</AppText>
+        <AppText variant="small">{storePrices[SUBSCRIPTION.annual.id] ? `${storePrices[SUBSCRIPTION.annual.id]} per year` : priceLine('annual', family.country)}</AppText>
+        <AppText variant="small">{storePrices[SUBSCRIPTION.monthly.id] ? `${storePrices[SUBSCRIPTION.monthly.id]} per month` : priceLine('monthly', family.country)}</AppText>
         <AppText variant="small">{t('paywall_trial')}</AppText>
       </Card>
       <Button

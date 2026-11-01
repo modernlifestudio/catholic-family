@@ -52,13 +52,14 @@ test('trial, prices, notes, and prayers', () => {
   assert.equal(premiumActive(trial, '2026-11-03'), false);
   const noted = setChildNote(trial, trial.children[0].id, 'Ask about the Gospel');
   assert.equal(childNote(noted, trial.children[0].id), 'Ask about the Gospel');
-  assert.match(priceLine(29.99, 'United Kingdom', 'year'), /£29\.99 per year · \$29\.99 per year/);
-  assert.match(priceLine(29.99, 'United States', 'year'), /£29\.99 per year · \$29\.99 per year/);
-  assert.match(priceLine(29.99, 'Ireland', 'year'), /€29\.99 per year/);
+  assert.match(priceLine('annual', 'United Kingdom'), /£29\.99 per year · \$29\.99 per year/);
+  assert.match(priceLine('annual', 'United States'), /£29\.99 per year · \$29\.99 per year/);
+  assert.match(priceLine('annual', 'Ireland'), /€35\.99 per year/);
+  assert.match(priceLine('pack', 'Ireland'), /€5\.99 · £4\.99 · \$6\.99/);
   assert.match(translatedPrayer('our-father', 'la') ?? '', /Pater noster/);
   assert.equal(translatedPrayer('our-father', 'en'), null);
   assert.equal(seasonLocked('season-easter', false, []), true);
-  assert.equal(seasonLocked('season-easter', false, ['pack-easter']), false);
+  assert.equal(seasonLocked('season-easter', false, ['pack_easter']), false);
   assert.equal(isSafetyRoute('/shop'), true);
   assert.equal(SUPPORT_EMAIL, 'hello@modernlife.studio');
   assert.equal(DEVELOPER_WEBSITE, 'https://modernlife.studio');

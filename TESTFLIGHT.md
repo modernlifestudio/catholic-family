@@ -36,9 +36,9 @@ The Expo owner, EAS project id, Apple ID, App Store Connect app id, and Apple te
 | --- | --- |
 | `catholic_family_annual` | Auto-renewable subscription, one year, 7-day free trial |
 | `catholic_family_monthly` | Auto-renewable subscription, one month |
-| `pack-advent` | Non-consumable |
-| `pack-lent` | Non-consumable |
-| `pack-easter` | Non-consumable |
+| `pack_advent` | Non-consumable |
+| `pack_lent` | Non-consumable |
+| `pack_easter` | Non-consumable |
 
 The binary still unlocks the trial and packs on the device until StoreKit is connected. Do not describe that local unlock as a completed purchase in the App Review notes.
 

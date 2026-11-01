@@ -112,7 +112,7 @@ The tab bar is Home, Games, Prayers, Resources, and More. Home opens with the si
 
 Not done, because it sits outside this build:
 
-- Live App Store / StoreKit credentials. Product ids are `catholic_family_annual`, `catholic_family_monthly`, `pack-advent`, `pack-lent`, and `pack-easter`. On this device the trial, the year, and a season pack are stored locally until a signed store build replaces them.
+- Live App Store / StoreKit credentials. Product ids are `catholic_family_annual`, `catholic_family_monthly`, `pack_advent`, `pack_lent`, and `pack_easter`. On this device the trial, the year, and a season pack are stored locally until a signed store build replaces them.
 
 Limits that stay in the library, and are not shown as a warning in the app:
 

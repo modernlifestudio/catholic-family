@@ -134,9 +134,9 @@ These product ids are the ones in the code (`src/config/subscription.ts` and `sr
 | --- | --- | --- | --- | --- |
 | Catholic Family Premium yearly | catholic_family_annual | Auto-renewable subscription | £29.99 / $29.99 per year | 7 days free, then the year. The paywall button is “Start 7-day free trial”. |
 | Catholic Family Premium monthly | catholic_family_monthly | Auto-renewable subscription | £4.99 / $4.99 per month | None. The paywall does not offer a trial on the monthly plan. |
-| Advent at home | pack-advent | Non-consumable | £4.99 / $4.99 | None |
-| Lent at home | pack-lent | Non-consumable | £4.99 / $4.99 | None |
-| Easter at home | pack-easter | Non-consumable | £4.99 / $4.99 | None |
+| Advent at home | pack_advent | Non-consumable | £4.99, then the local price from that sterling amount | None |
+| Lent at home | pack_lent | Non-consumable | £4.99, then the local price from that sterling amount | None |
+| Easter at home | pack_easter | Non-consumable | £4.99, then the local price from that sterling amount | None |
 
 Subscription group name: Catholic Family Premium.
 
@@ -166,7 +166,7 @@ Contact: Tom Cox, hello@modernlife.studio
 
 ## Screenshots
 
-Each screen is the real app, with a short caption. 1290×2796 is in `store/screenshots/6.9-inch/`. 1242×2688 is in `store/screenshots/6.5-inch/`. The 1024 icon is `store/icon-1024.png`, the same image as `assets/icon.png`.
+Each screen is the real app, with a short caption. 1290×2796 is in `store/screenshots/6.9-inch/`. 1242×2688 is in `store/screenshots/6.5-inch/`. 2064×2752 iPad captures, laid out at iPad width rather than stretched from the phone, are in `store/screenshots/13-inch/`. The 1024 icon is `store/icon-1024.png`, the same image as `assets/icon.png`.
 
 | Screen | Caption | 6.9-inch | 6.5-inch |
 | --- | --- | --- | --- |
@@ -178,6 +178,8 @@ Each screen is the real app, with a short caption. 1290×2796 is in `store/scree
 | Parent | Guidance for the parent | `store/screenshots/6.9-inch/06-parent.png` | `store/screenshots/6.5-inch/06-parent.png` |
 | Paywall | Seven days free, then the year | `store/screenshots/6.9-inch/07-paywall.png` | `store/screenshots/6.5-inch/07-paywall.png` |
 | Family | One account, every child | `store/screenshots/6.9-inch/08-family.png` | `store/screenshots/6.5-inch/08-family.png` |
+
+13-inch iPad, same captions: `store/screenshots/13-inch/01-home.png` through `store/screenshots/13-inch/08-family.png`.
 
 ## Do not do yet
 
