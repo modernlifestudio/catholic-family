@@ -1,0 +1,64 @@
+# App Review answers — Catholic Family 1.0
+
+Guideline 2.1. These answers describe the code in this repository. They are not a resubmission.
+
+## 2. Purpose and audience
+
+Catholic Family is a parent-held daily plan for praying and learning at home. The parent creates the household on the phone. Each child has a display name and one age band: 2–4, 5–7, 8–11, 12–14, or 15–18. The library (stories, prayers, games, printables, and parent guides) changes with that age.
+
+It is for Catholic parents and the children in their household. It is not a school, a parish, a social network, or a substitute for a priest or a catechist. Children cannot message anyone.
+
+## 3. Setup and credentials
+
+No server account exists, so there is no demo login to issue.
+
+1. Open the app and tap Begin.
+2. Enter any parent name, any email, and a password of at least 8 characters. These stay on the device.
+3. Add one child’s display name and age band, choose at least one hope, then finish. The last step does not ask for notification permission.
+4. Home opens today’s plan. More, then Settings, is where the account is exported or deleted.
+
+To see paid content, open More, then Subscription or the paywall, and tap Start 7-day free trial. That records a seven-day entitlement on the device and opens the locked library. This build does not present a StoreKit payment sheet. The App Store products use the same ids and should be submitted with the app:
+
+- catholic_family_annual (yearly, 7-day free trial)
+- catholic_family_monthly
+- pack_lent
+- pack_easter
+
+pack_advent was removed from App Store Connect and that product id cannot be created again. The code still uses pack_advent for the Advent pack.
+
+Deleting the account: More, then Settings, then Delete account & data, then Delete account & data now. That removes the household, parent notes, progress, and the password from the phone.
+
+## 4. External services
+
+The app has no account server and no analytics SDK.
+
+- Expo and EAS build and ship the app. On device it uses Expo Router, fonts, SecureStore, the system share sheet, expo-print and expo-sharing for a printable, and expo-store-review for the system review prompt.
+- expo-iap reads StoreKit prices when the App Store returns them. The purchase buttons in this build still save the entitlement on the device.
+- NetInfo only shows an offline banner. It is not sent to us.
+- Links open the system browser: https://modernlife.studio, CAFOD, and Catholic Charities USA. Mail opens to hello@modernlife.studio.
+
+## 5. Regional differences
+
+The same library is shown in every country. The parent can set the interface, and the traditional prayers, to English, Spanish, Portuguese, Italian, or Latin. Longer lessons stay in English.
+
+Prices follow the App Store storefront. The paywall shows sterling and US dollars, and adds the euro price when the household country is Ireland.
+
+The Sunday citations follow the USCCB calendar for every user. The app does not calculate England & Wales holy days of obligation, and it does not switch the calendar by country.
+
+## 6. Scripture and other protected texts
+
+The app does not include the NABRE, the RSV, the NRSV, or the Grail psalms. A reading is a citation (book, chapter, and verse) plus an original paraphrase written for this library. Responsorial psalm texts are not stored. Mass companions say the psalm is the one appointed under that Lectionary number.
+
+The Catechism is cited by paragraph number. The library does not paste Catechism paragraphs. Roman Missal proper prayers (the current ICEL translation of the collects and the Order of Mass) are not included. The prayers that are included are traditional English forms already used in homes, such as the Sign of the Cross, the Our Father (“who art / thy”), the Hail Mary, the Angelus (“Pour forth, we beseech Thee”), and the Regina Caeli. They are not the 2010 ICEL Missal texts.
+
+Sunday dates and Lectionary citation references were taken from the USCCB liturgical calendar PDFs. The calendar’s own prose is not copied.
+
+Licensing risk to confirm before a wider release: the Angelus, Regina Caeli, and a few other prayers are full traditional prayer texts, not one-line citations. They use the older “Thee / Thy” English, which is not the 2010 ICEL Missal, but Tom should still confirm with counsel that none of them is a copyrighted translation. Do not add NABRE, RSV, or Grail text without a licence. Do not paste USCCB calendar sentences or Catechism paragraphs.
+
+## User-generated content
+
+Parent notes are a private field on the household record in on-device storage. They are not uploaded, not shown to other accounts, and not shared. There is no community, so there is no reporting or blocking flow.
+
+## Account deletion
+
+Settings shows Delete account & data. A second tap, Delete account & data now, deletes that household from the phone, including names, notes, progress, and the password hash. If it was the only household, the on-device store is removed. Sign out keeps the data.

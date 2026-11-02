@@ -28,7 +28,7 @@ export default function SettingsScreen() {
   } = useFamily();
   const t = useT();
   const [customDate, setCustomDate] = useState('');
-  const [confirm, setConfirm] = useState('');
+  const [confirmDelete, setConfirmDelete] = useState(false);
   const [note, setNote] = useState<string | null>(null);
   if (!family || !email) return null;
   const appearance: Appearance = family.appearance ?? 'system';
@@ -135,19 +135,19 @@ export default function SettingsScreen() {
       />
       <AppText variant="heading">{t('delete_title')}</AppText>
       <AppText variant="small">{t('delete_body')}</AppText>
-      <Field label="DELETE" value={confirm} onChangeText={setConfirm} placeholder="DELETE" />
-      <Button
-        label={t('delete_button')}
-        tone="danger"
-        onPress={async () => {
-          if (confirm !== 'DELETE') {
-            setNote(t('note_delete'));
-            return;
-          }
-          await deleteAccount();
-          router.replace('/welcome');
-        }}
-      />
+      {confirmDelete ? (
+        <Button
+          testID="settings-delete-confirm"
+          label={t('delete_confirm')}
+          tone="danger"
+          onPress={async () => {
+            await deleteAccount();
+            router.replace('/welcome');
+          }}
+        />
+      ) : (
+        <Button testID="settings-delete" label={t('delete_button')} tone="danger" onPress={() => setConfirmDelete(true)} />
+      )}
       <Button
         label={t('sign_out')}
         tone="ghost"
