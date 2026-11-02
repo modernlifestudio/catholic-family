@@ -27,6 +27,7 @@ import { join } from 'node:path';
 import { buildDayPlan, type PlanSource } from './plan';
 import { isSafetyRoute, prayerLocked, seasonLocked, storyLocked } from './premium';
 import { priceLine } from '../config/subscription';
+import { applyStorePurchases } from './entitlements';
 import { isSecureStoreKey, legacyPasswordStorageKey, passwordStorageKey } from './storageKey';
 import { DEVELOPER_WEBSITE, mailtoSupport, SUPPORT_EMAIL } from '../config/offers';
 import { translatedPrayer } from '../i18n/prayers';
@@ -60,6 +61,27 @@ test('trial, prices, notes, and prayers', () => {
   assert.equal(translatedPrayer('our-father', 'en'), null);
   assert.equal(seasonLocked('season-easter', false, []), true);
   assert.equal(seasonLocked('season-easter', false, ['pack_easter']), false);
+  assert.equal(seasonLocked('season-advent', false, ['pack_advent_2026']), false);
+  const locked = createFamily({
+    parentName: 'Anne',
+    email: 'anne@example.com',
+    country: 'United Kingdom',
+    language: 'en',
+    goals: ['prayer'],
+    reminder: 'none',
+    sessionLengthMin: 10,
+    children: [{ displayName: 'Mae', ageBand: '8-11' }],
+  });
+  const pending = applyStorePurchases(locked, [{ productId: 'catholic_family_annual', state: 'pending' }]);
+  assert.equal(pending.subscription.status, 'free');
+  const bought = applyStorePurchases(locked, [
+    { productId: 'catholic_family_annual', state: 'purchased', introductory: true, expiresOn: '2026-11-02' },
+    { productId: 'pack_advent_2026', state: 'purchased' },
+  ], '2026-10-26');
+  assert.equal(bought.subscription.status, 'trial');
+  assert.equal(bought.ownedPacks?.[0], 'pack_advent_2026');
+  const revoked = applyStorePurchases(locked, [{ productId: 'pack_lent', state: 'purchased', revoked: true }]);
+  assert.equal(revoked.ownedPacks?.length, 0);
   assert.equal(isSafetyRoute('/shop'), true);
   assert.equal(SUPPORT_EMAIL, 'hello@modernlife.studio');
   assert.equal(DEVELOPER_WEBSITE, 'https://modernlife.studio');

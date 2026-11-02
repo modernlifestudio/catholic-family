@@ -74,7 +74,14 @@ export default function SettingsScreen() {
         testID="settings-restore"
         label={t('restore')}
         tone="secondary"
-        onPress={() => setNote(restorePurchases() ? t('sub_restore_ok') : t('sub_restore_none'))}
+        onPress={() => {
+          setNote(null);
+          void restorePurchases().then((result) => {
+            if (result.status === 'restored' && result.grants.length > 0) setNote(t('sub_restore_ok'));
+            else if (result.status === 'restored') setNote(t('sub_restore_none'));
+            else if (result.status === 'unavailable' || result.status === 'error') setNote(result.message);
+          });
+        }}
       />
 
       <AppText variant="heading">{t('settings_lectionary')}</AppText>

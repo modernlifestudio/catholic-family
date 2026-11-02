@@ -1,5 +1,6 @@
 import { router } from 'expo-router';
-import { AppText, Button, Card, Screen } from '../components/ui';
+import { useState } from 'react';
+import { AppText, Banner, Button, Card, Screen } from '../components/ui';
 import { CHARITIES, MORE_FROM_US, SEASONAL_PACKS } from '../config/offers';
 import { CATALOG_PRICES } from '../config/subscription';
 import { useStorePrices } from '../logic/storePrices';
@@ -12,10 +13,13 @@ export default function ShopScreen() {
   const storePrices = useStorePrices();
   const t = useT();
   const packPrice = CATALOG_PRICES.pack;
+  const [note, setNote] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
   if (!family) return null;
   const owned = new Set(family.ownedPacks ?? []);
   return (
     <Screen back title={t('shop_title')} kicker={t('shop_kicker')}>
+      {note ? <Banner tone={note.includes('confirmed') || note.includes('restored') ? 'sage' : 'danger'} text={note} /> : null}
       <AppText variant="heading">{t('shop_packs')}</AppText>
       <AppText variant="small">{t('shop_packs_body')}</AppText>
       {SEASONAL_PACKS.map((pack) => {
@@ -35,7 +39,18 @@ export default function ShopScreen() {
               testID={`pack-${pack.id}`}
               label={has ? t('shop_owned') : `${t('shop_add')} · ${pack.title}`}
               tone={has ? 'secondary' : 'primary'}
-              onPress={() => purchasePack(pack.id)}
+              disabled={busy}
+              onPress={() => {
+                setBusy(true);
+                setNote(null);
+                void purchasePack(pack.id).then((result) => {
+                  setBusy(false);
+                  if (result.status === 'purchased') setNote('Purchase confirmed.');
+                  else if (result.status === 'cancelled') setNote('Purchase cancelled.');
+                  else if (result.status === 'pending') setNote('The purchase is pending. Nothing is unlocked yet.');
+                  else if (result.status === 'unavailable' || result.status === 'error') setNote(result.message);
+                });
+              }}
             />
           </Card>
         );

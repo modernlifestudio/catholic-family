@@ -73,7 +73,7 @@ export function guideLocked(index: number, isPremium: boolean): boolean {
 }
 
 export function packOpensSeason(packId: string, seasonId: string): boolean {
-  if (packId === 'pack_advent') return /advent/i.test(seasonId);
+  if (packId === 'pack_advent' || packId === 'pack_advent_2026') return /advent/i.test(seasonId);
   if (packId === 'pack_lent') return /lent/i.test(seasonId);
   if (packId === 'pack_easter') return /easter/i.test(seasonId);
   return false;

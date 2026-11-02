@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
 import { Platform } from 'react-native';
-import { SEASONAL_PACKS } from '../config/offers';
-import { SUBSCRIPTION } from '../config/subscription';
+import { PACK_PRODUCT_IDS, SUBSCRIPTION_PRODUCT_IDS } from './products';
 
-const SUBSCRIPTION_IDS = [SUBSCRIPTION.annual.id, SUBSCRIPTION.monthly.id];
-const PACK_IDS = SEASONAL_PACKS.map((pack) => pack.id);
+const SUBSCRIPTION_IDS = [...SUBSCRIPTION_PRODUCT_IDS];
+const PACK_IDS = [...PACK_PRODUCT_IDS];
 
 type StoreItem = {
   id?: string;

@@ -36,7 +36,7 @@ The Expo owner, EAS project id, Apple ID, App Store Connect app id, and Apple te
 | --- | --- |
 | `catholic_family_annual` | Auto-renewable subscription, one year, 7-day free trial |
 | `catholic_family_monthly` | Auto-renewable subscription, one month |
-| `pack_advent` | Non-consumable |
+| `pack_advent_2026` | Non-consumable |
 | `pack_lent` | Non-consumable |
 | `pack_easter` | Non-consumable |
 

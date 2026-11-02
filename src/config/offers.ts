@@ -3,8 +3,8 @@ export const SUPPORT_EMAIL = 'hello@modernlife.studio';
 
 export const DEVELOPER_WEBSITE = 'https://modernlife.studio';
 
-/** App Store Connect privacy field uses this until a dedicated policy page exists. */
-export const PRIVACY_POLICY_URL = 'https://modernlife.studio';
+export const PRIVACY_POLICY_URL = 'https://modernlife.studio/privacy-policy';
+export const TERMS_OF_USE_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 
 export const SHARE_MESSAGE =
   'Catholic Family — a short daily plan for praying and learning at home. https://modernlife.studio';
@@ -17,7 +17,7 @@ export const STORE_LISTING_URL = 'https://modernlife.studio';
 
 export const SEASONAL_PACKS = [
   {
-    id: 'pack_advent',
+    id: 'pack_advent_2026',
     price: 4.99,
     title: 'Advent at home',
     blurb: 'The Advent programme, the household practices, and the printables for the weeks of waiting.',

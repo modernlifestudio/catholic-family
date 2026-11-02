@@ -79,7 +79,7 @@ Nothing below is required to run the demo.
 | Apple Developer Program | Signing, bundle id `com.catholicfamily.app`. |
 | Expo account and EAS | Owner `modern-life-studio`. Project id `f75da82b-bfd7-4f5d-ace6-3fa9ef5743db`. Commands are in `TESTFLIGHT.md`. |
 | App Store Connect | Create the app, then fill `appleId`, `ascAppId`, and `appleTeamId` in `eas.json`. |
-| StoreKit | Replace the on-device trial and plan. Digital content on iOS must use In-App Purchase. Product ids: `catholic_family_annual`, `catholic_family_monthly`, `pack_advent`, `pack_lent`, `pack_easter`. Never store card numbers. |
+| StoreKit | Replace the on-device trial and plan. Digital content on iOS must use In-App Purchase. Product ids: `catholic_family_annual`, `catholic_family_monthly`, `pack_advent_2026`, `pack_lent`, `pack_easter`. Never store card numbers. |
 | Real authentication | Replace the on-device SHA-256 hash (SecureStore when the platform allows it, otherwise AsyncStorage). Suggested later step: Sign in with Apple plus a private backend. The local salt is not a production password hash. |
 | Optional assistant model | Only behind a server you control. Do not ship an API key in the client, do not send children’s names, and do not let a model invent prayers or citations. Until then, templates and search stay on. |
 | Push notifications | Preference is stored. Scheduling needs a dev build and `expo-notifications`, which this Expo Go demo does not include. |

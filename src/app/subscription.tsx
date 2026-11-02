@@ -7,7 +7,7 @@ import { useT } from '../i18n/useT';
 import { useFamily } from '../state/FamilyContext';
 
 export default function SubscriptionScreen() {
-  const { family, restorePurchases, purchasePlan, setSubscription } = useFamily();
+  const { family, restorePurchases } = useFamily();
   const storePrices = useStorePrices();
   const t = useT();
   const [note, setNote] = useState<string | null>(null);
@@ -34,17 +34,17 @@ export default function SubscriptionScreen() {
       <Button
         testID="subscription-restore"
         label={t('restore')}
-        onPress={() => setNote(restorePurchases() ? t('sub_restore_ok') : t('sub_restore_none'))}
+        onPress={() => {
+          setNote(null);
+          void restorePurchases().then((result) => {
+            if (result.status === 'restored' && result.grants.length > 0) setNote(t('sub_restore_ok'));
+            else if (result.status === 'restored') setNote(t('sub_restore_none'));
+            else if (result.status === 'unavailable' || result.status === 'error') setNote(result.message);
+          });
+        }}
       />
       <Button label={t('sub_manage')} tone="secondary" onPress={() => router.push('/paywall')} />
       <AppText variant="small">{t('sub_store')}</AppText>
-      <AppText variant="heading">{t('sub_device')}</AppText>
-      <Button testID="device-library" label={t('sub_include')} tone="secondary" onPress={() => purchasePlan('annual')} />
-      <Button
-        label={t('sub_free_sample')}
-        tone="ghost"
-        onPress={() => setSubscription({ plan: 'free', status: 'free', renewsOrExpiresOn: null })}
-      />
       {note ? <AppText>{note}</AppText> : null}
     </Screen>
   );

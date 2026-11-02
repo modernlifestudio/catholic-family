@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { Platform } from 'react-native';
 import type { AgeBand } from '../content/types';
 import {
   activeAgeBand,
@@ -8,12 +9,8 @@ import {
   createFamily,
   isFavourite,
   premiumActive,
-  grantPack,
-  restoreEntitlement,
   setChildNote,
   setProgress,
-  startTrial,
-  subscribePlan,
   toggleFavourite,
   toggleTask,
   type Appearance,
@@ -27,6 +24,9 @@ import {
   type SubscriptionState,
 } from '../logic/family';
 import { normalizeLang } from '../i18n/lang';
+import { applyStorePurchases, type StoreGrant } from '../logic/entitlements';
+import { ANNUAL_PRODUCT_ID, MONTHLY_PRODUCT_ID } from '../logic/products';
+import { loadStoreGrants, requestStorePurchase, type PurchaseResult } from '../logic/storeKit';
 import { clearPasswordHash, deleteEverything, getPasswordHash, hashPassword, loadStore, saveStore, setPasswordHash } from './storage';
 
 type SignUpInput = {
@@ -71,10 +71,9 @@ type FamilyContextValue = {
   setChildNote: (childId: string, note: string) => void;
   addHouseholdMember: (displayName: string, role: HouseholdRole) => string | null;
   removeHouseholdMember: (id: string) => void;
-  beginTrial: () => void;
-  purchasePlan: (plan: 'annual' | 'monthly') => void;
-  purchasePack: (packId: string) => void;
-  restorePurchases: () => boolean;
+  purchasePlan: (plan: 'annual' | 'monthly') => Promise<PurchaseResult>;
+  purchasePack: (packId: string) => Promise<PurchaseResult>;
+  restorePurchases: () => Promise<PurchaseResult>;
   exportPayload: () => string;
   deleteAccount: () => Promise<void>;
 };
@@ -109,6 +108,32 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const family = email ? accounts[email] ?? null : null;
+
+  const applyGrants = useCallback(
+    (grants: StoreGrant[]) => {
+      if (!email) return;
+      setAccounts((current) => {
+        const existing = current[email];
+        if (!existing) return current;
+        const next = { ...current, [email]: applyStorePurchases(existing, grants) };
+        void saveStore({ sessionEmail: email, accounts: next });
+        return next;
+      });
+    },
+    [email],
+  );
+
+  useEffect(() => {
+    if (!ready || !email || Platform.OS === 'web') return;
+    let cancelled = false;
+    void loadStoreGrants().then((result) => {
+      if (cancelled || result.status !== 'restored') return;
+      applyGrants(result.grants);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [ready, email, applyGrants]);
 
   const updateFamily = useCallback(
     (recipe: (current: FamilyData) => FamilyData) => {
@@ -226,14 +251,20 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       },
       removeHouseholdMember: (id) =>
         updateFamily((current) => ({ ...current, household: (current.household ?? []).filter((member) => member.id !== id) })),
-      beginTrial: () => updateFamily((current) => startTrial(current)),
-      purchasePlan: (plan) => updateFamily((current) => subscribePlan(current, plan)),
-      purchasePack: (packId) => updateFamily((current) => grantPack(current, packId)),
-      restorePurchases: () => {
-        if (!family) return false;
-        const result = restoreEntitlement(family);
-        updateFamily(() => result.family);
-        return result.restored;
+      purchasePlan: async (plan) => {
+        const result = await requestStorePurchase(plan === 'annual' ? ANNUAL_PRODUCT_ID : MONTHLY_PRODUCT_ID);
+        if (result.status === 'purchased') applyGrants(result.grants);
+        return result;
+      },
+      purchasePack: async (packId) => {
+        const result = await requestStorePurchase(packId);
+        if (result.status === 'purchased') applyGrants(result.grants);
+        return result;
+      },
+      restorePurchases: async () => {
+        const result = await loadStoreGrants();
+        if (result.status === 'restored') applyGrants(result.grants);
+        return result;
       },
       exportPayload: () =>
         JSON.stringify(
@@ -260,7 +291,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         persist(null, next);
       },
     };
-  }, [accounts, email, family, persist, ready, updateFamily]);
+  }, [accounts, applyGrants, email, family, persist, ready, updateFamily]);
 
   return <FamilyContext.Provider value={value}>{children}</FamilyContext.Provider>;
 }

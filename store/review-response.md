@@ -17,14 +17,17 @@ No server account exists, so there is no demo login to issue.
 3. Add one child’s display name and age band, choose at least one hope, then finish. The last step does not ask for notification permission.
 4. Home opens today’s plan. More, then Settings, is where the account is exported or deleted.
 
-To see paid content, open More, then Subscription or the paywall, and tap Start 7-day free trial. That records a seven-day entitlement on the device and opens the locked library. This build does not present a StoreKit payment sheet. The App Store products use the same ids and should be submitted with the app:
+To see paid content, sign in on the iPhone with a Sandbox Apple ID (Settings, App Store, Sandbox Account). Open More, then the paywall. Subscribe asks StoreKit for catholic_family_annual. The 7-day free trial is the introductory offer on that product, not a switch inside the app. The monthly button asks for catholic_family_monthly. Season packs are non-consumable purchases. Content stays locked until StoreKit returns the transaction and the app finishes it. Restore Purchases is on the paywall and in Settings. It reads getAvailablePurchases.
 
-- catholic_family_annual (yearly, 7-day free trial)
+Product ids:
+
+- catholic_family_annual (yearly, 7-day StoreKit introductory offer)
 - catholic_family_monthly
+- pack_advent_2026
 - pack_lent
 - pack_easter
 
-pack_advent was removed from App Store Connect and that product id cannot be created again. The code still uses pack_advent for the Advent pack.
+pack_advent was removed earlier and Apple will not reuse that id.
 
 Deleting the account: More, then Settings, then Delete account & data, then Delete account & data now. That removes the household, parent notes, progress, and the password from the phone.
 
@@ -33,7 +36,7 @@ Deleting the account: More, then Settings, then Delete account & data, then Dele
 The app has no account server and no analytics SDK.
 
 - Expo and EAS build and ship the app. On device it uses Expo Router, fonts, SecureStore, the system share sheet, expo-print and expo-sharing for a printable, and expo-store-review for the system review prompt.
-- expo-iap reads StoreKit prices when the App Store returns them. The purchase buttons in this build still save the entitlement on the device.
+- expo-iap talks to StoreKit. Subscribe and pack buttons call requestPurchase. Restore calls restorePurchases and getAvailablePurchases. Prices shown are the localized StoreKit prices, with the static sterling, dollar, and euro figures only if the products do not load.
 - NetInfo only shows an offline banner. It is not sent to us.
 - Links open the system browser: https://modernlife.studio, CAFOD, and Catholic Charities USA. Mail opens to hello@modernlife.studio.
 

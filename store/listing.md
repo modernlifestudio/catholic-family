@@ -134,7 +134,7 @@ These product ids are the ones in the code (`src/config/subscription.ts` and `sr
 | --- | --- | --- | --- | --- |
 | Catholic Family Premium yearly | catholic_family_annual | Auto-renewable subscription | £29.99 / $29.99 per year | 7 days free, then the year. The paywall button is “Start 7-day free trial”. |
 | Catholic Family Premium monthly | catholic_family_monthly | Auto-renewable subscription | £4.99 / $4.99 per month | None. The paywall does not offer a trial on the monthly plan. |
-| Advent at home | pack_advent | Non-consumable | £4.99, then the local price from that sterling amount | None |
+| Advent at home | pack_advent_2026 | Non-consumable | £4.99, then the local price from that sterling amount | None |
 | Lent at home | pack_lent | Non-consumable | £4.99, then the local price from that sterling amount | None |
 | Easter at home | pack_easter | Non-consumable | £4.99, then the local price from that sterling amount | None |
 
