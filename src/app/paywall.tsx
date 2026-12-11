@@ -10,6 +10,8 @@ import { openExternal } from '../logic/deviceActions';
 import { premiumActive } from '../logic/family';
 import type { PurchaseResult } from '../logic/storeKit';
 import { useStorePrices } from '../logic/storePrices';
+import { useParentGate } from '../features/ParentGate';
+import { bibleStories, guides, prayers, printables, quizzes, saints } from '../content/catalog';
 import { useFamily } from '../state/FamilyContext';
 
 function resultMessage(result: PurchaseResult): string | null {
@@ -24,6 +26,7 @@ export default function Paywall() {
   const { family, purchasePlan, restorePurchases } = useFamily();
   const storePrices = useStorePrices();
   const t = useT();
+  const { requireParent } = useParentGate();
   const [note, setNote] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   if (!family) return null;
@@ -33,6 +36,7 @@ export default function Paywall() {
   const monthlyPrice = storePrices[SUBSCRIPTION.monthly.id] ?? priceLine('monthly', country);
 
   const run = async (key: string, action: () => Promise<PurchaseResult>) => {
+    if (key !== 'restore' && !(await requireParent())) return;
     setBusy(key);
     setNote(null);
     const result = await action();
@@ -55,6 +59,12 @@ export default function Paywall() {
         <AppText variant="heading">{t('paywall_free')}</AppText>
         <AppText>{t('paywall_free_body')}</AppText>
         <AppText variant="small">{t('paywall_free_note')}</AppText>
+      </Card>
+      <Card>
+        <AppText variant="label">Premium includes, for every child in the household</AppText>
+        <AppText variant="small">• {prayers.length} prayers · {quizzes.length} quizzes · {bibleStories.filter((s) => s.kind === 'bible-story').length} Bible stories</AppText>
+        <AppText variant="small">• {saints.length} saints · {guides.length} parent guides · {printables.length} printables</AppText>
+        <AppText variant="small">• Every season programme and every Advent and Lent dinner-table card</AppText>
       </Card>
       <Card>
         <AppText variant="label">1 year · auto-renewable</AppText>

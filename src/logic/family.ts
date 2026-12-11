@@ -2,6 +2,7 @@ import type { AgeBand } from '../content/types';
 import { normalizeLang, type LangCode } from '../i18n/lang';
 import { youngestBand } from './age';
 import { addDays, localIso } from './dates';
+import type { GiftLog, Intention, ParentControls, Referral } from '../features/logic';
 
 export const ALL_CHILDREN = 'all';
 
@@ -37,6 +38,8 @@ export type ProgressEntry = {
   /** Quiz score when the entry is a finished quiz. */
   score?: number;
   total?: number;
+  /** Every finished attempt, newest last, so replaying never loses the record (BUG_CF_010). */
+  attempts?: { at: string; score: number; total: number }[];
 };
 
 export type ProgressDetail = { score?: number; total?: number };
@@ -77,6 +80,11 @@ export type FamilyData = {
   parentNotes?: Record<string, string>;
   ownedPacks?: string[];
   household?: HouseholdMember[];
+  parentControls?: ParentControls;
+  referral?: Referral;
+  gifts?: GiftLog;
+  intentions?: Intention[];
+  faithPlanLength?: 'short' | 'long';
 };
 
 export function familyAppearance(family: FamilyData): Appearance {
@@ -249,6 +257,10 @@ export function setProgress(
   const entry: ProgressEntry = { status, updatedAt, childId };
   if (detail?.score != null) entry.score = detail.score;
   if (detail?.total != null) entry.total = detail.total;
+  const previous = family.progress[key];
+  const history = previous?.attempts ?? (previous?.status === 'completed' && previous.score != null ? [{ at: previous.updatedAt, score: previous.score, total: previous.total ?? 0 }] : []);
+  if (status === 'completed' && detail?.score != null) entry.attempts = [...history, { at: updatedAt, score: detail.score, total: detail.total ?? 0 }].slice(-20);
+  else if (history.length) entry.attempts = history;
   return {
     ...family,
     progress: {

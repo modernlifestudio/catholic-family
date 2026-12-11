@@ -7,6 +7,7 @@ import { COUNTRIES, GOALS, SESSION_LENGTHS } from '../config/subscription';
 import { LANG_OPTIONS, type LangCode } from '../i18n/lang';
 import { translate } from '../i18n/strings';
 import { AGE_LABELS } from '../logic/age';
+import { passwordProblem } from '../features/logic';
 import { cleanDisplayName, validateEmail, validatePassword, type ReminderPref } from '../logic/family';
 import { previousStep, removeDraftChild } from '../logic/onboardingSteps';
 import { ACCOUNT_EXISTS_MESSAGE, useFamily } from '../state/FamilyContext';
@@ -53,6 +54,8 @@ export default function Onboarding() {
       if (cleanDisplayName(parentName).length < 2) return setError('Add the name you want the app to use for you.');
       if (!validateEmail(email)) return setError('Enter a valid email. It stays on this device.');
       if (!validatePassword(password)) return setError('Choose a password of at least 8 characters.');
+      const weak = passwordProblem(password);
+      if (weak) return setError(weak);
       // BUG_CF_003 / BUG_CF_012: catch an existing account on step 1, including after a reinstall.
       setBusy(true);
       try {

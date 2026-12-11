@@ -94,6 +94,14 @@ export default function ParentScreen() {
         <AppText variant="label">How this age is coached</AppText>
         <AppText>{parentStance(browse)}</AppText>
       </Card>
+      <Card onPress={() => router.push('/coach')}>
+        <AppText variant="heading">{t('coach_title')}</AppText>
+        <AppText variant="small">30-second words for tricky questions, for each age</AppText>
+      </Card>
+      <Card onPress={() => router.push('/milestones')}>
+        <AppText variant="heading">{t('milestone_title')}</AppText>
+        <AppText variant="small">First Reconciliation, First Communion and Confirmation at home</AppText>
+      </Card>
       <Card onPress={() => router.push('/progress')}>
         <AppText variant="heading">{t('parent_notes')}</AppText>
         <AppText variant="small">{t('parent_notes_sub')}</AppText>
@@ -106,7 +114,7 @@ export default function ParentScreen() {
       <Card onPress={() => router.push('/assistant')}>
         <AppText variant="label">Ask the library</AppText>
         <AppText variant="heading">Search what is already on this device</AppText>
-        <AppText variant="small">No live language model. Answers come from the guides and prayers stored here.</AppText>
+        <AppText variant="small">Answers come from the guides and prayers stored on this iPhone.</AppText>
       </Card>
       {mass ? (
         <Card onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: mass.id } })}>

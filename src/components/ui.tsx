@@ -316,7 +316,7 @@ export function Field({
   onChangeText: (value: string) => void;
   placeholder?: string;
   secure?: boolean;
-  keyboard?: 'email-address' | 'default';
+  keyboard?: 'email-address' | 'default' | 'number-pad';
   multiline?: boolean;
   testID?: string;
 }) {
@@ -333,8 +333,8 @@ export function Field({
         placeholderTextColor={palette.muted}
         secureTextEntry={secure}
         multiline={multiline}
-        autoCapitalize={keyboard === 'email-address' ? 'none' : 'words'}
-        keyboardType={keyboard === 'email-address' ? 'email-address' : 'default'}
+        autoCapitalize={keyboard === 'email-address' || keyboard === 'number-pad' || secure ? 'none' : 'words'}
+        keyboardType={keyboard ?? 'default'}
         style={[
           styles.input,
           {

@@ -1,6 +1,6 @@
-import { useLocalSearchParams } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { Reader } from '../../components/Reader';
-import { Banner, Button, EmptyState, Screen } from '../../components/ui';
+import { AppText, Banner, Button, Card, EmptyState, Screen } from '../../components/ui';
 import { getMass } from '../../content/catalog';
 import { massLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
@@ -12,6 +12,10 @@ export default function GospelScreen() {
   if (!mass) {
     return (
       <Screen back title="Mass companion">
+        <Card onPress={() => router.push({ pathname: '/decoder', params: { topic: 'mass' } })}>
+          <AppText variant="heading">Why do we do that?</AppText>
+          <AppText variant="small">Each moment of the Mass in 30 seconds</AppText>
+        </Card>
         <EmptyState title="Companion not found" body="This Sunday is not in the mass-companion set." />
       </Screen>
     );

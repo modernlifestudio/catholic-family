@@ -9,6 +9,7 @@ import { activeChild, familyYear } from '../../logic/family';
 import { buildDayPlan } from '../../logic/plan';
 import { formatLong, localIso } from '../../logic/dates';
 import { useT } from '../../i18n/useT';
+import { zeroPrepFor } from '../../features/logic';
 import { useFamily } from '../../state/FamilyContext';
 import { art } from '../../theme/art';
 import { colors, tiles } from '../../theme/tokens';
@@ -147,6 +148,18 @@ export default function HomeScreen() {
       ) : null}
       {plan.notice ? <Banner text={plan.notice} /> : null}
 
+      <Card onPress={() => router.push('/faith-plan')}>
+        <AppText variant="label">{t('faith_plan')}</AppText>
+        <AppText variant="heading">{plan.prompt ? plan.prompt.title : t('home_open_plan')}</AppText>
+        <AppText variant="small">{t('plan_short')} · {t('plan_long')}</AppText>
+      </Card>
+      {zeroPrepFor(date) ? (
+        <Card onPress={() => router.push('/advent-lent')}>
+          <AppText variant="label">{t('zero_title')}</AppText>
+          <AppText variant="heading">{zeroPrepFor(date)?.card.ref}</AppText>
+          <AppText variant="small">5 minutes · nothing to prepare</AppText>
+        </Card>
+      ) : null}
       <Card onPress={() => router.push({ pathname: '/plan', params: { date: plan.date } })}>
         <AppText variant="label">
           {t('home_today')} · {t('home_cycle')} {cycle}

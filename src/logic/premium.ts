@@ -83,7 +83,8 @@ export function seasonLocked(id: string, isPremium: boolean, ownedPacks: string[
   if (isPremium) return false;
   if (ownedPacks.some((packId) => packOpensSeason(packId, id))) return false;
   if (FREE_SEASON_IDS.has(id)) return false;
-  return !/advent|lent/i.test(id);
+  // The general Advent and Lent programmes are free samples. The age-by-age programmes come with the season pack.
+  return !/^season-(advent|lent)(-[abc])?$/.test(id);
 }
 
 export function monthlyLocked(year: number, month: number, isPremium: boolean): boolean {

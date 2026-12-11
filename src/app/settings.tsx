@@ -10,6 +10,7 @@ import { useT } from '../i18n/useT';
 import { formatLong, isIsoDate } from '../logic/dates';
 import { contactSupport, openExternal, reviewApp, shareApp } from '../logic/deviceActions';
 import { familyLanguage, type Appearance } from '../logic/family';
+import { ParentCheck, useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
 
 export default function SettingsScreen() {
@@ -30,7 +31,17 @@ export default function SettingsScreen() {
   const [customDate, setCustomDate] = useState('');
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [note, setNote] = useState<string | null>(null);
+  const gate = useParentGate();
+  const [parentOk, setParentOk] = useState(gate.isOpen());
   if (!family || !email) return null;
+  // Guideline 2.3.6: Settings, purchases, deletion and outside links sit behind the parent check.
+  if (!parentOk) {
+    return (
+      <Screen back title={t('settings')}>
+        <ParentCheck onDone={(ok) => { if (ok) { gate.markOpen(); setParentOk(true); } else router.back(); }} />
+      </Screen>
+    );
+  }
   const appearance: Appearance = family.appearance ?? 'system';
   const language = familyLanguage(family);
 
@@ -42,6 +53,9 @@ export default function SettingsScreen() {
           {family.country} · {LANG_OPTIONS.find((item) => item.code === language)?.label} · {family.children.length}
         </AppText>
       </Card>
+
+      <Button testID="settings-parental" label={t('pc_title')} onPress={() => router.push('/parental-controls')} />
+      <Button testID="settings-invite" label={t('invite_title')} tone="secondary" onPress={() => router.push('/invite-family')} />
 
       <AppText variant="heading">{t('appearance')}</AppText>
       <Chip testID="appearance-system" label={t('appearance_system')} selected={appearance === 'system'} onPress={() => setAppearance('system')} />

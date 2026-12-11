@@ -54,6 +54,13 @@ export default function ResourcesScreen() {
     { title: 'Bible stories', body: `${storyCount} stories for ${AGE_LABELS[ageBand]}`, tint: '#3E6B4F', icon: 'book-open-variant' as const, href: '/library/stories' },
     { title: 'Saints', body: 'The household calendar of the saints', tint: tiles.saint, icon: 'church' as const, href: '/library/saints' },
     { title: 'Sunday Mass', body: `${massCount} companions · Sunday cycle ${cycle}`, tint: tiles.calendar, icon: 'cross' as const, href: '/library/mass' },
+    { title: 'Why do we do that?', body: 'The Mass and the Rosary explained, moment by moment', tint: tiles.calendar, icon: 'help-circle-outline' as const, href: '/decoder' },
+    ...(ageBand === '12-14' || ageBand === '15-18'
+      ? [
+          { title: 'Faith sparring', body: 'Practise answering tough questions from friends', tint: tiles.games, icon: 'message-text-outline' as const, href: '/sparring' },
+          { title: 'What would a young saint do?', body: 'Real-life dilemmas and young saints', tint: tiles.saint, icon: 'compass-outline' as const, href: '/compass' },
+        ]
+      : []),
     { title: 'Liturgical calendar', body: 'Month, memorial, and the day’s readings', tint: tiles.calendar, icon: 'calendar-month' as const, href: '/(tabs)/calendar' },
     { title: 'Seasons at home', body: `${seasonCount} practices for ${AGE_LABELS[ageBand]}`, tint: '#8C6A32', icon: 'weather-sunset' as const, href: '/(tabs)/discover' },
     { title: 'Monthly challenges', body: `${monthCount} months in cycle ${cycle}`, tint: tiles.prayers, icon: 'star-four-points' as const, href: '/(tabs)/calendar' },

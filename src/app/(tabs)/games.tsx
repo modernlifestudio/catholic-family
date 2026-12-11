@@ -54,6 +54,18 @@ export default function GamesScreen() {
       </View>
       {searching ? <QuizList list={list} isPremium={isPremium} completed={completed} /> : null}
       {searching ? null : <AppText variant="small">{gamesBlurb(browse, list.length)}</AppText>}
+      {!searching && (browse === '12-14' || browse === '15-18') ? (
+        <View style={{ gap: 10 }}>
+          <Card onPress={() => router.push('/sparring')}>
+            <AppText variant="heading">Faith sparring</AppText>
+            <AppText variant="small">A friend texts a tough question. How would you answer?</AppText>
+          </Card>
+          <Card onPress={() => router.push('/compass')}>
+            <AppText variant="heading">What would a young saint do?</AppText>
+            <AppText variant="small">90-second real-life dilemmas</AppText>
+          </Card>
+        </View>
+      ) : null}
       {searching ? null : (
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
         {features.map((feature) => {

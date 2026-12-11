@@ -82,6 +82,11 @@ export default function QuizScreen() {
             {saved?.score != null ? `${saved.score} of ${saved.total ?? total} matched the library` : 'You finished this quiz'}
           </AppText>
           {day ? <AppText variant="small">Marked complete on {formatLong(day)}.</AppText> : null}
+          {saved?.attempts && saved.attempts.length > 0 ? (
+            <AppText variant="small">
+              {saved.attempts.length === 1 ? '1 attempt' : saved.attempts.length + ' attempts'} · best {Math.max(...saved.attempts.map((a) => a.score))} of {saved.total ?? total} · {saved.attempts.slice(-3).map((a) => a.score + '/' + a.total).join(', ')}
+            </AppText>
+          ) : null}
           <View style={{ gap: 8, marginTop: 8 }}>
             <Button testID="quiz-play-again" label="Play again" onPress={restart} />
             <Button label="Back to Games" tone="secondary" onPress={backToGames} />

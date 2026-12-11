@@ -8,11 +8,13 @@ import { AGE_BANDS, type AgeBand } from '../../content/types';
 import { useT } from '../../i18n/useT';
 import { AGE_LABELS } from '../../logic/age';
 import { activeChild, childNote, type HouseholdRole } from '../../logic/family';
+import { useParentGate } from '../../features/ParentGate';
 import { useFamily } from '../../state/FamilyContext';
 
 export default function FamilyScreen() {
   const { family, addChild, updateChild, removeChild, ageBand, setChildNote, addHouseholdMember, removeHouseholdMember } = useFamily();
   const t = useT();
+  const { requireParent } = useParentGate();
   const [name, setName] = useState('');
   const [band, setBand] = useState<AgeBand>('5-7');
   const [message, setMessage] = useState<string | null>(null);
@@ -65,7 +67,7 @@ export default function FamilyScreen() {
             multiline
           />
           {family.children.length > 1 ? (
-            <Button label={t('family_remove')} tone="danger" onPress={() => removeChild(profile.id)} />
+            <Button label={t('family_remove')} tone="danger" onPress={async () => { if (await requireParent()) removeChild(profile.id); }} />
           ) : null}
         </Card>
       ))}

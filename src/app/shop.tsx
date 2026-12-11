@@ -6,12 +6,14 @@ import { CATALOG_PRICES } from '../config/subscription';
 import { useStorePrices } from '../logic/storePrices';
 import { useT } from '../i18n/useT';
 import { openExternal } from '../logic/deviceActions';
+import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
 
 export default function ShopScreen() {
   const { family, purchasePack } = useFamily();
   const storePrices = useStorePrices();
   const t = useT();
+  const { requireParent } = useParentGate();
   const packPrice = CATALOG_PRICES.pack;
   const [note, setNote] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -35,12 +37,14 @@ export default function ShopScreen() {
                   : `${packPrice.gbp} · ${packPrice.usd}`)}
             </AppText>
             {has ? <AppText variant="label">{t('shop_owned')}</AppText> : null}
+            <Button testID={'pack-details-' + pack.id} label="See exactly what is included" tone="ghost" onPress={() => router.push({ pathname: '/pack/[id]', params: { id: pack.id } })} />
             <Button
               testID={`pack-${pack.id}`}
               label={has ? t('shop_owned') : `${t('shop_add')} · ${pack.title}`}
               tone={has ? 'secondary' : 'primary'}
               disabled={busy}
-              onPress={() => {
+              onPress={async () => {
+                if (!(await requireParent())) return;
                 setBusy(true);
                 setNote(null);
                 void purchasePack(pack.id).then((result) => {

@@ -1,7 +1,19 @@
 import { Linking, Share } from 'react-native';
 import { SHARE_MESSAGE, STORE_LISTING_URL, mailtoSupport } from '../config/offers';
 
+let externalGuard: (() => Promise<boolean>) | null = null;
+
+/** Parental controls register a parent check here; every link that leaves the app passes it first. */
+export function setExternalGuard(guard: (() => Promise<boolean>) | null): void {
+  externalGuard = guard;
+}
+
+async function parentAllows(): Promise<boolean> {
+  return externalGuard ? externalGuard() : true;
+}
+
 export async function shareApp(): Promise<boolean> {
+  if (!(await parentAllows())) return true;
   try {
     await Share.share({ message: SHARE_MESSAGE, title: 'Catholic Family' });
     return true;
@@ -24,17 +36,20 @@ export async function reviewApp(): Promise<void> {
   } catch {
     // Web and unsigned builds have no store sheet. The listing is the polite path.
   }
+  if (!(await parentAllows())) return;
   const can = await Linking.canOpenURL(STORE_LISTING_URL).catch(() => false);
   if (can) await Linking.openURL(STORE_LISTING_URL);
 }
 
 export async function contactSupport(): Promise<void> {
+  if (!(await parentAllows())) return;
   const url = mailtoSupport();
   const can = await Linking.canOpenURL(url).catch(() => true);
   if (can) await Linking.openURL(url);
 }
 
 export async function openExternal(url: string): Promise<void> {
+  if (!(await parentAllows())) return;
   const can = await Linking.canOpenURL(url).catch(() => false);
   if (can) await Linking.openURL(url);
 }

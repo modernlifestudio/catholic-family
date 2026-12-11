@@ -65,3 +65,7 @@ Parent notes are a private field on the household record in on-device storage. T
 ## Account deletion
 
 Settings shows Delete account & data. A second tap, Delete account & data now, deletes that household from the phone, including names, notes, progress, and the password hash. If it was the only household, the on-device store is removed. Sign out keeps the data.
+
+## Parental controls (Guideline 2.3.6)
+
+More › Parental controls, or Settings (itself behind the parent check). A grown-up maths question, or an optional parent PIN, is required before any purchase, opening Settings, removing a child profile, deleting the account, and every link, email or share sheet that leaves the app. A parent can also require the check whenever the app opens.

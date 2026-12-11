@@ -66,6 +66,7 @@ export default function CalendarScreen() {
         <AppText variant="heading">{monthLabel(cursor.year, cursor.month)}</AppText>
         <Button label="Later" tone="ghost" onPress={() => shift(1)} />
       </View>
+      <Button testID="calendar-today" label="Back to today" tone="secondary" onPress={() => { setCursor(monthOf(today)); setSelected(today); }} />
       <View style={{ flexDirection: 'row' }}>
         {['S', 'M', 'T', 'W', 'T', 'F', 'S'].map((label, index) => (
           <AppText key={`${label}${index}`} variant="small" style={{ width: '14.28%', textAlign: 'center' }}>

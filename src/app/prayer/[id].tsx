@@ -1,9 +1,9 @@
 import * as Haptics from 'expo-haptics';
-import { useLocalSearchParams } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Image, View } from 'react-native';
 import { PrayerText } from '../../components/PrayerText';
-import { AppText, Banner, Button, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
+import { AppText, Banner, Button, Card, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getPrayer, prayerLibraryNote, prompts } from '../../content/catalog';
 import { langLabel, normalizeLang } from '../../i18n/lang';
 import { translatedPrayer } from '../../i18n/prayers';
@@ -50,6 +50,12 @@ export default function PrayerScreen() {
       </View>
       <AppText variant="label">{prayer.shelf}</AppText>
       <AppText variant="title">{prayer.title}</AppText>
+      {/rosary|fatima/.test(prayer.id) ? (
+        <Card onPress={() => router.push({ pathname: '/decoder', params: { topic: 'rosary' } })}>
+          <AppText variant="heading">Why do we pray it this way?</AppText>
+          <AppText variant="small">Each part of the Rosary in 30 seconds</AppText>
+        </Card>
+      ) : null}
       {locked ? (
         <PremiumPanel />
       ) : (

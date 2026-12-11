@@ -365,7 +365,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
             exportedAt: new Date().toISOString(),
             note: 'Local export from Catholic Family. No password is included. This demo has no server copy.',
             email,
-            family,
+            family: family ? { ...family, parentControls: family.parentControls ? { lockOnOpen: family.parentControls.lockOnOpen } : undefined } : null,
           },
           null,
           2,

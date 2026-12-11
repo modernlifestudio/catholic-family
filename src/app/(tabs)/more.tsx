@@ -20,6 +20,10 @@ export default function MoreScreen() {
         <AppText variant="heading">{t('more_family')}</AppText>
         <AppText variant="small">{t('more_family_sub')}</AppText>
       </Card>
+      <Card onPress={() => router.push('/faith-plan')}>
+        <AppText variant="heading">{t('faith_plan')}</AppText>
+        <AppText variant="small">{t('plan_short')} · {t('plan_long')}</AppText>
+      </Card>
       <Card onPress={() => router.push('/plan')}>
         <AppText variant="heading">{t('more_plan')}</AppText>
         <AppText variant="small">{t('more_plan_sub')}</AppText>
@@ -48,6 +52,20 @@ export default function MoreScreen() {
         <AppText variant="heading">{t('more_search')}</AppText>
         <AppText variant="small">{t('more_search_sub')}</AppText>
       </Card>
+      <AppText variant="heading">{t('family_life')}</AppText>
+      <Card onPress={() => router.push('/capsule')}>
+        <AppText variant="heading">{t('capsule_title')}</AppText>
+        <AppText variant="small">Family intentions and a Year of Grace recap</AppText>
+      </Card>
+      <Card onPress={() => router.push('/gifts')}>
+        <AppText variant="heading">{t('gifts_title')}</AppText>
+        <AppText variant="small">Quiet daily gifts of patience, help and kindness</AppText>
+      </Card>
+      <Card onPress={() => router.push('/invite-family')}>
+        <AppText variant="heading">{t('invite_title')}</AppText>
+        <AppText variant="small">Share the app with your invite code</AppText>
+      </Card>
+      <Button testID="more-parental" label={t('pc_title')} tone="secondary" onPress={() => router.push('/parental-controls')} />
       <Button label={t('settings')} tone="secondary" onPress={() => router.push('/settings')} />
       <Button label={t('subscription')} tone="secondary" onPress={() => router.push('/subscription')} />
       <SessionTimer minutes={family.sessionLengthMin} />

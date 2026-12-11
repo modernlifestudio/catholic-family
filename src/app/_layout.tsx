@@ -17,6 +17,7 @@ import { Component, useEffect, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AppText, fallbackFonts, FontProvider } from '../components/ui';
+import { FeatureProvider } from '../features/ParentGate';
 import { FamilyProvider } from '../state/FamilyContext';
 import { ThemeProvider, useTheme } from '../theme/ThemeContext';
 
@@ -53,7 +54,9 @@ export default function RootLayout() {
       <FontProvider value={loaded ? loadedFonts : fallbackFonts}>
         <FamilyProvider>
           <ThemeProvider>
-            <ThemedShell />
+            <FeatureProvider>
+              <ThemedShell />
+            </FeatureProvider>
           </ThemeProvider>
         </FamilyProvider>
       </FontProvider>

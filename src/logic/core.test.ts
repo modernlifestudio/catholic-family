@@ -299,7 +299,7 @@ test('age packs, games, and saint marks are not the same activity', () => {
   assert.match(virtueScene('2-4', 'Gentleness / Meekness').prompt, /toy/);
 });
 
-test('assistant quotes the library and does not pretend to be a model', () => {
+test('assistant quotes the library and never mentions models', () => {
   const index: AssistantIndex = {
     prayers: [
       {
@@ -326,7 +326,8 @@ test('assistant quotes the library and does not pretend to be a model', () => {
   const reply = answerQuestion('How can I explain the Trinity to a four-year-old?', index);
   assert.match(reply.paragraphs.join(' '), /does not include a full lesson/i);
   assert.match(reply.paragraphs.join(' '), /Three/);
-  assert.match(reply.caution, /does not call a live language model/i);
+  assert.match(reply.caution, /searches the bundled library/i);
+  assert.doesNotMatch(reply.caution, /model|bAIb/i);
   const empty = searchDocs(index.docs, 'zzz');
   assert.equal(empty.length, 0);
 });
