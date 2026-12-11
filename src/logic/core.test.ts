@@ -327,7 +327,7 @@ test('assistant quotes the library and never mentions models', () => {
   assert.match(reply.paragraphs.join(' '), /does not include a full lesson/i);
   assert.match(reply.paragraphs.join(' '), /Three/);
   assert.match(reply.caution, /searches the bundled library/i);
-  assert.doesNotMatch(reply.caution, /model|bAIb/i);
+  assert.doesNotMatch(reply.caution, /model|\bAI\b/i);
   const empty = searchDocs(index.docs, 'zzz');
   assert.equal(empty.length, 0);
 });
