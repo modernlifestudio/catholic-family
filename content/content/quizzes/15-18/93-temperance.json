@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Temperance, answer them. Temperance moderates",
+      "prompt": "Temperance: temperance moderates",
       "choices": [
         "charity",
         "prayer",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Temperance, answer them. Fasting trains",
+      "prompt": "Temperance: fasting trains",
       "choices": [
         "temperance",
         "envy",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Temperance. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "prayer",
-        "hope",
-        "pleasures",
-        "charity"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Temperance” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Temperance”?",
       "choices": [
         "Jn 16:33",
         "Ti 2:11-12",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Temperance for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Temperance for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

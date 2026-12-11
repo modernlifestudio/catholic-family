@@ -1,3 +1,4 @@
+import { ParentOnlyScreen } from '../../components/AgeGuard';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
@@ -12,6 +13,14 @@ import { useParentGate } from '../../features/ParentGate';
 import { useFamily } from '../../state/FamilyContext';
 
 export default function FamilyScreen() {
+  return (
+    <ParentOnlyScreen title="Family">
+      <FamilyScreenInner />
+    </ParentOnlyScreen>
+  );
+}
+
+function FamilyScreenInner() {
   const { family, addChild, updateChild, removeChild, ageBand, setChildNote, addHouseholdMember, removeHouseholdMember } = useFamily();
   const t = useT();
   const { requireParent } = useParentGate();

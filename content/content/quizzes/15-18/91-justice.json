@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Justice, answer them. Justice gives others their",
+      "prompt": "Justice: justice gives others their",
       "choices": [
         "nothing",
         "leftovers",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Justice, answer them. Worship owed to God is",
+      "prompt": "Justice: worship owed to God is",
       "choices": [
         "a mood",
         "a talent",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Justice. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "leftovers",
-        "due",
-        "nothing",
-        "insults"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Justice” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Justice”?",
       "choices": [
         "Heb 11:1",
         "Ex 20:13",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Justice for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Justice for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

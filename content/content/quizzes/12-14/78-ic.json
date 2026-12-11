@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Immaculate Conception. Mary preserved from Choose the answer you could show a catechist.",
+      "prompt": "Immaculate Conception: mary preserved from",
       "choices": [
         "breathing",
         "loving God",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Immaculate Conception. Dec 8 patronal feast of Choose the answer you could show a catechist.",
+      "prompt": "Immaculate Conception: dec 8 patronal feast of",
       "choices": [
         "United States",
         "optional for Catholics",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Immaculate Conception. Which line matches the Church’s teaching?",
-      "choices": [
-        "loving God",
-        "prayer",
-        "breathing",
-        "original sin"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Immaculate Conception”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Immaculate Conception”?",
       "choices": [
         "1 Cor 3:15",
         "Lk 1:28",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Immaculate Conception for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Immaculate Conception for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

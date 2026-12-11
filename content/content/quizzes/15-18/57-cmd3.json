@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 3rd Commandment, answer them. Keep holy the",
+      "prompt": "3rd Commandment: keep holy the",
       "choices": [
         "Lords Day",
         "Monday only",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 3rd Commandment, answer them. Sunday Mass binds Catholics who are",
+      "prompt": "3rd Commandment: sunday Mass binds Catholics who are",
       "choices": [
         "a talent",
         "always asleep",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on 3rd Commandment. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a symbol with no further meaning",
-        "Lords Day",
-        "party night",
-        "Monday only"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “3rd Commandment” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “3rd Commandment”?",
       "choices": [
         "Mt 19:4-6",
         "Mt 28:1-10",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on 3rd Commandment for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on 3rd Commandment for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

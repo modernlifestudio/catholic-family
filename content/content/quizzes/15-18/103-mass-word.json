@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgy of the Word, answer them. We hear",
+      "prompt": "Liturgy of the Word: we hear",
       "choices": [
         "optional for Catholics",
         "a symbol with no further meaning",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgy of the Word, answer them. We stand for the",
+      "prompt": "Liturgy of the Word: we stand for the",
       "choices": [
         "Gloria",
         "Creed",
@@ -28,7 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Liturgy of the Word. Which line would you say, and then be willing to look up?",
+      "prompt": "Which answer matches the Church’s teaching on Liturgy of the Word?",
       "choices": [
         "optional for Catholics",
         "Sacred Scripture",
@@ -39,7 +39,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Mass prep. Which citation belongs to “Liturgy of the Word” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Liturgy of the Word”?",
       "choices": [
         "Heb 5:1-4",
         "Lk 4:16-21",
@@ -63,5 +63,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Liturgy of the Word for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Liturgy of the Word for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

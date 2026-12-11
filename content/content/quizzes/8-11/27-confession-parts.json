@@ -25,5 +25,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Confession"
+  "body": "Quiz on Confession",
+  "schema_version": 2
 }

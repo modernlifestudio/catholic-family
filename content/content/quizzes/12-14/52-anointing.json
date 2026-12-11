@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Anointing of the Sick. Anointing is for the seriously Choose the answer you could show a catechist.",
+      "prompt": "Anointing of the Sick: anointing is for the seriously",
       "choices": [
         "ill",
         "snacky",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Anointing of the Sick. It can bring peace, strength, and sometimes Choose the answer you could show a catechist.",
+      "prompt": "Anointing of the Sick: it can bring peace, strength, and sometimes",
       "choices": [
         "guaranteed riches",
         "a mood",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Anointing of the Sick. Which line matches the Church’s teaching?",
-      "choices": [
-        "bored",
-        "late",
-        "snacky",
-        "ill"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Anointing of the Sick”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Anointing of the Sick”?",
       "choices": [
         "Jas 5:14-15",
         "Jn 13:1-15",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Anointing of the Sick for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Anointing of the Sick for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

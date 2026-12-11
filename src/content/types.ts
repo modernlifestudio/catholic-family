@@ -124,11 +124,25 @@ export type PrayerPrompt = {
   reviewStatus: string;
 };
 
+/** Question kinds supported by the quiz screen and the validator (schema v2). */
+export const QUESTION_TYPES = ['multiple_choice', 'true_false', 'order', 'match', 'symbol', 'scenario'] as const;
+export type QuestionType = (typeof QUESTION_TYPES)[number];
+
 export type QuizQuestion = {
   prompt: string;
   choices: string[];
   answerIndex: number;
   type: string;
+  /** Shown after the answer: the teaching in plain words (schema v2). */
+  explanation?: string;
+  /** 1 easy, 2 standard, 3 stretch (schema v2). */
+  difficulty?: 1 | 2 | 3;
+  /** Catechism paragraphs or Scripture citations behind the answer (schema v2). */
+  refs?: string[];
+  /** Matching questions: left/right pairs in the correct pairing (schema v2). */
+  pairs?: [string, string][];
+  /** Ordering questions: items in the correct order (schema v2). */
+  order?: string[];
 };
 
 export type Quiz = {
@@ -139,6 +153,8 @@ export type Quiz = {
   quizType: string;
   order: number;
   questions: QuizQuestion[];
+  /** 1 = legacy file, 2 = upgraded schema (direct prompts, optional explanations). */
+  schemaVersion?: number;
   puzzle: { type: string; prompt: string; answer: string } | null;
   scriptureRefs: string[];
   cccRefs: string[];

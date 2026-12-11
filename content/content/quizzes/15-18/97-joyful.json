@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Joyful Mysteries, answer them. First Joyful Mystery is the",
+      "prompt": "Joyful Mysteries: first Joyful Mystery is the",
       "choices": [
         "Crucifixion",
         "Annunciation",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Joyful Mysteries, answer them. Joyful Mysteries focus on Christs early life with",
+      "prompt": "Joyful Mysteries: joyful Mysteries focus on Christs early life with",
       "choices": [
         "Mary",
         "Peace",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Joyful Mysteries. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "Pentecost",
-        "Annunciation",
-        "Crucifixion",
-        "Ascension"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Joyful Mysteries” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Joyful Mysteries”?",
       "choices": [
         "Ex 20:2-5",
         "2 Mc 12:46",
@@ -64,5 +53,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Joyful Mysteries for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Joyful Mysteries for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

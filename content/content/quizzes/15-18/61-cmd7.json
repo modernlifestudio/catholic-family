@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 7th Commandment, answer them. You shall not",
+      "prompt": "7th Commandment: you shall not",
       "choices": [
         "love",
         "hope",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 7th Commandment, answer them. Justice respects others",
+      "prompt": "7th Commandment: justice respects others",
       "choices": [
         "property",
         "right to lie",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on 7th Commandment. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "love",
-        "hope",
-        "steal",
-        "pray"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “7th Commandment” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “7th Commandment”?",
       "choices": [
         "Mt 25:41-46",
         "Jn 14:2-3",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on 7th Commandment for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on 7th Commandment for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

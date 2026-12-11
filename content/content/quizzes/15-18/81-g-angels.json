@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Guardian Angels, answer them. Guardian angels",
+      "prompt": "Guardian Angels: guardian angels",
       "choices": [
         "replace God",
         "do homework",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Guardian Angels, answer them. Feast of Guardian Angels",
+      "prompt": "Guardian Angels: feast of Guardian Angels",
       "choices": [
         "Dec 25 only",
         "optional for Catholics",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Guardian Angels. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "guard and guide",
-        "scare only",
-        "replace God",
-        "do homework"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Guardian Angels” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Guardian Angels”?",
       "choices": [
         "Mk 13:33-37",
         "Ex 20:17",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Guardian Angels for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Guardian Angels for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Fruits of the Spirit. Love, joy, peace are fruits of the Choose the answer you could show a catechist.",
+      "prompt": "Fruits of the Spirit: love, joy, peace are fruits of the",
       "choices": [
         "a symbol with no further meaning",
         "flesh",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Fruits of the Spirit. Spirit living opposes works of the Choose the answer you could show a catechist.",
+      "prompt": "Fruits of the Spirit: spirit living opposes works of the",
       "choices": [
         "sacraments",
         "Church",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Fruits of the Spirit. Which line matches the Church’s teaching?",
-      "choices": [
-        "flesh",
-        "market",
-        "a symbol with no further meaning",
-        "Holy Spirit"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Fruits of the Spirit”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Fruits of the Spirit”?",
       "choices": [
         "Mt 25:41-46",
         "Lk 22:19-20",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Fruits of the Spirit for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Fruits of the Spirit for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

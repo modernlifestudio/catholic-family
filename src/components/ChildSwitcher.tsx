@@ -1,28 +1,27 @@
-import { ScrollView, View } from 'react-native';
-import { ALL_CHILDREN, activeChild } from '../logic/family';
+import { ScrollView } from 'react-native';
+import { useParentGate } from '../features/ParentGate';
+import { switchNeedsParent } from '../logic/ageScope';
+import { ALL_CHILDREN } from '../logic/family';
 import { useFamily } from '../state/FamilyContext';
 import { Chip } from './ui';
 
+/** Switching to another child, or to Everyone, goes through the Parent Gate so a child cannot change their own age group. */
 export function ChildSwitcher() {
   const { family, setActiveChild } = useFamily();
+  const { requireParent } = useParentGate();
   if (!family) return null;
-  const current = activeChild(family);
+  const choose = async (id: string) => {
+    if (!switchNeedsParent(family.activeChildId, id)) return;
+    if (await requireParent()) setActiveChild(id);
+  };
   return (
     <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
       {family.children.map((child) => (
-        <Chip
-          key={child.id}
-          label={child.displayName}
-          selected={family.activeChildId === child.id}
-          onPress={() => setActiveChild(child.id)}
-        />
+        <Chip key={child.id} label={child.displayName} selected={family.activeChildId === child.id} onPress={() => void choose(child.id)} />
       ))}
       {family.children.length > 1 ? (
-        <Chip label="Everyone" selected={family.activeChildId === ALL_CHILDREN} onPress={() => setActiveChild(ALL_CHILDREN)} />
+        <Chip label="Everyone" selected={family.activeChildId === ALL_CHILDREN} onPress={() => void choose(ALL_CHILDREN)} />
       ) : null}
-      <View style={{ width: 4 }} accessibilityElementsHidden>
-        {current ? null : null}
-      </View>
     </ScrollView>
   );
 }

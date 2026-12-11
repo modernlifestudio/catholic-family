@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Holy Eucharist. In the Eucharist, bread and wine become: Choose the answer you could show a catechist.",
+      "prompt": "Holy Eucharist: in the Eucharist, bread and wine become:",
       "choices": [
         "Nothing special",
         "Just blessed bread",
@@ -17,23 +17,12 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Worksheet on Holy Eucharist. Finish the sentence in the Church’s terms: The Eucharist is the ____ of the Christian life.",
+      "prompt": "Holy Eucharist: the Eucharist is the ____ of the Christian life.",
       "choices": [
         "same as any meal",
         "side note",
         "source and summit",
         "optional extra"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Study note on Holy Eucharist. Which line matches the Church’s teaching?",
-      "choices": [
-        "Nothing special",
-        "Just blessed bread",
-        "Jesus' Body and Blood",
-        "Only symbols"
       ],
       "answer_index": 2,
       "type": "multiple_choice"
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Holy Eucharist for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Holy Eucharist for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

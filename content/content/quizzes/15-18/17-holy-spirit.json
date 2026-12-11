@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Holy Spirit, answer them. The Holy Spirit came upon the Church at:",
+      "prompt": "Holy Spirit: the Holy Spirit came upon the Church at:",
       "choices": [
         "Ash Wednesday",
         "Christmas",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Holy Spirit, answer them. Confirmation seals us with the gift of the:",
+      "prompt": "Holy Spirit: confirmation seals us with the gift of the:",
       "choices": [
         "driver license",
         "Holy Spirit",
@@ -25,17 +25,6 @@
         "optional for Catholics"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Holy Spirit. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "Christmas",
-        "Peace",
-        "Pentecost",
-        "Ash Wednesday"
-      ],
-      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Holy Spirit for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Holy Spirit for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

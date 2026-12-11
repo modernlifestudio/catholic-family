@@ -56,6 +56,20 @@ export default function PrayersScreen() {
 
   return (
     <Screen title="Prayers" kicker="Traditional prayers for home">
+      <View style={{ flexDirection: 'row', gap: 10 }}>
+        <View style={{ flex: 1 }}>
+          <Card onPress={() => router.push('/prayer-book')}>
+            <AppText variant="heading">Prayer book</AppText>
+            <AppText variant="small">Prayers for every need</AppText>
+          </Card>
+        </View>
+        <View style={{ flex: 1 }}>
+          <Card onPress={() => router.push('/mass-follow')}>
+            <AppText variant="heading">Follow the Mass</AppText>
+            <AppText variant="small">Step by step, quietly</AppText>
+          </Card>
+        </View>
+      </View>
       <SearchField testID="prayers-search" value={query} onChangeText={setQuery} placeholder="Search prayers" />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {FILTERS.map((item) => (

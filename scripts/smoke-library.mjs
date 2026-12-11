@@ -147,8 +147,9 @@ const olderQuiz = read('quizzes.json').find((quiz) => quiz.ageGroup === '15-18' 
 const middleQuiz = read('quizzes.json').find((quiz) => quiz.ageGroup === '8-11' && quiz.theme === 'Sign of the Cross');
 if (!youngQuiz || !olderQuiz || !middleQuiz) throw new Error('sign of the cross quiz missing');
 if (youngQuiz.questions[0].prompt === olderQuiz.questions[0].prompt) throw new Error('teen quiz repeats the toddler prompt');
-if (!/classmate|challenge|Exam|Worksheet/i.test(olderQuiz.questions.map((question) => question.prompt).join(' '))) {
-  throw new Error('teen quiz did not change the task');
+// Wave 1: the classroom framings ("A classmate says…", "Exam question on…") are banned; teens get direct questions.
+if (/classmate|challenged on|Exam question|Worksheet on|Study note/i.test(olderQuiz.questions.map((question) => question.prompt).join(' '))) {
+  throw new Error('teen quiz still uses a banned template');
 }
 if (!middleQuiz.puzzle) throw new Error('ages 8–11 should keep a puzzle');
 if (olderQuiz.puzzle) throw new Error('ages 15–18 should not unscramble as the main quiz');

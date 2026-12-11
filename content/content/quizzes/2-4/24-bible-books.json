@@ -24,5 +24,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Bible"
+  "body": "Quiz on Bible",
+  "schema_version": 2
 }

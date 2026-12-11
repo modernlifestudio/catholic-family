@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Easter Octave, answer them. First eight Easter days have special",
+      "prompt": "Easter Octave: first eight Easter days have special",
       "choices": [
         "a mood",
         "silence",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Easter Octave, answer them. Alleluia is the song of",
+      "prompt": "Easter Octave: alleluia is the song of",
       "choices": [
         "Lent only",
         "Advent only",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Easter Octave. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "silence",
-        "a mood",
-        "solemnity",
-        "sadness"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Easter Octave” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Easter Octave”?",
       "choices": [
         "Jn 20:1-9",
         "Mt 1:20-21",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Easter Octave for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Easter Octave for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

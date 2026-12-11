@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Hell, answer them. Hell is separation from",
+      "prompt": "Hell: hell is separation from",
       "choices": [
         "Creed",
         "Gloria",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Hell, answer them. God respects human",
+      "prompt": "Hell: god respects human",
       "choices": [
         "freedom",
         "chance",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Hell. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "Peace",
-        "Gloria",
-        "Creed",
-        "God"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Hell” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Hell”?",
       "choices": [
         "Eph 5:25-27",
         "Heb 11:1",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Hell for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Hell for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

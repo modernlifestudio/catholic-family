@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Easter. On Easter we celebrate that Jesus: Choose the answer you could show a catechist.",
+      "prompt": "Easter: on Easter we celebrate that Jesus:",
       "choices": [
         "a talent",
         "a preference",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Easter. Easter Season lasts about how many days until Pentecost? Choose the answer you could show a catechist.",
+      "prompt": "Easter: easter Season lasts about how many days until Pentecost?",
       "choices": [
         "50",
         "12",
@@ -25,17 +25,6 @@
         "3"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Study note on Easter. Which line matches the Church’s teaching?",
-      "choices": [
-        "a preference",
-        "a mood",
-        "rose from the dead",
-        "a talent"
-      ],
-      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Easter for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Easter for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Spiritual Mercy, answer them. Instructing the ignorant is a",
+      "prompt": "Spiritual Mercy: instructing the ignorant is a",
       "choices": [
         "a talent",
         "a mood",
@@ -14,17 +14,6 @@
         "crime"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Spiritual Mercy. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a mood",
-        "a talent",
-        "crime",
-        "spiritual work of mercy"
-      ],
-      "answer_index": 3,
       "type": "multiple_choice"
     }
   ],
@@ -36,6 +25,7 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Spiritual Mercy for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted.",
-  "puzzle": null
+  "body": "Discussion quiz on Spiritual Mercy for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "puzzle": null,
+  "schema_version": 2
 }

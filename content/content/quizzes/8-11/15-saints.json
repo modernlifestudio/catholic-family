@@ -41,5 +41,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Communion of Saints for ages 8-11."
+  "body": "Interactive quiz on Communion of Saints for ages 8-11.",
+  "schema_version": 2
 }

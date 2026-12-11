@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Saint Joseph. Joseph is patron of the universal Choose the answer you could show a catechist.",
+      "prompt": "Saint Joseph: joseph is patron of the universal",
       "choices": [
         "Church",
         "Creed",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Saint Joseph. Joseph was Jesus Choose the answer you could show a catechist.",
+      "prompt": "Saint Joseph: joseph was Jesus",
       "choices": [
         "enemy",
         "stranger",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Saint Joseph. Which line matches the Church’s teaching?",
-      "choices": [
-        "Gloria",
-        "Peace",
-        "Church",
-        "Creed"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Saint Joseph”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Saint Joseph”?",
       "choices": [
         "Heb 9:27",
         "Ex 20:16",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Saint Joseph for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Saint Joseph for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

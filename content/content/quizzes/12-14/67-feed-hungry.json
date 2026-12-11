@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Feed the Hungry. Feeding hungry is a corporal work of Choose the answer you could show a catechist.",
+      "prompt": "Feed the Hungry: feeding hungry is a corporal work of",
       "choices": [
         "magic",
         "mercy",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Feed the Hungry. Done to the least is done to Choose the answer you could show a catechist.",
+      "prompt": "Feed the Hungry: done to the least is done to",
       "choices": [
         "Peace",
         "Jesus",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Feed the Hungry. Which line matches the Church’s teaching?",
-      "choices": [
-        "music",
-        "magic",
-        "mercy",
-        "a mood"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Feed the Hungry”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Feed the Hungry”?",
       "choices": [
         "Lk 1:43",
         "Acts 8:14-17",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Feed the Hungry for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Feed the Hungry for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

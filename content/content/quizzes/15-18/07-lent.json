@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Lent, answer them. Lent's three pillars include prayer, fasting, and:",
+      "prompt": "Lent: lent's three pillars include prayer, fasting, and:",
       "choices": [
         "a preference",
         "a mood",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Lent, answer them. Ash Wednesday begins:",
+      "prompt": "Lent: ash Wednesday begins:",
       "choices": [
         "Ordinary Time",
         "Easter",
@@ -25,17 +25,6 @@
         "Lent"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Lent. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a talent",
-        "a preference",
-        "almsgiving",
-        "a mood"
-      ],
-      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Lent for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Lent for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

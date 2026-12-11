@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Our Father Petitions, answer them. Hallowed means Gods name is",
+      "prompt": "Our Father Petitions: hallowed means Gods name is",
       "choices": [
         "mocked",
         "holy",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Our Father Petitions, answer them. Forgive us as we forgive teaches",
+      "prompt": "Our Father Petitions: forgive us as we forgive teaches",
       "choices": [
         "pride",
         "mercy",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Our Father Petitions. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "unprayed",
-        "holy",
-        "mocked",
-        "forgotten"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Our Father Petitions” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Our Father Petitions”?",
       "choices": [
         "Rom 6:3-4",
         "Mt 6:9-13",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Our Father Petitions for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Our Father Petitions for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

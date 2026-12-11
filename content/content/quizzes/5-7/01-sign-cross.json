@@ -37,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Sign of the Cross for ages 5-7."
+  "body": "Interactive quiz on Sign of the Cross for ages 5-7.",
+  "schema_version": 2
 }

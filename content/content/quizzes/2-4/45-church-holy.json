@@ -39,5 +39,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on Church is Holy for ages 2-4."
+  "body": "Interactive quiz on Church is Holy for ages 2-4.",
+  "schema_version": 2
 }

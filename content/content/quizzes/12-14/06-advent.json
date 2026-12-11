@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Advent. Advent prepares us for: Choose the answer you could show a catechist.",
+      "prompt": "Advent: advent prepares us for:",
       "choices": [
         "optional for Catholics",
         "Christmas and Christ's return",
@@ -17,23 +17,12 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Worksheet on Advent. Finish the sentence in the Church’s terms: Gaudete Sunday is the ____ Sunday of Advent.",
+      "prompt": "Advent: gaudete Sunday is the ____ Sunday of Advent.",
       "choices": [
         "First",
         "Third",
         "Fourth",
         "Second"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Study note on Advent. Which line matches the Church’s teaching?",
-      "choices": [
-        "the Father alone",
-        "Christmas and Christ's return",
-        "optional for Catholics",
-        "a symbol with no further meaning"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Advent for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Advent for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 1st Commandment, answer them. Worship",
+      "prompt": "1st Commandment: worship",
       "choices": [
         "celebrities",
         "money",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On 1st Commandment, answer them. Idolatry replaces God with a",
+      "prompt": "1st Commandment: idolatry replaces God with a",
       "choices": [
         "creature",
         "a mood",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on 1st Commandment. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "money",
-        "God alone",
-        "self only",
-        "celebrities"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “1st Commandment” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “1st Commandment”?",
       "choices": [
         "Lk 1:26-38",
         "Ex 20:2-5",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on 1st Commandment for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on 1st Commandment for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

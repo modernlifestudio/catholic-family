@@ -6,18 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Bible, answer them. The first book of the Bible is",
-      "choices": [
-        "Psalms",
-        "Genesis",
-        "Matthew",
-        "Acts"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Bible. Which line would you say, and then be willing to look up?",
+      "prompt": "Bible: the first book of the Bible is",
       "choices": [
         "Psalms",
         "Genesis",
@@ -36,6 +25,7 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Bible for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted.",
-  "puzzle": null
+  "body": "Discussion quiz on Bible for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "puzzle": null,
+  "schema_version": 2
 }

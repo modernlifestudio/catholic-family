@@ -45,5 +45,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Interactive quiz on 7th Commandment for ages 8-11."
+  "body": "Interactive quiz on 7th Commandment for ages 8-11.",
+  "schema_version": 2
 }

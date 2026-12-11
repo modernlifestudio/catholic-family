@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Feed the Hungry, answer them. Feeding hungry is a corporal work of",
+      "prompt": "Feed the Hungry: feeding hungry is a corporal work of",
       "choices": [
         "magic",
         "mercy",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Feed the Hungry, answer them. Done to the least is done to",
+      "prompt": "Feed the Hungry: done to the least is done to",
       "choices": [
         "no one",
         "self only",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Feed the Hungry. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a mood",
-        "magic",
-        "mercy",
-        "music"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Feed the Hungry” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Feed the Hungry”?",
       "choices": [
         "Ex 20:7",
         "Mt 6:9-13",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Feed the Hungry for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Feed the Hungry for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

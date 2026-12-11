@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Baptism Effects. Baptism makes us Choose the answer you could show a catechist.",
+      "prompt": "Baptism Effects: baptism makes us",
       "choices": [
         "rich",
         "a mood",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Baptism Effects. Baptism joins us to Choose the answer you could show a catechist.",
+      "prompt": "Baptism Effects: baptism joins us to",
       "choices": [
         "Christ and the Church",
         "a team",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Baptism Effects. Which line matches the Church’s teaching?",
-      "choices": [
-        "rich",
-        "a mood",
-        "children of God",
-        "automatic popes"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Baptism Effects”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Baptism Effects”?",
       "choices": [
         "Ex 20:13",
         "Rom 6:3-4",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Baptism Effects for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Baptism Effects for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

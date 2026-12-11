@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Rosary Mysteries, answer them. The Joyful Mysteries include the",
+      "prompt": "Rosary Mysteries: the Joyful Mysteries include the",
       "choices": [
         "Pentecost only",
         "none",
@@ -14,17 +14,6 @@
         "Annunciation"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Rosary Mysteries. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "Pentecost only",
-        "Annunciation",
-        "none",
-        "Crucifixion only"
-      ],
-      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
@@ -36,6 +25,7 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Rosary Mysteries for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted.",
-  "puzzle": null
+  "body": "Discussion quiz on Rosary Mysteries for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "puzzle": null,
+  "schema_version": 2
 }

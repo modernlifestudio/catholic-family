@@ -16,6 +16,7 @@ import { StatusBar } from 'expo-status-bar';
 import { Component, useEffect, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { RouteAgeGuard } from '../components/AgeGuard';
 import { AppText, fallbackFonts, FontProvider } from '../components/ui';
 import { FeatureProvider } from '../features/ParentGate';
 import { FamilyProvider } from '../state/FamilyContext';
@@ -77,6 +78,7 @@ function ThemedShell() {
             animation: 'fade',
           }}
         />
+        <RouteAgeGuard />
       </ErrorGuard>
     </>
   );

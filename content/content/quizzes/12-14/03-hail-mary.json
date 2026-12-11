@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Hail Mary. The first words of the Hail Mary come from which angel's greeting? Choose the answer you could show a catechist.",
+      "prompt": "Hail Mary: the first words of the Hail Mary come from which angel's greeting?",
       "choices": [
         "Uriel",
         "Raphael",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Hail Mary. Mary is Mother of: Choose the answer you could show a catechist.",
+      "prompt": "Hail Mary: mary is Mother of:",
       "choices": [
         "angels",
         "no one",
@@ -25,17 +25,6 @@
         "the Apostles only"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Study note on Hail Mary. Which line matches the Church’s teaching?",
-      "choices": [
-        "Uriel",
-        "Gabriel",
-        "Michael",
-        "Raphael"
-      ],
-      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Hail Mary for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Hail Mary for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

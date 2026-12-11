@@ -25,5 +25,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Church Building"
+  "body": "Quiz on Church Building",
+  "schema_version": 2
 }

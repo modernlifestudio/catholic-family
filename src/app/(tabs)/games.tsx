@@ -3,6 +3,8 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Image, Pressable, View } from 'react-native';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
+import { useParentGate } from '../../features/ParentGate';
+import { previewNeedsParent } from '../../logic/ageScope';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
 import { quizzes } from '../../content/catalog';
 import { AGE_BANDS, type AgeBand } from '../../content/types';
@@ -19,7 +21,8 @@ import { colors } from '../../theme/tokens';
 const ART = { saints: art.saints, bible: art.bible, puzzle: art.puzzle, colour: art.colour } as const;
 
 export default function GamesScreen() {
-  const { ageBand, family, isPremium, updateChild, progressFor } = useFamily();
+  const { ageBand, family, isPremium, progressFor } = useFamily();
+  const { requireParent } = useParentGate();
   const access = family?.contentAccess ?? 'age-matched';
   const child = family ? activeChild(family) : null;
   const [browse, setBrowse] = useState<AgeBand>(ageBand);
@@ -30,9 +33,9 @@ export default function GamesScreen() {
     setBrowse(ageBand);
   }
 
-  const chooseAge = (band: AgeBand) => {
-    setBrowse(band);
-    if (child) updateChild(child.id, child.displayName, band);
+  // Age chips preview another band; they never change the child's saved age group.
+  const chooseAge = async (band: AgeBand) => {
+    if (!previewNeedsParent(ageBand, band) || (await requireParent())) setBrowse(band);
   };
 
   const features = gameLineup(browse);
@@ -49,7 +52,7 @@ export default function GamesScreen() {
       <ChildSwitcher />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {AGE_BANDS.map((band) => (
-          <Chip key={band} label={AGE_LABELS[band]} selected={browse === band} onPress={() => chooseAge(band)} />
+          <Chip key={band} label={AGE_LABELS[band]} selected={browse === band} onPress={() => void chooseAge(band)} />
         ))}
       </View>
       {searching ? <QuizList list={list} isPremium={isPremium} completed={completed} /> : null}

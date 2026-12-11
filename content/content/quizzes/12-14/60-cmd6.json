@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on 6th Commandment. Protects Choose the answer you could show a catechist.",
+      "prompt": "6th Commandment: protects",
       "choices": [
         "laziness",
         "chastity",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on 6th Commandment. Chastity is for Choose the answer you could show a catechist.",
+      "prompt": "6th Commandment: chastity is for",
       "choices": [
         "no one",
         "monks only",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on 6th Commandment. Which line matches the Church’s teaching?",
-      "choices": [
-        "laziness",
-        "a mood",
-        "chastity",
-        "theft"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “6th Commandment”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “6th Commandment”?",
       "choices": [
         "Ex 20:17",
         "Ex 20:12",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on 6th Commandment for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on 6th Commandment for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

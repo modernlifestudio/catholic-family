@@ -317,7 +317,13 @@ function main() {
           choices: question.choices ?? [],
           answerIndex: question.answer_index,
           type: question.type ?? 'multiple_choice',
+          ...(question.explanation ? { explanation: question.explanation } : {}),
+          ...(question.difficulty ? { difficulty: question.difficulty } : {}),
+          ...(question.refs ? { refs: question.refs } : {}),
+          ...(question.pairs ? { pairs: question.pairs } : {}),
+          ...(question.order ? { order: question.order } : {}),
         })),
+        schemaVersion: data.schema_version ?? 1,
         puzzle: data.puzzle
           ? {
               type: data.puzzle.type,

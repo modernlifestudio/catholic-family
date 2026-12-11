@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Church is Apostolic, answer them. Apostolic means built on the",
+      "prompt": "Church is Apostolic: apostolic means built on the",
       "choices": [
         "Apostles",
         "inventors",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Church is Apostolic, answer them. Bishops succeed the",
+      "prompt": "Church is Apostolic: bishops succeed the",
       "choices": [
         "pharaohs",
         "Senate",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Church is Apostolic. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "Apostles",
-        "emperors",
-        "inventors",
-        "athletes"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Church is Apostolic” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Church is Apostolic”?",
       "choices": [
         "Mt 5:3",
         "Ps 100",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Church is Apostolic for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Church is Apostolic for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Introductory Rites. Mass opens with Sign of Cross and often Choose the answer you could show a catechist.",
+      "prompt": "Introductory Rites: mass opens with Sign of Cross and often",
       "choices": [
         "the Father alone",
         "optional for Catholics",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Introductory Rites. We confess sins before sacred Choose the answer you could show a catechist.",
+      "prompt": "Introductory Rites: we confess sins before sacred",
       "choices": [
         "a mood",
         "nothing",
@@ -28,7 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Introductory Rites. Which line matches the Church’s teaching?",
+      "prompt": "Which answer matches the Church’s teaching on Introductory Rites?",
       "choices": [
         "a symbol with no further meaning",
         "the Father alone",
@@ -39,7 +39,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Which citation does this quiz attach to “Introductory Rites”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Introductory Rites”?",
       "choices": [
         "Heb 12:1",
         "Ps 100",
@@ -61,5 +61,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Introductory Rites for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Introductory Rites for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

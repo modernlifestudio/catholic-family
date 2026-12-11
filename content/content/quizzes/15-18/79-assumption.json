@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Assumption, answer them. Mary assumed into",
+      "prompt": "Assumption: mary assumed into",
       "choices": [
         "a mood",
         "heaven",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Assumption, answer them. Points to our hope of",
+      "prompt": "Assumption: points to our hope of",
       "choices": [
         "resurrection",
         "forgetting God",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Assumption. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "heaven",
-        "museum",
-        "sea",
-        "a mood"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Assumption” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Assumption”?",
       "choices": [
         "Rev 12:1",
         "Mt 28:19",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Assumption for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Assumption for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

@@ -2,6 +2,8 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
+import { useParentGate } from '../../features/ParentGate';
+import { previewNeedsParent } from '../../logic/ageScope';
 import { YearSwitcher } from '../../components/YearSwitcher';
 import { guides, massCompanions, resolveCycle, seasons, yearByCycle } from '../../content/catalog';
 import { AGE_LABELS, preferAgeItems } from '../../logic/age';
@@ -17,7 +19,8 @@ import type { AgeBand } from '../../content/types';
 import { colors } from '../../theme/tokens';
 
 export default function ParentScreen() {
-  const { isPremium, ageBand, family, updateChild } = useFamily();
+  const { isPremium, ageBand, family } = useFamily();
+  const { requireParent } = useParentGate();
   const t = useT();
   const [query, setQuery] = useState('');
   const [browse, setBrowse] = useState<AgeBand>(ageBand);
@@ -32,9 +35,9 @@ export default function ParentScreen() {
   const year = yearByCycle(cycle);
   const child = family ? activeChild(family) : null;
   const sunday = sundayOnOrBefore(year.sundays, date) ?? year.sundays[0] ?? null;
-  const choose = (band: AgeBand) => {
-    setBrowse(band);
-    if (child) updateChild(child.id, child.displayName, band);
+  // Age chips preview another band; they never change the child's saved age group.
+  const choose = async (band: AgeBand) => {
+    if (!previewNeedsParent(ageBand, band) || (await requireParent())) setBrowse(band);
   };
   const list = preferAgeItems(guides, browse, access, (guide) => String(guide.index)).filter((guide) => {
     const blob = `${guide.title} ${guide.topic}`.toLowerCase();
@@ -64,7 +67,7 @@ export default function ParentScreen() {
               accessibilityRole="button"
               accessibilityState={{ selected }}
               accessibilityLabel={`${card.title}. ${card.subtitle}`}
-              onPress={() => choose(card.band)}
+              onPress={() => void choose(card.band)}
               style={{
                 minHeight: 76,
                 borderRadius: 22,

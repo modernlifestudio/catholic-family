@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate calls this a children’s version of Saint Joseph. Finish it in language you would defend: Joseph was the ____ father of Jesus.",
+      "prompt": "Saint Joseph: joseph was the ____ father of Jesus.",
       "choices": [
         "a mood",
         "biological (as God)",
@@ -17,23 +17,12 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Saint Joseph, answer them. Joseph's feast as Spouse of Mary is:",
+      "prompt": "Saint Joseph: joseph's feast as Spouse of Mary is:",
       "choices": [
         "a symbol with no further meaning",
         "optional for Catholics",
         "December 25",
         "March 19"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Saint Joseph. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a mood",
-        "biological (as God)",
-        "Roman",
-        "foster / earthly"
       ],
       "answer_index": 3,
       "type": "multiple_choice"
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Saint Joseph for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Saint Joseph for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

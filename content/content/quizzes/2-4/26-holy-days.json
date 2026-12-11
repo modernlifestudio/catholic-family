@@ -24,5 +24,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Holy Days"
+  "body": "Quiz on Holy Days",
+  "schema_version": 2
 }

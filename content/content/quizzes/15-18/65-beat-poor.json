@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Poor in Spirit, answer them. Poor in spirit trusts God over",
+      "prompt": "Poor in Spirit: poor in spirit trusts God over",
       "choices": [
         "prayer",
         "breathing",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Poor in Spirit, answer them. Beatitudes are central to Jesus",
+      "prompt": "Poor in Spirit: beatitudes are central to Jesus",
       "choices": [
         "a talent",
         "a mood",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Poor in Spirit. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "breathing",
-        "sharing",
-        "prayer",
-        "riches"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Poor in Spirit” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Poor in Spirit”?",
       "choices": [
         "Mk 13:33-37",
         "Mt 5:3",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Poor in Spirit for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Poor in Spirit for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

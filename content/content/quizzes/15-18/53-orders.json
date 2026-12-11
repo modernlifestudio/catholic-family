@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Holy Orders, answer them. Holy Orders configures a man to Christ the",
+      "prompt": "Holy Orders: holy Orders configures a man to Christ the",
       "choices": [
         "celebrity",
         "hobbyist",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Holy Orders, answer them. Degrees include bishop, priest, and",
+      "prompt": "Holy Orders: degrees include bishop, priest, and",
       "choices": [
         "mayor",
         "chef",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Holy Orders. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "athlete",
-        "Priest",
-        "hobbyist",
-        "celebrity"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Holy Orders” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Holy Orders”?",
       "choices": [
         "Lk 4:16-21",
         "Jn 13:1-15",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Holy Orders for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Holy Orders for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

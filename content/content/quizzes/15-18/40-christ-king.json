@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Christ the King, answer them. Christ the King ends the",
+      "prompt": "Christ the King: christ the King ends the",
       "choices": [
         "liturgical year",
         "Bible",
@@ -14,17 +14,6 @@
         "rosary"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Christ the King. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a mood",
-        "rosary",
-        "liturgical year",
-        "Bible"
-      ],
-      "answer_index": 2,
       "type": "multiple_choice"
     }
   ],
@@ -36,6 +25,7 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Christ the King for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted.",
-  "puzzle": null
+  "body": "Discussion quiz on Christ the King for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "puzzle": null,
+  "schema_version": 2
 }

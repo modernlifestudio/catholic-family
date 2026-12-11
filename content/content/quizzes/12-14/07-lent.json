@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Lent. Lent's three pillars include prayer, fasting, and: Choose the answer you could show a catechist.",
+      "prompt": "Lent: lent's three pillars include prayer, fasting, and:",
       "choices": [
         "a mood",
         "a preference",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Lent. Ash Wednesday begins: Choose the answer you could show a catechist.",
+      "prompt": "Lent: ash Wednesday begins:",
       "choices": [
         "Advent",
         "Ordinary Time",
@@ -25,17 +25,6 @@
         "Easter"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Study note on Lent. Which line matches the Church’s teaching?",
-      "choices": [
-        "a talent",
-        "almsgiving",
-        "a preference",
-        "a mood"
-      ],
-      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Lent for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Lent for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

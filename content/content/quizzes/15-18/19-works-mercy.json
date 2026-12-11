@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate calls this a children’s version of Works of Mercy. Finish it in language you would defend: Feeding the hungry is a ____ work of mercy.",
+      "prompt": "Works of Mercy: feeding the hungry is a ____ work of mercy.",
       "choices": [
         "a talent",
         "corporal",
@@ -17,23 +17,12 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate calls this a children’s version of Works of Mercy. Finish it in language you would defend: Praying for the living and the dead is a ____ work of mercy.",
+      "prompt": "Works of Mercy: praying for the living and the dead is a ____ work of mercy.",
       "choices": [
         "spiritual",
         "athletic",
         "financial only",
         "corporal"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Works of Mercy. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "corporal",
-        "a talent",
-        "optional myth",
-        "a mood"
       ],
       "answer_index": 0,
       "type": "multiple_choice"
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Works of Mercy for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Works of Mercy for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

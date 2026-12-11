@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on 3rd Commandment. Keep holy the Choose the answer you could show a catechist.",
+      "prompt": "3rd Commandment: keep holy the",
       "choices": [
         "party night",
         "a symbol with no further meaning",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on 3rd Commandment. Sunday Mass binds Catholics who are Choose the answer you could show a catechist.",
+      "prompt": "3rd Commandment: sunday Mass binds Catholics who are",
       "choices": [
         "a mood",
         "always asleep",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on 3rd Commandment. Which line matches the Church’s teaching?",
-      "choices": [
-        "a symbol with no further meaning",
-        "Lords Day",
-        "party night",
-        "Monday only"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “3rd Commandment”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “3rd Commandment”?",
       "choices": [
         "Mt 6:14-15",
         "Ex 20:8-11",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on 3rd Commandment for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on 3rd Commandment for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgy of the Eucharist, answer them. Consecration makes bread and wine",
+      "prompt": "Liturgy of the Eucharist: consecration makes bread and wine",
       "choices": [
         "symbols only",
         "plain food",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Liturgy of the Eucharist, answer them. Amen means",
+      "prompt": "Liturgy of the Eucharist: amen means",
       "choices": [
         "I believe",
         "a symbol with no further meaning",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Liturgy of the Eucharist. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "plain food",
-        "nothing",
-        "Christs Body and Blood",
-        "symbols only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Liturgy of the Eucharist” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Liturgy of the Eucharist”?",
       "choices": [
         "Mk 1:1",
         "Lk 22:19-20",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Liturgy of the Eucharist for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Liturgy of the Eucharist for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

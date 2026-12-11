@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Bible. The first book of the Bible is Choose the answer you could show a catechist.",
+      "prompt": "Bible: the first book of the Bible is",
       "choices": [
         "Genesis",
         "Psalms",
@@ -14,17 +14,6 @@
         "Acts"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Study note on Bible. Which line matches the Church’s teaching?",
-      "choices": [
-        "Acts",
-        "Psalms",
-        "Matthew",
-        "Genesis"
-      ],
-      "answer_index": 3,
       "type": "multiple_choice"
     }
   ],
@@ -37,5 +26,6 @@
   ],
   "review_status": "approved_draft",
   "body": "Worksheet quiz on Bible for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
-  "puzzle": null
+  "puzzle": null,
+  "schema_version": 2
 }

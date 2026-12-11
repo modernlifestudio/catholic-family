@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Virtue of Hope. Hope trusts eternal Choose the answer you could show a catechist.",
+      "prompt": "Virtue of Hope: hope trusts eternal",
       "choices": [
         "a mood",
         "revenge",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Virtue of Hope. Hope is founded on Choose the answer you could show a catechist.",
+      "prompt": "Virtue of Hope: hope is founded on",
       "choices": [
         "luck",
         "Christ",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Virtue of Hope. Which line matches the Church’s teaching?",
-      "choices": [
-        "a mood",
-        "life",
-        "despair",
-        "revenge"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Virtue of Hope”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Virtue of Hope”?",
       "choices": [
         "Mk 14:32-42",
         "Rom 8:24-25",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Virtue of Hope for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Virtue of Hope for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

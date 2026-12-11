@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Virtue of Faith. Faith believes what God has Choose the answer you could show a catechist.",
+      "prompt": "Virtue of Faith: faith believes what God has",
       "choices": [
         "withheld",
         "invented",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Virtue of Faith. Faith is a theological Choose the answer you could show a catechist.",
+      "prompt": "Virtue of Faith: faith is a theological",
       "choices": [
         "a mood",
         "virtue",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Virtue of Faith. Which line matches the Church’s teaching?",
-      "choices": [
-        "guessed",
-        "withheld",
-        "revealed",
-        "invented"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Virtue of Faith”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Virtue of Faith”?",
       "choices": [
         "Ex 20:15",
         "Ex 20:8-11",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Virtue of Faith for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Virtue of Faith for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

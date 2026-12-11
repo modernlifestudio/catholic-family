@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Creation & Stewardship. God created the world and called it: Choose the answer you could show a catechist.",
+      "prompt": "Creation & Stewardship: god created the world and called it:",
       "choices": [
         "a mistake",
         "boring",
@@ -17,23 +17,12 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Creation & Stewardship. Care for creation is part of respecting God the: Choose the answer you could show a catechist.",
+      "prompt": "Creation & Stewardship: care for creation is part of respecting God the:",
       "choices": [
         "emperor",
         "Creator",
         "inventor of screens only",
         "Peace"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Study note on Creation & Stewardship. Which line matches the Church’s teaching?",
-      "choices": [
-        "boring",
-        "good",
-        "a mistake",
-        "useless"
       ],
       "answer_index": 1,
       "type": "multiple_choice"
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Creation & Stewardship for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Creation & Stewardship for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

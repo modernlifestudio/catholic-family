@@ -25,5 +25,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Quiz on Colors"
+  "body": "Quiz on Colors",
+  "schema_version": 2
 }

@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Easter, answer them. On Easter we celebrate that Jesus:",
+      "prompt": "Easter: on Easter we celebrate that Jesus:",
       "choices": [
         "a mood",
         "rose from the dead",
@@ -17,23 +17,12 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Easter, answer them. Easter Season lasts about how many days until Pentecost?",
+      "prompt": "Easter: easter Season lasts about how many days until Pentecost?",
       "choices": [
         "12",
         "3",
         "50",
         "40"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Easter. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a preference",
-        "a mood",
-        "rose from the dead",
-        "a talent"
       ],
       "answer_index": 2,
       "type": "multiple_choice"
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Easter for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Easter for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

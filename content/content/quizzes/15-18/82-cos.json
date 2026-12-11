@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Communion of Saints, answer them. Unites Church on earth and in",
+      "prompt": "Communion of Saints: unites Church on earth and in",
       "choices": [
         "a mood",
         "heaven",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Communion of Saints, answer them. We ask saints to",
+      "prompt": "Communion of Saints: we ask saints to",
       "choices": [
         "be worshipped as God",
         "intercede",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "You are challenged on Communion of Saints. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "schools only",
-        "leagues",
-        "heaven",
-        "a mood"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mass prep. Which citation belongs to “Communion of Saints” in this library? Do not copy the verse.",
+      "prompt": "Which Scripture passage goes with “Communion of Saints”?",
       "choices": [
         "Jn 14:2-3",
         "Mt 28:1-10",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Communion of Saints for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Communion of Saints for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

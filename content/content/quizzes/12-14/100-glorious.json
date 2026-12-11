@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Glorious Mysteries. First Glorious Mystery is the Choose the answer you could show a catechist.",
+      "prompt": "Glorious Mysteries: first Glorious Mystery is the",
       "choices": [
         "Temptation",
         "Resurrection",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Glorious Mysteries. Fifth is Coronation of Choose the answer you could show a catechist.",
+      "prompt": "Glorious Mysteries: fifth is Coronation of",
       "choices": [
         "Peace",
         "Mary",
@@ -28,7 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Glorious Mysteries. Which line matches the Church’s teaching?",
+      "prompt": "Which answer matches the Church’s teaching on Glorious Mysteries?",
       "choices": [
         "Nativity",
         "Annunciation",
@@ -39,7 +39,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Which citation does this quiz attach to “Glorious Mysteries”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Glorious Mysteries”?",
       "choices": [
         "Ex 20:14",
         "Acts 8:14-17",
@@ -63,5 +63,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Glorious Mysteries for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Glorious Mysteries for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }

@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A classmate calls this a children’s version of Communion of Saints. Finish it in language you would defend: Saints in heaven ____ for us.",
+      "prompt": "Communion of Saints: saints in heaven ____ for us.",
       "choices": [
         "a talent",
         "a mood",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "A classmate says the children’s answer to this is good enough, and will not look it up. On Communion of Saints, answer them. All Saints Day is:",
+      "prompt": "Communion of Saints: all Saints Day is:",
       "choices": [
         "Nov 1",
         "a symbol with no further meaning",
@@ -25,17 +25,6 @@
         "Dec 25"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "You are challenged on Communion of Saints. Which line would you say, and then be willing to look up?",
-      "choices": [
-        "a preference",
-        "intercede / pray",
-        "a talent",
-        "a mood"
-      ],
-      "answer_index": 1,
       "type": "multiple_choice"
     }
   ],
@@ -48,5 +37,6 @@
     "CCC; liturgical common knowledge"
   ],
   "review_status": "approved_draft",
-  "body": "Discussion quiz on Communion of Saints for ages 15–18. The taught answer matches the younger quiz. The task is to answer a challenge. Citations are named, not quoted."
+  "body": "Discussion quiz on Communion of Saints for ages 15–18. The taught answer matches the younger quiz. Citations are named, not quoted.",
+  "schema_version": 2
 }

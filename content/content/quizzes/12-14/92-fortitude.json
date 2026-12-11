@@ -6,7 +6,7 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Exam question on Fortitude. Fortitude gives firmness in Choose the answer you could show a catechist.",
+      "prompt": "Fortitude: fortitude gives firmness in",
       "choices": [
         "quitting",
         "complaining",
@@ -17,7 +17,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Exam question on Fortitude. Martyrs show fortitude for Choose the answer you could show a catechist.",
+      "prompt": "Fortitude: martyrs show fortitude for",
       "choices": [
         "Peace",
         "wealth",
@@ -28,18 +28,7 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Study note on Fortitude. Which line matches the Church’s teaching?",
-      "choices": [
-        "comfort only",
-        "complaining",
-        "difficulties",
-        "quitting"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which citation does this quiz attach to “Fortitude”? The verse stays in the Bible.",
+      "prompt": "Which Scripture passage goes with “Fortitude”?",
       "choices": [
         "Jn 2:1-11",
         "Jn 16:33",
@@ -63,5 +52,6 @@
     "Roman liturgical tradition where applicable"
   ],
   "review_status": "approved_draft",
-  "body": "Worksheet quiz on Fortitude for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted."
+  "body": "Worksheet quiz on Fortitude for ages 12–14. The taught answer matches the younger quiz. The task is an exam question, not a colouring page. Citations are named, not quoted.",
+  "schema_version": 2
 }
