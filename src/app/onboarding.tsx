@@ -1,19 +1,23 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { Pressable, View } from 'react-native';
 import { AGE_BANDS, type AgeBand } from '../content/types';
 import { COUNTRIES, GOALS, SESSION_LENGTHS } from '../config/subscription';
 import { LANG_OPTIONS, type LangCode } from '../i18n/lang';
 import { translate } from '../i18n/strings';
 import { AGE_LABELS } from '../logic/age';
 import { cleanDisplayName, validateEmail, validatePassword, type ReminderPref } from '../logic/family';
-import { useFamily } from '../state/FamilyContext';
+import { previousStep, removeDraftChild } from '../logic/onboardingSteps';
+import { ACCOUNT_EXISTS_MESSAGE, useFamily } from '../state/FamilyContext';
 import { AppText, Banner, Button, Chip, Field, Screen } from '../components/ui';
+import { useTheme } from '../theme/ThemeContext';
 
 type DraftChild = { displayName: string; ageBand: AgeBand };
 
 export default function Onboarding() {
-  const { signUp } = useFamily();
+  const { signUp, accountStatus } = useFamily();
+  const { palette } = useTheme();
   const [step, setStep] = useState(0);
   const [parentName, setParentName] = useState('');
   const [email, setEmail] = useState('');
@@ -26,16 +30,41 @@ export default function Onboarding() {
   const [session, setSession] = useState(10);
   const [reminder, setReminder] = useState<ReminderPref>('evening');
   const [error, setError] = useState<string | null>(null);
+  const [existingEmail, setExistingEmail] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
   const titles = [t('ob_account'), t('ob_country'), t('ob_children'), t('ob_hopes'), t('ob_time')];
 
+  const goBack = () => {
+    setError(null);
+    setExistingEmail(null);
+    const target = previousStep(step);
+    if (target !== 'exit') setStep(target);
+    else if (router.canGoBack()) router.back();
+    else router.replace('/welcome');
+  };
+
+  const removeChild = (index: number) => setChildren((current) => removeDraftChild(current, index));
+
   const next = async () => {
     setError(null);
+    setExistingEmail(null);
     if (step === 0) {
       if (cleanDisplayName(parentName).length < 2) return setError('Add the name you want the app to use for you.');
       if (!validateEmail(email)) return setError('Enter a valid email. It stays on this device.');
       if (!validatePassword(password)) return setError('Choose a password of at least 8 characters.');
+      // BUG_CF_003 / BUG_CF_012: catch an existing account on step 1, including after a reinstall.
+      setBusy(true);
+      try {
+        if ((await accountStatus(email)) === 'device') {
+          setExistingEmail(email.trim().toLowerCase());
+          return setError(ACCOUNT_EXISTS_MESSAGE);
+        }
+      } catch {
+        // If the keychain cannot be read, signUp checks again on the last step.
+      } finally {
+        setBusy(false);
+      }
     }
     if (step === 2) {
       if (!children.some((child) => cleanDisplayName(child.displayName))) {
@@ -61,6 +90,10 @@ export default function Onboarding() {
         children: children.filter((child) => cleanDisplayName(child.displayName)),
       });
       if (message) {
+        if (message === ACCOUNT_EXISTS_MESSAGE) {
+          setExistingEmail(email.trim().toLowerCase());
+          setStep(0);
+        }
         setError(message);
         return;
       }
@@ -73,8 +106,15 @@ export default function Onboarding() {
   };
 
   return (
-    <Screen back title={titles[step]} kicker={`${t('ob_step')} ${step + 1} ${t('ob_of')} 5`}>
+    <Screen back onBack={goBack} title={titles[step]} kicker={`${t('ob_step')} ${step + 1} ${t('ob_of')} 5`}>
       {error ? <Banner tone="danger" text={error} /> : null}
+      {existingEmail ? (
+        <Button
+          testID="onboarding-sign-in-instead"
+          label={t('welcome_signin')}
+          onPress={() => router.replace({ pathname: '/sign-in', params: { email: existingEmail } })}
+        />
+      ) : null}
       {step === 0 ? (
         <View style={{ gap: 12 }}>
           <AppText>{t('ob_intro')}</AppText>
@@ -111,6 +151,19 @@ export default function Onboarding() {
           <AppText>{t('ob_children_body')}</AppText>
           {children.map((child, index) => (
             <View key={index} style={{ gap: 8 }}>
+              {children.length > 1 ? (
+                <Pressable
+                  testID={`onboarding-remove-child-${index}`}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${t('ob_remove_child')} ${t('ob_child')} ${index + 1}`}
+                  hitSlop={8}
+                  onPress={() => removeChild(index)}
+                  style={{ flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-end', gap: 4, paddingVertical: 2 }}
+                >
+                  <Ionicons name="close-circle-outline" size={18} color={palette.muted} />
+                  <AppText variant="small">{t('ob_remove_child')}</AppText>
+                </Pressable>
+              ) : null}
               <Field
                 label={`${t('ob_child')} ${index + 1}`}
                 value={child.displayName}
@@ -181,7 +234,7 @@ export default function Onboarding() {
         </View>
       ) : null}
       <Button testID="onboarding-next" label={step === 4 ? (busy ? t('saving') : t('enter_house')) : t('continue')} onPress={next} disabled={busy} />
-      {step > 0 ? <Button label={t('back')} tone="ghost" onPress={() => setStep(step - 1)} /> : null}
+      {step > 0 ? <Button label={t('back')} tone="ghost" onPress={goBack} /> : null}
     </Screen>
   );
 }

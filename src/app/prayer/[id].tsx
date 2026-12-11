@@ -1,21 +1,26 @@
+import * as Haptics from 'expo-haptics';
 import { useLocalSearchParams } from 'expo-router';
+import { useState } from 'react';
 import { Image, View } from 'react-native';
+import { PrayerText } from '../../components/PrayerText';
 import { AppText, Banner, Button, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getPrayer, prayerLibraryNote, prompts } from '../../content/catalog';
 import { langLabel, normalizeLang } from '../../i18n/lang';
 import { translatedPrayer } from '../../i18n/prayers';
 import { useT } from '../../i18n/useT';
+import { localIso } from '../../logic/dates';
+import { completedOn, tasksFor } from '../../logic/family';
 import { prayerLocked } from '../../logic/premium';
 import { previewText } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
 import { art } from '../../theme/art';
-import { colors } from '../../theme/tokens';
 
 export default function PrayerScreen() {
   const { id, prompt } = useLocalSearchParams<{ id: string; prompt?: string }>();
   const prayer = id ? getPrayer(id) : null;
   const promptItem = prompt ? prompts.find((item) => item.id === prompt) : null;
-  const { isPremium, saved, toggleSaved, markProgress, markTask, family } = useFamily();
+  const { isPremium, saved, toggleSaved, markProgress, markTask, family, progressFor, childId } = useFamily();
+  const [justPrayed, setJustPrayed] = useState(false);
   const t = useT();
   const lang = normalizeLang(family?.language);
   if (!prayer) {
@@ -28,6 +33,16 @@ export default function PrayerScreen() {
   const locked = prayerLocked(prayer.id, isPremium);
   const overlay = translatedPrayer(prayer.id, lang);
   const isSaved = saved({ kind: 'prayer', id: prayer.id });
+  const today = family?.previewDate ?? localIso();
+  // BUG_CF_004: show that the prayer was recorded, and keep showing it for the rest of the day.
+  const prayedToday = justPrayed || completedOn(progressFor('prayer', prayer.id), localIso());
+  const recordPrayed = () => {
+    if (prayedToday) return;
+    markProgress('prayer', prayer.id, 'completed');
+    if (family && !tasksFor(family, childId, today).includes('prayer')) markTask(today, 'prayer');
+    setJustPrayed(true);
+    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => undefined);
+  };
   return (
     <Screen back>
       <View style={{ borderRadius: 26, overflow: 'hidden' }}>
@@ -41,7 +56,7 @@ export default function PrayerScreen() {
         <View style={{ gap: 8 }}>
           {overlay ? <AppText variant="label">{`${t('prayer_lang_label')} ${langLabel(lang)}`}</AppText> : null}
           {!overlay && lang !== 'en' ? <AppText variant="small">{t('prayer_other_lang')}</AppText> : null}
-          <AppText style={{ fontSize: 20, lineHeight: 32, color: colors.ink }}>{overlay ?? prayer.text}</AppText>
+          <PrayerText text={overlay ?? prayer.text} />
         </View>
       )}
       {!locked && promptItem ? (
@@ -60,14 +75,14 @@ export default function PrayerScreen() {
       />
       {!locked ? (
         <Button
-          label={t('we_prayed')}
-          tone="secondary"
-          onPress={() => {
-            markProgress('prayer', prayer.id, 'completed');
-            if (family?.previewDate) markTask(family.previewDate, 'prayer');
-          }}
+          testID="prayer-we-prayed"
+          label={prayedToday ? t('prayed_today') : t('we_prayed')}
+          icon={prayedToday ? 'checkmark-circle' : 'checkmark-circle-outline'}
+          tone={prayedToday ? 'primary' : 'secondary'}
+          onPress={recordPrayed}
         />
       ) : null}
+      {!locked && justPrayed ? <Banner text={t('prayed_saved')} /> : null}
       <Sources scriptureRefs={prayer.scriptureRefs} cccRefs={prayer.cccRefs} sources={prayer.sources} />
     </Screen>
   );

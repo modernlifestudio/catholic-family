@@ -1,5 +1,6 @@
+import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Image, Pressable, View } from 'react-native';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
@@ -12,17 +13,22 @@ import { quizLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
 import { gameLineup, gamesBlurb } from '../../logic/lineup';
 import { art } from '../../theme/art';
+import { useTheme } from '../../theme/ThemeContext';
 import { colors } from '../../theme/tokens';
 
 const ART = { saints: art.saints, bible: art.bible, puzzle: art.puzzle, colour: art.colour } as const;
 
 export default function GamesScreen() {
-  const { ageBand, family, isPremium, updateChild } = useFamily();
+  const { ageBand, family, isPremium, updateChild, progressFor } = useFamily();
   const access = family?.contentAccess ?? 'age-matched';
   const child = family ? activeChild(family) : null;
   const [browse, setBrowse] = useState<AgeBand>(ageBand);
   const [query, setQuery] = useState('');
-  useEffect(() => setBrowse(ageBand), [ageBand]);
+  const [seenAge, setSeenAge] = useState<AgeBand>(ageBand);
+  if (seenAge !== ageBand) {
+    setSeenAge(ageBand);
+    setBrowse(ageBand);
+  }
 
   const chooseAge = (band: AgeBand) => {
     setBrowse(band);
@@ -30,19 +36,25 @@ export default function GamesScreen() {
   };
 
   const features = gameLineup(browse);
+  const searching = query.trim().length > 0;
   const list = quizzes
     .filter((quiz) => itemMatchesAge({ ageGroup: quiz.ageGroup }, browse, access))
-    .filter((quiz) => !query.trim() || `${quiz.title} ${quiz.theme}`.toLowerCase().includes(query.trim().toLowerCase()));
+    .filter((quiz) => !searching || `${quiz.title} ${quiz.theme}`.toLowerCase().includes(query.trim().toLowerCase()));
+  const completed = (id: string) => progressFor('quiz', id)?.status === 'completed';
 
   return (
     <Screen title="Games" kicker={child ? `${child.displayName} · ${AGE_LABELS[browse]}` : AGE_LABELS[browse]}>
+      {/* BUG_CF_008: search sits at the top and its results appear right under it, above the keyboard. */}
+      <SearchField testID="games-search" value={query} onChangeText={setQuery} placeholder="Search quizzes" />
       <ChildSwitcher />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {AGE_BANDS.map((band) => (
           <Chip key={band} label={AGE_LABELS[band]} selected={browse === band} onPress={() => chooseAge(band)} />
         ))}
       </View>
-      <AppText variant="small">{gamesBlurb(browse, list.length)}</AppText>
+      {searching ? <QuizList list={list} isPremium={isPremium} completed={completed} /> : null}
+      {searching ? null : <AppText variant="small">{gamesBlurb(browse, list.length)}</AppText>}
+      {searching ? null : (
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
         {features.map((feature) => {
           return (
@@ -74,10 +86,33 @@ export default function GamesScreen() {
           );
         })}
       </View>
-      <SearchField value={query} onChangeText={setQuery} placeholder="Search quizzes" />
-      {list.length === 0 ? <AppText>No quiz for this age matches that search.</AppText> : null}
+      )}
+      {searching ? null : (
+        <>
+          <AppText variant="heading">Quizzes</AppText>
+          <QuizList list={list} isPremium={isPremium} completed={completed} />
+        </>
+      )}
+    </Screen>
+  );
+}
+
+function QuizList({
+  list,
+  isPremium,
+  completed,
+}: {
+  list: typeof quizzes;
+  isPremium: boolean;
+  completed: (id: string) => boolean;
+}) {
+  const { palette } = useTheme();
+  if (list.length === 0) return <AppText>No quiz for this age matches that search.</AppText>;
+  return (
+    <>
       {list.map((quiz) => {
         const locked = quizLocked(quiz.order, isPremium);
+        const done = !locked && completed(quiz.id);
         return (
           <Card key={quiz.id} onPress={() => router.push({ pathname: '/quiz/[id]', params: { id: quiz.id } })}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
@@ -85,11 +120,12 @@ export default function GamesScreen() {
                 {quiz.title.replace(/^Quiz:\s*/i, '')}
               </AppText>
               {locked ? <LockDot /> : null}
+              {done ? <Ionicons name="checkmark-circle" size={20} color={palette.sage} accessibilityLabel="Completed" /> : null}
             </View>
-            <AppText variant="small">{quiz.theme}</AppText>
+            <AppText variant="small">{done ? quiz.theme + ' · Completed' : quiz.theme}</AppText>
           </Card>
         );
       })}
-    </Screen>
+    </>
   );
 }

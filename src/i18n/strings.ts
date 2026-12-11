@@ -434,6 +434,15 @@ const table: Record<string, [string, string, string, string, string]> = {
   saved: ['Saved', 'Guardado', 'Guardado', 'Salvato', 'Servatum'],
   save: ['Save', 'Guardar', 'Guardar', 'Salva', 'Serva'],
   we_prayed: ['We prayed this', 'Hemos rezado esto', 'Rezámos isto', 'Abbiamo pregato questo', 'Hoc oravimus'],
+  prayed_today: ['Prayed today', 'Rezado hoy', 'Rezado hoje', 'Pregato oggi', 'Hodie oratum'],
+  prayed_saved: [
+    'Saved to your prayer history.',
+    'Guardado en vuestro historial de oración.',
+    'Guardado no vosso histórico de oração.',
+    'Salvato nella vostra cronologia di preghiera.',
+    'In historia orationum servatum.',
+  ],
+  ob_remove_child: ['Remove', 'Quitar', 'Remover', 'Rimuovi', 'Remove'],
 
   about_title: ['About the library', 'Sobre la biblioteca', 'Sobre a biblioteca', 'Sulla biblioteca', 'De bibliotheca'],
   about_body: [

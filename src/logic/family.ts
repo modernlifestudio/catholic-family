@@ -34,7 +34,12 @@ export type ProgressEntry = {
   status: 'in_progress' | 'completed';
   updatedAt: string;
   childId: string;
+  /** Quiz score when the entry is a finished quiz. */
+  score?: number;
+  total?: number;
 };
+
+export type ProgressDetail = { score?: number; total?: number };
 
 export type SubscriptionState = {
   plan: 'free' | 'annual' | 'monthly';
@@ -238,15 +243,34 @@ export function setProgress(
   id: string,
   status: ProgressEntry['status'],
   updatedAt: string,
+  detail?: ProgressDetail,
 ): FamilyData {
   const key = progressKey(childId, kind, id);
+  const entry: ProgressEntry = { status, updatedAt, childId };
+  if (detail?.score != null) entry.score = detail.score;
+  if (detail?.total != null) entry.total = detail.total;
   return {
     ...family,
     progress: {
       ...family.progress,
-      [key]: { status, updatedAt, childId },
+      [key]: entry,
     },
   };
+}
+
+/** The finished entry for one item and child, if any (BUG_CF_010). */
+export function completedEntry(family: FamilyData, childId: string, kind: string, id: string): ProgressEntry | null {
+  const entry = family.progress[progressKey(childId, kind, id)];
+  return entry?.status === 'completed' ? entry : null;
+}
+
+/** True when the item was marked done on the given local date (YYYY-MM-DD). */
+export function completedOn(entry: ProgressEntry | null | undefined, isoDate: string): boolean {
+  if (!entry || entry.status !== 'completed') return false;
+  const date = new Date(entry.updatedAt);
+  if (Number.isNaN(date.getTime())) return false;
+  const local = date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0');
+  return local === isoDate;
 }
 
 export function toggleTask(family: FamilyData, childId: string, date: string, task: PlanTask): FamilyData {

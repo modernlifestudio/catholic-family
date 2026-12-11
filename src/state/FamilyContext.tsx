@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Platform } from 'react-native';
 import type { AgeBand } from '../content/types';
 import {
@@ -9,6 +9,7 @@ import {
   createFamily,
   isFavourite,
   premiumActive,
+  progressKey,
   setChildNote,
   setProgress,
   toggleFavourite,
@@ -20,14 +21,42 @@ import {
   type LectionaryYear,
   type Favourite,
   type PlanTask,
+  type ProgressDetail,
+  type ProgressEntry,
   type ReminderPref,
   type SubscriptionState,
 } from '../logic/family';
 import { normalizeLang } from '../i18n/lang';
-import { applyStorePurchases, type StoreGrant } from '../logic/entitlements';
+import { minimalFamilyFor } from '../logic/accounts';
+import {
+  applyNewPurchase,
+  applyStorePurchases,
+  FOREIGN_PURCHASE_MESSAGE,
+  releaseOwnership,
+  scopeGrantsToAccount,
+  type OwnershipMode,
+  type StoreGrant,
+} from '../logic/entitlements';
 import { ANNUAL_PRODUCT_ID, MONTHLY_PRODUCT_ID } from '../logic/products';
 import { loadStoreGrants, requestStorePurchase, type PurchaseResult } from '../logic/storeKit';
-import { clearPasswordHash, deleteEverything, getPasswordHash, hashPassword, loadStore, saveStore, setPasswordHash } from './storage';
+import {
+  accountToken,
+  clearAccountBackup,
+  clearPasswordHash,
+  deleteEverything,
+  deviceAccountExists,
+  getPasswordHash,
+  hashPassword,
+  loadAccountBackup,
+  loadOwnerLedger,
+  loadStore,
+  saveAccountBackup,
+  saveOwnerLedger,
+  saveStore,
+  setPasswordHash,
+} from './storage';
+
+export const ACCOUNT_EXISTS_MESSAGE = 'An account with that email is already on this iPhone. Sign in instead.';
 
 type SignUpInput = {
   parentName: string;
@@ -50,6 +79,10 @@ type FamilyContextValue = {
   childId: string;
   signUp: (input: SignUpInput) => Promise<string | null>;
   signIn: (email: string, password: string) => Promise<string | null>;
+  /** 'device' when this iPhone already holds an account for the email, including after a reinstall. */
+  accountStatus: (email: string) => Promise<'none' | 'device'>;
+  /** Forget a device account whose password is lost, so the email can be set up again. */
+  forgetDeviceAccount: (email: string) => Promise<void>;
   signOut: () => Promise<void>;
   updateFamily: (recipe: (family: FamilyData) => FamilyData) => void;
   setActiveChild: (id: string) => void;
@@ -58,7 +91,8 @@ type FamilyContextValue = {
   removeChild: (id: string) => void;
   toggleSaved: (favourite: Favourite) => void;
   saved: (favourite: Favourite) => boolean;
-  markProgress: (kind: string, id: string, status: 'in_progress' | 'completed') => void;
+  markProgress: (kind: string, id: string, status: 'in_progress' | 'completed', detail?: ProgressDetail) => void;
+  progressFor: (kind: string, id: string) => ProgressEntry | null;
   markTask: (date: string, task: PlanTask) => void;
   setPreviewDate: (date: string | null) => void;
   setLectionaryYear: (year: LectionaryYear) => void;
@@ -84,6 +118,10 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [email, setEmail] = useState<string | null>(null);
   const [accounts, setAccounts] = useState<Record<string, FamilyData>>({});
+  const accountsRef = useRef(accounts);
+  useEffect(() => {
+    accountsRef.current = accounts;
+  }, [accounts]);
 
   useEffect(() => {
     let cancelled = false;
@@ -109,16 +147,34 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
 
   const family = email ? accounts[email] ?? null : null;
 
-  const applyGrants = useCallback(
-    (grants: StoreGrant[]) => {
-      if (!email) return;
-      setAccounts((current) => {
-        const existing = current[email];
-        if (!existing) return current;
-        const next = { ...current, [email]: applyStorePurchases(existing, grants) };
-        void saveStore({ sessionEmail: email, accounts: next });
+  /**
+   * Apply App Store purchases only to the family account that owns them (BUG_CF_013).
+   * Purchases belong to the Apple ID; this app scopes them to one family account with
+   * StoreKit's appAccountToken and a keychain ledger that survives reinstalling.
+   */
+  const syncGrants = useCallback(
+    async (grants: StoreGrant[], mode: OwnershipMode): Promise<{ accepted: StoreGrant[]; foreign: number }> => {
+      const account = email;
+      if (!account) return { accepted: [], foreign: 0 };
+      const current = accountsRef.current[account];
+      if (!current) return { accepted: [], foreign: 0 };
+      const token = await accountToken(account);
+      const ledger = await loadOwnerLedger();
+      const scoped = scopeGrantsToAccount({ grants, accountToken: token, ledger, mode, family: current });
+      if (Object.keys(scoped.claims).length) await saveOwnerLedger({ ...ledger, ...scoped.claims }).catch(() => undefined);
+      if (mode === 'purchase' && scoped.accepted.length === 0) return { accepted: [], foreign: scoped.foreign.length };
+      setAccounts((latest) => {
+        const existing = latest[account];
+        if (!existing) return latest;
+        const updated =
+          mode === 'purchase'
+            ? scoped.accepted.reduce((family, grant) => applyNewPurchase(family, grant), existing)
+            : applyStorePurchases(existing, scoped.accepted);
+        const next = { ...latest, [account]: updated };
+        void saveStore({ sessionEmail: account, accounts: next });
         return next;
       });
+      return { accepted: scoped.accepted, foreign: scoped.foreign.length };
     },
     [email],
   );
@@ -128,12 +184,21 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
     let cancelled = false;
     void loadStoreGrants().then((result) => {
       if (cancelled || result.status !== 'restored') return;
-      applyGrants(result.grants);
+      void syncGrants(result.grants, 'auto');
     });
     return () => {
       cancelled = true;
     };
-  }, [ready, email, applyGrants]);
+  }, [ready, email, syncGrants]);
+
+  // Keep a keychain copy of the signed-in household so it can be signed into after a reinstall (BUG_CF_012).
+  useEffect(() => {
+    if (!ready || !email || !family || Platform.OS === 'web') return;
+    const timer = setTimeout(() => {
+      void saveAccountBackup(email, family).catch(() => undefined);
+    }, 1200);
+    return () => clearTimeout(timer);
+  }, [ready, email, family]);
 
   const updateFamily = useCallback(
     (recipe: (current: FamilyData) => FamilyData) => {
@@ -161,7 +226,8 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       childId,
       signUp: async (input) => {
         const normalised = input.email.trim().toLowerCase();
-        if (accounts[normalised]) return 'An account with that email is already on this device. Sign in instead.';
+        if (accounts[normalised]) return ACCOUNT_EXISTS_MESSAGE;
+        if (await deviceAccountExists(normalised)) return ACCOUNT_EXISTS_MESSAGE;
         const names = input.children.map((childProfile) => cleanDisplayName(childProfile.displayName)).filter(Boolean);
         if (!names.length) return 'Add at least one child. A display name is enough.';
         try {
@@ -170,6 +236,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
           await setPasswordHash(normalised, hash);
           const nextAccounts = { ...accounts, [normalised]: nextFamily };
           await saveStore({ sessionEmail: normalised, accounts: nextAccounts });
+          await saveAccountBackup(normalised, nextFamily).catch(() => false);
           setEmail(normalised);
           setAccounts(nextAccounts);
           return null;
@@ -182,12 +249,29 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       signIn: async (rawEmail, password) => {
         const normalised = rawEmail.trim().toLowerCase();
         const existing = accounts[normalised];
-        if (!existing) return 'No family account with that email is stored on this device.';
-        const hash = await hashPassword(normalised, password);
         const stored = await getPasswordHash(normalised);
-        if (!stored || stored !== hash) return 'That password does not match the account on this device.';
-        persist(normalised, accounts);
+        if (!existing && !stored) return 'No family account with that email is on this iPhone. Tap Begin to set one up.';
+        const hash = await hashPassword(normalised, password);
+        if (!stored || stored !== hash) return 'That password does not match the account on this iPhone.';
+        // After a reinstall AsyncStorage is empty but the keychain still has the account (BUG_CF_012).
+        const restored = existing ?? (await loadAccountBackup(normalised)) ?? minimalFamilyFor(normalised);
+        const nextAccounts = { ...accounts, [normalised]: restored };
+        await saveStore({ sessionEmail: normalised, accounts: nextAccounts }).catch(() => undefined);
+        persist(normalised, nextAccounts);
         return null;
+      },
+      accountStatus: async (rawEmail) => {
+        const normalised = rawEmail.trim().toLowerCase();
+        if (accounts[normalised]) return 'device';
+        return (await deviceAccountExists(normalised)) ? 'device' : 'none';
+      },
+      forgetDeviceAccount: async (rawEmail) => {
+        const normalised = rawEmail.trim().toLowerCase();
+        await clearPasswordHash(normalised);
+        await clearAccountBackup(normalised);
+        const next = { ...accounts };
+        delete next[normalised];
+        persist(email === normalised ? null : email, next);
       },
       signOut: async () => {
         persist(null, accounts);
@@ -226,9 +310,10 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       },
       toggleSaved: (favourite) => updateFamily((current) => toggleFavourite(current, favourite)),
       saved: (favourite) => (family ? isFavourite(family, favourite) : false),
-      markProgress: (kind, id, status) => {
-        updateFamily((current) => setProgress(current, childId, kind, id, status, new Date().toISOString()));
+      markProgress: (kind, id, status, detail) => {
+        updateFamily((current) => setProgress(current, childId, kind, id, status, new Date().toISOString(), detail));
       },
+      progressFor: (kind, id) => (family ? family.progress[progressKey(childId, kind, id)] ?? null : null),
       markTask: (date, task) => updateFamily((current) => toggleTask(current, childId, date, task)),
       setPreviewDate: (date) => updateFamily((current) => ({ ...current, previewDate: date })),
       setLectionaryYear: (lectionaryYear) => updateFamily((current) => ({ ...current, lectionaryYear })),
@@ -252,19 +337,27 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       removeHouseholdMember: (id) =>
         updateFamily((current) => ({ ...current, household: (current.household ?? []).filter((member) => member.id !== id) })),
       purchasePlan: async (plan) => {
-        const result = await requestStorePurchase(plan === 'annual' ? ANNUAL_PRODUCT_ID : MONTHLY_PRODUCT_ID);
-        if (result.status === 'purchased') applyGrants(result.grants);
+        const token = email ? await accountToken(email) : null;
+        const result = await requestStorePurchase(plan === 'annual' ? ANNUAL_PRODUCT_ID : MONTHLY_PRODUCT_ID, token);
+        if (result.status !== 'purchased') return result;
+        const synced = await syncGrants(result.grants, 'purchase');
+        if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };
         return result;
       },
       purchasePack: async (packId) => {
-        const result = await requestStorePurchase(packId);
-        if (result.status === 'purchased') applyGrants(result.grants);
+        const token = email ? await accountToken(email) : null;
+        const result = await requestStorePurchase(packId, token);
+        if (result.status !== 'purchased') return result;
+        const synced = await syncGrants(result.grants, 'purchase');
+        if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };
         return result;
       },
       restorePurchases: async () => {
         const result = await loadStoreGrants();
-        if (result.status === 'restored') applyGrants(result.grants);
-        return result;
+        if (result.status !== 'restored') return result;
+        const synced = await syncGrants(result.grants, 'restore');
+        if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };
+        return { status: 'restored', grants: synced.accepted };
       },
       exportPayload: () =>
         JSON.stringify(
@@ -280,6 +373,13 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       deleteAccount: async () => {
         if (!email) return;
         await clearPasswordHash(email);
+        await clearAccountBackup(email);
+        try {
+          const token = await accountToken(email);
+          await saveOwnerLedger(releaseOwnership(await loadOwnerLedger(), token));
+        } catch {
+          // Ledger cleanup is best effort.
+        }
         const next = { ...accounts };
         delete next[email];
         if (Object.keys(next).length === 0) {
@@ -291,7 +391,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         persist(null, next);
       },
     };
-  }, [accounts, applyGrants, email, family, persist, ready, updateFamily]);
+  }, [accounts, email, family, persist, ready, syncGrants, updateFamily]);
 
   return <FamilyContext.Provider value={value}>{children}</FamilyContext.Provider>;
 }

@@ -44,7 +44,7 @@
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
     "content:build": "node scripts/build-catalog.mjs",
-    "test": "node --import tsx --test src/logic/core.test.ts && node --import tsx scripts/smoke-library.mjs"
+    "test": "node --import tsx --test src/logic/core.test.ts src/logic/qaFixes.test.ts && node --import tsx scripts/smoke-library.mjs"
   },
   "private": true
 }

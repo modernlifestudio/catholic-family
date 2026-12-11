@@ -1,5 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Ionicons } from '@expo/vector-icons';
 import { View } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
@@ -35,7 +35,11 @@ export default function LibraryScreen() {
   const [filter, setFilter] = useState('all');
   const [shelf, setShelf] = useState('All');
   const [activity, setActivity] = useState('All');
-  useEffect(() => setActivity('All'), [ageBand]);
+  const [seenAge, setSeenAge] = useState(ageBand);
+  if (seenAge !== ageBand) {
+    setSeenAge(ageBand);
+    setActivity('All');
+  }
   const needle = query.trim().toLowerCase();
 
   const title =

@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
 import { YearSwitcher } from '../../components/YearSwitcher';
@@ -21,7 +21,11 @@ export default function ParentScreen() {
   const t = useT();
   const [query, setQuery] = useState('');
   const [browse, setBrowse] = useState<AgeBand>(ageBand);
-  useEffect(() => setBrowse(ageBand), [ageBand]);
+  const [seenAge, setSeenAge] = useState<AgeBand>(ageBand);
+  if (seenAge !== ageBand) {
+    setSeenAge(ageBand);
+    setBrowse(ageBand);
+  }
   const access = family?.contentAccess ?? 'age-matched';
   const date = family?.previewDate ?? localIso();
   const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);

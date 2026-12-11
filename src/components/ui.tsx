@@ -88,6 +88,7 @@ export function Screen({
   back,
   scroll = true,
   footer,
+  onBack,
 }: {
   children: ReactNode;
   title?: string;
@@ -95,6 +96,8 @@ export function Screen({
   back?: boolean;
   scroll?: boolean;
   footer?: ReactNode;
+  /** Override the header back button, for example to step back inside a multi-step flow. */
+  onBack?: () => void;
 }) {
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
@@ -110,7 +113,11 @@ export function Screen({
             <Pressable
               accessibilityRole="button"
               accessibilityLabel="Go back"
-              onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+              onPress={() => {
+                if (onBack) onBack();
+                else if (router.canGoBack()) router.back();
+                else router.replace('/');
+              }}
               style={[styles.back, { backgroundColor: palette.surface, borderColor: palette.line }]}
             >
               <Ionicons name="chevron-back" size={22} color={palette.ink} />
@@ -131,7 +138,12 @@ export function Screen({
   return (
     <View style={[styles.root, { backgroundColor: palette.bg, paddingTop: insets.top }]}>
       {scroll ? (
-        <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+        <ScrollView
+          contentContainerStyle={styles.scroll}
+          keyboardShouldPersistTaps="handled"
+          keyboardDismissMode="on-drag"
+          automaticallyAdjustKeyboardInsets
+        >
           {body}
         </ScrollView>
       ) : (
@@ -251,21 +263,40 @@ export function Chip({
   );
 }
 
-export function SearchField({ value, onChangeText, placeholder }: { value: string; onChangeText: (value: string) => void; placeholder: string }) {
+export function SearchField({
+  value,
+  onChangeText,
+  placeholder,
+  testID,
+}: {
+  value: string;
+  onChangeText: (value: string) => void;
+  placeholder: string;
+  testID?: string;
+}) {
   const { palette } = useTheme();
   const fonts = useFontsReady();
   return (
     <View style={[styles.search, { backgroundColor: palette.surface, borderColor: palette.line }]}>
       <Ionicons name="search" size={18} color={palette.muted} />
       <TextInput
+        testID={testID}
         value={value}
         onChangeText={onChangeText}
         placeholder={placeholder}
         placeholderTextColor={palette.muted}
         style={[styles.searchInput, { color: palette.ink, fontFamily: fonts.body }]}
         autoCorrect={false}
+        autoCapitalize="none"
+        returnKeyType="search"
+        clearButtonMode="never"
         accessibilityLabel={placeholder}
       />
+      {value ? (
+        <Pressable accessibilityRole="button" accessibilityLabel="Clear search" hitSlop={10} onPress={() => onChangeText('')}>
+          <Ionicons name="close-circle" size={18} color={palette.muted} />
+        </Pressable>
+      ) : null}
     </View>
   );
 }

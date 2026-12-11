@@ -1,22 +1,37 @@
 import * as Haptics from 'expo-haptics';
-import { useLocalSearchParams } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
-import { AppText, Button, Card, EmptyState, Field, PremiumPanel, Screen, Sources } from '../../components/ui';
+import { AppText, Banner, Button, Card, EmptyState, Field, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getQuiz } from '../../content/catalog';
+import { formatLong } from '../../logic/dates';
 import { quizLocked } from '../../logic/premium';
+import { quizTotal } from '../../logic/quiz';
 import { useFamily } from '../../state/FamilyContext';
+
+function localDay(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return '';
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+}
+
+function backToGames() {
+  if (router.canGoBack()) router.back();
+  else router.replace('/(tabs)/games');
+}
 
 export default function QuizScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const quiz = id ? getQuiz(id) : null;
-  const { isPremium, markProgress } = useFamily();
+  const { isPremium, markProgress, progressFor } = useFamily();
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [puzzle, setPuzzle] = useState('');
   const [puzzleDone, setPuzzleDone] = useState(false);
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [justMarked, setJustMarked] = useState(false);
+  const [replaying, setReplaying] = useState(false);
 
   if (!quiz) {
     return (
@@ -30,6 +45,49 @@ export default function QuizScreen() {
       <Screen back title={quiz.title} kicker={quiz.theme}>
         <AppText>The questions stay hidden until Premium is on for this family.</AppText>
         <PremiumPanel />
+      </Screen>
+    );
+  }
+
+  const total = quizTotal(quiz);
+  const saved = progressFor('quiz', quiz.id);
+  const completed = saved?.status === 'completed';
+
+  const restart = () => {
+    setIndex(0);
+    setPicked(null);
+    setPuzzle('');
+    setPuzzleDone(false);
+    setScore(0);
+    setFinished(false);
+    setJustMarked(false);
+    setReplaying(true);
+  };
+
+  // BUG_CF_009: record completion with the score and say so on screen.
+  const markComplete = () => {
+    markProgress('quiz', quiz.id, 'completed', { score, total });
+    setJustMarked(true);
+    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => undefined);
+  };
+
+  // BUG_CF_010: reopening a finished quiz shows its saved result instead of silently starting over.
+  if (completed && !replaying && !finished) {
+    const day = saved?.updatedAt ? localDay(saved.updatedAt) : '';
+    return (
+      <Screen back title={quiz.title} kicker={`Ages ${quiz.ageGroup} · ${quiz.theme}`}>
+        <Card>
+          <AppText variant="label">Completed</AppText>
+          <AppText variant="heading">
+            {saved?.score != null ? `${saved.score} of ${saved.total ?? total} matched the library` : 'You finished this quiz'}
+          </AppText>
+          {day ? <AppText variant="small">Marked complete on {formatLong(day)}.</AppText> : null}
+          <View style={{ gap: 8, marginTop: 8 }}>
+            <Button testID="quiz-play-again" label="Play again" onPress={restart} />
+            <Button label="Back to Games" tone="secondary" onPress={backToGames} />
+          </View>
+        </Card>
+        <Sources sources={quiz.sources} cccRefs={quiz.cccRefs} scriptureRefs={quiz.scriptureRefs} status={quiz.reviewStatus} />
       </Screen>
     );
   }
@@ -52,10 +110,20 @@ export default function QuizScreen() {
       {finished ? (
         <Card>
           <AppText variant="heading">
-            {score} of {quiz.questions.length + (quiz.puzzle ? 1 : 0)} matched the library
+            {score} of {total} matched the library
           </AppText>
           <AppText variant="small">There is no streak and no leaderboard. You can leave it here.</AppText>
-          <Button label="Mark quiz complete" onPress={() => markProgress('quiz', quiz.id, 'completed')} />
+          {justMarked ? (
+            <View style={{ gap: 8, marginTop: 8 }}>
+              <Banner text="Quiz marked complete. It is saved in your family’s progress." />
+              <Button label="Back to Games" onPress={backToGames} />
+              <Button label="Play again" tone="secondary" onPress={restart} />
+            </View>
+          ) : (
+            <View style={{ marginTop: 8 }}>
+              <Button testID="quiz-mark-complete" label="Mark quiz complete" icon="checkmark-circle-outline" onPress={markComplete} />
+            </View>
+          )}
         </Card>
       ) : null}
       {question && !finished ? (
@@ -97,7 +165,9 @@ export default function QuizScreen() {
           <Field label="Your letters" value={puzzle} onChangeText={setPuzzle} placeholder="Type the word" />
           <Button
             label="Check"
+            disabled={puzzleDone}
             onPress={() => {
+              if (puzzleDone) return;
               const ok = puzzle.trim().toLowerCase() === quiz.puzzle!.answer.trim().toLowerCase();
               setPuzzleDone(true);
               if (ok) setScore((value) => value + 1);

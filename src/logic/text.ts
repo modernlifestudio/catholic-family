@@ -37,3 +37,29 @@ export function reviewLabel(status: string): string {
 export function stripMarkup(text: string): string {
   return plainMarkdown(text).replace(/\s+/g, ' ').trim();
 }
+
+
+function normaliseHeading(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/[*_#]/g, '')
+    .replace(/[\u2018\u2019']/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Saint "Learn more" body without what the screen already shows (BUG_CF_011):
+ * a heading that repeats the saint's name, and the Feast / Role / Patronage lines.
+ */
+export function saintMoreMarkdown(markdown: string, name: string): string {
+  const target = normaliseHeading(name);
+  const lines = markdown.replace(/\r\n?/g, '\n').split('\n');
+  const kept = lines.filter((line) => {
+    const heading = line.match(/^\s{0,3}#{1,6}\s+(.*)$/);
+    if (heading && normaliseHeading(heading[1]) === target) return false;
+    if (/^\s*\*\*(Feast|Role|Patronage[^*]*):?\*\*:?/i.test(line)) return false;
+    return true;
+  });
+  return kept.join('\n').replace(/^\s*\n+/, '').replace(/\n{3,}/g, '\n\n');
+}

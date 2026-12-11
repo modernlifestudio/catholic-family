@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { YearSwitcher } from '../../components/YearSwitcher';
 import { AppText, Banner, Button, Card, Screen } from '../../components/ui';
@@ -21,10 +21,12 @@ export default function CalendarScreen() {
   const access = family?.contentAccess ?? 'age-matched';
   const [cursor, setCursor] = useState(() => monthOf(today));
   const [selected, setSelected] = useState(today);
-  useEffect(() => {
+  const [seenToday, setSeenToday] = useState(today);
+  if (seenToday !== today) {
+    setSeenToday(today);
     setCursor(monthOf(today));
     setSelected(today);
-  }, [today]);
+  }
   const cells = useMemo(() => buildCells(cursor.year, cursor.month), [cursor]);
   const inMonth = (iso: string) => iso.startsWith(`${cursor.year}-${String(cursor.month).padStart(2, '0')}`);
   const monthKey = `${cursor.year}-${String(cursor.month).padStart(2, '0')}`;

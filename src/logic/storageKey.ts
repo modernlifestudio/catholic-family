@@ -18,3 +18,13 @@ export function passwordStorageKey(email: string): string {
 export function legacyPasswordStorageKey(email: string): string {
   return `cf-auth-${email.trim().toLowerCase()}`;
 }
+
+/** Keychain key for the household copy that survives a reinstall. */
+export function accountBackupKey(email: string): string {
+  const key = `cfb${passwordStorageKey(email).slice(2)}`;
+  if (!isSecureStoreKey(key)) throw new Error('Account backup key is invalid.');
+  return key;
+}
+
+/** Keychain key for which family account owns each App Store transaction. */
+export const OWNER_LEDGER_KEY = 'cf_owner_ledger';

@@ -2,14 +2,14 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { View } from 'react-native';
-import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
+import { AppText, Card, Chip, EmptyState, LockDot, Screen, SearchField } from '../../components/ui';
 import { getPrayer, planSource, prayers, prompts, resolveCycle } from '../../content/catalog';
 import { itemMatchesAge } from '../../logic/age';
 import { formatLong, localIso } from '../../logic/dates';
 import { familyYear } from '../../logic/family';
 import { buildDayPlan } from '../../logic/plan';
 import { prayerLocked } from '../../logic/premium';
-import { prayerMatchesFilter, type PrayerFilter } from '../../logic/present';
+import { prayerResults, type PrayerFilter } from '../../logic/present';
 import { previewText } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
 import { colors, tiles } from '../../theme/tokens';
@@ -37,33 +37,46 @@ export default function PrayersScreen() {
   const plan = useMemo(() => buildDayPlan(date, ageBand, planSource(cycle)), [date, ageBand, cycle]);
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<PrayerFilter>('All');
-  const needle = query.trim().toLowerCase();
   const todayPrayer = plan.prompt?.traditionalPrayer ? getPrayer(plan.prompt.traditionalPrayer) : getPrayer('sign-of-cross');
 
-  const list = prayers
-    .filter((prayer) => itemMatchesAge({ ages: prayer.ages }, ageBand, access))
-    .filter((prayer) => prayerMatchesFilter(prayer, filter))
-    .filter((prayer) => !needle || `${prayer.title} ${prayer.text} ${prayer.shelf}`.toLowerCase().includes(needle));
-
-  const promptCards = prompts
-    .filter((prompt) => prompt.ageGroup === ageBand)
-    .filter((prompt) => {
-      if (filter === 'All') return false;
-      return prayerMatchesFilter({ shelf: '', title: prompt.title, text: `${prompt.intention} ${prompt.prayerText}` }, filter);
-    })
-    .filter((prompt, index, all) => all.findIndex((item) => item.traditionalPrayer === prompt.traditionalPrayer) === index)
-    .slice(0, 6);
+  // BUG_CF_005 / BUG_CF_006: search and category apply together to every row, prompt cards included.
+  const results = useMemo(
+    () =>
+      prayerResults({
+        prayers: prayers.filter((prayer) => itemMatchesAge({ ages: prayer.ages }, ageBand, access)),
+        prompts: prompts.filter((prompt) => prompt.ageGroup === ageBand),
+        filter,
+        query,
+        titleOf: (id) => (id ? getPrayer(id)?.title ?? '' : ''),
+      }),
+    [ageBand, access, filter, query],
+  );
+  const list = results.prayers;
+  const promptCards = results.prompts;
 
   return (
     <Screen title="Prayers" kicker="Traditional prayers for home">
-      <SearchField value={query} onChangeText={setQuery} placeholder="Search prayers" />
+      <SearchField testID="prayers-search" value={query} onChangeText={setQuery} placeholder="Search prayers" />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {FILTERS.map((item) => (
           <Chip key={item} label={item} selected={filter === item} onPress={() => setFilter(item)} />
         ))}
       </View>
 
-      {filter === 'All' && todayPrayer ? (
+      {results.empty ? (
+        <EmptyState
+          title="No results found"
+          body={
+            results.searching
+              ? `No prayer matches “${query.trim()}”${filter === 'All' ? '' : ` in ${filter}`}. Check the spelling or try another word.`
+              : `No prayer in ${filter} for this age yet.`
+          }
+          actionLabel={results.searching ? 'Clear search' : undefined}
+          onAction={results.searching ? () => setQuery('') : undefined}
+        />
+      ) : null}
+
+      {filter === 'All' && !results.searching && todayPrayer ? (
         <Card
           onPress={() =>
             router.push({
@@ -106,10 +119,6 @@ export default function PrayersScreen() {
           }
         />
       ))}
-
-      {list.length === 0 && promptCards.length === 0 ? (
-        <AppText>No prayer in the library matches that search.</AppText>
-      ) : null}
     </Screen>
   );
 }

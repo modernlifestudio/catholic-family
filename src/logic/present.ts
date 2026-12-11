@@ -56,6 +56,49 @@ export function prayerMatchesFilter(
   return prayer.shelf === 'Forgiveness' || /\bheal|\bsick\b|mercy|contrition|forgiv/.test(blob);
 }
 
+/** Search text for a prayer row. Title and shelf first, then the words of the prayer. */
+export function prayerMatchesQuery(prayer: { shelf: string; title: string; text: string }, query: string): boolean {
+  const needle = query.trim().toLowerCase().replace(/\s+/g, ' ');
+  if (!needle) return true;
+  return (prayer.title + ' ' + prayer.shelf + ' ' + prayer.text).toLowerCase().replace(/\s+/g, ' ').includes(needle);
+}
+
+/**
+ * Prayer list for the Prayers tab (BUG_CF_005, BUG_CF_006).
+ * Search and category apply together to every row, including the daily prompt cards.
+ */
+export function prayerResults<P extends { shelf: string; title: string; text: string }, Q extends { title: string; intention: string; prayerText: string; traditionalPrayer?: string | null }>(input: {
+  prayers: P[];
+  prompts: Q[];
+  filter: PrayerFilter;
+  query: string;
+  titleOf?: (traditionalPrayer: string | null | undefined) => string;
+}): { prayers: P[]; prompts: Q[]; searching: boolean; empty: boolean } {
+  const { filter, query } = input;
+  const searching = query.trim().length > 0;
+  const list = input.prayers.filter((prayer) => prayerMatchesFilter(prayer, filter)).filter((prayer) => prayerMatchesQuery(prayer, query));
+  const promptCards =
+    filter === 'All'
+      ? []
+      : input.prompts
+          .filter((prompt) =>
+            prayerMatchesFilter({ shelf: '', title: prompt.title, text: prompt.intention + ' ' + prompt.prayerText }, filter),
+          )
+          .filter((prompt) =>
+            prayerMatchesQuery(
+              {
+                shelf: input.titleOf ? input.titleOf(prompt.traditionalPrayer) : '',
+                title: prompt.title,
+                text: prompt.intention + ' ' + prompt.prayerText,
+              },
+              query,
+            ),
+          )
+          .filter((prompt, index, all) => all.findIndex((item) => item.traditionalPrayer === prompt.traditionalPrayer) === index)
+          .slice(0, 6);
+  return { prayers: list, prompts: promptCards, searching, empty: list.length === 0 && promptCards.length === 0 };
+}
+
 export type SheetKind = 'colouring' | 'trace' | 'puzzle' | 'exam' | 'journal';
 
 export function sheetKind(ageGroup?: string | null): SheetKind {

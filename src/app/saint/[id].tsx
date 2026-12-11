@@ -7,7 +7,7 @@ import { AppText, Button, EmptyState, PremiumPanel, Screen, Sources } from '../.
 import { getSaint } from '../../content/catalog';
 import { formatFeastDate } from '../../logic/dates';
 import { saintBodyLocked } from '../../logic/premium';
-import { extractLabeled, extractQuotations, firstParagraph, plainInline } from '../../logic/text';
+import { extractLabeled, extractQuotations, firstParagraph, plainInline, saintMoreMarkdown } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
 import { colors } from '../../theme/tokens';
 
@@ -55,7 +55,7 @@ export default function SaintScreen() {
       {!locked && prayer ? <AppText style={{ fontStyle: 'italic' }}>{plainInline(prayer)}</AppText> : null}
       {!locked && (more || body) ? (
         open ? (
-          <Markdown markdown={more || body} />
+          <Markdown markdown={saintMoreMarkdown(more || body, saint.name)} />
         ) : (
           <Button label="Learn more" onPress={() => setOpen(true)} />
         )

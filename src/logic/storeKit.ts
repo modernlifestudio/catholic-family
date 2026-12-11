@@ -1,14 +1,9 @@
 import { Platform } from 'react-native';
 import type { StoreGrant } from './entitlements';
 import { isSubscriptionId } from './products';
+import { grantFromPurchase, type StorePurchase } from './storeGrant';
 
-type StorePurchase = {
-  productId?: string | null;
-  purchaseState?: string;
-  revocationDateIOS?: number | null;
-  expirationDateIOS?: number | null;
-  offerIOS?: { type?: string } | null;
-};
+export { grantFromPurchase };
 
 export type PurchaseResult =
   | { status: 'purchased'; grants: StoreGrant[] }
@@ -29,30 +24,6 @@ async function iap(): Promise<IapModule | null> {
   }
 }
 
-function isoDate(ms: number | null | undefined): string | null {
-  if (!ms) return null;
-  const date = new Date(ms);
-  if (Number.isNaN(date.getTime())) return null;
-  const month = String(date.getMonth() + 1).padStart(2, '0');
-  const day = String(date.getDate()).padStart(2, '0');
-  return `${date.getFullYear()}-${month}-${day}`;
-}
-
-export function grantFromPurchase(purchase: StorePurchase): StoreGrant | null {
-  const productId = purchase.productId;
-  if (!productId) return null;
-  const revoked = 'revocationDateIOS' in purchase && !!purchase.revocationDateIOS;
-  const expiresOn = 'expirationDateIOS' in purchase ? isoDate(purchase.expirationDateIOS) : null;
-  const introductory = 'offerIOS' in purchase && purchase.offerIOS?.type === 'introductory';
-  return {
-    productId,
-    state: purchase.purchaseState,
-    revoked,
-    expiresOn,
-    introductory,
-  };
-}
-
 function messageFor(error: { code?: string; message?: string }): PurchaseResult {
   if (error.code === 'user-cancelled') return { status: 'cancelled' };
   if (error.code === 'deferred-payment' || error.code === 'pending') return { status: 'pending' };
@@ -60,8 +31,11 @@ function messageFor(error: { code?: string; message?: string }): PurchaseResult 
   return { status: 'error', message: 'The App Store could not complete the purchase.' };
 }
 
-/** Ask StoreKit for one product. Unlocks nothing by itself. */
-export async function requestStorePurchase(productId: string): Promise<PurchaseResult> {
+/**
+ * Ask StoreKit for one product. Unlocks nothing by itself.
+ * appAccountToken ties the transaction to the family account that bought it (BUG_CF_013).
+ */
+export async function requestStorePurchase(productId: string, appAccountToken?: string | null): Promise<PurchaseResult> {
   const store = await iap();
   if (!store) return { status: 'unavailable', message: 'Purchases are completed with the App Store on iPhone.' };
   try {
@@ -101,7 +75,7 @@ export async function requestStorePurchase(productId: string): Promise<PurchaseR
     void store
       .requestPurchase({
         request: {
-          apple: { sku: productId },
+          apple: appAccountToken ? { sku: productId, appAccountToken } : { sku: productId },
           google: { skus: [productId] },
         },
         type: isSubscriptionId(productId) ? 'subs' : 'in-app',
