@@ -2,72 +2,73 @@ import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
 import { YearSwitcher } from '../../components/YearSwitcher';
-import { AppText, Button, Card, Screen } from '../../components/ui';
+import { AppText, Button, Card, Screen, SectionHeader } from '../../components/ui';
+import { useParentGate } from '../../features/ParentGate';
 import { useT } from '../../i18n/useT';
 import { useFamily } from '../../state/FamilyContext';
 
+type Row = { title: string; body?: string; href: string; parent?: boolean; testID?: string };
+
+const PRAYER_ROWS: Row[] = [
+  { title: 'Prayer book', body: 'Prayers for every need, with Listen', href: '/prayer-book' },
+  { title: 'Saints and novenas', body: 'Novenas, litanies and the saints', href: '/devotions' },
+  { title: 'Calendar and Holy Days', body: 'The Church year 2026–2032', href: '/holy-days' },
+  { title: 'Our special dates', body: 'Baptism days, patron saints, people we remember', href: '/personal-dates' },
+  { title: 'Our sanctuary', body: 'A quiet light for each day we pray', href: '/sanctuary' },
+  { title: 'Answered prayers', body: 'Family intentions and the Year of Grace', href: '/capsule' },
+];
+
+const EXPLORE_ROWS: Row[] = [
+  { title: 'All resources', body: 'Printables, feasts, stories, guides', href: '/(tabs)/resources' },
+  { title: 'Search', href: '/(tabs)/discover' },
+  { title: 'Saved', href: '/favourites' },
+  { title: 'Gifts of the day', href: '/gifts' },
+];
+
+const GROWN_UP_ROWS: Row[] = [
+  { title: 'Family', body: 'Children and age groups', href: '/(tabs)/family', parent: true },
+  { title: 'Parent tips', href: '/(tabs)/parent', parent: true },
+  { title: 'Progress', href: '/progress', parent: true },
+  { title: 'Routines', href: '/routines', parent: true },
+  { title: 'Parental controls', href: '/parental-controls', parent: true, testID: 'more-parental' },
+  { title: 'Invite a family', href: '/invite-family', parent: true },
+  { title: 'Settings', href: '/settings', parent: true },
+  { title: 'Subscription', href: '/subscription', parent: true },
+  { title: 'Shop', href: '/shop', parent: true },
+  { title: 'Sources', href: '/acknowledgements' },
+];
+
 export default function MoreScreen() {
   const { family } = useFamily();
+  const { requireParent } = useParentGate();
   const t = useT();
   if (!family) return null;
+  const open = async (row: Row) => {
+    if (row.parent && !(await requireParent())) return;
+    router.push(row.href as never);
+  };
+  const list = (rows: Row[]) =>
+    rows.map((row) =>
+      row.body ? (
+        <Card key={row.href} onPress={() => void open(row)}>
+          <AppText variant="heading">{row.title}</AppText>
+          <AppText variant="small">{row.body}</AppText>
+        </Card>
+      ) : (
+        <Button key={row.href} testID={row.testID} label={row.title} tone="secondary" onPress={() => void open(row)} />
+      ),
+    );
   return (
     <Screen title={t('tab_more')} kicker={family.parentName}>
       <ChildSwitcher />
-      <AppText variant="heading">{t('more_sunday')}</AppText>
+      <SectionHeader title="Prayer and the Church year" />
+      {list(PRAYER_ROWS)}
+      <SectionHeader title="Explore" />
+      {list(EXPLORE_ROWS)}
+      <SectionHeader title="For grown-ups" />
+      {list(GROWN_UP_ROWS)}
       <AppText variant="small">{t('more_sunday_body')}</AppText>
       <YearSwitcher />
-      <Card onPress={() => router.push('/(tabs)/family')}>
-        <AppText variant="heading">{t('more_family')}</AppText>
-        <AppText variant="small">{t('more_family_sub')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/faith-plan')}>
-        <AppText variant="heading">{t('faith_plan')}</AppText>
-        <AppText variant="small">{t('plan_short')} · {t('plan_long')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/plan')}>
-        <AppText variant="heading">{t('more_plan')}</AppText>
-        <AppText variant="small">{t('more_plan_sub')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/favourites')}>
-        <AppText variant="heading">{t('more_fav')}</AppText>
-        <AppText variant="small">{t('more_fav_sub')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/progress')}>
-        <AppText variant="heading">{t('more_progress')}</AppText>
-        <AppText variant="small">{t('more_progress_sub')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/routines')}>
-        <AppText variant="heading">{t('more_routines')}</AppText>
-        <AppText variant="small">{t('more_routines_sub')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/(tabs)/parent')}>
-        <AppText variant="heading">{t('more_parent')}</AppText>
-        <AppText variant="small">{t('more_parent_sub')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/shop')}>
-        <AppText variant="heading">{t('more_shop')}</AppText>
-        <AppText variant="small">{t('more_shop_sub')}</AppText>
-      </Card>
-      <Card onPress={() => router.push('/(tabs)/discover')}>
-        <AppText variant="heading">{t('more_search')}</AppText>
-        <AppText variant="small">{t('more_search_sub')}</AppText>
-      </Card>
-      <AppText variant="heading">{t('family_life')}</AppText>
-      <Card onPress={() => router.push('/capsule')}>
-        <AppText variant="heading">{t('capsule_title')}</AppText>
-        <AppText variant="small">Family intentions and a Year of Grace recap</AppText>
-      </Card>
-      <Card onPress={() => router.push('/gifts')}>
-        <AppText variant="heading">{t('gifts_title')}</AppText>
-        <AppText variant="small">Quiet daily gifts of patience, help and kindness</AppText>
-      </Card>
-      <Card onPress={() => router.push('/invite-family')}>
-        <AppText variant="heading">{t('invite_title')}</AppText>
-        <AppText variant="small">Share the app with your invite code</AppText>
-      </Card>
-      <Button testID="more-parental" label={t('pc_title')} tone="secondary" onPress={() => router.push('/parental-controls')} />
-      <Button label={t('settings')} tone="secondary" onPress={() => router.push('/settings')} />
-      <Button label={t('subscription')} tone="secondary" onPress={() => router.push('/subscription')} />
       <SessionTimer minutes={family.sessionLengthMin} />
     </Screen>
   );
@@ -85,7 +86,7 @@ function SessionTimer({ minutes }: { minutes: number }) {
     <Card>
       <AppText variant="label">{t('session')}</AppText>
       {left == null ? (
-        <Button label={`${t('session_start')} · ${minutes}`} tone="secondary" onPress={() => setLeft(minutes * 60)} />
+        <Button label={t('session_start') + ' · ' + minutes} tone="secondary" onPress={() => setLeft(minutes * 60)} />
       ) : left <= 0 ? (
         <AppText>{t('session_pause')}</AppText>
       ) : (

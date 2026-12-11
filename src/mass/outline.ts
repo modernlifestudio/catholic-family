@@ -7,7 +7,7 @@ import type { Rank, Season } from '../calendar/litCal';
  * English text on vatican.va. Only paragraphs that were checked are cited.
  */
 export const GIRM_SOURCE = 'General Instruction of the Roman Missal, English text on vatican.va';
-export const GIRM_VERIFIED = [28, 46, 53, 55, 62, 68, 69, 72, 78, 80, 90] as const;
+export const GIRM_VERIFIED = [28, 43, 46, 53, 55, 62, 68, 69, 72, 78, 80, 82, 90, 134, 274] as const;
 type Girm = (typeof GIRM_VERIFIED)[number];
 
 export type MassDay = { sunday: boolean; rank: Rank; season: Season };

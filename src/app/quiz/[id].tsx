@@ -7,6 +7,8 @@ import { getQuiz } from '../../content/catalog';
 import { formatLong } from '../../logic/dates';
 import { quizLocked } from '../../logic/premium';
 import { quizTotal } from '../../logic/quiz';
+import { checkMatch, checkOrder, questionKind, refsLine, stableShuffle } from '../../logic/quizTypes';
+import type { QuizQuestion } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
 
 function localDay(iso: string): string {
@@ -137,7 +139,20 @@ export default function QuizScreen() {
             Question {index + 1} of {quiz.questions.length}
           </AppText>
           <AppText variant="heading">{question.prompt}</AppText>
-          {question.choices.map((choice, choiceIndex) => {
+          {questionKind(question) !== 'choice' ? (
+            <ArrangeQuestion
+              key={quiz.id + index}
+              question={question}
+              seed={quiz.id + ':' + index}
+              done={picked != null}
+              onDone={(ok) => {
+                if (picked != null) return;
+                setPicked(ok ? question.answerIndex : -1);
+                if (ok) setScore((value) => value + 1);
+              }}
+            />
+          ) : null}
+          {questionKind(question) !== 'choice' ? null : question.choices.map((choice, choiceIndex) => {
             const revealed = picked != null;
             return (
               <Button key={choice} label={choice} tone="secondary" onPress={() => choose(choiceIndex)} disabled={revealed} />
@@ -145,9 +160,13 @@ export default function QuizScreen() {
           })}
           {picked != null ? (
             <View style={{ gap: 8 }}>
-              <AppText>
-                The library’s answer is “{question.choices[question.answerIndex]}”.
-              </AppText>
+              {questionKind(question) === 'choice' ? (
+                <AppText>
+                  The library’s answer is “{question.choices[question.answerIndex]}”.
+                </AppText>
+              ) : null}
+              {question.explanation ? <AppText>{question.explanation}</AppText> : null}
+              {refsLine(question.refs) ? <AppText variant="small">{refsLine(question.refs)}</AppText> : null}
               <Button
                 label={index + 1 < quiz.questions.length || quiz.puzzle ? 'Next' : 'Finish'}
                 onPress={() => {
@@ -188,5 +207,54 @@ export default function QuizScreen() {
       ) : null}
       <Sources sources={quiz.sources} cccRefs={quiz.cccRefs} scriptureRefs={quiz.scriptureRefs} status={quiz.reviewStatus} />
     </Screen>
+  );
+}
+
+/** Ordering and matching questions: tap items in order, or tap a left item then its partner. */
+function ArrangeQuestion({ question, seed, done, onDone }: { question: QuizQuestion; seed: string; done: boolean; onDone: (ok: boolean) => void }) {
+  const kind = questionKind(question);
+  const [picked, setPicked] = useState<string[]>([]);
+  const [left, setLeft] = useState<string | null>(null);
+  const [chosen, setChosen] = useState<Record<string, string>>({});
+  if (kind === 'order') {
+    const items = stableShuffle(question.order ?? [], seed);
+    const remaining = items.filter((item) => !picked.includes(item));
+    return (
+      <View style={{ gap: 8 }}>
+        <AppText variant="small">Tap them in the right order.</AppText>
+        {picked.length > 0 ? <AppText>{picked.map((item, i) => i + 1 + '. ' + item).join('\n')}</AppText> : null}
+        {remaining.map((item) => (
+          <Button key={item} label={item} tone="secondary" disabled={done} onPress={() => setPicked([...picked, item])} />
+        ))}
+        {!done && picked.length > 0 ? <Button label="Start again" tone="ghost" onPress={() => setPicked([])} /> : null}
+        {!done && remaining.length === 0 ? <Button label="Check" onPress={() => onDone(checkOrder(question.order ?? [], picked))} /> : null}
+        {done ? <AppText variant="small">Right order: {(question.order ?? []).join(' → ')}</AppText> : null}
+      </View>
+    );
+  }
+  const pairs = question.pairs ?? [];
+  const rights = stableShuffle(pairs.map((p) => p[1]), seed);
+  return (
+    <View style={{ gap: 8 }}>
+      <AppText variant="small">Tap an item on the left, then its partner.</AppText>
+      <View style={{ flexDirection: 'row', gap: 10 }}>
+        <View style={{ flex: 1, gap: 6 }}>
+          {pairs.map(([l]) => (
+            <Button key={l} label={chosen[l] ? l + ' ✓' : l} tone={left === l ? 'primary' : 'secondary'} disabled={done} onPress={() => setLeft(l)} />
+          ))}
+        </View>
+        <View style={{ flex: 1, gap: 6 }}>
+          {rights.map((r) => (
+            <Button key={r} label={r} tone="secondary" disabled={done || !left} onPress={() => {
+              if (!left) return;
+              setChosen({ ...chosen, [left]: r });
+              setLeft(null);
+            }} />
+          ))}
+        </View>
+      </View>
+      {!done && Object.keys(chosen).length === pairs.length ? <Button label="Check" onPress={() => onDone(checkMatch(pairs, chosen))} /> : null}
+      {done ? <AppText variant="small">{pairs.map(([l, r]) => l + ' → ' + r).join('\n')}</AppText> : null}
+    </View>
   );
 }

@@ -33,10 +33,10 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="games"
+        name="mass"
         options={{
-          title: t('tab_games'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="game-controller" color={tint(color)} size={size} />,
+          title: 'Mass',
+          tabBarIcon: ({ color, size }) => <MaterialCommunityIcons name="church" color={tint(color)} size={size} />,
         }}
       />
       <Tabs.Screen
@@ -47,10 +47,10 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="resources"
+        name="games"
         options={{
-          title: t('tab_resources'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="grid" color={tint(color)} size={size} />,
+          title: t('tab_games'),
+          tabBarIcon: ({ color, size }) => <Ionicons name="game-controller" color={tint(color)} size={size} />,
         }}
       />
       <Tabs.Screen
@@ -60,6 +60,7 @@ export default function TabLayout() {
           tabBarIcon: ({ color, size }) => <Ionicons name="ellipsis-horizontal" color={tint(color)} size={size} />,
         }}
       />
+      <Tabs.Screen name="resources" options={{ title: 'Resources', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
       <Tabs.Screen name="discover" options={{ title: 'Search', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
       <Tabs.Screen name="calendar" options={{ title: 'Calendar', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
       <Tabs.Screen name="family" options={{ title: 'Family', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />

@@ -1,4 +1,4 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Image, Pressable, View } from 'react-native';
 import { AppText, Button, Card, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
@@ -320,65 +320,10 @@ function FaithPuzzle({ rng, onNext }: { rng: () => number; onNext: () => void })
   );
 }
 
-const CROSS = new Set([1, 3, 4, 5, 7, 10]);
-const PALETTE = ['#E85A8C', '#3B82F6', '#2FAE6A', '#F0A04B', '#7C5CDB', '#14A3A3'];
 
 function Colouring({ age }: { age: string }) {
-  const { family, ageBand } = useFamily();
-  const [ink, setInk] = useState(PALETTE[1]);
-  const [fills, setFills] = useState<Record<number, string>>({});
-  const older = age === '12-14' || age === '15-18';
-  const date = family?.previewDate ?? localIso();
-  const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
-  return (
-    <Screen back title="Colouring Fun" kicker={older ? 'A quiet cross' : 'Tap a colour, then the cross'}>
-      <Image source={art.colour} accessibilityLabel="A cross to colour" style={{ width: '100%', height: 140, borderRadius: 22 }} resizeMode="cover" />
-      <AppText>{older ? 'Colour the cross, then open this week’s written page if you want the longer reflection.' : 'Choose a colour. Tap each part of the cross.'}</AppText>
-      <View style={{ flexDirection: 'row', gap: 8 }}>
-        {PALETTE.map((color) => (
-          <Pressable
-            key={color}
-            accessibilityRole="button"
-            accessibilityLabel={`Colour ${color}`}
-            onPress={() => setInk(color)}
-            style={{
-              width: 42,
-              height: 42,
-              borderRadius: 21,
-              backgroundColor: color,
-              borderWidth: ink === color ? 3 : 0,
-              borderColor: colors.ink,
-            }}
-          />
-        ))}
-      </View>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', width: 240, alignSelf: 'center', gap: 8 }}>
-        {Array.from({ length: 12 }, (_, index) => {
-          const part = CROSS.has(index);
-          return (
-            <Pressable
-              key={index}
-              accessibilityRole="button"
-              accessibilityLabel={part ? 'Cross piece' : 'Empty'}
-              disabled={!part}
-              onPress={() => setFills((current) => ({ ...current, [index]: ink }))}
-              style={{
-                width: 72,
-                height: 72,
-                borderRadius: 16,
-                backgroundColor: part ? fills[index] ?? colors.surface : 'transparent',
-                borderWidth: part ? 2 : 0,
-                borderColor: colors.ink,
-              }}
-            />
-          );
-        })}
-      </View>
-      {plan.printableId ? (
-        <Button label="Open this week’s page" tone="secondary" onPress={() => router.push({ pathname: '/printable/[id]', params: { id: plan.printableId! } })} />
-      ) : null}
-    </Screen>
-  );
+  void age;
+  return <Redirect href="/quiet-pages" />;
 }
 
 function QuestionGame({ rng, theme, age }: { rng: () => number; theme: 'liturgical' | 'symbol'; age: string }) {

@@ -17,6 +17,7 @@
     "expo-font": "~58.0.10",
     "expo-haptics": "~58.0.7",
     "expo-iap": "^6.4.1",
+    "expo-keep-awake": "~58.0.4",
     "expo-linking": "~58.0.14",
     "expo-print": "~58.0.7",
     "expo-router": "~58.0.26",
@@ -31,6 +32,7 @@
     "react-native": "0.88.0",
     "react-native-safe-area-context": "~5.10.1",
     "react-native-screens": "~4.30.0",
+    "react-native-svg": "15.16.0",
     "react-native-web": "^0.21.4"
   },
   "devDependencies": {
@@ -47,7 +49,7 @@
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
     "content:build": "node scripts/build-catalog.mjs",
-    "test": "node --import tsx --test src/logic/core.test.ts src/logic/qaFixes.test.ts src/features/features.test.ts src/logic/ageScope.test.ts src/logic/wave1.test.ts && node --import tsx scripts/smoke-library.mjs",
+    "test": "node --import tsx --test src/logic/core.test.ts src/logic/qaFixes.test.ts src/features/features.test.ts src/logic/ageScope.test.ts src/logic/wave1.test.ts src/logic/wave2.test.ts && node --import tsx scripts/smoke-library.mjs",
     "content:prayer-life": "node scripts/build-prayer-life-merge.mjs"
   },
   "private": true

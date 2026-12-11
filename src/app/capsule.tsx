@@ -5,6 +5,7 @@ import { useT } from '../i18n/useT';
 import { formatLong, localIso } from '../logic/dates';
 import { newId } from '../logic/family';
 import { useFamily } from '../state/FamilyContext';
+import { lightCandle } from '../state/sanctuaryStore';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -30,6 +31,7 @@ export default function CapsuleScreen() {
         <Field label="For whom (optional)" value={who} onChangeText={setWho} />
         <Button testID="capsule-add" label="Add intention" onPress={() => {
           updateFamily((current) => ({ ...current, intentions: addIntention(current.intentions ?? [], text, who, today, newId('int')) }));
+          if (text.trim()) void lightCandle('intention', today);
           setText('');
           setWho('');
         }} />
@@ -55,6 +57,7 @@ export default function CapsuleScreen() {
               <Field label="How was it answered? (optional)" value={note} onChangeText={setNote} />
               <Button label="Save as answered" onPress={() => {
                 updateFamily((current) => ({ ...current, intentions: markAnswered(current.intentions ?? [], item.id, today, note) }));
+                void lightCandle('answered', today);
                 setAnswering(null);
                 setNote('');
               }} />
