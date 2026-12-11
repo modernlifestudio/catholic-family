@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fruits of the Spirit: love, joy, and peace are fruits of the",
+      "prompt": "What are the fruits of the Spirit?",
       "choices": [
-        "a symbol with no further meaning",
-        "Roman Empire",
-        "Holy Spirit",
-        "grocery store only"
+        "Feelings that come and go",
+        "Rules to obey",
+        "Rewards for winning",
+        "Perfections the Holy Spirit forms in us as the first fruits of eternal glory"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The fruits of the Spirit are perfections that the Holy Spirit forms in us as the first fruits of eternal glory.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Sign of the Cross: how many Persons are in the Holy Trinity?",
+      "prompt": "Why does the Church begin her prayers and her day with the Sign of the Cross?",
       "choices": [
-        "Four",
-        "One",
-        "Two",
-        "Three"
+        "It places what we do under the Trinity and the Cross of Christ",
+        "It replaces prayer",
+        "It is a custom with no meaning",
+        "It is only for priests"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Sign of the Cross: we begin prayers with the Sign of the ____.",
-      "choices": [
-        "Peace",
-        "Gloria",
-        "Creed",
-        "Cross"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Christian begins the day, prayers and activities with the Sign of the Cross, dedicating them to the glory of God.",
+      "refs": [
+        "CCC 2157",
+        "Galatians 6:14"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

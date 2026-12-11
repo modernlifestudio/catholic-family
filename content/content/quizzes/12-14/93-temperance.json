@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Temperance: temperance moderates",
-      "choices": [
-        "prayer",
-        "pleasures",
-        "charity",
-        "hope"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Temperance: fasting trains",
-      "choices": [
-        "greed",
-        "envy",
-        "hatred",
-        "temperance"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Temperance”?",
       "choices": [
         "Acts 2:1-11",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does temperance moderate?",
+      "choices": [
+        "Our friendships",
+        "The attraction of pleasures, giving balance in the use of created goods",
+        "Our intelligence",
+        "Our prayers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Temperance moderates the attraction of pleasures and provides balance in the use of created goods.",
+      "refs": [
+        "CCC 1809"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

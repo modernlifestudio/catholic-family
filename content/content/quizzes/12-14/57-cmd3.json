@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "3rd Commandment: keep holy the",
-      "choices": [
-        "party night",
-        "a symbol with no further meaning",
-        "Monday only",
-        "Lords Day"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "3rd Commandment: sunday Mass binds Catholics who are",
-      "choices": [
-        "a mood",
-        "always asleep",
-        "able",
-        "a talent"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “3rd Commandment”?",
       "choices": [
         "Mt 6:14-15",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Why do Christians keep Sunday holy, rather than Saturday?",
+      "choices": [
+        "Because of the Romans only",
+        "Saturday is unlucky",
+        "Sunday is the day of Christ’s Resurrection",
+        "It was chosen at random"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sunday, the day of the Resurrection, is the first day and the Lord’s Day.",
+      "refs": [
+        "CCC 2174",
+        "Mark 16:2"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

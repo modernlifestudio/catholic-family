@@ -6,37 +6,40 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgical Year: liturgical year begins with",
+      "prompt": "Why is Sunday called the foundation and kernel of the liturgical year?",
       "choices": [
-        "Peace",
-        "Advent",
-        "Gloria",
-        "Creed"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Liturgical Year: ordinary Time focuses on Jesus",
-      "choices": [
-        "ministry",
-        "a talent",
-        "silence",
-        "a mood"
+        "It is the weekly Easter, the day of the Resurrection",
+        "It is a day off",
+        "It is the oldest feast",
+        "It has the most readings"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The Lord’s Day is the foundation and kernel of the whole liturgical year.",
+      "refs": [
+        "CCC 1193"
+      ],
+      "difficulty": 3,
+      "wave3": true
     },
     {
-      "prompt": "Which Scripture passage goes with “Liturgical Year”?",
-      "choices": [
-        "Ex 20:14",
-        "Lk 4:16-21",
-        "Jn 1:14",
-        "Lk 1:43"
+      "prompt": "Order the seasons of the liturgical year, starting where the Church begins it.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The year begins in Advent and unfolds the mystery of Christ through to Pentecost and Ordinary Time.",
+      "refs": [
+        "CCC 1171"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true,
+      "order": [
+        "Advent",
+        "Christmas",
+        "Lent",
+        "Easter",
+        "Ordinary Time after Pentecost"
+      ]
     }
   ],
   "puzzle": null,

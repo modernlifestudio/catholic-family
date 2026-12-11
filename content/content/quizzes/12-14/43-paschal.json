@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Paschal Mystery: the Paschal Mystery ends with the",
-      "choices": [
-        "Resurrection",
-        "Peace",
-        "invention",
-        "Creed"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Paschal Mystery: we celebrate it especially at",
-      "choices": [
-        "mall",
-        "nap",
-        "Mass",
-        "recess"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Paschal Mystery”?",
       "choices": [
         "1 Cor 15:3-4",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the Paschal Mystery?",
+      "choices": [
+        "The birth of the Church in Rome",
+        "The giving of the Law",
+        "Christmas",
+        "Christ’s Passion, death, Resurrection and Ascension"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Paschal Mystery is Christ’s work of redemption, above all his blessed Passion, Resurrection and Ascension.",
+      "refs": [
+        "CCC 1067"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

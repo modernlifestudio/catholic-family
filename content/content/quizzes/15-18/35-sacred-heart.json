@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Sacred Heart: the Sacred Heart devotion honors",
+      "prompt": "Jesus knew and loved us each one during his life and Passion, and gave himself for each of us. Which verse says “who loved me and gave himself for me”?",
       "choices": [
-        "a symbol with no further meaning",
-        "Jesus' love",
-        "optional for Catholics",
-        "money"
+        "John 3:16",
+        "Galatians 2:20",
+        "Romans 8:28",
+        "Psalm 23:1"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Paul writes of “the Son of God, who loved me and gave himself for me”.",
+      "refs": [
+        "CCC 478",
+        "Galatians 2:20"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

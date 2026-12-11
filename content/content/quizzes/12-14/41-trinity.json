@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Trinity: how many Persons in the one God?",
-      "choices": [
-        "3",
-        "1",
-        "4",
-        "2"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Holy Trinity: the third Person is the",
-      "choices": [
-        "saint",
-        "angel",
-        "apostle",
-        "Holy Spirit"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Holy Trinity”?",
       "choices": [
         "1 Cor 15:3-4",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The Trinity is the central mystery of what?",
+      "choices": [
+        "Ancient philosophy",
+        "The Old Testament only",
+        "Christian faith and life",
+        "Only theology classes"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
+      "refs": [
+        "CCC 234",
+        "Matthew 28:19"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

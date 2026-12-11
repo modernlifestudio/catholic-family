@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent Pillars: lent pillars: prayer, fasting, and",
+      "prompt": "According to Jesus, how should we fast, pray and give alms?",
       "choices": [
-        "complaining",
-        "almsgiving",
-        "sleep",
-        "a mood"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Lent Pillars: ash Wednesday begins",
-      "choices": [
-        "OT only",
-        "Christmas",
-        "Pentecost",
-        "Lent"
+        "Only when convenient",
+        "Only in groups",
+        "Loudly in public",
+        "Secretly, not to be seen by others"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Lent Pillars”?",
-      "choices": [
-        "Ex 20:17",
-        "Heb 5:1-4",
-        "Mt 6:1-18",
-        "Jas 5:14-15"
+      "type": "multiple_choice",
+      "explanation": "Jesus teaches that the Father who sees in secret will reward.",
+      "refs": [
+        "Matthew 6:3-6"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

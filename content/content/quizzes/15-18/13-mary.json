@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mary: we ____ Mary; we ____ God alone.",
+      "prompt": "How does Mary’s role relate to Christ’s unique mediation?",
       "choices": [
-        "honor / worship",
-        "ignore / forget",
-        "worship / honor",
-        "fear / fear"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mary: the Immaculate Conception means Mary was:",
-      "choices": [
-        "a mood",
-        "a priest",
-        "conceived without original sin",
-        "an apostle"
+        "It is unrelated",
+        "It competes with it",
+        "It flows from it and depends on it entirely",
+        "It replaces it"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Mary’s maternal role in no way obscures Christ’s unique mediation but shows its power.",
+      "refs": [
+        "CCC 970",
+        "1 Timothy 2:5"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

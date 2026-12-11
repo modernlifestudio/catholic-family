@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Christ the King: christ the King ends the",
+      "prompt": "When is the Solemnity of Christ the King celebrated?",
       "choices": [
-        "rosary",
-        "liturgical year",
-        "Bible",
-        "a mood"
+        "The last Sunday of the liturgical year, before Advent",
+        "Pentecost",
+        "Easter Sunday",
+        "1 January"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ the King closes the liturgical year on the Sunday before the First Sunday of Advent.",
+      "refs": [
+        "John 18:37"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

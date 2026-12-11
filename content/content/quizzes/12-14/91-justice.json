@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Justice: justice gives others their",
-      "choices": [
-        "due",
-        "nothing",
-        "leftovers",
-        "insults"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Justice: worship owed to God is",
-      "choices": [
-        "a talent",
-        "mute rule",
-        "justice",
-        "a mood"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Justice”?",
       "choices": [
         "Mic 6:8",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is justice?",
+      "choices": [
+        "Getting even",
+        "Giving God and neighbour what is their due",
+        "Keeping rules for their own sake",
+        "Winning arguments"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Justice consists in the constant and firm will to give their due to God and neighbour.",
+      "refs": [
+        "CCC 1807"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

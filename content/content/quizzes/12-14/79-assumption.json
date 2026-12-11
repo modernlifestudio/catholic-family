@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Assumption: mary assumed into",
-      "choices": [
-        "a mood",
-        "heaven",
-        "museum",
-        "sea"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Assumption: points to our hope of",
-      "choices": [
-        "despair",
-        "endless work",
-        "forgetting God",
-        "resurrection"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Assumption”?",
       "choices": [
         "Rev 12:1",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "When is the Solemnity of the Assumption?",
+      "choices": [
+        "25 March",
+        "15 August",
+        "1 November",
+        "8 December"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Assumption of the Blessed Virgin Mary is celebrated on 15 August.",
+      "refs": [
+        "CCC 966"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mary Mother of God: mother of God protects truth about",
-      "choices": [
-        "Peace",
-        "Creed",
-        "Gloria",
-        "Jesus"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mary Mother of God: theotokos means God-",
-      "choices": [
-        "denier",
-        "bearer",
-        "forgetter",
-        "builder"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Mary Mother of God”?",
       "choices": [
         "Mt 5:7",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 3,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Why does the Church call Mary “Mother of God” (Theotokos)?",
+      "choices": [
+        "She existed before God",
+        "It is just poetry",
+        "The one she conceived is truly the Son of God made man",
+        "She is divine"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary is truly Mother of God since she is the mother of the eternal Son of God made man.",
+      "refs": [
+        "CCC 495",
+        "Luke 1:43"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

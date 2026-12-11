@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Divine Mercy: divine Mercy Sunday is the",
+      "prompt": "What does receiving God’s mercy require of us?",
       "choices": [
-        "a symbol with no further meaning",
-        "Second Sunday of Easter",
-        "First Sunday of Advent",
-        "optional for Catholics"
+        "That we admit our faults",
+        "Perfect behaviour first",
+        "Payment",
+        "Nothing at all"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "To receive his mercy, we must admit our faults; God does not force forgiveness on a closed heart.",
+      "refs": [
+        "CCC 1847",
+        "1 John 1:8-9"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

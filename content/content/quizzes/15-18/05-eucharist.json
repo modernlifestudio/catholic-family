@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Eucharist: in the Eucharist, bread and wine become:",
+      "prompt": "Which word does the Church use for the change of the whole substance of bread and wine into Christ’s Body and Blood?",
       "choices": [
-        "Jesus' Body and Blood",
-        "Nothing special",
-        "Only symbols",
-        "Just blessed bread"
+        "Transubstantiation",
+        "Symbolism",
+        "Consubstantiation",
+        "Transfiguration"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Holy Eucharist: the Eucharist is the ____ of the Christian life.",
-      "choices": [
-        "source and summit",
-        "same as any meal",
-        "side note",
-        "optional extra"
+      "type": "multiple_choice",
+      "explanation": "The Council of Trent called this change, fittingly and properly, transubstantiation.",
+      "refs": [
+        "CCC 1376",
+        "Luke 22:19-20"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

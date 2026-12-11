@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Year B / Mark: year B Gospels often from",
-      "choices": [
-        "Creed",
-        "Peace",
-        "Mark",
-        "Thomas only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Year B / Mark: advent 2026-2027 is Year",
-      "choices": [
-        "X",
-        "none",
-        "B",
-        "Z"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which answer matches the Church’s teaching on Year B / Mark?",
       "choices": [
         "Thomas only",
@@ -48,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "In Year B of the Sunday cycle, which Gospel is read most Sundays?",
+      "choices": [
+        "Mark",
+        "Matthew",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The three-year Sunday Lectionary follows Matthew (A), Mark (B) and Luke (C); John is read in special seasons.",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

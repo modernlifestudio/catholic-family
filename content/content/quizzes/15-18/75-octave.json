@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Easter Octave: first eight Easter days have special",
+      "prompt": "Easter is called the “Solemnity of solemnities”. What does that tell us?",
       "choices": [
-        "a mood",
-        "silence",
-        "solemnity",
-        "sadness"
+        "It replaced Christmas",
+        "Christ’s Resurrection is the greatest of all feasts",
+        "It is the longest",
+        "It is the oldest"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Easter Octave: alleluia is the song of",
-      "choices": [
-        "Lent only",
-        "Advent only",
-        "Easter",
-        "Good Friday"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Easter is not simply one feast among others, but the Feast of feasts.",
+      "refs": [
+        "CCC 1169"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Easter Octave”?",
-      "choices": [
-        "Jn 20:1-9",
-        "Mt 1:20-21",
-        "Mk 14:32-42",
-        "Lk 1:43"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

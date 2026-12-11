@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgy of the Word: we hear",
-      "choices": [
-        "optional for Catholics",
-        "Sacred Scripture",
-        "a symbol with no further meaning",
-        "the Father alone"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Liturgy of the Word: we stand for the",
-      "choices": [
-        "Peace",
-        "Gospel",
-        "Gloria",
-        "Creed"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which answer matches the Church’s teaching on Liturgy of the Word?",
       "choices": [
         "a symbol with no further meaning",
@@ -48,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What do the readings, homily and prayers of the faithful form at Mass?",
+      "choices": [
+        "The Liturgy of the Word",
+        "The Rite of Peace",
+        "The Liturgy of the Eucharist",
+        "The concluding rites"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Liturgy of the Word includes the readings, the homily and the general intercessions.",
+      "refs": [
+        "CCC 1349"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

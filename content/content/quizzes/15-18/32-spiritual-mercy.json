@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Spiritual Mercy: instructing the ignorant is a",
+      "prompt": "Which spiritual work of mercy can be hardest for teenagers in friendships?",
       "choices": [
-        "a talent",
-        "a mood",
-        "spiritual work of mercy",
-        "crime"
+        "Visiting the imprisoned",
+        "Burying the dead",
+        "Giving drink to the thirsty",
+        "Bearing wrongs patiently and forgiving offences"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Forgiving offences and bearing wrongs patiently are spiritual works of mercy we practise every day.",
+      "refs": [
+        "CCC 2447",
+        "Colossians 3:13"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

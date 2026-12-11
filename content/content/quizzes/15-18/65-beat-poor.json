@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Poor in Spirit: poor in spirit trusts God over",
+      "prompt": "Jesus’ beatitude of poverty in spirit challenges which attitude in modern life?",
       "choices": [
-        "prayer",
-        "breathing",
-        "riches",
-        "sharing"
+        "Helping others",
+        "Praying",
+        "Making possessions or success our security",
+        "Sharing"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Poor in Spirit: beatitudes are central to Jesus",
-      "choices": [
-        "a talent",
-        "a mood",
-        "teaching",
-        "silence"
+      "type": "multiple_choice",
+      "explanation": "Abandonment to the providence of the Father in heaven frees us from anxiety about tomorrow.",
+      "refs": [
+        "CCC 2547",
+        "Matthew 6:25-34"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Poor in Spirit”?",
-      "choices": [
-        "Mk 13:33-37",
-        "Mt 5:3",
-        "Lk 1:28",
-        "Jn 17:21"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

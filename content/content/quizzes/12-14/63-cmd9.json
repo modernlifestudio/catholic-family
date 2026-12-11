@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "9th Commandment: guards purity of",
-      "choices": [
-        "schedules",
-        "heart",
-        "shoes",
-        "a mood"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "9th Commandment: modesty protects",
-      "choices": [
-        "persons",
-        "money",
-        "a mood",
-        "a talent"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “9th Commandment”?",
       "choices": [
         "Mk 1:1",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which beatitude relates to the ninth commandment?",
+      "choices": [
+        "“Blessed are the peacemakers”",
+        "“Blessed are those who mourn”",
+        "“Blessed are the meek”",
+        "“Blessed are the pure in heart, for they shall see God”"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The pure in heart attune their intellects and wills to the demands of God’s holiness.",
+      "refs": [
+        "CCC 2518",
+        "Matthew 5:8"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

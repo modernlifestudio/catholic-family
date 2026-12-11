@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Spirit: the Holy Spirit came upon the Church at:",
+      "prompt": "The seven gifts of the Holy Spirit make us docile to what?",
       "choices": [
-        "Ash Wednesday",
-        "Christmas",
-        "Pentecost",
-        "Peace"
+        "Popular opinion",
+        "Our own plans only",
+        "Our moods",
+        "The promptings of the Holy Spirit"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Holy Spirit: confirmation seals us with the gift of the:",
-      "choices": [
-        "driver license",
-        "Holy Spirit",
-        "a symbol with no further meaning",
-        "optional for Catholics"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The moral life is sustained by the gifts of the Spirit, permanent dispositions that make us docile in following his promptings.",
+      "refs": [
+        "CCC 1830",
+        "Isaiah 11:1-2"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

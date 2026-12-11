@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "5th Commandment: you shall not",
+      "prompt": "How can respect for others’ souls fall under the fifth commandment?",
       "choices": [
-        "rest",
-        "kill",
-        "pray",
-        "share"
+        "It cannot",
+        "Only physical harm counts",
+        "Only adults can harm others",
+        "Scandal, leading another into sin, can do grave harm"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "5th Commandment: life is sacred from conception to",
-      "choices": [
-        "a mood",
-        "graduation",
-        "natural death",
-        "Friday"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Scandal is an attitude or behaviour that leads another to do evil; it is a grave offence.",
+      "refs": [
+        "CCC 2284"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “5th Commandment”?",
-      "choices": [
-        "Mt 6:14-15",
-        "Mt 19:4-6",
-        "Ex 20:13",
-        "Mt 7:24"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

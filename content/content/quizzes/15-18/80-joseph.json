@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Saint Joseph: joseph is patron of the universal",
+      "prompt": "What do the years of Jesus’ hidden life at Nazareth with Mary and Joseph teach us?",
       "choices": [
-        "Church",
-        "Gloria",
-        "Peace",
-        "Creed"
+        "Work has no value",
+        "Jesus did nothing for thirty years",
+        "Holiness can be lived in ordinary family life and daily work",
+        "Holiness only happens in the Temple"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Saint Joseph: joseph was Jesus",
-      "choices": [
-        "a mood",
-        "foster father",
-        "enemy",
-        "stranger"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The hidden life at Nazareth lets everyone enter into fellowship with Jesus in the most ordinary events of daily life.",
+      "refs": [
+        "CCC 533",
+        "Luke 2:51"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Saint Joseph”?",
-      "choices": [
-        "Jn 1:14",
-        "Jn 20:1-9",
-        "Ex 20:16",
-        "Mt 1:20-21"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

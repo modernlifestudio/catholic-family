@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Guardian Angel: angel of God is a prayer to",
+      "prompt": "From when does each believer have an angel as protector and shepherd?",
       "choices": [
-        "a celebrity",
-        "my guardian angel",
-        "a ghost",
-        "the weather"
+        "Only in danger",
+        "Only at Baptism day",
+        "From infancy to death",
+        "Only after Confirmation"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "From infancy to death human life is surrounded by the angels’ watchful care and intercession.",
+      "refs": [
+        "CCC 336",
+        "Matthew 18:10"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

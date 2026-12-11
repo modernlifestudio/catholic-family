@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Apostles' Creed: i believe in God the Father",
+      "prompt": "What is a creed, or “symbol of faith”, for?",
       "choices": [
-        "Apostles' Creed",
-        "nothing",
-        "a symbol with no further meaning",
-        "Nicene only never"
+        "A rule for fasting",
+        "A summary of the faith that unites believers and serves as a sign of recognition",
+        "A private opinion",
+        "A historical curiosity"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Creeds are syntheses of the faith; the Greek symbolon was a token used as a sign of recognition.",
+      "refs": [
+        "CCC 188"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

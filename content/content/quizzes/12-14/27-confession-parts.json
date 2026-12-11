@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confession: after confession we do the",
+      "prompt": "How often does the Church require Catholics to confess serious sins at least?",
       "choices": [
-        "ignoring",
-        "penance",
-        "racing",
-        "a mood"
+        "Once a year",
+        "Only before marriage",
+        "Every day",
+        "Once in a lifetime"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "After the age of discretion, each of the faithful must confess serious sins at least once a year.",
+      "refs": [
+        "CCC 1457"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confirmation: confirmation seals the gift of the",
-      "choices": [
-        "license",
-        "Holy Spirit",
-        "optional for Catholics",
-        "a symbol with no further meaning"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Confirmation: traditional number of Spirit gifts",
-      "choices": [
-        "5",
-        "7",
-        "3",
-        "12"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Confirmation”?",
       "choices": [
         "Acts 8:14-17",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does Confirmation do?",
+      "choices": [
+        "It repeats Baptism",
+        "It replaces Mass",
+        "It is a graduation",
+        "It perfects baptismal grace with the special strength of the Holy Spirit"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Confirmation completes Baptism; the baptised are more perfectly bound to the Church and enriched with the Spirit’s strength.",
+      "refs": [
+        "CCC 1285"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

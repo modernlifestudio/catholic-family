@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Luminous Mysteries: includes Wedding at",
-      "choices": [
-        "Babel",
-        "Jericho",
-        "Cana",
-        "Eden dance"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Luminous Mysteries: proposed by St. John Paul",
-      "choices": [
-        "II",
-        "Peace",
-        "XXIII only",
-        "I only"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Luminous Mysteries”?",
       "choices": [
         "Ex 20:16",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which is a Luminous Mystery?",
+      "choices": [
+        "The Assumption",
+        "The Crowning with Thorns",
+        "The Nativity",
+        "The Wedding at Cana"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Luminous Mysteries are the Baptism, Cana, the Proclamation of the Kingdom, the Transfiguration and the Institution of the Eucharist.",
+      "refs": [
+        "John 2:1-11"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

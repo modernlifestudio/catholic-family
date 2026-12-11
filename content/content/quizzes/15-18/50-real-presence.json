@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Real Presence: after consecration the Eucharist is",
+      "prompt": "How long does Christ’s Eucharistic presence last?",
       "choices": [
-        "plain bread",
-        "Jesus Body and Blood",
-        "only a symbol",
-        "unchanged"
+        "A few minutes",
+        "Only during Communion",
+        "Only during Mass",
+        "As long as the Eucharistic species subsist"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Real Presence: this is called the Real",
-      "choices": [
-        "Presence",
-        "Symbol only",
-        "Guess",
-        "Peace"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ’s presence begins at the consecration and endures as long as the Eucharistic species subsist.",
+      "refs": [
+        "CCC 1377"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Real Presence”?",
-      "choices": [
-        "Jn 13:1-15",
-        "Jn 6:51",
-        "Ps 100",
-        "Heb 5:1-4"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

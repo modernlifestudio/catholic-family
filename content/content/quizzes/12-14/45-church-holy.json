@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church is Holy: the Church is holy because of",
-      "choices": [
-        "Christ",
-        "Peace",
-        "our perfection",
-        "angels"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Church is Holy: holiness is",
-      "choices": [
-        "possible by grace",
-        "clergy only",
-        "a mood",
-        "impossible"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Church is Holy”?",
       "choices": [
         "Eph 5:25-27",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The Church is holy, yet her members sin. How can both be true?",
+      "choices": [
+        "Christ makes her holy, and she always needs purifying",
+        "The Church never sins",
+        "Only the clergy are members",
+        "Sins do not matter"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church is at once holy and always in need of purification; she follows the path of penance and renewal.",
+      "refs": [
+        "CCC 827"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Forgive Injuries: forgiveness is taught in the",
+      "prompt": "Does forgiving mean pretending a hurt did not happen?",
       "choices": [
-        "a symbol with no further meaning",
-        "weather report",
-        "Our Father",
-        "nothing"
+        "Yes, always",
+        "Yes, and you must trust them at once",
+        "No: it means letting go of revenge and praying for the other, while truth and safety still matter",
+        "No, forgiving is impossible"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Forgive Injuries: forgiveness needs Gods",
-      "choices": [
-        "a mood",
-        "revenge",
-        "pride",
-        "grace"
+      "type": "multiple_choice",
+      "explanation": "It is not in our power to stop feeling hurt, but the heart that offers itself to the Spirit turns injury into compassion.",
+      "refs": [
+        "CCC 2843"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Forgive Injuries”?",
-      "choices": [
-        "Mt 6:14-15",
-        "1 Cor 15:3-4",
-        "Jn 17:21",
-        "Ps 95"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -26,6 +26,26 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Put the parts of Mass in order.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The Mass moves from gathering, to the Word, to the Eucharist and Communion, to being sent.",
+      "refs": [
+        "CCC 1346",
+        "GIRM 28"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "order": [
+        "Introductory Rites",
+        "Liturgy of the Word",
+        "Liturgy of the Eucharist",
+        "Communion Rite",
+        "Concluding Rites"
+      ]
     }
   ],
   "puzzle": {

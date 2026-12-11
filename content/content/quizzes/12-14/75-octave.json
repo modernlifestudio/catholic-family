@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Easter Octave: first eight Easter days have special",
-      "choices": [
-        "solemnity",
-        "sadness",
-        "a mood",
-        "silence"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Easter Octave: alleluia is the song of",
-      "choices": [
-        "Good Friday",
-        "Lent only",
-        "Easter",
-        "Advent only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Easter Octave”?",
       "choices": [
         "Jn 20:1-9",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "How long does the Easter season last?",
+      "choices": [
+        "One week",
+        "One day",
+        "Forty days",
+        "Fifty days, until Pentecost"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The fifty days from Easter to Pentecost are celebrated as one feast, “one great Sunday”.",
+      "refs": [
+        "Acts 2:1"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

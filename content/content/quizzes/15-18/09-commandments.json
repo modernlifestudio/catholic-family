@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Ten Commandments: the Ten Commandments were given to:",
+      "prompt": "Jesus summed up the Ten Commandments in which two commandments?",
       "choices": [
-        "Moses",
-        "Peter",
-        "Paul",
-        "Francis"
+        "Love God with your whole heart, and love your neighbour as yourself",
+        "Pray and fast",
+        "Do not lie and do not steal",
+        "Keep the Sabbath and honour parents"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Ten Commandments: the greatest commandments are love of God and love of:",
-      "choices": [
-        "a mood",
-        "pets only",
-        "money",
-        "neighbor"
+      "type": "multiple_choice",
+      "explanation": "Jesus gives the double commandment of love, on which the whole Law and the prophets depend.",
+      "refs": [
+        "CCC 2055",
+        "Matthew 22:37-40"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

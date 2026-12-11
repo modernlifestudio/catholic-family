@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Gospel of Mark: year B features especially the Gospel of",
+      "prompt": "How does Mark’s Gospel open?",
       "choices": [
-        "only Thomas",
-        "Mark",
-        "only Judas",
-        "none"
+        "With “In the beginning was the Word”",
+        "With the Christmas story",
+        "With Jesus’ family tree",
+        "“The beginning of the gospel of Jesus Christ, the Son of God”"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mark begins straight away with John the Baptist and the start of Jesus’ ministry.",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

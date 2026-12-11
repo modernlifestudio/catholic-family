@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Pentecost: the liturgical color of Pentecost is often",
+      "prompt": "What happened at Pentecost?",
       "choices": [
-        "green always",
-        "red",
-        "black always",
-        "plaid"
+        "Jesus ascended",
+        "The Last Supper",
+        "The Holy Spirit came upon the disciples and the Church was made manifest",
+        "Jesus was born"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "On Pentecost the Holy Spirit is poured out and the Church is revealed to the world.",
+      "refs": [
+        "CCC 731",
+        "Acts 2:1-4"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

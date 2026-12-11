@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { AppText, Card, Chip, Screen } from '../components/ui';
 import { AGE_BANDS, type AgeBand } from '../content/types';
-import { COACH } from '../features/content';
+import { ALL_COACH } from '../features/coachExtra';
 import { RootsText } from '../features/Roots';
 import { useT } from '../i18n/useT';
 import { AGE_LABELS } from '../logic/age';
@@ -21,7 +21,7 @@ export default function CoachScreen() {
           <Chip key={item} label={AGE_LABELS[item]} selected={band === item} onPress={() => setBand(item)} />
         ))}
       </View>
-      {COACH.map((q) => (
+      {ALL_COACH.map((q) => (
         <Card key={q.id} onPress={() => setOpen(open === q.id ? null : q.id)}>
           <AppText variant="heading">“{q.question}”</AppText>
           {open === q.id ? (

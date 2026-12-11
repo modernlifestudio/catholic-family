@@ -26,6 +26,32 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Match each Lent practice to what it means.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Prayer, fasting and almsgiving help us get ready for Easter.",
+      "refs": [
+        "CCC 1434"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "pairs": [
+        [
+          "Prayer",
+          "Talking with God"
+        ],
+        [
+          "Fasting",
+          "Giving something up"
+        ],
+        [
+          "Almsgiving",
+          "Giving to people in need"
+        ]
+      ]
     }
   ],
   "puzzle": null,

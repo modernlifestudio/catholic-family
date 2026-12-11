@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Pray for the Dead: praying for the dead is a spiritual work of",
-      "choices": [
-        "a mood",
-        "mercy",
-        "fear",
-        "waste"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Pray for the Dead: offer Masses for the",
-      "choices": [
-        "invented",
-        "guessed",
-        "faithful departed",
-        "withheld"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Pray for the Dead”?",
       "choices": [
         "2 Mc 12:46",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Why do Catholics pray for those who have died?",
+      "choices": [
+        "They can no longer be helped",
+        "Our prayer can help them in their purification",
+        "To contact them",
+        "To remember them only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "From the beginning the Church has honoured the memory of the dead and offered prayers for them.",
+      "refs": [
+        "CCC 958",
+        "2 Maccabees 12:46"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

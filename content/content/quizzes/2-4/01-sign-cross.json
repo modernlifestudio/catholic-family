@@ -24,6 +24,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Put the Sign of the Cross in order.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "We touch our forehead for the Father, our chest for the Son, then our shoulders for the Holy Spirit.",
+      "refs": [
+        "CCC 2157"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "order": [
+        "Forehead",
+        "Chest",
+        "Left shoulder",
+        "Right shoulder"
+      ]
     }
   ],
   "puzzle": null,

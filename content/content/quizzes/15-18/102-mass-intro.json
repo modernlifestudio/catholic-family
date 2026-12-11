@@ -6,48 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Introductory Rites: mass opens with Sign of Cross and often",
+      "prompt": "Why does the Mass begin with an assembly gathered in one place?",
       "choices": [
-        "the Father alone",
-        "a symbol with no further meaning",
-        "Penitential Act",
-        "optional for Catholics"
+        "Because the priest needs an audience",
+        "The Church gathers as the Body of Christ, with Christ as the principal agent of the celebration",
+        "Because it is a lecture",
+        "To fill the building"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Introductory Rites: we confess sins before sacred",
-      "choices": [
-        "nothing",
-        "a talent",
-        "mysteries",
-        "a mood"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christians come together in one place for the Eucharistic assembly, at whose head is Christ himself.",
+      "refs": [
+        "CCC 1348"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which answer matches the Church’s teaching on Introductory Rites?",
-      "choices": [
-        "a symbol with no further meaning",
-        "the Father alone",
-        "optional for Catholics",
-        "Penitential Act"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Introductory Rites”?",
-      "choices": [
-        "Acts 8:14-17",
-        "Ex 20:12",
-        "Jn 16:33",
-        "Ps 100"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

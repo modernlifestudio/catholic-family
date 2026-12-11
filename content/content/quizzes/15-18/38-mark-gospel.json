@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Gospel of Mark: year B features especially the Gospel of",
+      "prompt": "The Church teaches the Gospels were formed in three stages. Which is the first?",
       "choices": [
-        "Mark",
-        "none",
-        "only Judas",
-        "only Thomas"
+        "The writing of the Gospels",
+        "The Council of Nicaea",
+        "The life and teaching of Jesus",
+        "The preaching of the Apostles"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The stages are: Jesus’ life and teaching, the oral tradition of the Apostles, and the written Gospels.",
+      "refs": [
+        "CCC 126"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

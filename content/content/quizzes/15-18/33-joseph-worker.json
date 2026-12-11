@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "St Joseph the Worker: may 1 honors St Joseph as",
+      "prompt": "How can ordinary work be offered to God?",
       "choices": [
-        "a mood",
-        "pilot only",
-        "worker",
-        "astronaut"
+        "By uniting it to Christ, work can be redemptive",
+        "Only if it is in a church",
+        "It cannot",
+        "Only by working on Sundays"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "By enduring the hardship of work in union with Jesus, the carpenter of Nazareth, man collaborates in his redemptive work.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Bible: the first book of the Bible is",
+      "prompt": "How many books make up the Catholic canon of Scripture?",
       "choices": [
-        "Psalms",
-        "Genesis",
-        "Matthew",
-        "Acts"
+        "80",
+        "72",
+        "66",
+        "73: 46 Old Testament and 27 New Testament"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Church’s canon includes 46 books of the Old Testament and 27 of the New.",
+      "refs": [
+        "CCC 120"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Easter: on Easter we celebrate that Jesus:",
+      "prompt": "Saint Paul writes that if Christ has not been raised, our faith is what?",
       "choices": [
-        "a mood",
-        "rose from the dead",
-        "a preference",
-        "a talent"
+        "Only symbolic",
+        "In vain",
+        "Still useful",
+        "Unchanged"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Easter: easter Season lasts about how many days until Pentecost?",
-      "choices": [
-        "12",
-        "3",
-        "50",
-        "40"
+      "type": "multiple_choice",
+      "explanation": "The Resurrection is the crowning truth of our faith; Paul says without it our preaching and faith are in vain.",
+      "refs": [
+        "CCC 651",
+        "1 Corinthians 15:14"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

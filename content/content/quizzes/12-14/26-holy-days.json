@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Days: christmas is a holy day celebrating",
+      "prompt": "What is the first precept of the Church?",
       "choices": [
-        "Jesus' birth",
-        "optional for Catholics",
-        "a symbol with no further meaning",
-        "the Father alone"
+        "To read the Bible daily",
+        "To attend Mass on Sundays and holy days of obligation",
+        "To visit Rome",
+        "To give a tenth of income"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The first precept requires the faithful to sanctify the day of the Resurrection and the principal feasts.",
+      "refs": [
+        "CCC 2042"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

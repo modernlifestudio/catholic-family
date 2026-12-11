@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "2nd Commandment: do not take the Lords name in",
-      "choices": [
-        "prayer",
-        "vain",
-        "blessing",
-        "praise"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "2nd Commandment: misusing holy names",
-      "choices": [
-        "is required",
-        "does not matter",
-        "is encouraged",
-        "offends God"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “2nd Commandment”?",
       "choices": [
         "Ex 20:8-11",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The second commandment asks us to respect what?",
+      "choices": [
+        "Our parents",
+        "Other people’s goods",
+        "The Lord’s name",
+        "The Sabbath"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The second commandment prescribes respect for the Lord’s name.",
+      "refs": [
+        "CCC 2142",
+        "Exodus 20:7"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

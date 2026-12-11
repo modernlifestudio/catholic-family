@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Assumption: mary assumed into",
+      "prompt": "Which Pope defined the dogma of the Assumption in 1950?",
       "choices": [
-        "a mood",
-        "heaven",
-        "museum",
-        "sea"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Assumption: points to our hope of",
-      "choices": [
-        "resurrection",
-        "forgetting God",
-        "endless work",
-        "despair"
+        "Pius XII",
+        "John XXIII",
+        "Pius IX",
+        "Paul VI"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Assumption”?",
-      "choices": [
-        "Rev 12:1",
-        "Mt 28:19",
-        "Jn 6:51",
-        "1 Cor 13:13"
+      "type": "multiple_choice",
+      "explanation": "Pope Pius XII defined the Assumption in 1950.",
+      "refs": [
+        "CCC 966"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

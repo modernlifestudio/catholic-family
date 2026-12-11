@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Justice: justice gives others their",
+      "prompt": "What is justice towards God called?",
       "choices": [
-        "nothing",
-        "leftovers",
-        "due",
-        "insults"
+        "Modesty",
+        "Fortitude",
+        "The virtue of religion",
+        "Temperance"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Justice: worship owed to God is",
-      "choices": [
-        "a mood",
-        "a talent",
-        "mute rule",
-        "justice"
+      "type": "multiple_choice",
+      "explanation": "Justice towards God is called the virtue of religion.",
+      "refs": [
+        "CCC 1807"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Justice”?",
-      "choices": [
-        "Heb 11:1",
-        "Ex 20:13",
-        "Mic 6:8",
-        "Jn 6:51"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

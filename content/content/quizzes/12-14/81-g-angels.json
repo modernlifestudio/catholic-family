@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Guardian Angels: guardian angels",
-      "choices": [
-        "replace God",
-        "do homework",
-        "guard and guide",
-        "scare only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Guardian Angels: feast of Guardian Angels",
-      "choices": [
-        "Oct 2",
-        "a symbol with no further meaning",
-        "Dec 25 only",
-        "optional for Catholics"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Guardian Angels”?",
       "choices": [
         "2 Mc 12:46",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which verse speaks of children’s angels who “always behold the face of my Father”?",
+      "choices": [
+        "John 3:16",
+        "Luke 2:14",
+        "Matthew 18:10",
+        "Psalm 1:1"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus says their angels in heaven always behold the face of his Father.",
+      "refs": [
+        "CCC 336",
+        "Matthew 18:10"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

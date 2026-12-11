@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Virtue of Faith: faith believes what God has",
-      "choices": [
-        "withheld",
-        "invented",
-        "revealed",
-        "guessed"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Virtue of Faith: faith is a theological",
-      "choices": [
-        "a mood",
-        "virtue",
-        "a talent",
-        "a preference"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Virtue of Faith”?",
       "choices": [
         "Ex 20:15",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 3,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is faith?",
+      "choices": [
+        "A feeling",
+        "Blind guessing",
+        "The theological virtue by which we believe in God and all he has revealed",
+        "Certainty about the future"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Faith is the theological virtue by which we believe in God and all that he has said and revealed.",
+      "refs": [
+        "CCC 1814",
+        "Hebrews 11:1"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

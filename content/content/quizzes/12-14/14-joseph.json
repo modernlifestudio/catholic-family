@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Saint Joseph: joseph was the ____ father of Jesus.",
+      "prompt": "Who did the angel tell, in a dream, to take Mary as his wife?",
       "choices": [
-        "a mood",
-        "Roman",
-        "foster / earthly",
-        "biological (as God)"
+        "John",
+        "Joachim",
+        "Joseph",
+        "Zechariah"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Saint Joseph: joseph's feast as Spouse of Mary is:",
-      "choices": [
-        "March 19",
-        "optional for Catholics",
-        "a symbol with no further meaning",
-        "December 25"
+      "type": "multiple_choice",
+      "explanation": "An angel appeared to Joseph in a dream and told him not to fear taking Mary as his wife.",
+      "refs": [
+        "CCC 437",
+        "Matthew 1:20"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

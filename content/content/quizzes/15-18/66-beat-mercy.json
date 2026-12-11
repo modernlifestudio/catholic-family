@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Merciful: the merciful receive",
+      "prompt": "In the Our Father, why is God’s forgiveness linked with our forgiving others?",
       "choices": [
-        "revenge",
-        "mercy",
-        "a mood",
-        "nothing"
+        "God is unfair",
+        "A heart closed to forgiveness cannot receive the Father’s merciful love",
+        "It is just a saying",
+        "Only priests forgive"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Merciful: mercy is key to the",
-      "choices": [
-        "Creed",
-        "Peace",
-        "Kingdom",
-        "market"
+      "type": "multiple_choice",
+      "explanation": "In refusing to forgive, our hearts close and become impervious to the Father’s merciful love.",
+      "refs": [
+        "CCC 2840"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Merciful”?",
-      "choices": [
-        "Rom 6:3-4",
-        "Mk 13:33-37",
-        "Mt 5:7",
-        "Ex 20:8-11"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

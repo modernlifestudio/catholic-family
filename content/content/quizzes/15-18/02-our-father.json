@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Our Father: who taught the Our Father?",
+      "prompt": "Tertullian called the Lord’s Prayer “the summary of the whole ___”.",
       "choices": [
-        "David",
-        "Moses",
-        "Jesus",
-        "Peter"
+        "Gospel",
+        "Liturgy",
+        "Law",
+        "Creed"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Our Father: 'Hallowed' means:",
-      "choices": [
-        "a talent",
-        "a mood",
-        "holy / honored as holy",
-        "a preference"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lord’s Prayer is called the summary of the whole Gospel because it gathers what Jesus taught into one prayer.",
+      "refs": [
+        "CCC 2761",
+        "Matthew 6:9-13"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

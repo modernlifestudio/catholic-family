@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Virtue of Charity: greatest theological virtue is",
+      "prompt": "Paul calls charity the greatest virtue. Why?",
       "choices": [
-        "wrath",
-        "envy",
-        "charity",
-        "pride"
+        "It is the easiest",
+        "It is the oldest",
+        "It is the form of all the virtues, binding them together",
+        "It replaces faith"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Virtue of Charity: love God and neighbor as",
-      "choices": [
-        "enemy to crush",
-        "tool",
-        "yourself",
-        "object"
+      "type": "multiple_choice",
+      "explanation": "Charity animates and inspires all the other virtues; it is the bond of perfection.",
+      "refs": [
+        "CCC 1827",
+        "Colossians 3:14"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Virtue of Charity”?",
-      "choices": [
-        "Ps 100",
-        "1 Cor 13:13",
-        "Mt 25:41-46",
-        "Gal 5:22-23"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

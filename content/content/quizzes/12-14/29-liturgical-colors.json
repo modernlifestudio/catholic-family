@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Colors: violet is often used in",
+      "prompt": "Which colour is used in Ordinary Time?",
       "choices": [
-        "Advent and Lent",
-        "a symbol with no further meaning",
-        "only weddings",
-        "only beach days"
+        "Red",
+        "White",
+        "Purple",
+        "Green"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Green is used in Ordinary Time.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "7th Commandment: you shall not",
-      "choices": [
-        "hope",
-        "pray",
-        "steal",
-        "love"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "7th Commandment: justice respects others",
-      "choices": [
-        "a mood",
-        "right to lie",
-        "property",
-        "right to hate"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “7th Commandment”?",
       "choices": [
         "Eph 5:25-27",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the seventh commandment require when something has been stolen?",
+      "choices": [
+        "A prayer only",
+        "Only an apology",
+        "Restitution: giving back what was taken",
+        "Nothing if not caught"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Justice requires reparation, the restitution of stolen goods to their owner.",
+      "refs": [
+        "CCC 2412"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

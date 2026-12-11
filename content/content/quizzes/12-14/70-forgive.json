@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Forgive Injuries: forgiveness is taught in the",
-      "choices": [
-        "Our Father",
-        "nothing",
-        "a symbol with no further meaning",
-        "weather report"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Forgive Injuries: forgiveness needs Gods",
-      "choices": [
-        "pride",
-        "revenge",
-        "grace",
-        "a mood"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Forgive Injuries”?",
       "choices": [
         "Mt 6:14-15",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Jesus told Peter to forgive how many times?",
+      "choices": [
+        "Once",
+        "Three times",
+        "Seventy times seven: always",
+        "Seven times only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus answers Peter: not seven times, but seventy times seven.",
+      "refs": [
+        "Matthew 18:21-22"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

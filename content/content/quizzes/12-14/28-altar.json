@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church Building: the altar is where we celebrate the",
+      "prompt": "What is the tabernacle for?",
       "choices": [
-        "birthday party only",
-        "sleep",
-        "Eucharist",
-        "Peace"
+        "Storing books",
+        "Hanging coats",
+        "Collecting money",
+        "Keeping the Blessed Sacrament with honour, for the sick and for adoration"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The tabernacle was first meant for reserving the Eucharist worthily so it could be brought to the sick.",
+      "refs": [
+        "CCC 1379"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

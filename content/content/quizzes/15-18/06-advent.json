@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Advent: advent prepares us for:",
+      "prompt": "Which prophet’s voice does the Church hear most in Advent, foretelling “a voice crying in the wilderness”?",
       "choices": [
-        "optional for Catholics",
-        "the Father alone",
-        "Christmas and Christ's return",
-        "a symbol with no further meaning"
+        "Amos",
+        "Isaiah",
+        "Daniel",
+        "Jonah"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Advent: gaudete Sunday is the ____ Sunday of Advent.",
-      "choices": [
-        "First",
-        "Second",
-        "Third",
-        "Fourth"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Isaiah’s prophecy of the voice in the wilderness is fulfilled in John the Baptist, who prepares the way of the Lord.",
+      "refs": [
+        "Isaiah 40:3",
+        "Mark 1:2-3"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

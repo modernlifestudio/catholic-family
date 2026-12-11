@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "3rd Commandment: keep holy the",
+      "prompt": "Besides Mass, how does the Church ask us to keep Sunday?",
       "choices": [
-        "Lords Day",
-        "Monday only",
-        "party night",
-        "a symbol with no further meaning"
+        "By rest from unnecessary work and time for family, prayer and charity",
+        "By working extra",
+        "By staying silent all day",
+        "By shopping"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "3rd Commandment: sunday Mass binds Catholics who are",
-      "choices": [
-        "a talent",
-        "always asleep",
-        "able",
-        "a mood"
+      "type": "multiple_choice",
+      "explanation": "On Sundays the faithful refrain from work that hinders worship, joy, works of mercy and rest.",
+      "refs": [
+        "CCC 2185"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “3rd Commandment”?",
-      "choices": [
-        "Mt 19:4-6",
-        "Mt 28:1-10",
-        "Ex 20:8-11",
-        "Jn 17:21"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

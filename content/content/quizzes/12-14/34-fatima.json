@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fatima: our Lady of Fatima asked for",
+      "prompt": "How does the Church classify apparitions like Fatima?",
       "choices": [
-        "more candy",
-        "silence forever",
-        "prayer and conversion",
-        "less Mass"
+        "A new Creed",
+        "Private revelations, which do not add to the deposit of faith",
+        "Required beliefs for all",
+        "New Scripture"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Private revelations help us live the faith more fully in a certain period; they do not belong to the deposit of faith.",
+      "refs": [
+        "CCC 67"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

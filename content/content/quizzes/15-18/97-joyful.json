@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Joyful Mysteries: first Joyful Mystery is the",
+      "prompt": "At the Annunciation, how did Mary respond to God’s plan?",
       "choices": [
-        "Crucifixion",
-        "Annunciation",
-        "Ascension",
-        "Pentecost"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Joyful Mysteries: joyful Mysteries focus on Christs early life with",
-      "choices": [
-        "Mary",
-        "Peace",
-        "Pilate",
-        "Herod only"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Joyful Mysteries”?",
-      "choices": [
-        "Ex 20:2-5",
-        "2 Mc 12:46",
-        "Lk 1:26-38",
-        "Mt 28:1-10"
+        "“Choose someone else”",
+        "She said nothing",
+        "“Let it be to me according to your word”",
+        "“I will think about it”"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Mary gave her consent in faith: the obedience of faith.",
+      "refs": [
+        "CCC 494",
+        "Luke 1:38"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Our Father: who taught the Our Father?",
+      "prompt": "Who gave the Church the Our Father?",
       "choices": [
-        "David",
-        "Peter",
-        "Jesus",
-        "Moses"
+        "The first Pope",
+        "Saint Paul",
+        "Saint Augustine",
+        "Jesus himself, when the disciples asked him how to pray"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Our Father: 'Hallowed' means:",
-      "choices": [
-        "a mood",
-        "a preference",
-        "holy / honored as holy",
-        "a talent"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lord’s Prayer comes from Jesus, who taught it to his disciples when they asked, “Lord, teach us to pray.”",
+      "refs": [
+        "CCC 2759",
+        "Luke 11:1-4"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

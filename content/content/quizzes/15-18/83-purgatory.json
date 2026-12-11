@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Purgatory: purification for those who die in Gods",
+      "prompt": "How is purgatory entirely different from the punishment of the damned?",
       "choices": [
-        "rejection of God",
-        "despair",
-        "hatred",
-        "grace"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Purgatory: help holy souls by",
-      "choices": [
-        "prayer and Masses",
-        "mocking",
-        "ignoring",
-        "forgetting"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Purgatory”?",
-      "choices": [
-        "Ex 20:7",
-        "Heb 9:27",
-        "1 Cor 3:15",
-        "Heb 12:1"
+        "It lasts forever",
+        "It is not different",
+        "It is purification for those already assured of salvation",
+        "It is chosen by the living"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The Church calls this final purification purgatory; it is entirely different from the punishment of the damned.",
+      "refs": [
+        "CCC 1031"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

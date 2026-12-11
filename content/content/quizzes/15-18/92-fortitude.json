@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fortitude: fortitude gives firmness in",
+      "prompt": "How can fortitude go as far as the ultimate witness?",
       "choices": [
-        "quitting",
-        "comfort only",
-        "complaining",
-        "difficulties"
+        "It cannot",
+        "By avoiding risk",
+        "By hiding faith",
+        "It enables one to renounce and sacrifice even one’s life for a just cause"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Fortitude: martyrs show fortitude for",
-      "choices": [
-        "wealth",
-        "hobbies",
-        "Christ",
-        "Peace"
+      "type": "multiple_choice",
+      "explanation": "Fortitude enables one to conquer fear, even of death, and to face trials and persecutions.",
+      "refs": [
+        "CCC 1808"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Fortitude”?",
-      "choices": [
-        "Jn 16:33",
-        "Jas 5:14-15",
-        "Mic 6:8",
-        "2 Mc 12:46"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

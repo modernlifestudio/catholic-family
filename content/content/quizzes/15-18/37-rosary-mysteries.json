@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Rosary Mysteries: the Joyful Mysteries include the",
+      "prompt": "Why is the Rosary centred on Christ even though most of its words are Hail Marys?",
       "choices": [
-        "Pentecost only",
-        "none",
-        "Crucifixion only",
-        "Annunciation"
+        "Each decade contemplates a mystery of Christ’s life with Mary",
+        "Because it is said in church",
+        "It is not centred on Christ",
+        "Because the Our Father is first"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "In the Rosary we contemplate Christ’s mysteries through Mary’s eyes.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

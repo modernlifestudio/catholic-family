@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church is One: the Church is one in Lord, faith, and",
-      "choices": [
-        "nation",
-        "Peace",
-        "dialect",
-        "Baptism"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Church is One: jesus prayed that His followers be",
-      "choices": [
-        "rich",
-        "hidden",
-        "one",
-        "famous"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Church is One”?",
       "choices": [
         "Jn 14:2-3",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What keeps the Church one?",
+      "choices": [
+        "Charity, the profession of one faith, common worship and apostolic succession",
+        "One language",
+        "One country",
+        "One building"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The bonds of unity are charity, profession of one faith, common celebration of worship and apostolic succession.",
+      "refs": [
+        "CCC 815"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

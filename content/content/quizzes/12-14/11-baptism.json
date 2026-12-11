@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism: baptism makes us:",
+      "prompt": "Baptism is called the gateway to what?",
       "choices": [
-        "a mood",
-        "angels",
-        "members of the Church / children of God",
-        "a talent"
+        "Membership of a club",
+        "Adulthood",
+        "Priesthood only",
+        "Life in the Spirit and the other sacraments"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Baptism: the ordinary minister of Baptism is a:",
-      "choices": [
-        "a mood",
-        "bishop, priest, or deacon",
-        "a talent",
-        "teacher"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Baptism is the basis of the whole Christian life, the gateway to life in the Spirit and the door to the other sacraments.",
+      "refs": [
+        "CCC 1213",
+        "John 3:5"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

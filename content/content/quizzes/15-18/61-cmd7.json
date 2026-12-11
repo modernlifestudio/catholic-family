@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "7th Commandment: you shall not",
+      "prompt": "Why can cheating in exams or wasting an employer’s time fall under the seventh commandment?",
       "choices": [
-        "love",
-        "hope",
-        "steal",
-        "pray"
+        "Because of school rules",
+        "Only stealing objects counts",
+        "Any form of unjustly taking or keeping another’s goods is against justice",
+        "It cannot"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "7th Commandment: justice respects others",
-      "choices": [
-        "property",
-        "right to lie",
-        "right to hate",
-        "a mood"
+      "type": "multiple_choice",
+      "explanation": "The seventh commandment forbids unjustly taking or keeping goods of another and unjust practices such as fraud.",
+      "refs": [
+        "CCC 2409"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “7th Commandment”?",
-      "choices": [
-        "Mt 25:41-46",
-        "Jn 14:2-3",
-        "Mt 5:3",
-        "Ex 20:15"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

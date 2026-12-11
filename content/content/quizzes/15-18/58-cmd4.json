@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "4th Commandment: honor your father and",
+      "prompt": "What do grown children owe their parents as they age?",
       "choices": [
-        "screens",
-        "money",
-        "enemies",
-        "mother"
+        "Nothing",
+        "Material and moral support in old age, illness, loneliness or distress",
+        "Obedience in everything forever",
+        "Money only"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "4th Commandment: also respect lawful",
-      "choices": [
-        "lying",
-        "chaos",
-        "cruelty",
-        "authority"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Grown children should give their parents material and moral support in old age and in times of illness.",
+      "refs": [
+        "CCC 2218"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “4th Commandment”?",
-      "choices": [
-        "Rev 12:1",
-        "Ex 20:13",
-        "Ex 20:12",
-        "1 Cor 15:3-4"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

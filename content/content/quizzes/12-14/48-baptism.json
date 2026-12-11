@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism Effects: baptism makes us",
-      "choices": [
-        "rich",
-        "a mood",
-        "automatic popes",
-        "children of God"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Baptism Effects: baptism joins us to",
-      "choices": [
-        "Christ and the Church",
-        "a team",
-        "a symbol with no further meaning",
-        "a club"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Baptism Effects”?",
       "choices": [
         "Ex 20:13",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which two principal effects does Baptism have?",
+      "choices": [
+        "Knowledge of all Scripture",
+        "Fame and success",
+        "Purification from sins and new birth in the Holy Spirit",
+        "Wealth and health"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "By Baptism all sins are forgiven, and we are born again in the Spirit.",
+      "refs": [
+        "CCC 1262",
+        "Acts 2:38"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

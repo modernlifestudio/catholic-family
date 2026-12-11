@@ -1,27 +1,28 @@
 /**
- * The people's short spoken parts, as printed in the English Roman Missal used in parishes.
- * Only the short responses are given; longer texts (Gloria, Creed) point to the parish missalette.
+ * What to do at each step, as gentle cues. The people's parts are not printed here: families join the
+ * parish response from the missalette or the people around them. Where a response comes from Scripture,
+ * the public-domain Douay-Rheims verse is given with its reference.
  */
 export const RESPONSES: Record<string, string[]> = {
-  greeting: ['Priest: The Lord be with you.', 'All: And with your spirit.'],
-  penitential: ['Lord, have mercy.', 'Christ, have mercy.', 'Lord, have mercy.'],
-  gloria: ['Sing or say the Gloria together (it is in the parish missalette).'],
-  collect: ['All: Amen.'],
-  'first-reading': ['Reader: The word of the Lord.', 'All: Thanks be to God.'],
+  greeting: ['Answer the priest’s greeting with the parish response.'],
+  penitential: ['Join the response for mercy. Kyrie eleison means “Lord, have mercy”.'],
+  gloria: ['Sing or say the Gloria from the missalette. It begins with the angels’ song: “Glory to God in the highest; and on earth peace to men of good will.” (Luke 2:14)'],
+  collect: ['Answer “Amen” with everyone.'],
+  'first-reading': ['Listen. At the end, give the parish response of thanks.'],
   psalm: ['Repeat the response line after the cantor.'],
-  'second-reading': ['Reader: The word of the Lord.', 'All: Thanks be to God.'],
-  acclamation: ['Sing the Gospel acclamation with everyone.'],
-  gospel: ['Priest: The Lord be with you.', 'All: And with your spirit.', 'All: Glory to you, O Lord.', 'At the end: Praise to you, Lord Jesus Christ.'],
-  creed: ['Say the Creed together (it is in the parish missalette).'],
-  faithful: ['All: Lord, hear our prayer.'],
-  offertory: ['All: Blessed be God for ever.'],
-  'eucharistic-prayer': ['Priest: Lift up your hearts.', 'All: We lift them up to the Lord.', 'Priest: Let us give thanks to the Lord our God.', 'All: It is right and just.', 'At the end, all sing: Amen.'],
-  'our-father': ['All: For the kingdom, the power and the glory are yours now and for ever.'],
-  peace: ['Priest: The peace of the Lord be with you always.', 'All: And with your spirit.'],
-  lamb: ['Lamb of God, you take away the sins of the world, have mercy on us.', '… grant us peace.'],
-  communion: ['All: Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.', 'Receiving: Amen.'],
-  'after-communion': ['All: Amen.'],
-  blessing: ['All: Amen.', 'Priest: Go forth, the Mass is ended.', 'All: Thanks be to God.'],
+  'second-reading': ['Listen. At the end, give the parish response of thanks.'],
+  acclamation: ['Stand and sing the Gospel acclamation with everyone.'],
+  gospel: ['Answer the greeting, then trace the three small crosses as the Gospel is announced.', 'At the end, join the parish response praising Christ.'],
+  creed: ['Say the Creed with everyone from the missalette.'],
+  faithful: ['After each intention, join the parish response.'],
+  offertory: ['If the prayers are said aloud, join the response from the missalette.'],
+  'eucharistic-prayer': ['Join the dialogue that begins “Lift up your hearts” (see Lamentations 3:41) from the missalette.', 'At the end, everyone sings the Great Amen.'],
+  'our-father': ['Pray the Our Father together: “Our Father, who art in heaven, hallowed be thy name …” (Matthew 6:9-13)'],
+  peace: ['Answer the priest’s wish of peace with the parish response, then offer peace to those near you.'],
+  lamb: ['Sing the Lamb of God with everyone. It echoes John the Baptist: “Behold the Lamb of God, behold him who taketh away the sin of the world.” (John 1:29)'],
+  communion: ['Before Communion we pray with the centurion’s humble words: “Lord, I am not worthy that thou shouldst enter under my roof: but only say the word …” (Matthew 8:8, Douay-Rheims). Use the parish wording.', 'Receiving: answer “Amen”.'],
+  'after-communion': ['Answer “Amen” with everyone.'],
+  blessing: ['Make the Sign of the Cross and answer “Amen”.', 'At the dismissal, give the parish response of thanks.'],
 };
 
 /** Which "Why do we do that?" decoder moments belong to each Mass step. */
@@ -36,3 +37,20 @@ export const STEP_DECODER: Record<string, string[]> = {
   offertory: ['gifts'],
   'eucharistic-prayer': ['sanctus', 'kneel', 'amen'],
 };
+
+/** Missal texts that must not be printed (checked by a test). */
+export const MISSAL_ONLY_PHRASES = [
+  'And with your spirit',
+  'Lord, I am not worthy that you should enter',
+  'It is right and just',
+  'We lift them up to the Lord',
+  'Glory to you, O Lord',
+  'Praise to you, Lord Jesus Christ',
+  'Lord, hear our prayer',
+  'Blessed be God for ever',
+  'For the kingdom, the power and the glory are yours',
+  'Go forth, the Mass is ended',
+  'The Lord be with you',
+  'The peace of the Lord be with you always',
+  'you take away the sins of the world',
+];

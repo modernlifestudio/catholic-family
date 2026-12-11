@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confession: after confession we do the",
+      "prompt": "Why does the Church recommend confessing everyday faults, even when not required?",
       "choices": [
-        "ignoring",
-        "penance",
-        "racing",
-        "a mood"
+        "It is only for priests",
+        "It replaces prayer",
+        "It helps form conscience, fight evil tendencies and grow in the Spirit",
+        "It earns rewards"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Regular confession of venial sins helps us form our conscience and progress in the life of the Spirit.",
+      "refs": [
+        "CCC 1458"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Communion of Saints: saints in heaven ____ for us.",
+      "prompt": "The communion of saints joins which three states of the Church?",
       "choices": [
-        "a mood",
-        "intercede / pray",
-        "a talent",
-        "a preference"
+        "Bishops, priests and deacons",
+        "Children, parents and grandparents",
+        "Pilgrims on earth, those being purified, and the blessed in heaven",
+        "Europe, Africa and Asia"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Communion of Saints: all Saints Day is:",
-      "choices": [
-        "Aug 1",
-        "Nov 1",
-        "a symbol with no further meaning",
-        "Dec 25"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church on earth, those being purified and those in glory are joined in one communion.",
+      "refs": [
+        "CCC 954",
+        "Hebrews 12:1"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

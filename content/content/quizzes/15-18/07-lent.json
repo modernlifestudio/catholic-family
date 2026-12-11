@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent: lent's three pillars include prayer, fasting, and:",
+      "prompt": "Why are the seasons and days of penance, like Lent, especially suited to the Church’s life?",
       "choices": [
-        "a preference",
-        "a mood",
-        "a talent",
-        "almsgiving"
+        "They replace the sacraments",
+        "They are times to earn points with God",
+        "They are only for monks",
+        "They are intense moments of conversion and spiritual exercise"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Lent: ash Wednesday begins:",
-      "choices": [
-        "Ordinary Time",
-        "Easter",
-        "Advent",
-        "Lent"
+      "type": "multiple_choice",
+      "explanation": "Lent and each Friday are particularly suited to penitential practices, pilgrimages, voluntary self-denial and fraternal sharing.",
+      "refs": [
+        "CCC 1438"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

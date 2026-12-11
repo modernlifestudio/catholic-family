@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Advent: advent prepares us for:",
+      "prompt": "Advent looks forward to two comings of Christ. Which two?",
       "choices": [
-        "optional for Catholics",
-        "Christmas and Christ's return",
-        "the Father alone",
-        "a symbol with no further meaning"
+        "Palm Sunday and Easter",
+        "His birth at Christmas and his coming in glory at the end of time",
+        "Pentecost and the Ascension",
+        "His Baptism and the Transfiguration"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Advent: gaudete Sunday is the ____ Sunday of Advent.",
-      "choices": [
-        "First",
-        "Third",
-        "Fourth",
-        "Second"
+      "type": "multiple_choice",
+      "explanation": "In Advent the Church relives the long wait for the Messiah and renews her longing for his second coming.",
+      "refs": [
+        "CCC 524",
+        "Isaiah 40:3"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

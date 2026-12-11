@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism: baptism makes us:",
+      "prompt": "Why can Baptism never be repeated?",
       "choices": [
-        "members of the Church / children of God",
-        "a mood",
-        "angels",
-        "a talent"
+        "It wears off over time",
+        "It is too expensive",
+        "Only bishops can repeat it",
+        "It seals the Christian with an indelible spiritual mark"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Baptism: the ordinary minister of Baptism is a:",
-      "choices": [
-        "bishop, priest, or deacon",
-        "teacher",
-        "a mood",
-        "a talent"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Baptism imprints an indelible spiritual mark (character) of belonging to Christ, so it cannot be repeated.",
+      "refs": [
+        "CCC 1272"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

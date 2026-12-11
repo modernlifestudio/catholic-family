@@ -293,7 +293,8 @@ test('age packs, games, and saint marks are not the same activity', () => {
   assert.ok(youngQuiz.questions.length > 0);
   assert.doesNotMatch(teenQuiz.questions[0].prompt, /classmate|challenged on/);
   assert.doesNotMatch(workbook.questions[0].prompt, /Exam question|Study note/);
-  assert.equal(teenQuiz.questions[0].choices[teenQuiz.questions[0].answer_index], 'Three');
+  // Wave 3: teen questions are written for teens, not copied from the younger bands.
+  assert.ok(!youngQuiz.questions.some((q: { prompt: string }) => q.prompt === teenQuiz.questions[0].prompt));
   assert.doesNotMatch(JSON.stringify(teenQuiz.questions), /joked|donut|coffee|moon/i);
   assert.match(virtueScene('15-18', 'Gentleness / Meekness').prompt, /group/);
   assert.match(virtueScene('2-4', 'Gentleness / Meekness').prompt, /toy/);

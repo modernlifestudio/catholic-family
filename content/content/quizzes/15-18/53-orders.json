@@ -6,37 +6,47 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Orders: holy Orders configures a man to Christ the",
+      "prompt": "In whose person does the ordained priest act in the sacraments?",
       "choices": [
-        "celebrity",
-        "hobbyist",
-        "athlete",
-        "Priest"
+        "In the name of the state",
+        "In the person of Christ the Head",
+        "In his own name only",
+        "In the name of the parish council"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Through the ordained ministry Christ himself is present to his Church as Head of his Body.",
+      "refs": [
+        "CCC 1548"
+      ],
+      "difficulty": 3,
+      "wave3": true
     },
     {
-      "prompt": "Holy Orders: degrees include bishop, priest, and",
-      "choices": [
-        "mayor",
-        "chef",
-        "deacon",
-        "pilot"
+      "prompt": "Match each degree of Holy Orders.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Holy Orders has three degrees: episcopate, presbyterate and diaconate.",
+      "refs": [
+        "CCC 1554"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Holy Orders”?",
-      "choices": [
-        "Lk 4:16-21",
-        "Jn 13:1-15",
-        "Heb 12:1",
-        "Heb 5:1-4"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true,
+      "pairs": [
+        [
+          "Bishop",
+          "Fullness of the sacrament; successor of the Apostles"
+        ],
+        [
+          "Priest",
+          "Co-worker of the bishop; celebrates the Eucharist"
+        ],
+        [
+          "Deacon",
+          "Ordained for service"
+        ]
+      ]
     }
   ],
   "puzzle": null,

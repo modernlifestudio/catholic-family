@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Welcome the Stranger: welcoming strangers is",
+      "prompt": "What does the same teaching ask of immigrants?",
       "choices": [
-        "exclusion",
-        "fear",
-        "pride",
-        "mercy"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Welcome the Stranger: hospitality shows Gods",
-      "choices": [
-        "anger only",
-        "absence",
-        "welcome",
-        "a mood"
+        "Nothing",
+        "To give up their faith",
+        "To respect the heritage and laws of the country that receives them",
+        "To stay separate"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Welcome the Stranger”?",
-      "choices": [
-        "Mk 1:1",
-        "Gal 5:22-23",
-        "Mt 25:35",
-        "Jn 17:21"
+      "type": "multiple_choice",
+      "explanation": "Immigrants are to respect with gratitude the heritage of the receiving country and obey its laws.",
+      "refs": [
+        "CCC 2241"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

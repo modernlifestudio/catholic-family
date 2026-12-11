@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Communion of Saints: unites Church on earth and in",
+      "prompt": "Why do Catholics ask the saints to pray for them?",
       "choices": [
-        "a mood",
-        "heaven",
-        "leagues",
-        "schools only"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Communion of Saints: we ask saints to",
-      "choices": [
-        "be worshipped as God",
-        "intercede",
-        "replace Jesus",
-        "do magic"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Communion of Saints”?",
-      "choices": [
-        "Jn 14:2-3",
-        "Mt 28:1-10",
-        "Jas 5:14-15",
-        "Heb 12:1"
+        "It is superstition",
+        "Saints can be bought",
+        "Saints replace God",
+        "Being close to Christ, the saints intercede for us and share our care for one another"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The saints do not cease to intercede for us; their fraternal concern helps our weakness.",
+      "refs": [
+        "CCC 956"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

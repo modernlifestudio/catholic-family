@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgical Year B: in Year B, Sundays often feature the Gospel of:",
+      "prompt": "What is the centre from which the whole liturgical year radiates?",
       "choices": [
-        "only John always",
-        "Matthew",
-        "Thomas",
-        "Mark"
+        "Ordinary Time",
+        "The feast of Christ the King",
+        "Christmas Day",
+        "The Easter Triduum"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Liturgical Year B: our app year begins Advent:",
-      "choices": [
-        "2010",
-        "2030",
-        "2025",
-        "2026"
+      "type": "multiple_choice",
+      "explanation": "Beginning with the Easter Triduum as its source of light, the new age of the Resurrection fills the whole liturgical year.",
+      "refs": [
+        "CCC 1168"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

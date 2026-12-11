@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Pentecost: spirit came upon the",
+      "prompt": "At Pentecost the Holy Trinity is fully revealed. What does the Spirit open for those who believe?",
       "choices": [
-        "army",
-        "market",
-        "Peace",
-        "Apostles"
+        "Political power",
+        "Secret knowledge for a few",
+        "Wealth",
+        "Communion with the Holy Trinity"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Pentecost: pentecost color is often",
-      "choices": [
-        "none",
-        "violet only",
-        "red",
-        "black only"
+      "type": "multiple_choice",
+      "explanation": "On that day the Holy Trinity is fully revealed, and the Kingdom is open to those who believe.",
+      "refs": [
+        "CCC 732"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Pentecost”?",
-      "choices": [
-        "Mt 28:19",
-        "Mt 19:4-6",
-        "Acts 2:1-11",
-        "Jn 6:51"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Prudence: prudence discerns the true",
-      "choices": [
-        "lie",
-        "a mood",
-        "good",
-        "sinful shortcut"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Prudence: prudence is a",
-      "choices": [
-        "a mood",
-        "sin",
-        "accident",
-        "cardinal virtue"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Prudence”?",
       "choices": [
         "Mt 5:3",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Prudence is called the “charioteer of the virtues”. Why?",
+      "choices": [
+        "It guides the other virtues by setting rule and measure",
+        "It is fast",
+        "It decides nothing",
+        "It is for drivers"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Prudence guides the other virtues by setting rule and measure; it disposes practical reason to discern our true good.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

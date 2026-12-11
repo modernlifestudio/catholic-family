@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "8th Commandment: do not bear false",
-      "choices": [
-        "flowers",
-        "witness",
-        "songs",
-        "gifts"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "8th Commandment: truthfulness builds",
-      "choices": [
-        "trust",
-        "a mood",
-        "trees only",
-        "nothing"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “8th Commandment”?",
       "choices": [
         "Ex 20:16",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is a lie?",
+      "choices": [
+        "Keeping a secret",
+        "Telling a story",
+        "Speaking a falsehood with the intention of deceiving",
+        "Making a mistake"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "To lie is to speak or act against the truth in order to lead someone into error.",
+      "refs": [
+        "CCC 2483"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Pope: the Pope is the Bishop of",
+      "prompt": "The Pope is called the perpetual and visible source and foundation of what?",
       "choices": [
-        "Rome",
-        "Paris",
-        "Peace",
-        "London"
+        "The Bible’s text",
+        "The unity of the bishops and of the whole company of the faithful",
+        "The Church’s wealth",
+        "Every national government"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "As successor of Peter, the Roman Pontiff is the visible source and foundation of unity.",
+      "refs": [
+        "CCC 882"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

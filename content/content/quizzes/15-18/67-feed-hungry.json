@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Feed the Hungry: feeding hungry is a corporal work of",
+      "prompt": "Why does asking for “our” daily bread commit us to the hungry?",
       "choices": [
-        "magic",
-        "mercy",
-        "music",
-        "a mood"
+        "Prayer for bread is also a responsibility towards our brothers and sisters in need",
+        "It does not",
+        "Because bread is cheap",
+        "Only the rich can help"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Feed the Hungry: done to the least is done to",
-      "choices": [
-        "no one",
-        "self only",
-        "Jesus",
-        "Peace"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The drama of hunger in the world calls Christians who pray sincerely to exercise responsibility towards their brethren.",
+      "refs": [
+        "CCC 2831"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Feed the Hungry”?",
-      "choices": [
-        "Ex 20:7",
-        "Mt 6:9-13",
-        "Mt 25:35",
-        "Ps 100"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Pope: the Pope is the Bishop of",
+      "prompt": "Jesus called Simon “Peter”. What does the name mean?",
       "choices": [
-        "London",
-        "Rome",
-        "Peace",
-        "Paris"
+        "Shepherd",
+        "Fisher",
+        "Rock",
+        "Servant"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus made Simon, whom he named Peter (“rock”), the visible foundation of his Church.",
+      "refs": [
+        "CCC 881",
+        "Matthew 16:18"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

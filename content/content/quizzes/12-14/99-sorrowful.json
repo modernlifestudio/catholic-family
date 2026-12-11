@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Sorrowful Mysteries: includes Agony in the",
-      "choices": [
-        "Garden",
-        "market",
-        "desert only",
-        "Peace"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Sorrowful Mysteries: meditate on Christs",
-      "choices": [
-        "Passion",
-        "Creed",
-        "census",
-        "Peace"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Sorrowful Mysteries”?",
       "choices": [
         "Rom 6:3-4",
@@ -37,6 +15,43 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which is the first Sorrowful Mystery?",
+      "choices": [
+        "The Carrying of the Cross",
+        "The Agony in the Garden",
+        "The Scourging",
+        "The Crucifixion"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The first Sorrowful Mystery is Jesus’ prayer and agony in Gethsemane.",
+      "refs": [
+        "CCC 612",
+        "Luke 22:39-46"
+      ],
+      "difficulty": 2,
+      "wave3": true
+    },
+    {
+      "prompt": "Put the Sorrowful Mysteries in order.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The Sorrowful Mysteries follow Jesus’ Passion.",
+      "refs": [
+        "CCC 612"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "order": [
+        "The Agony in the Garden",
+        "The Scourging at the Pillar",
+        "The Crowning with Thorns",
+        "The Carrying of the Cross",
+        "The Crucifixion"
+      ]
     }
   ],
   "puzzle": null,

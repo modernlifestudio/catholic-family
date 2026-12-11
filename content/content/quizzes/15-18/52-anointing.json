@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Anointing of the Sick: anointing is for the seriously",
+      "prompt": "What is a first grace of the Anointing of the Sick?",
       "choices": [
-        "late",
-        "ill",
-        "bored",
-        "snacky"
+        "Guaranteed cure",
+        "Strength, peace and courage to overcome the difficulties of illness",
+        "Freedom from death",
+        "Forgiveness of future sins"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Anointing of the Sick: it can bring peace, strength, and sometimes",
-      "choices": [
-        "healing",
-        "a talent",
-        "guaranteed riches",
-        "a mood"
+      "type": "multiple_choice",
+      "explanation": "The first grace is strengthening, peace and courage to bear illness and old age.",
+      "refs": [
+        "CCC 1520"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Anointing of the Sick”?",
-      "choices": [
-        "Jas 5:14-15",
-        "Ti 2:11-12",
-        "Rev 12:1",
-        "Lk 1:28"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "8th Commandment: do not bear false",
+      "prompt": "What is detraction?",
       "choices": [
-        "gifts",
-        "songs",
-        "flowers",
-        "witness"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "8th Commandment: truthfulness builds",
-      "choices": [
-        "nothing",
-        "a mood",
-        "trust",
-        "trees only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “8th Commandment”?",
-      "choices": [
-        "Ex 20:16",
-        "Ps 100",
-        "Mt 1:20-21",
-        "Ps 95"
+        "Disclosing another’s faults to people who did not know them, without valid reason",
+        "Praising someone",
+        "Keeping a promise",
+        "Telling a lie about someone"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Detraction reveals another’s real faults without a valid reason; calumny spreads falsehoods.",
+      "refs": [
+        "CCC 2477"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

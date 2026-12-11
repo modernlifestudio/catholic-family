@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Parts of the Mass: the two main parts of the Mass are Liturgy of the ____ and Liturgy of the ____.",
+      "prompt": "What are the two great parts of the Mass?",
       "choices": [
-        "Word / Eucharist",
-        "the Father alone",
-        "a symbol with no further meaning",
-        "optional for Catholics"
+        "The Liturgy of the Word and the Liturgy of the Eucharist",
+        "The Gloria and the Creed",
+        "The entrance and the dismissal",
+        "The homily and the collection"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Parts of the Mass: we stand for the reading of the:",
-      "choices": [
-        "Creed",
-        "Peace",
-        "weather report",
-        "Gospel"
+      "type": "multiple_choice",
+      "explanation": "The Mass has two great parts that form one single act of worship.",
+      "refs": [
+        "CCC 1346",
+        "GIRM 28"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

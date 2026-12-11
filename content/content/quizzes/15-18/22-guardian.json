@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Guardian Angel: angel of God is a prayer to",
+      "prompt": "What does the word “angel” name?",
       "choices": [
-        "my guardian angel",
-        "a celebrity",
-        "the weather",
-        "a ghost"
+        "A dead person in heaven",
+        "Their nature: a ghost",
+        "A kind of human",
+        "Their office: a messenger"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "“Angel” is the name of their office, not of their nature: they are spirits, and messengers.",
+      "refs": [
+        "CCC 329"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

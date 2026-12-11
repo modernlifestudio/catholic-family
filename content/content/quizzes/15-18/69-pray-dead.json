@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Pray for the Dead: praying for the dead is a spiritual work of",
+      "prompt": "Which prayer above all does the Church offer for the dead?",
       "choices": [
-        "fear",
-        "a mood",
-        "mercy",
-        "waste"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Pray for the Dead: offer Masses for the",
-      "choices": [
-        "invented",
-        "guessed",
-        "faithful departed",
-        "withheld"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Pray for the Dead”?",
-      "choices": [
-        "Ex 20:8-11",
-        "Mt 25:41-46",
-        "Rev 12:1",
-        "2 Mc 12:46"
+        "A horoscope",
+        "A secret ritual",
+        "None",
+        "The Eucharistic sacrifice"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The Church commends the dead, offering the Eucharistic sacrifice for them, as well as alms and works of penance.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

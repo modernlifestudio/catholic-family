@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Divine Mercy: divine Mercy Sunday is the",
+      "prompt": "In the Gospel, Jesus shows God’s mercy to sinners. Which parable is a clear example?",
       "choices": [
-        "First Sunday of Advent",
-        "Second Sunday of Easter",
-        "a symbol with no further meaning",
-        "optional for Catholics"
+        "The Sower",
+        "The Mustard Seed",
+        "The Prodigal Son",
+        "The Talents"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Gospel is the revelation in Jesus Christ of God’s mercy to sinners, as in the parable of the Prodigal Son.",
+      "refs": [
+        "CCC 1846",
+        "Luke 15:11-32"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

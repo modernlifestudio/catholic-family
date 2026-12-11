@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent Pillars: lent pillars: prayer, fasting, and",
-      "choices": [
-        "sleep",
-        "a mood",
-        "complaining",
-        "almsgiving"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Lent Pillars: ash Wednesday begins",
-      "choices": [
-        "OT only",
-        "Christmas",
-        "Pentecost",
-        "Lent"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Lent Pillars”?",
       "choices": [
         "Acts 2:1-11",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which three practices does the Church highlight for Lent?",
+      "choices": [
+        "Singing, dancing and feasting",
+        "Prayer, fasting and almsgiving",
+        "Travel, rest and shopping",
+        "Silence, study and sport"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Scripture and the Fathers insist above all on three forms of penance: fasting, prayer and almsgiving.",
+      "refs": [
+        "CCC 1434",
+        "Matthew 6:1-18"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

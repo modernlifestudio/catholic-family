@@ -15,6 +15,36 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Match each colour to when it is worn.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "The colours help us see the season at a glance.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "pairs": [
+        [
+          "Green",
+          "Ordinary Time"
+        ],
+        [
+          "Purple",
+          "Advent and Lent"
+        ],
+        [
+          "White",
+          "Christmas and Easter"
+        ],
+        [
+          "Red",
+          "Pentecost and martyrs"
+        ]
+      ]
     }
   ],
   "scripture_refs": [],

@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Corporal Mercy: visiting the sick is a work of mercy that is",
+      "prompt": "Why is giving alms to the poor called a work of justice as well as charity?",
       "choices": [
-        "a mood",
-        "corporal",
-        "impossible",
-        "forbidden"
+        "Because it is tax-free",
+        "Because the law forces it",
+        "Because it brings good luck",
+        "What we give to the poor is in a sense theirs by right; it is also pleasing to God"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Giving alms to the poor is one of the chief witnesses to fraternal charity; it is also a work of justice pleasing to God.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

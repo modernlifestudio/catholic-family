@@ -1,7 +1,9 @@
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Image, Pressable, View } from 'react-native';
-import { AppText, Button, Card, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
+import { AppText, Button, Card, Chip, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
+import { GAME_LEVELS, GAME_PACKS, LEVEL_LABELS, PACK_LABELS, matchCount, memoryPairs, orderCount, packSaints, type GameLevel, type GamePack } from '../../logic/gameDecks';
+import { bumpRotation, loadRotation } from '../../state/gameRotation';
 import { bibleStories, discussions, planSource, quizzes, resolveCycle, saints, virtueLessons } from '../../content/catalog';
 import {
   MASS_PARTS,
@@ -34,7 +36,22 @@ export default function GameScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
   const { ageBand, childId, isPremium, family, markTask } = useFamily();
   const [round, setRound] = useState(0);
-  const seed = seedFrom(`${kind}:${childId}:${ageBand}:${family?.previewDate ?? localIso()}:${round}`);
+  const [rotation, setRotation] = useState(0);
+  const [level, setLevel] = useState<GameLevel>('standard');
+  const [pack, setPack] = useState<GamePack>('all');
+  const rotationKey = `${kind}:${childId}`;
+  useEffect(() => {
+    void loadRotation(rotationKey).then(setRotation);
+  }, [rotationKey]);
+  const seed = seedFrom(`${kind}:${childId}:${ageBand}:${family?.previewDate ?? localIso()}:${round}:${rotation}:${level}:${pack}`);
+  const deckOptions: DeckOptions = {
+    level,
+    pack,
+    setLevel,
+    setPack,
+    onNewDeck: () => void bumpRotation(rotationKey).then(setRotation),
+    month: Number((family?.previewDate ?? localIso()).slice(5, 7)),
+  };
   const rng = useMemo(() => mulberry32(seed), [seed]);
 
   if (!kind) return null;
@@ -47,9 +64,9 @@ export default function GameScreen() {
   }
 
   if (kind === 'who-am-i') return <Who key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
-  if (kind === 'memory') return <Memory key={seed} rng={rng} age={ageBand} />;
-  if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title={kind === 'bible' ? 'Bible quiz' : 'Bible story order'} />;
-  if (kind === 'match') return <Match key={seed} rng={rng} age={ageBand} />;
+  if (kind === 'memory') return <Memory key={seed} rng={rng} age={ageBand} options={deckOptions} />;
+  if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title={kind === 'bible' ? 'Bible quiz' : 'Bible story order'} options={deckOptions} />;
+  if (kind === 'match') return <Match key={seed} rng={rng} age={ageBand} options={deckOptions} />;
   if (kind === 'puzzle') return <FaithPuzzle key={seed} rng={rng} onNext={() => setRound(round + 1)} />;
   if (kind === 'colouring') {
     if (ageBand === '12-14' || ageBand === '15-18') {
@@ -77,6 +94,35 @@ export default function GameScreen() {
     <Screen back title="Game">
       <EmptyState title="Unknown game" body="Choose a game from the Games tab." />
     </Screen>
+  );
+}
+
+type DeckOptions = {
+  level: GameLevel;
+  pack: GamePack;
+  setLevel: (level: GameLevel) => void;
+  setPack: (pack: GamePack) => void;
+  onNewDeck: () => void;
+  month: number;
+};
+
+/** Calm choices: size of the board and which saints. No timers, scores or streaks. */
+function DeckBar({ options, packs }: { options: DeckOptions; packs: boolean }) {
+  return (
+    <View style={{ gap: 8 }}>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        {GAME_LEVELS.map((level) => (
+          <Chip key={level} label={LEVEL_LABELS[level]} selected={options.level === level} onPress={() => options.setLevel(level)} />
+        ))}
+      </View>
+      {packs ? (
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+          {GAME_PACKS.map((pack) => (
+            <Chip key={pack} label={PACK_LABELS[pack]} selected={options.pack === pack} onPress={() => options.setPack(pack)} />
+          ))}
+        </View>
+      ) : null}
+    </View>
   );
 }
 
@@ -108,8 +154,9 @@ function Who({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: ()
   );
 }
 
-function Memory({ rng, age }: { rng: () => number; age: string }) {
-  const deck = useMemo(() => memoryDeck(saints, age === '2-4' || age === '5-7' ? 3 : 6, rng), [rng, age]);
+function Memory({ rng, age, options }: { rng: () => number; age: AgeBand; options: DeckOptions }) {
+  const pairs = memoryPairs(age, options.level);
+  const deck = useMemo(() => memoryDeck(packSaints(saints, options.pack, options.month, pairs), pairs, rng), [rng, pairs, options.pack, options.month]);
   const [up, setUp] = useState<string[]>([]);
   const [known, setKnown] = useState<string[]>([]);
   const flip = (card: MemoryCard) => {
@@ -130,6 +177,7 @@ function Memory({ rng, age }: { rng: () => number; age: string }) {
   return (
     <Screen back title="Memory cards" kicker="Name and patronage">
       <AppText variant="small">Turn two cards. Match a saint’s name with a care they are known for.</AppText>
+      <DeckBar options={options} packs />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {deck.map((card) => {
           const open = up.includes(card.key) || known.includes(card.pairId);
@@ -159,12 +207,13 @@ function Memory({ rng, age }: { rng: () => number; age: string }) {
         })}
       </View>
       {won ? <AppText variant="heading">All pairs found.</AppText> : null}
+      <Button label="New deck" tone="secondary" onPress={options.onNewDeck} />
     </Screen>
   );
 }
 
-function Order({ rng, age, title = 'Bible story order' }: { rng: () => number; age: string; title?: string }) {
-  const count = age === '2-4' ? 3 : 4;
+function Order({ rng, age, title = 'Bible story order', options }: { rng: () => number; age: AgeBand; title?: string; options: DeckOptions }) {
+  const count = orderCount(age, options.level);
   const stories = bibleStories.filter((story) => story.kind === 'bible-story' && story.ageGroup === age);
   const round = useMemo(() => orderRound(stories, count, rng), [stories, count, rng]);
   const [items, setItems] = useState(round?.items ?? []);
@@ -186,6 +235,7 @@ function Order({ rng, age, title = 'Bible story order' }: { rng: () => number; a
   return (
     <Screen back title={title} kicker="From the Bible stories">
       <AppText>{round.prompt}</AppText>
+      <DeckBar options={options} packs={false} />
       {items.map((item, index) => (
         <Card key={item.id}>
           <AppText variant="heading">
@@ -208,13 +258,14 @@ function Order({ rng, age, title = 'Bible story order' }: { rng: () => number; a
         }
       />
       {message ? <AppText>{message}</AppText> : null}
+      <Button label="New stories" tone="secondary" onPress={options.onNewDeck} />
     </Screen>
   );
 }
 
-function Match({ rng, age }: { rng: () => number; age: string }) {
-  const count = age === '2-4' ? 3 : 4;
-  const pairs = useMemo(() => matchRound(saints, count, rng), [rng, count]);
+function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options: DeckOptions }) {
+  const count = matchCount(age, options.level);
+  const pairs = useMemo(() => matchRound(packSaints(saints, options.pack, options.month, count), count, rng), [rng, count, options.pack, options.month]);
   const patrons = useMemo(() => shuffle(pairs.map((pair) => pair.patronage), rng), [pairs, rng]);
   const [left, setLeft] = useState<string | null>(null);
   const [done, setDone] = useState<string[]>([]);
@@ -232,6 +283,7 @@ function Match({ rng, age }: { rng: () => number; age: string }) {
     <Screen back title="Saints Match" kicker="Names and patronage">
       <Image source={art.saints} accessibilityLabel="Saints matching cards" style={{ width: '100%', height: 150, borderRadius: 22 }} resizeMode="cover" />
       <AppText>Tap a saint, then the care they are known for.</AppText>
+      <DeckBar options={options} packs />
       <View style={{ flexDirection: 'row', gap: 10 }}>
         <View style={{ flex: 1, gap: 8 }}>
           {pairs.map((pair) => {

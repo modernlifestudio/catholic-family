@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Sacred Triduum: triduum includes Thursday, Friday, and",
-      "choices": [
-        "Ash Wednesday",
-        "a symbol with no further meaning",
-        "Easter Vigil",
-        "Pentecost only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Sacred Triduum: holy Thursday recalls the",
-      "choices": [
-        "Last Supper",
-        "harvest",
-        "census",
-        "a symbol with no further meaning"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Sacred Triduum”?",
       "choices": [
         "Mk 13:33-37",
@@ -37,6 +15,41 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which three days form the Easter Triduum?",
+      "choices": [
+        "The three Sundays of Easter",
+        "Holy Thursday evening, Good Friday and Holy Saturday into Easter Sunday",
+        "Monday to Wednesday of Holy Week",
+        "Christmas Eve to St Stephen’s Day"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Triduum runs from the Evening Mass of the Lord’s Supper to Evening Prayer on Easter Sunday.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "difficulty": 2,
+      "wave3": true
+    },
+    {
+      "prompt": "Put the days of the Triduum and Easter in order.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The Triduum runs from the evening of Holy Thursday through Easter Sunday.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "order": [
+        "Holy Thursday: the Lord’s Supper",
+        "Good Friday: the Passion",
+        "Holy Saturday: the Lord rests in the tomb",
+        "Easter Sunday: the Resurrection"
+      ]
     }
   ],
   "puzzle": null,

@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fruits of the Spirit: love, joy, and peace are fruits of the",
+      "prompt": "How many fruits of the Spirit does the Church’s tradition list?",
       "choices": [
-        "Holy Spirit",
-        "Roman Empire",
-        "grocery store only",
-        "a symbol with no further meaning"
+        "Twelve",
+        "Nine",
+        "Seven",
+        "Three"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Church tradition lists twelve fruits of the Spirit.",
+      "refs": [
+        "CCC 1832",
+        "Galatians 5:22-23"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

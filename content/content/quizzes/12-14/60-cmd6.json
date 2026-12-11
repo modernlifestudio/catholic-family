@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "6th Commandment: protects",
-      "choices": [
-        "laziness",
-        "chastity",
-        "a mood",
-        "theft"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "6th Commandment: chastity is for",
-      "choices": [
-        "no one",
-        "monks only",
-        "all states of life",
-        "kids only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “6th Commandment”?",
       "choices": [
         "Ex 20:17",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue does the sixth commandment call everyone to live according to their state of life?",
+      "choices": [
+        "Justice",
+        "Prudence",
+        "Fortitude",
+        "Chastity"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "All the baptised are called to chastity, each according to their state of life.",
+      "refs": [
+        "CCC 2348"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

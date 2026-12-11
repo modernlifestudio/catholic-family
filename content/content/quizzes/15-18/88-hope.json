@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Virtue of Hope: hope trusts eternal",
+      "prompt": "Which two sins go against hope?",
       "choices": [
-        "despair",
-        "revenge",
-        "a mood",
-        "life"
+        "Sloth and gluttony",
+        "Pride and envy",
+        "Lying and theft",
+        "Despair and presumption"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Virtue of Hope: hope is founded on",
-      "choices": [
-        "Peace",
-        "luck",
-        "money",
-        "Christ"
+      "type": "multiple_choice",
+      "explanation": "By despair, man ceases to hope for salvation; by presumption, he expects it without effort or conversion.",
+      "refs": [
+        "CCC 2091",
+        "CCC 2092"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Virtue of Hope”?",
-      "choices": [
-        "Heb 11:1",
-        "Rom 8:24-25",
-        "Mt 5:3",
-        "Mk 14:32-42"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

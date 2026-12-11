@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Works of Mercy: feeding the hungry is a ____ work of mercy.",
+      "prompt": "According to Matthew 25, how does Jesus regard what we do for the least of his brothers and sisters?",
       "choices": [
-        "a talent",
-        "corporal",
-        "optional myth",
-        "a mood"
+        "As optional extras",
+        "As done to him",
+        "As less than prayer",
+        "As a duty only for the rich"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Works of Mercy: praying for the living and the dead is a ____ work of mercy.",
-      "choices": [
-        "spiritual",
-        "athletic",
-        "financial only",
-        "corporal"
+      "type": "multiple_choice",
+      "explanation": "“As you did it to one of the least of these my brethren, you did it to me.”",
+      "refs": [
+        "CCC 2447",
+        "Matthew 25:40"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

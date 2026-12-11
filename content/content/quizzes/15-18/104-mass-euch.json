@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgy of the Eucharist: consecration makes bread and wine",
+      "prompt": "What is the anaphora?",
       "choices": [
-        "symbols only",
-        "plain food",
-        "Christs Body and Blood",
-        "nothing"
+        "The final blessing",
+        "The homily",
+        "The Eucharistic Prayer of thanksgiving and consecration, the heart of the celebration",
+        "The sign of peace"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Liturgy of the Eucharist: amen means",
-      "choices": [
-        "I believe",
-        "a symbol with no further meaning",
-        "the Father alone",
-        "optional for Catholics"
+      "type": "multiple_choice",
+      "explanation": "With the anaphora, the Eucharistic Prayer, we come to the heart and summit of the celebration.",
+      "refs": [
+        "CCC 1352"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Liturgy of the Eucharist”?",
-      "choices": [
-        "Mk 1:1",
-        "Lk 22:19-20",
-        "Mk 13:33-37",
-        "Ex 20:13"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

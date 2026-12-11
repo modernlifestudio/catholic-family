@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Hell: hell is separation from",
+      "prompt": "Does God predestine anyone to go to hell?",
       "choices": [
-        "Creed",
-        "Gloria",
-        "Peace",
-        "God"
+        "It is random",
+        "Only some people",
+        "Yes",
+        "No; it requires a willful turning away from God persisting to the end"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Hell: god respects human",
-      "choices": [
-        "freedom",
-        "chance",
-        "forced love",
-        "a mood"
+      "type": "multiple_choice",
+      "explanation": "God predestines no one to hell; for this, a wilful turning away from God and persistence in it until the end is necessary.",
+      "refs": [
+        "CCC 1037"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Hell”?",
-      "choices": [
-        "Eph 5:25-27",
-        "Heb 11:1",
-        "Mt 25:41-46",
-        "Ex 20:15"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

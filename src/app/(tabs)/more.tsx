@@ -6,8 +6,9 @@ import { AppText, Button, Card, Screen, SectionHeader } from '../../components/u
 import { useParentGate } from '../../features/ParentGate';
 import { useT } from '../../i18n/useT';
 import { useFamily } from '../../state/FamilyContext';
+import type { AgeBand } from '../../content/types';
 
-type Row = { title: string; body?: string; href: string; parent?: boolean; testID?: string };
+type Row = { title: string; body?: string; href: string; parent?: boolean; testID?: string; bands?: AgeBand[] };
 
 const PRAYER_ROWS: Row[] = [
   { title: 'Prayer book', body: 'Prayers for every need, with Listen', href: '/prayer-book' },
@@ -15,6 +16,9 @@ const PRAYER_ROWS: Row[] = [
   { title: 'Calendar and Holy Days', body: 'The Church year 2026–2032', href: '/holy-days' },
   { title: 'Our special dates', body: 'Baptism days, patron saints, people we remember', href: '/personal-dates' },
   { title: 'Our sanctuary', body: 'A quiet light for each day we pray', href: '/sanctuary' },
+  { title: 'Whose turn?', body: 'Fair turns to lead family prayer', href: '/turn-taker' },
+  { title: 'Getting ready for Confession', body: 'A gentle, private examination of conscience', href: '/examen', bands: ['8-11', '12-14', '15-18'] },
+  { title: 'Quiet Room', body: 'Worry, vocation and hope', href: '/quiet-room', bands: ['12-14', '15-18'] },
   { title: 'Answered prayers', body: 'Family intentions and the Year of Grace', href: '/capsule' },
 ];
 
@@ -39,7 +43,7 @@ const GROWN_UP_ROWS: Row[] = [
 ];
 
 export default function MoreScreen() {
-  const { family } = useFamily();
+  const { family, ageBand } = useFamily();
   const { requireParent } = useParentGate();
   const t = useT();
   if (!family) return null;
@@ -48,7 +52,7 @@ export default function MoreScreen() {
     router.push(row.href as never);
   };
   const list = (rows: Row[]) =>
-    rows.map((row) =>
+    rows.filter((row) => !row.bands || row.bands.includes(ageBand)).map((row) =>
       row.body ? (
         <Card key={row.href} onPress={() => void open(row)}>
           <AppText variant="heading">{row.title}</AppText>

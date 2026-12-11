@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "6th Commandment: protects",
+      "prompt": "How does the Church describe chastity?",
       "choices": [
-        "laziness",
-        "theft",
-        "a mood",
-        "chastity"
+        "Avoiding all friendships",
+        "A list of things you cannot do",
+        "Only for priests",
+        "The successful integration of sexuality within the person, leading to inner unity"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "6th Commandment: chastity is for",
-      "choices": [
-        "all states of life",
-        "no one",
-        "monks only",
-        "kids only"
+      "type": "multiple_choice",
+      "explanation": "Chastity means the integration of sexuality within the person and thus the inner unity of man.",
+      "refs": [
+        "CCC 2337"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “6th Commandment”?",
-      "choices": [
-        "Acts 2:1-11",
-        "Jn 6:51",
-        "Ex 20:14",
-        "Jn 17:21"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

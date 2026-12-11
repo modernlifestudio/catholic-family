@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Forms of Prayer: thanksgiving and praise are forms of",
+      "prompt": "Which form of prayer recognises God for his own sake, not for what he does?",
       "choices": [
-        "a mood",
-        "a talent",
-        "prayer",
-        "a preference"
+        "Intercession",
+        "Petition",
+        "Praise",
+        "Thanksgiving"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Forms of Prayer: highest prayer of the Church is",
-      "choices": [
-        "Creed",
-        "Eucharist",
-        "argument",
-        "Peace"
+      "type": "multiple_choice",
+      "explanation": "Praise lauds God for his own sake and gives him glory quite beyond what he does, simply because he is.",
+      "refs": [
+        "CCC 2639"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Forms of Prayer”?",
-      "choices": [
-        "Ps 95",
-        "Mk 13:33-37",
-        "Eph 5:25-27",
-        "Ex 20:13"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

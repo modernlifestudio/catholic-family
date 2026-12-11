@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Hail Mary: the first words of the Hail Mary come from which angel's greeting?",
+      "prompt": "In the second part of the Hail Mary, what do we ask Mary to do?",
       "choices": [
-        "Uriel",
-        "Gabriel",
-        "Michael",
-        "Raphael"
+        "Replace Christ as mediator",
+        "Forgive our sins herself",
+        "Grant us wishes",
+        "Pray for us now and at the hour of our death"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Hail Mary: mary is Mother of:",
-      "choices": [
-        "the Apostles only",
-        "angels",
-        "God (Jesus)",
-        "no one"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We entrust ourselves to Mary’s prayer, now and at the hour of our death, as Christ’s Mother and ours.",
+      "refs": [
+        "CCC 2677",
+        "John 19:27"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

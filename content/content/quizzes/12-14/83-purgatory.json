@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Purgatory: purification for those who die in Gods",
-      "choices": [
-        "hatred",
-        "despair",
-        "grace",
-        "rejection of God"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Purgatory: help holy souls by",
-      "choices": [
-        "forgetting",
-        "mocking",
-        "ignoring",
-        "prayer and Masses"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Purgatory”?",
       "choices": [
         "Acts 8:14-17",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 3,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is purgatory?",
+      "choices": [
+        "A second chance to choose God",
+        "Hell for a short time",
+        "A place on earth",
+        "A final purification for those who die in God’s friendship but are not yet fully purified"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Those who die in God’s grace but still imperfectly purified undergo purification to enter heaven.",
+      "refs": [
+        "CCC 1030"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

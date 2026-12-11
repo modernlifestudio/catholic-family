@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Temperance: temperance moderates",
+      "prompt": "Which example shows temperance with technology?",
       "choices": [
-        "charity",
-        "prayer",
-        "pleasures",
-        "hope"
+        "Never using any device",
+        "Using devices all night",
+        "Hiding usage from parents",
+        "Choosing limits on screen time so it serves rather than rules us"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Temperance: fasting trains",
-      "choices": [
-        "temperance",
-        "envy",
-        "greed",
-        "hatred"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Temperance ensures the will’s mastery over instincts and keeps desires within honourable limits.",
+      "refs": [
+        "CCC 1809"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Temperance”?",
-      "choices": [
-        "Jn 16:33",
-        "Ti 2:11-12",
-        "Mt 5:7",
-        "Lk 1:28"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

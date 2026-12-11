@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Creation & Stewardship: god created the world and called it:",
+      "prompt": "The seventh commandment includes respect for what?",
       "choices": [
-        "a mistake",
-        "boring",
-        "useless",
-        "good"
+        "Only private property",
+        "Only money",
+        "Only animals",
+        "The integrity of creation"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Creation & Stewardship: care for creation is part of respecting God the:",
-      "choices": [
-        "emperor",
-        "Creator",
-        "inventor of screens only",
-        "Peace"
+      "type": "multiple_choice",
+      "explanation": "The seventh commandment enjoins respect for the integrity of creation.",
+      "refs": [
+        "CCC 2415",
+        "Genesis 2:15"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

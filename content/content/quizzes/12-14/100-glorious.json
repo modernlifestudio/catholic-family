@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Glorious Mysteries: first Glorious Mystery is the",
-      "choices": [
-        "Temptation",
-        "Resurrection",
-        "Nativity",
-        "Annunciation"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Glorious Mysteries: fifth is Coronation of",
-      "choices": [
-        "Peace",
-        "Mary",
-        "David without Mary",
-        "no one"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which answer matches the Church’s teaching on Glorious Mysteries?",
       "choices": [
         "Nativity",
@@ -48,6 +26,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Glorious Mystery celebrates Mary being taken body and soul into heaven?",
+      "choices": [
+        "The Assumption",
+        "The Coronation",
+        "Pentecost",
+        "The Ascension"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "At the end of her earthly life Mary was taken up body and soul into heavenly glory.",
+      "refs": [
+        "CCC 966"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -26,6 +26,25 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Put these parts of Mass in order.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Mass begins with gathering, then the Word, then the Eucharist, and ends with the sending out.",
+      "refs": [
+        "CCC 1346"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "order": [
+        "We gather and say sorry",
+        "We listen to the readings",
+        "Bread and wine are offered",
+        "We receive Communion",
+        "We are sent out"
+      ]
     }
   ],
   "puzzle": null,

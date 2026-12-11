@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "10th Commandment: do not covet neighbors",
+      "prompt": "How does the Christian overcome envy?",
       "choices": [
-        "prayers",
-        "goods",
-        "Mass",
-        "virtues"
+        "By having more things",
+        "Through goodwill, humility and rejoicing in others’ good",
+        "By hiding from others",
+        "By competition"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "10th Commandment: envy opposes",
-      "choices": [
-        "candles",
-        "holy water",
-        "charity",
-        "hope as sin"
+      "type": "multiple_choice",
+      "explanation": "The baptised fight envy through good will, by rejoicing at the progress and good of others.",
+      "refs": [
+        "CCC 2540"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “10th Commandment”?",
-      "choices": [
-        "Mt 25:41-46",
-        "Ex 20:16",
-        "Ex 20:17",
-        "Heb 5:1-4"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

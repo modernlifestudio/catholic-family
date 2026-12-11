@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "1st Commandment: worship",
-      "choices": [
-        "self only",
-        "God alone",
-        "money",
-        "celebrities"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "1st Commandment: idolatry replaces God with a",
-      "choices": [
-        "practice",
-        "creature",
-        "a mood",
-        "friendship"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “1st Commandment”?",
       "choices": [
         "1 Cor 15:3-4",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 3,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which sin goes against the first commandment by attributing power to omens or charms?",
+      "choices": [
+        "Superstition",
+        "Theft",
+        "Envy",
+        "Lying"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Superstition departs from the worship we give the true God.",
+      "refs": [
+        "CCC 2111"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

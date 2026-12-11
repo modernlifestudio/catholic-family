@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Poor in Spirit: poor in spirit trusts God over",
-      "choices": [
-        "sharing",
-        "breathing",
-        "riches",
-        "prayer"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Poor in Spirit: beatitudes are central to Jesus",
-      "choices": [
-        "a talent",
-        "teaching",
-        "a mood",
-        "silence"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Poor in Spirit”?",
       "choices": [
         "Mt 5:3",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does “poor in spirit” mean?",
+      "choices": [
+        "Being sad",
+        "Having no money",
+        "Relying on God rather than on possessions or pride",
+        "Never owning anything"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus calls blessed those who are poor in spirit, who depend on God.",
+      "refs": [
+        "CCC 2546",
+        "Matthew 5:3"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

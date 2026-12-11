@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Anointing of the Sick: anointing is for the seriously",
-      "choices": [
-        "ill",
-        "snacky",
-        "late",
-        "bored"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Anointing of the Sick: it can bring peace, strength, and sometimes",
-      "choices": [
-        "guaranteed riches",
-        "a mood",
-        "healing",
-        "a talent"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Anointing of the Sick”?",
       "choices": [
         "Jas 5:14-15",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Who may receive the Anointing of the Sick?",
+      "choices": [
+        "Any of the faithful in danger from sickness or old age",
+        "Only the dying",
+        "Only children",
+        "Only priests"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "As soon as anyone begins to be in danger of death from sickness or old age, it is fitting to receive this sacrament.",
+      "refs": [
+        "CCC 1514",
+        "James 5:14"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

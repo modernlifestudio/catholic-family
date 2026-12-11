@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Christ the King: christ the King ends the",
+      "prompt": "How did Jesus describe his kingship to Pilate?",
       "choices": [
-        "liturgical year",
-        "Bible",
-        "a mood",
-        "rosary"
+        "“My kingship is not of this world”",
+        "“My kingdom is Jerusalem”",
+        "“I have no kingdom”",
+        "“I am a king like Caesar”"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Jesus says his kingship is not of this world; he came to bear witness to the truth.",
+      "refs": [
+        "John 18:36-37"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Works of Mercy: feeding the hungry is a ____ work of mercy.",
+      "prompt": "What are the works of mercy?",
       "choices": [
-        "a mood",
-        "a talent",
-        "optional myth",
-        "corporal"
+        "Charitable actions by which we help our neighbour in bodily and spiritual needs",
+        "Prayers before Mass",
+        "Penances given in Confession",
+        "Rules for fasting"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Works of Mercy: praying for the living and the dead is a ____ work of mercy.",
-      "choices": [
-        "financial only",
-        "athletic",
-        "corporal",
-        "spiritual"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The works of mercy are charitable actions that come to the aid of our neighbour.",
+      "refs": [
+        "CCC 2447",
+        "Matthew 25:31-46"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

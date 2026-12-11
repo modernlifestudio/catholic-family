@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church is Apostolic: apostolic means built on the",
+      "prompt": "Who are the successors of the Apostles?",
       "choices": [
-        "Apostles",
-        "inventors",
-        "emperors",
-        "athletes"
+        "The bishops, in communion with the successor of Peter",
+        "Theologians",
+        "Kings",
+        "All the baptised in the same way"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Church is Apostolic: bishops succeed the",
-      "choices": [
-        "pharaohs",
-        "Senate",
-        "Olympians",
-        "Apostles"
+      "type": "multiple_choice",
+      "explanation": "The bishops succeed the Apostles as pastors of the Church, in communion with the Pope.",
+      "refs": [
+        "CCC 861",
+        "CCC 862"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Church is Apostolic”?",
-      "choices": [
-        "Mt 5:3",
-        "Ps 100",
-        "Eph 2:20",
-        "Ex 20:15"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

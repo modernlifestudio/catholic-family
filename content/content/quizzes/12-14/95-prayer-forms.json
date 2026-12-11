@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Forms of Prayer: thanksgiving and praise are forms of",
-      "choices": [
-        "a mood",
-        "a preference",
-        "prayer",
-        "a talent"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Forms of Prayer: highest prayer of the Church is",
-      "choices": [
-        "Creed",
-        "Eucharist",
-        "argument",
-        "Peace"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Forms of Prayer”?",
       "choices": [
         "Ps 95",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which is a basic form of prayer named by the Catechism?",
+      "choices": [
+        "Ordering",
+        "Complaining",
+        "Thanksgiving",
+        "Bargaining"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Blessing and adoration, petition, intercession, thanksgiving and praise are the basic forms of prayer.",
+      "refs": [
+        "CCC 2626",
+        "CCC 2638"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

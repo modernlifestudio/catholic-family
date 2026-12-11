@@ -6,48 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgy of the Word: we hear",
+      "prompt": "In the readings at Mass, who is speaking to his people?",
       "choices": [
-        "optional for Catholics",
-        "a symbol with no further meaning",
-        "the Father alone",
-        "Sacred Scripture"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Liturgy of the Word: we stand for the",
-      "choices": [
-        "Gloria",
-        "Creed",
-        "Gospel",
-        "Peace"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which answer matches the Church’s teaching on Liturgy of the Word?",
-      "choices": [
-        "optional for Catholics",
-        "Sacred Scripture",
-        "the Father alone",
-        "a symbol with no further meaning"
+        "Only the reader",
+        "God himself, in his word",
+        "Only the priest",
+        "The parish council"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Liturgy of the Word”?",
-      "choices": [
-        "Heb 5:1-4",
-        "Lk 4:16-21",
-        "Mt 25:41-46",
-        "Jas 5:14-15"
+      "type": "multiple_choice",
+      "explanation": "When the Scriptures are read in the Church, God himself speaks to his people.",
+      "refs": [
+        "GIRM 55",
+        "Nehemiah 8:8"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

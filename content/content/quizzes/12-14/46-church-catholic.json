@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church is Catholic: catholic means",
-      "choices": [
-        "temporary",
-        "tiny",
-        "universal",
-        "secret"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Church is Catholic: the Church is sent to all",
-      "choices": [
-        "one city",
-        "nations",
-        "animals",
-        "buildings"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Church is Catholic”?",
       "choices": [
         "Mt 28:19",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does “catholic” mean?",
+      "choices": [
+        "Old",
+        "Universal, in the sense of “according to the totality”",
+        "Roman",
+        "Strict"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The word catholic means universal, in the sense of according to the totality or in keeping with the whole.",
+      "refs": [
+        "CCC 830"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

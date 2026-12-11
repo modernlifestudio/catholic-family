@@ -1,4 +1,5 @@
 import type { AgeBand } from '../content/types';
+import { PAGES_WAVE3 } from './pages2';
 import { BACKGROUND, circle, cross, ellipse, poly, rect, ring, rrect, star } from './shapes';
 
 /** A colouring region: one tap fills it. Regions are drawn in order, so later ones sit on top. */
@@ -8,7 +9,7 @@ export type ColouringPage = { id: string; title: string; theme: 'mass' | 'sacram
 
 const bg = (label = 'Background'): Region => ({ id: 'background', label, d: BACKGROUND });
 
-export const PAGES: ColouringPage[] = [
+const PAGES_WAVE2: ColouringPage[] = [
   {
     id: 'chalice-host',
     title: 'Chalice and Host',
@@ -255,6 +256,28 @@ export const PAGES: ColouringPage[] = [
     ],
   },
 ];
+
+export const PAGES: ColouringPage[] = [...PAGES_WAVE2, ...PAGES_WAVE3];
+
+export const CATEGORIES = ['At Mass', 'Saints', 'Sacraments', 'Liturgical Seasons', 'Scripture Stories', 'Marian & Symbols'] as const;
+export type Category = (typeof CATEGORIES)[number];
+
+const CATEGORY_OF: Record<string, Category> = {
+  'chalice-host': 'At Mass', 'stained-glass-cross': 'At Mass', 'sanctuary-lamp': 'At Mass', 'church-bell': 'At Mass', altar: 'At Mass', missal: 'At Mass', cruets: 'At Mass', thurible: 'At Mass', 'processional-cross': 'At Mass',
+  'good-shepherd': 'Saints', angel: 'Saints', 'st-francis-birds': 'Saints', 'sacred-heart': 'Saints',
+  rosary: 'Sacraments', 'baptismal-font': 'Sacraments', 'wedding-rings': 'Sacraments', confirmation: 'Sacraments', 'holy-oils': 'Sacraments', keys: 'Sacraments',
+  nativity: 'Liturgical Seasons', 'easter-lily': 'Liturgical Seasons', 'advent-wreath': 'Liturgical Seasons', 'palm-branch': 'Liturgical Seasons', epiphany: 'Liturgical Seasons', 'ash-wednesday': 'Liturgical Seasons', 'empty-tomb': 'Liturgical Seasons', 'pentecost-flames': 'Liturgical Seasons', 'christmas-star': 'Liturgical Seasons',
+  'dove-of-peace': 'Scripture Stories', 'noahs-ark': 'Scripture Stories', jonah: 'Scripture Stories', 'loaves-fishes': 'Scripture Stories', 'burning-bush': 'Scripture Stories', 'fishing-boat': 'Scripture Stories', 'david-goliath': 'Scripture Stories',
+  'star-of-the-sea': 'Marian & Symbols', 'crown-of-stars': 'Marian & Symbols', 'rose-for-mary': 'Marian & Symbols', 'anchor-of-hope': 'Marian & Symbols', 'chi-rho': 'Marian & Symbols', ichthys: 'Marian & Symbols', 'lamb-of-god': 'Marian & Symbols',
+};
+
+export function categoryOf(page: ColouringPage): Category {
+  return CATEGORY_OF[page.id] ?? 'Marian & Symbols';
+}
+
+export function pagesByCategory(): { category: Category; pages: ColouringPage[] }[] {
+  return CATEGORIES.map((category) => ({ category, pages: PAGES.filter((p) => categoryOf(p) === category) })).filter((g) => g.pages.length > 0);
+}
 
 /** Calm, church-safe colours. */
 export const QUIET_PALETTE = ['#C9A45C', '#E9D8A6', '#B23A3A', '#D58AA6', '#6B4C8A', '#3B5B92', '#7FA6C9', '#3E7A52', '#A3C49A', '#8C6A32', '#F4EFE4', '#5A4E66'] as const;

@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Reconciliation: in Confession we tell sins to the priest who acts in the person of:",
+      "prompt": "What is the “sacramental seal” in Confession?",
       "choices": [
-        "Creed",
-        "Gloria",
-        "Christ",
-        "Peace"
+        "A promise never to sin again",
+        "A wax seal on a letter",
+        "The priest is bound to absolute secrecy about the sins confessed",
+        "A written record kept by the parish"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Reconciliation: being sorry for sin because we love God is called:",
-      "choices": [
-        "pride",
-        "envy",
-        "attrition only",
-        "perfect contrition (charity)"
+      "type": "multiple_choice",
+      "explanation": "Every priest who hears confessions is bound, under very severe penalties, to keep absolute secrecy.",
+      "refs": [
+        "CCC 1467"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

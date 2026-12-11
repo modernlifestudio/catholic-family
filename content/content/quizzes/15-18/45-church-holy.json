@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church is Holy: the Church is holy because of",
+      "prompt": "Why does the Church canonise saints?",
       "choices": [
-        "Christ",
-        "angels",
-        "Peace",
-        "our perfection"
+        "To show the power of the Spirit in her and offer models and intercessors",
+        "To raise funds",
+        "To end their prayers",
+        "To make them gods"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Church is Holy: holiness is",
-      "choices": [
-        "a mood",
-        "impossible",
-        "clergy only",
-        "possible by grace"
+      "type": "multiple_choice",
+      "explanation": "By canonising some of the faithful the Church recognises the Spirit of holiness and supports our hope with models and intercessors.",
+      "refs": [
+        "CCC 828"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Church is Holy”?",
-      "choices": [
-        "Jn 16:33",
-        "Eph 5:25-27",
-        "Heb 5:1-4",
-        "Mk 1:1"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

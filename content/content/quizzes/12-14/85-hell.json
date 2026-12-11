@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Hell: hell is separation from",
-      "choices": [
-        "Creed",
-        "God",
-        "Gloria",
-        "Peace"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Hell: god respects human",
-      "choices": [
-        "a mood",
-        "forced love",
-        "chance",
-        "freedom"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Hell”?",
       "choices": [
         "Ps 100",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the chief punishment of hell?",
+      "choices": [
+        "Being forgotten",
+        "Fire alone",
+        "Boredom",
+        "Eternal separation from God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The chief punishment of hell is eternal separation from God, in whom alone we can have life and happiness.",
+      "refs": [
+        "CCC 1035"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

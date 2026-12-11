@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "1st Commandment: worship",
+      "prompt": "What is the first act of the virtue of religion that the first commandment calls for?",
       "choices": [
-        "celebrities",
-        "money",
-        "self only",
-        "God alone"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "1st Commandment: idolatry replaces God with a",
-      "choices": [
-        "creature",
-        "a mood",
-        "friendship",
-        "practice"
+        "Adoration of God",
+        "Almsgiving",
+        "Fasting",
+        "Pilgrimage"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “1st Commandment”?",
-      "choices": [
-        "Lk 1:26-38",
-        "Ex 20:2-5",
-        "Jn 13:1-15",
-        "Jn 20:1-9"
+      "type": "multiple_choice",
+      "explanation": "Adoration is the first act of the virtue of religion: acknowledging God as Creator and Saviour.",
+      "refs": [
+        "CCC 2096"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

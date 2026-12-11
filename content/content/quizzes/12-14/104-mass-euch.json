@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgy of the Eucharist: consecration makes bread and wine",
-      "choices": [
-        "nothing",
-        "Christs Body and Blood",
-        "plain food",
-        "symbols only"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Liturgy of the Eucharist: amen means",
-      "choices": [
-        "the Father alone",
-        "I believe",
-        "a symbol with no further meaning",
-        "optional for Catholics"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Liturgy of the Eucharist”?",
       "choices": [
         "Lk 1:28",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What are the gifts brought to the altar at the presentation of the offerings?",
+      "choices": [
+        "Bread and wine",
+        "Flowers and candles",
+        "Books",
+        "Money only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The bread and wine are brought to the altar; they will be offered by the priest in the name of Christ.",
+      "refs": [
+        "CCC 1350"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

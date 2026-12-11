@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Paschal Mystery: the Paschal Mystery ends with the",
+      "prompt": "Why is the Paschal Mystery at the centre of the Gospel?",
       "choices": [
-        "Resurrection",
-        "Creed",
-        "invention",
-        "Peace"
+        "It is one story among many",
+        "It is the fulfilment of God’s saving plan once for all in Christ",
+        "It is a legend",
+        "It only concerns the past"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Paschal Mystery: we celebrate it especially at",
-      "choices": [
-        "mall",
-        "recess",
-        "Mass",
-        "nap"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Paschal Mystery of Christ’s Cross and Resurrection stands at the centre of the Good News.",
+      "refs": [
+        "CCC 571"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Paschal Mystery”?",
-      "choices": [
-        "Jn 20:22-23",
-        "Heb 12:1",
-        "Mt 6:14-15",
-        "1 Cor 15:3-4"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

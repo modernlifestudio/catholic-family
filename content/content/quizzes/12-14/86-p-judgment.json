@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Particular Judgment: at death we face particular",
-      "choices": [
-        "a talent",
-        "judgment",
-        "void",
-        "a mood"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Particular Judgment: christ is the just",
-      "choices": [
-        "Judge",
-        "myth",
-        "accident",
-        "Peace"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Particular Judgment”?",
       "choices": [
         "Rom 8:24-25",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "When does each person receive the particular judgment?",
+      "choices": [
+        "At age eighteen",
+        "Never",
+        "At the moment of death",
+        "At Baptism"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Each person receives his eternal retribution in his immortal soul at the very moment of death.",
+      "refs": [
+        "CCC 1022"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

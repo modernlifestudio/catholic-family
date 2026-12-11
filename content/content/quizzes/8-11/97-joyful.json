@@ -26,6 +26,25 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Put the Joyful Mysteries in order.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The Joyful Mysteries follow Luke’s account of Jesus’ birth and childhood.",
+      "refs": [
+        "Luke 1:26-2:52"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "order": [
+        "The Annunciation",
+        "The Visitation",
+        "The Nativity",
+        "The Presentation",
+        "The Finding in the Temple"
+      ]
     }
   ],
   "puzzle": {

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Communion of Saints: unites Church on earth and in",
-      "choices": [
-        "a mood",
-        "schools only",
-        "leagues",
-        "heaven"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Communion of Saints: we ask saints to",
-      "choices": [
-        "do magic",
-        "replace Jesus",
-        "be worshipped as God",
-        "intercede"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Communion of Saints”?",
       "choices": [
         "Heb 11:1",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The communion of saints joins which three states of the Church?",
+      "choices": [
+        "Bishops, priests and deacons",
+        "Children, parents and grandparents",
+        "Pilgrims on earth, those being purified, and the blessed in heaven",
+        "Europe, Africa and Asia"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church on earth, those being purified and those in glory are joined in one communion.",
+      "refs": [
+        "CCC 954",
+        "Hebrews 12:1"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "4th Commandment: honor your father and",
-      "choices": [
-        "screens",
-        "enemies",
-        "money",
-        "mother"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "4th Commandment: also respect lawful",
-      "choices": [
-        "cruelty",
-        "authority",
-        "lying",
-        "chaos"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “4th Commandment”?",
       "choices": [
         "Rom 6:3-4",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Besides parents, whom does the fourth commandment ask us to respect?",
+      "choices": [
+        "Nobody else",
+        "Only celebrities",
+        "Those who have legitimate authority for our good",
+        "Only older siblings"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The fourth commandment extends to duties towards teachers, leaders and all who exercise authority.",
+      "refs": [
+        "CCC 2199"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,48 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Year B / Mark: year B Gospels often from",
+      "prompt": "During Year B, which Gospel fills in during summer with the Bread of Life discourse?",
       "choices": [
-        "Mark",
-        "Thomas only",
-        "Peace",
-        "Creed"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Year B / Mark: advent 2026-2027 is Year",
-      "choices": [
-        "Z",
-        "X",
-        "B",
-        "none"
+        "Matthew, chapter 5",
+        "Luke, chapter 15",
+        "John, chapter 6",
+        "Acts, chapter 2"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which answer matches the Church’s teaching on Year B / Mark?",
-      "choices": [
-        "Creed",
-        "Mark",
-        "Peace",
-        "Thomas only"
+      "type": "multiple_choice",
+      "explanation": "Because Mark is the shortest Gospel, several Sundays of Year B read John 6, the Bread of Life discourse.",
+      "refs": [
+        "John 6:35"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Year B / Mark”?",
-      "choices": [
-        "Jn 14:2-3",
-        "Ex 20:16",
-        "Mk 1:1",
-        "Acts 2:1-11"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

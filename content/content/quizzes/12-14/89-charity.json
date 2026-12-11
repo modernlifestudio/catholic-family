@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Virtue of Charity: greatest theological virtue is",
-      "choices": [
-        "wrath",
-        "pride",
-        "envy",
-        "charity"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Virtue of Charity: love God and neighbor as",
-      "choices": [
-        "object",
-        "enemy to crush",
-        "tool",
-        "yourself"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Virtue of Charity”?",
       "choices": [
         "Ti 2:11-12",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is charity?",
+      "choices": [
+        "Giving money only",
+        "The theological virtue by which we love God above all and our neighbour as ourselves",
+        "A feeling",
+        "Being polite"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Charity is the theological virtue by which we love God above all things and our neighbour as ourselves.",
+      "refs": [
+        "CCC 1822",
+        "1 Corinthians 13:13"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,37 +6,54 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Prudence: prudence discerns the true",
+      "prompt": "Which is an example of prudence for a teenager?",
       "choices": [
-        "lie",
-        "sinful shortcut",
-        "a mood",
-        "good"
+        "Never deciding",
+        "Seeking advice before a big decision and thinking about consequences",
+        "Doing what friends say",
+        "Deciding on impulse"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prudence applies moral principles to particular cases and helps overcome doubt about the good to do.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "difficulty": 3,
+      "wave3": true
     },
     {
-      "prompt": "Prudence: prudence is a",
-      "choices": [
-        "sin",
-        "accident",
-        "cardinal virtue",
-        "a mood"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Prudence”?",
-      "choices": [
-        "Mt 7:24",
-        "Ex 20:13",
-        "Mic 6:8",
-        "Lk 1:26-38"
-      ],
+      "prompt": "Match each cardinal virtue to what it does.",
+      "choices": [],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "match",
+      "explanation": "The four cardinal virtues are the hinges of the moral life.",
+      "refs": [
+        "CCC 1806",
+        "CCC 1807",
+        "CCC 1808",
+        "CCC 1809"
+      ],
+      "difficulty": 2,
+      "wave3": true,
+      "pairs": [
+        [
+          "Prudence",
+          "Discerns the true good and how to achieve it"
+        ],
+        [
+          "Justice",
+          "Gives God and neighbour their due"
+        ],
+        [
+          "Fortitude",
+          "Gives firmness in difficulties"
+        ],
+        [
+          "Temperance",
+          "Moderates the attraction of pleasures"
+        ]
+      ]
     }
   ],
   "puzzle": null,

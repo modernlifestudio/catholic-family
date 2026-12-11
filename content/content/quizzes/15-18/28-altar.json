@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church Building: the altar is where we celebrate the",
+      "prompt": "A church building is a house of prayer and an image of what?",
       "choices": [
-        "sleep",
-        "birthday party only",
-        "Eucharist",
-        "Peace"
+        "A museum",
+        "The Father’s house towards which God’s people journey",
+        "A concert hall",
+        "A civic office"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The church is a house of prayer; it also signifies the Father’s house towards which we are journeying.",
+      "refs": [
+        "CCC 1186"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

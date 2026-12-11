@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fortitude: fortitude gives firmness in",
-      "choices": [
-        "quitting",
-        "complaining",
-        "difficulties",
-        "comfort only"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Fortitude: martyrs show fortitude for",
-      "choices": [
-        "Peace",
-        "wealth",
-        "hobbies",
-        "Christ"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Fortitude”?",
       "choices": [
         "Jn 2:1-11",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does fortitude give us?",
+      "choices": [
+        "Freedom from fear of spiders",
+        "Popularity",
+        "Firmness in difficulties and constancy in pursuing the good",
+        "Physical strength"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Fortitude ensures firmness in difficulties and constancy in the pursuit of the good.",
+      "refs": [
+        "CCC 1808"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

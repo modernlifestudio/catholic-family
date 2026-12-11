@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Bible: the first book of the Bible is",
+      "prompt": "Who is the author of Sacred Scripture, according to the Church?",
       "choices": [
-        "Genesis",
-        "Psalms",
-        "Matthew",
-        "Acts"
+        "Only the human authors",
+        "Nobody knows",
+        "God, who inspired the human authors",
+        "The Pope"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God is the author of Sacred Scripture; he inspired the human authors, who are also true authors.",
+      "refs": [
+        "CCC 105",
+        "2 Timothy 3:16"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

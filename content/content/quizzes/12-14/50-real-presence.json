@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Real Presence: after consecration the Eucharist is",
-      "choices": [
-        "only a symbol",
-        "Jesus Body and Blood",
-        "unchanged",
-        "plain bread"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Real Presence: this is called the Real",
-      "choices": [
-        "Peace",
-        "Symbol only",
-        "Guess",
-        "Presence"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Real Presence”?",
       "choices": [
         "Lk 4:16-21",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "In the Eucharist, how is Christ present?",
+      "choices": [
+        "Only as a memory",
+        "Truly, really and substantially, Body, Blood, soul and divinity",
+        "Only in our imagination",
+        "Only on Sundays"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "In the Eucharist the whole Christ is truly, really and substantially contained.",
+      "refs": [
+        "CCC 1374"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

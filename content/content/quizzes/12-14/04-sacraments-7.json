@@ -6,26 +6,50 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Seven Sacraments: how many sacraments are there?",
+      "prompt": "Which group are Anointing of the Sick and Reconciliation part of?",
       "choices": [
-        "5",
-        "3",
-        "7",
-        "12"
+        "Sacraments of healing",
+        "Sacraments of initiation",
+        "Sacraments at the service of communion",
+        "Sacramentals"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Penance and the Anointing of the Sick are the sacraments of healing.",
+      "refs": [
+        "CCC 1421",
+        "James 5:14-15"
+      ],
+      "difficulty": 2,
+      "wave3": true
     },
     {
-      "prompt": "Seven Sacraments: baptism, Confirmation, and Eucharist are sacraments of:",
-      "choices": [
-        "Service",
-        "Initiation",
-        "Healing",
-        "Only for priests"
+      "prompt": "Match each sacrament to its group.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "The sacraments are grouped as initiation, healing, and service of communion.",
+      "refs": [
+        "CCC 1212",
+        "CCC 1421",
+        "CCC 1534"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true,
+      "pairs": [
+        [
+          "Baptism",
+          "Initiation"
+        ],
+        [
+          "Anointing of the Sick",
+          "Healing"
+        ],
+        [
+          "Holy Orders",
+          "Service of communion"
+        ]
+      ]
     }
   ],
   "puzzle": null,

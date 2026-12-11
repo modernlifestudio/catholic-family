@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church is Apostolic: apostolic means built on the",
-      "choices": [
-        "Apostles",
-        "inventors",
-        "athletes",
-        "emperors"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Church is Apostolic: bishops succeed the",
-      "choices": [
-        "Olympians",
-        "Apostles",
-        "Senate",
-        "pharaohs"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Church is Apostolic”?",
       "choices": [
         "Eph 5:25-27",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Why is the Church called apostolic?",
+      "choices": [
+        "She only reads Acts",
+        "The Apostles still live",
+        "She began in Greece",
+        "She is built on the Apostles, keeps their teaching, and is guided by their successors"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Church is apostolic in her foundation, in handing on the Apostles’ teaching, and in being guided by their successors, the bishops.",
+      "refs": [
+        "CCC 857",
+        "Ephesians 2:20"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

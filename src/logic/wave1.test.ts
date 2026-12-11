@@ -123,7 +123,8 @@ test('quizzes: direct questions, no banned templates, schema v2', () => {
     const seen = new Set<string>();
     for (const q of quiz.questions) {
       assert.doesNotMatch(q.prompt, banned, quiz.id);
-      assert.ok(q.answerIndex >= 0 && q.answerIndex < q.choices.length, quiz.id);
+      if (q.pairs?.length || q.order?.length) assert.equal(q.choices.length, 0, quiz.id);
+      else assert.ok(q.answerIndex >= 0 && q.answerIndex < q.choices.length, quiz.id);
       assert.ok(!seen.has(q.prompt.toLowerCase()), quiz.id + ' repeats ' + q.prompt);
       seen.add(q.prompt.toLowerCase());
     }

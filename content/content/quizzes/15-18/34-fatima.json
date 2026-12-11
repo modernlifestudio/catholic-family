@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fatima: our Lady of Fatima asked for",
+      "prompt": "What can a Church-approved private revelation never do?",
       "choices": [
-        "silence forever",
-        "less Mass",
-        "prayer and conversion",
-        "more candy"
+        "Surpass or correct Christ’s definitive Revelation",
+        "Encourage prayer",
+        "Lead to conversion",
+        "Draw people to Mary"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christian faith cannot accept revelations that claim to surpass or correct the Revelation fulfilled in Christ.",
+      "refs": [
+        "CCC 67"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

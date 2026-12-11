@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Church is One: the Church is one in Lord, faith, and",
+      "prompt": "What is the source of the Church’s unity?",
       "choices": [
-        "nation",
-        "Peace",
-        "Baptism",
-        "dialect"
+        "Agreement on everything",
+        "A single culture",
+        "The unity of the Trinity: one God, Father, Son and Spirit",
+        "Good organisation"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Church is One: jesus prayed that His followers be",
-      "choices": [
-        "hidden",
-        "famous",
-        "one",
-        "rich"
+      "type": "multiple_choice",
+      "explanation": "The Church is one because of her source: the unity of the Trinity of Persons in one God.",
+      "refs": [
+        "CCC 813"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Church is One”?",
-      "choices": [
-        "Mt 28:1-10",
-        "Mt 25:41-46",
-        "Rom 6:3-4",
-        "Jn 17:21"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

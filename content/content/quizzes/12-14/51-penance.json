@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Penance: confession needs sorrow, confession, and",
-      "choices": [
-        "penance",
-        "bribe",
-        "forgetting",
-        "hiding"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Penance: priests absolve in the person of",
-      "choices": [
-        "themselves alone",
-        "Christ",
-        "Creed",
-        "Peace"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Penance”?",
       "choices": [
         "Ti 2:11-12",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the “penance” given in Confession for?",
+      "choices": [
+        "To punish forever",
+        "To help repair the harm of sin and re-establish good habits",
+        "To earn forgiveness that was not given",
+        "To embarrass"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Absolution takes away sin, but the penance helps us make satisfaction and recover spiritual health.",
+      "refs": [
+        "CCC 1459"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Heaven: heaven is life with the",
-      "choices": [
-        "money",
-        "a symbol with no further meaning",
-        "Holy Trinity",
-        "optional for Catholics"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Heaven: blessed see God in beatific",
-      "choices": [
-        "vision",
-        "confusion",
-        "argument",
-        "nightmare"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Heaven”?",
       "choices": [
         "Jn 14:2-3",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is heaven?",
+      "choices": [
+        "Perfect life with the Trinity, Mary, the angels and all the blessed",
+        "A cloud kingdom",
+        "Nothing",
+        "A reward of points"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This perfect life with the Most Holy Trinity, this communion of life and love, is called heaven.",
+      "refs": [
+        "CCC 1024"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

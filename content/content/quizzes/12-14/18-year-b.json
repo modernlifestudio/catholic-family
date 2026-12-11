@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgical Year B: in Year B, Sundays often feature the Gospel of:",
+      "prompt": "When does the Church’s liturgical year begin?",
       "choices": [
-        "Thomas",
-        "Mark",
-        "Matthew",
-        "only John always"
+        "The First Sunday of Advent",
+        "Ash Wednesday",
+        "Easter Sunday",
+        "1 January"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Liturgical Year B: our app year begins Advent:",
-      "choices": [
-        "2025",
-        "2030",
-        "2026",
-        "2010"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The liturgical year begins with Advent and unfolds the whole mystery of Christ.",
+      "refs": [
+        "CCC 524"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

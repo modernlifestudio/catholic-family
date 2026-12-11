@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Sacred Heart: the Sacred Heart devotion honors",
+      "prompt": "What does the Sacred Heart of Jesus especially stand for?",
       "choices": [
-        "optional for Catholics",
-        "a symbol with no further meaning",
-        "money",
-        "Jesus' love"
+        "His anger",
+        "The Church’s buildings",
+        "The love with which Jesus loves the Father and every person",
+        "A medical symbol"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ Sacred Heart, pierced by our sins, is the chief sign of his love for the Father and for every human being.",
+      "refs": [
+        "CCC 478",
+        "John 19:34"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

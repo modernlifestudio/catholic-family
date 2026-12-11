@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Spiritual Mercy: instructing the ignorant is a",
+      "prompt": "Which is a spiritual work of mercy?",
       "choices": [
-        "spiritual work of mercy",
-        "crime",
-        "a mood",
-        "a talent"
+        "Feeding the hungry",
+        "Clothing the naked",
+        "Comforting the sorrowful",
+        "Burying the dead"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Instructing, advising, consoling, comforting, forgiving and bearing wrongs patiently are spiritual works of mercy.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

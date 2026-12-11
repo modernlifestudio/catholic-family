@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Beatitudes: blessed are the merciful, for they will be shown",
+      "prompt": "Where do we find Jesus’ Beatitudes?",
       "choices": [
-        "money",
-        "nothing",
-        "a mood",
-        "mercy"
+        "In the Creed",
+        "In the Sermon on the Mount",
+        "In the book of Exodus",
+        "In the letters of Paul only"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Beatitudes are at the heart of Jesus’ preaching in the Sermon on the Mount.",
+      "refs": [
+        "CCC 1716",
+        "Matthew 5:3-12"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Apostles' Creed: i believe in God the Father",
+      "prompt": "Why is the Apostles’ Creed given this name?",
       "choices": [
-        "Nicene only never",
-        "a symbol with no further meaning",
-        "Apostles' Creed",
-        "nothing"
+        "Only Apostles may say it",
+        "It lists the Apostles’ names",
+        "The Apostles wrote it word for word on the same day",
+        "It is a faithful summary of the Apostles’ faith, the ancient baptismal creed of the Church of Rome"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It is rightly held to be a faithful summary of the Apostles’ faith; it is the ancient baptismal symbol of the Church of Rome.",
+      "refs": [
+        "CCC 194"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

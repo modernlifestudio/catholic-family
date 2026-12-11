@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Trinity: how many Persons in the one God?",
+      "prompt": "How does the Church express the Trinity?",
       "choices": [
-        "3",
-        "1",
-        "4",
-        "2"
+        "Two Persons and a force",
+        "One God wearing three masks",
+        "One God in three distinct Persons, each fully God",
+        "Three gods"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Holy Trinity: the third Person is the",
-      "choices": [
-        "Holy Spirit",
-        "angel",
-        "saint",
-        "apostle"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We do not confess three Gods but one God in three Persons; the Persons are really distinct.",
+      "refs": [
+        "CCC 253"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Holy Trinity”?",
-      "choices": [
-        "1 Cor 3:15",
-        "Mt 7:24",
-        "Eph 5:25-27",
-        "Mt 28:19"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Matrimony: marriage serves spouses and",
-      "choices": [
-        "children",
-        "a mood",
-        "a talent",
-        "a preference"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Matrimony: christian marriage is a",
-      "choices": [
-        "club",
-        "a mood",
-        "temp contract",
-        "sacrament"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Matrimony”?",
       "choices": [
         "Mk 1:1",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Who are the ministers of the sacrament of Matrimony in the Latin Church?",
+      "choices": [
+        "The bride and groom themselves",
+        "The priest alone",
+        "The parents",
+        "The witnesses"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "In the Latin Church the spouses, as ministers of Christ’s grace, confer the sacrament on each other.",
+      "refs": [
+        "CCC 1623"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

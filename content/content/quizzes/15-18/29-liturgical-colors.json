@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Colors: violet is often used in",
+      "prompt": "Why is red used on Palm Sunday, Good Friday, Pentecost and the feasts of martyrs?",
       "choices": [
-        "only beach days",
-        "Advent and Lent",
-        "a symbol with no further meaning",
-        "only weddings"
+        "It is the colour of Advent",
+        "It hides stains",
+        "It is the bishop’s favourite",
+        "It recalls the Passion, the fire of the Spirit and the blood of witnesses"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Red is used on Palm Sunday, Good Friday, Pentecost, the Apostles’ and Evangelists’ feasts and celebrations of martyrs.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Parts of the Mass: the two main parts of the Mass are Liturgy of the ____ and Liturgy of the ____.",
+      "prompt": "Why does the Church say the two parts of Mass form “one single act of worship”?",
       "choices": [
-        "optional for Catholics",
-        "a symbol with no further meaning",
-        "Word / Eucharist",
-        "the Father alone"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Parts of the Mass: we stand for the reading of the:",
-      "choices": [
-        "weather report",
-        "Gospel",
-        "Creed",
-        "Peace"
+        "Only one part matters",
+        "The table of God’s word and the table of Christ’s Body nourish us together",
+        "They happen in different buildings",
+        "They were joined by accident"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The Liturgy of the Word and the Liturgy of the Eucharist together form one single act of worship.",
+      "refs": [
+        "CCC 1346",
+        "GIRM 28"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

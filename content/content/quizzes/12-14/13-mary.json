@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mary: we ____ Mary; we ____ God alone.",
+      "prompt": "Why does the Church call Mary Mother of the Church?",
       "choices": [
-        "honor / worship",
-        "worship / honor",
-        "fear / fear",
-        "ignore / forget"
+        "She wrote the Gospels",
+        "Christ gave her as mother to his disciples, and she cares for the Church as a mother",
+        "She was the first Pope",
+        "She founded the parish"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mary: the Immaculate Conception means Mary was:",
-      "choices": [
-        "conceived without original sin",
-        "a mood",
-        "a priest",
-        "an apostle"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "From the Cross Jesus entrusted his disciple to Mary; she is our Mother in the order of grace.",
+      "refs": [
+        "CCC 963",
+        "John 19:26-27"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

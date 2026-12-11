@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "10th Commandment: do not covet neighbors",
-      "choices": [
-        "goods",
-        "virtues",
-        "prayers",
-        "Mass"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "10th Commandment: envy opposes",
-      "choices": [
-        "candles",
-        "hope as sin",
-        "holy water",
-        "charity"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “10th Commandment”?",
       "choices": [
         "Ex 20:17",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which sin does the tenth commandment forbid?",
+      "choices": [
+        "Greed and envy",
+        "Lying",
+        "Murder",
+        "Missing Mass"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The tenth commandment forbids greed and the desire to amass earthly goods without limit, and envy.",
+      "refs": [
+        "CCC 2536",
+        "CCC 2538"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

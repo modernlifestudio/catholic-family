@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Rosary: a decade of the Rosary has how many Hail Marys?",
+      "prompt": "In the Rosary, what are we meant to do while the Hail Marys are prayed?",
       "choices": [
-        "3",
-        "5",
-        "20",
-        "10"
+        "Count as fast as possible",
+        "Think of nothing",
+        "Read a different book",
+        "Meditate on a mystery of Christ’s life"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Rosary: the Rosary helps us meditate on the mysteries of:",
-      "choices": [
-        "Christ's life",
-        "the Father alone",
-        "a symbol with no further meaning",
-        "optional for Catholics"
+      "type": "multiple_choice",
+      "explanation": "Meditation engages thought, imagination, emotion and desire; the Rosary is one of its traditional forms.",
+      "refs": [
+        "CCC 2708"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which answer matches the Church’s teaching on Rosary?",
-      "choices": [
-        "10",
-        "3",
-        "5",
-        "20"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

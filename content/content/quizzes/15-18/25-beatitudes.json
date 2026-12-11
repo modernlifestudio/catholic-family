@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Beatitudes: blessed are the merciful, for they will be shown",
+      "prompt": "The Beatitudes respond to what desire that God has placed in every heart?",
       "choices": [
-        "money",
-        "nothing",
-        "mercy",
-        "a mood"
+        "The desire to win",
+        "The desire for fame",
+        "The natural desire for happiness",
+        "The desire for wealth"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The Beatitudes respond to the natural desire for happiness, which is of divine origin.",
+      "refs": [
+        "CCC 1718"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

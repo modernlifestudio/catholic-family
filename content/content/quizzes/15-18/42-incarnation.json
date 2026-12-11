@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Incarnation: the Son of God became",
+      "prompt": "The Church teaches Jesus is “true God and true man”. What does this rule out?",
       "choices": [
-        "angel",
-        "book",
-        "man",
-        "myth"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Incarnation: jesus is true God and true",
-      "choices": [
-        "spirit only",
-        "prophet only",
-        "man",
-        "creature"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Incarnation”?",
-      "choices": [
-        "Eph 5:25-27",
-        "Jn 1:14",
-        "Ex 20:8-11",
-        "Mk 13:33-37"
+        "That he rose",
+        "That he was part God and part man, or a mixture",
+        "That he loved us",
+        "That he died"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Jesus is not part God and part man, nor a confused mixture; he became truly man while remaining truly God.",
+      "refs": [
+        "CCC 464"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

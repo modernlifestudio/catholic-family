@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Introductory Rites: mass opens with Sign of Cross and often",
-      "choices": [
-        "the Father alone",
-        "optional for Catholics",
-        "Penitential Act",
-        "a symbol with no further meaning"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Introductory Rites: we confess sins before sacred",
-      "choices": [
-        "a mood",
-        "nothing",
-        "mysteries",
-        "a talent"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which answer matches the Church’s teaching on Introductory Rites?",
       "choices": [
         "a symbol with no further meaning",
@@ -48,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the purpose of the opening rites of Mass?",
+      "choices": [
+        "To check attendance",
+        "To read the notices",
+        "To end the week",
+        "To gather us into one people ready to hear God’s word and celebrate the Eucharist"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The opening rites make the faithful a community, ready to listen and to celebrate worthily.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

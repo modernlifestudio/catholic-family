@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Immaculate Conception: mary preserved from",
-      "choices": [
-        "breathing",
-        "loving God",
-        "original sin",
-        "prayer"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Immaculate Conception: dec 8 patronal feast of",
-      "choices": [
-        "United States",
-        "optional for Catholics",
-        "ocean",
-        "a symbol with no further meaning"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Immaculate Conception”?",
       "choices": [
         "1 Cor 3:15",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the Immaculate Conception mean?",
+      "choices": [
+        "Mary never died",
+        "Jesus was conceived without a father",
+        "Mary was preserved from original sin from the first moment of her conception",
+        "Mary was born in a church"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary was preserved immune from all stain of original sin from the first moment of her conception.",
+      "refs": [
+        "CCC 491"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

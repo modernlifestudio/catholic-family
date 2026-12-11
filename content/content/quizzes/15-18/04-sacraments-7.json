@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Seven Sacraments: how many sacraments are there?",
+      "prompt": "Holy Orders and Matrimony are directed first towards what?",
       "choices": [
-        "5",
-        "12",
-        "3",
-        "7"
+        "Private devotion only",
+        "Healing illness",
+        "The salvation of others, building up the People of God",
+        "Christian initiation"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Seven Sacraments: baptism, Confirmation, and Eucharist are sacraments of:",
-      "choices": [
-        "Service",
-        "Healing",
-        "Only for priests",
-        "Initiation"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "These two sacraments are at the service of communion: they serve the salvation of others.",
+      "refs": [
+        "CCC 1534"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

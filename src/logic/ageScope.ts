@@ -11,6 +11,8 @@ export const ROUTE_RULES: Record<string, RouteRule> = {
   compass: { kind: 'bands', bands: TEENS },
   sparring: { kind: 'bands', bands: TEENS },
   decoder: { kind: 'bands', bands: ['5-7', '8-11', '12-14', '15-18'] },
+  examen: { kind: 'bands', bands: ['8-11', '12-14', '15-18'] },
+  'quiet-room': { kind: 'bands', bands: TEENS },
   coach: { kind: 'parent' },
   milestones: { kind: 'parent' },
   assistant: { kind: 'parent' },

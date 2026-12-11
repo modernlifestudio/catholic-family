@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Guardian Angels: guardian angels",
+      "prompt": "Which Psalm promises God “will give his angels charge of you to guard you in all your ways”?",
       "choices": [
-        "replace God",
-        "do homework",
-        "scare only",
-        "guard and guide"
+        "Psalm 23",
+        "Psalm 51",
+        "Psalm 150",
+        "Psalm 91"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Guardian Angels: feast of Guardian Angels",
-      "choices": [
-        "Dec 25 only",
-        "optional for Catholics",
-        "Oct 2",
-        "a symbol with no further meaning"
+      "type": "multiple_choice",
+      "explanation": "Psalm 91 speaks of the angels’ protection.",
+      "refs": [
+        "Psalm 91:11"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Guardian Angels”?",
-      "choices": [
-        "Mk 13:33-37",
-        "Ex 20:17",
-        "Lk 22:19-20",
-        "Mt 18:10"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

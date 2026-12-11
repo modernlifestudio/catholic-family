@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Matrimony: marriage serves spouses and",
+      "prompt": "What are the two ends of marriage?",
       "choices": [
-        "children",
-        "a mood",
-        "a talent",
-        "a preference"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Matrimony: christian marriage is a",
-      "choices": [
-        "club",
-        "sacrament",
-        "a mood",
-        "temp contract"
+        "Only companionship",
+        "The good of the spouses and the procreation and education of children",
+        "Wealth and status",
+        "Only children"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Matrimony”?",
-      "choices": [
-        "Mt 19:4-6",
-        "Jn 1:14",
-        "Jas 5:14-15",
-        "Rom 8:24-25"
+      "type": "multiple_choice",
+      "explanation": "Marriage is ordered to the good of the spouses and to the procreation and education of children.",
+      "refs": [
+        "CCC 1601",
+        "Genesis 2:24"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

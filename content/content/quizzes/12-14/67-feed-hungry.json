@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Feed the Hungry: feeding hungry is a corporal work of",
-      "choices": [
-        "magic",
-        "mercy",
-        "music",
-        "a mood"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Feed the Hungry: done to the least is done to",
-      "choices": [
-        "Peace",
-        "Jesus",
-        "no one",
-        "self only"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Feed the Hungry”?",
       "choices": [
         "Lk 1:43",
@@ -37,6 +15,24 @@
       ],
       "answer_index": 3,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "In the Our Father, which petition asks for what we need each day?",
+      "choices": [
+        "“Deliver us from evil”",
+        "“Give us this day our daily bread”",
+        "“Thy kingdom come”",
+        "“Hallowed be thy name”"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The petition for daily bread asks for all we need, and also unites us with those who go hungry.",
+      "refs": [
+        "CCC 2830",
+        "Matthew 6:11"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

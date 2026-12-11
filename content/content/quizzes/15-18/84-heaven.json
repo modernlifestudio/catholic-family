@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Heaven: heaven is life with the",
+      "prompt": "Heaven is described as the fulfilment of what?",
       "choices": [
-        "money",
-        "optional for Catholics",
-        "Holy Trinity",
-        "a symbol with no further meaning"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Heaven: blessed see God in beatific",
-      "choices": [
-        "vision",
-        "confusion",
-        "argument",
-        "nightmare"
+        "The deepest human longings, the state of supreme and definitive happiness",
+        "Our wish list",
+        "A long holiday",
+        "Earthly success"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Heaven”?",
-      "choices": [
-        "Ex 20:15",
-        "Jn 14:2-3",
-        "Eph 2:20",
-        "Jn 17:21"
+      "type": "multiple_choice",
+      "explanation": "Heaven is the ultimate end and fulfilment of the deepest human longings.",
+      "refs": [
+        "CCC 1024"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

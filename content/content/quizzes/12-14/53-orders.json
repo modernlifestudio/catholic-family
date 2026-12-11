@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Orders: holy Orders configures a man to Christ the",
-      "choices": [
-        "celebrity",
-        "Priest",
-        "athlete",
-        "hobbyist"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Holy Orders: degrees include bishop, priest, and",
-      "choices": [
-        "deacon",
-        "pilot",
-        "mayor",
-        "chef"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “Holy Orders”?",
       "choices": [
         "Mt 1:20-21",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What are the three degrees of the sacrament of Holy Orders?",
+      "choices": [
+        "Bishop, priest (presbyter) and deacon",
+        "Pope, cardinal and bishop",
+        "Priest, sister and brother",
+        "Deacon, reader and server"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Holy Orders has three degrees: episcopate, presbyterate and diaconate.",
+      "refs": [
+        "CCC 1554"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

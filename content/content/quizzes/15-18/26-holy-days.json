@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Holy Days: christmas is a holy day celebrating",
+      "prompt": "Who may transfer a holy day of obligation to a Sunday?",
       "choices": [
-        "optional for Catholics",
-        "the Father alone",
-        "a symbol with no further meaning",
-        "Jesus' birth"
+        "Each family",
+        "Civil governments",
+        "Any parish priest alone",
+        "The conference of bishops, with the approval of the Apostolic See"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Bishops’ conferences may abolish or transfer some holy days to a Sunday, with approval of the Apostolic See.",
+      "refs": [
+        "CCC 2177"
+      ],
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

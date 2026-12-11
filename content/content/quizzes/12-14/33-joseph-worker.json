@@ -6,15 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "St Joseph the Worker: may 1 honors St Joseph as",
+      "prompt": "What does the Church teach about human work?",
       "choices": [
-        "worker",
-        "astronaut",
-        "a mood",
-        "pilot only"
+        "It has no dignity",
+        "It is a duty and a way to share in God’s work of creation",
+        "Only paid work counts",
+        "It is a punishment only"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Human work proceeds from persons created in God’s image; by work we share in the work of creation.",
+      "refs": [
+        "CCC 2427",
+        "Genesis 2:15"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

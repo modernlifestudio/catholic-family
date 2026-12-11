@@ -6,37 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "9th Commandment: guards purity of",
+      "prompt": "What helps protect purity of heart?",
       "choices": [
-        "a mood",
-        "schedules",
-        "heart",
-        "shoes"
+        "Ignoring feelings",
+        "Modesty, which protects the intimate centre of the person",
+        "Never meeting anyone",
+        "Strict rules alone"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "9th Commandment: modesty protects",
-      "choices": [
-        "money",
-        "a mood",
-        "a talent",
-        "persons"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Purity requires modesty, an integral part of temperance, which guards the intimate centre of the person.",
+      "refs": [
+        "CCC 2521"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “9th Commandment”?",
-      "choices": [
-        "Mt 1:20-21",
-        "Mt 7:24",
-        "Ex 20:15",
-        "Ex 20:17"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

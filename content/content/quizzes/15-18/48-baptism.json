@@ -6,37 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism Effects: baptism makes us",
+      "prompt": "Besides forgiving sins, what does Baptism make the newly baptised?",
       "choices": [
-        "rich",
-        "a mood",
-        "children of God",
-        "automatic popes"
+        "A member of a club",
+        "An angel",
+        "A priest",
+        "A new creature, an adopted child of God, a partaker of the divine nature and a temple of the Spirit"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Baptism Effects: baptism joins us to",
-      "choices": [
-        "a club",
-        "a team",
-        "Christ and the Church",
-        "a symbol with no further meaning"
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Baptism makes the neophyte a new creature, an adopted son of God, a sharer in the divine nature.",
+      "refs": [
+        "CCC 1265",
+        "2 Corinthians 5:17"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Which Scripture passage goes with “Baptism Effects”?",
-      "choices": [
-        "Acts 2:1-11",
-        "Rom 6:3-4",
-        "Ex 20:14",
-        "Mt 28:1-10"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

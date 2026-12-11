@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Creation & Stewardship: god created the world and called it:",
+      "prompt": "Why is human dominion over creation not absolute?",
       "choices": [
-        "boring",
-        "useless",
-        "a mistake",
-        "good"
+        "Because the state owns it",
+        "It is limited by concern for the quality of life of our neighbour, including future generations",
+        "Because people are weak",
+        "Because nature is divine"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Creation & Stewardship: care for creation is part of respecting God the:",
-      "choices": [
-        "emperor",
-        "inventor of screens only",
-        "Peace",
-        "Creator"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Man’s dominion over creation is not absolute; it is limited by concern for neighbours and for generations to come.",
+      "refs": [
+        "CCC 2415"
       ],
-      "answer_index": 3,
-      "type": "multiple_choice"
+      "difficulty": 3,
+      "wave3": true
     }
   ],
   "puzzle": null,

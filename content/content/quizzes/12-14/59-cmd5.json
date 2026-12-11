@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "5th Commandment: you shall not",
-      "choices": [
-        "rest",
-        "pray",
-        "kill",
-        "share"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "5th Commandment: life is sacred from conception to",
-      "choices": [
-        "graduation",
-        "a mood",
-        "Friday",
-        "natural death"
-      ],
-      "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Which Scripture passage goes with “5th Commandment”?",
       "choices": [
         "Ex 20:13",
@@ -37,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The fifth commandment protects human life because it is what?",
+      "choices": [
+        "Useful",
+        "Sacred, from conception to natural death",
+        "Rare",
+        "Expensive"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Human life is sacred because from its beginning it involves the creative action of God.",
+      "refs": [
+        "CCC 2258"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,

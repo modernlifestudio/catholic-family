@@ -6,15 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Rosary Mysteries: the Joyful Mysteries include the",
+      "prompt": "How many sets of mysteries does the Rosary have today?",
       "choices": [
-        "none",
-        "Pentecost only",
-        "Annunciation",
-        "Crucifixion only"
+        "Four: Joyful, Luminous, Sorrowful and Glorious",
+        "Five",
+        "Seven",
+        "Three"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Saint John Paul II added the Luminous Mysteries in 2002 to the Joyful, Sorrowful and Glorious.",
+      "refs": [
+        "Luke 1:26-38"
+      ],
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent: lent's three pillars include prayer, fasting, and:",
+      "prompt": "The forty days of Lent unite the Church with which event in Jesus’ life?",
       "choices": [
-        "a mood",
-        "a preference",
-        "a talent",
-        "almsgiving"
+        "His forty miracles",
+        "His forty days after Easter",
+        "The forty years of his life",
+        "His forty days of fasting in the desert"
       ],
       "answer_index": 3,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Lent: ash Wednesday begins:",
-      "choices": [
-        "Advent",
-        "Ordinary Time",
-        "Lent",
-        "Easter"
+      "type": "multiple_choice",
+      "explanation": "Each year in Lent the Church unites herself to the mystery of Jesus in the desert.",
+      "refs": [
+        "CCC 540",
+        "Matthew 4:1-2"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 2,
+      "wave3": true
     }
   ],
   "puzzle": null,
