@@ -13,6 +13,10 @@
       "bundleIdentifier": "com.catholicfamily.app",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
+      },
+      "buildNumber": "9",
+      "config": {
+        "usesNonExemptEncryption": false
       }
     },
     "android": {
