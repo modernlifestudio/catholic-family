@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which four books are called the Gospels?",
+      "choices": [
+        "Acts, Romans, James and Jude",
+        "Ruth, Esther, Judith and Tobit",
+        "Matthew, Mark, Luke and John",
+        "Genesis, Exodus, Leviticus and Numbers"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Gospels are the heart of all the Scriptures.",
+      "refs": [
+        "CCC 120"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which New Testament book tells the story of the early Church after the Ascension?",
+      "choices": [
+        "Revelation",
+        "Hebrews",
+        "James",
+        "The Acts of the Apostles"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Acts follows Peter and Paul as the Gospel spreads.",
+      "refs": [
+        "Acts 1:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who wrote most of the New Testament letters?",
+      "choices": [
+        "Saint John",
+        "Saint Luke",
+        "Saint Paul",
+        "Saint Peter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Paul wrote to churches he founded or visited.",
+      "refs": [
+        "Romans 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do Catholics say Scripture is “inspired”?",
+      "choices": [
+        "God is its author, working through human writers",
+        "It is very well written",
+        "It inspires good feelings",
+        "It was voted on"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God and human authors together wrote Scripture.",
+      "refs": [
+        "CCC 105",
+        "CCC 106"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

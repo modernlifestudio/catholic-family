@@ -21,6 +21,70 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which Petrine text in John’s Gospel has the risen Jesus ask “Do you love me?” three times?",
+      "choices": [
+        "John 11",
+        "John 15",
+        "John 21",
+        "John 3"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The threefold question mirrors Peter’s threefold denial.",
+      "refs": [
+        "John 21:15-17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does papal infallibility mean?",
+      "choices": [
+        "Every papal remark is infallible",
+        "The Pope cannot make mistakes in science",
+        "Protection from error when the Pope solemnly defines a teaching on faith or morals for the whole Church",
+        "The Pope never sins"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It is a limited charism of the Holy Spirit.",
+      "refs": [
+        "CCC 891"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The college of bishops has authority over the whole Church only…",
+      "choices": [
+        "Together with the Pope, its head",
+        "Without the Pope",
+        "When a king approves",
+        "At Christmas"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Bishops act in communion with Peter’s successor.",
+      "refs": [
+        "Matthew 18:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is a conclave?",
+      "choices": [
+        "A church council",
+        "A pilgrimage",
+        "The gathering of cardinals that elects a new Pope",
+        "A papal letter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Cardinals under eighty vote in the Sistine Chapel.",
+      "refs": [
+        "Acts 1:24-26"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

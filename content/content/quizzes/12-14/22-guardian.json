@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Psalm 91 says God “will command his angels concerning you to…”",
+      "choices": [
+        "Guard you in all your ways",
+        "Test you",
+        "Watch you from far away",
+        "Report your mistakes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The psalm is a classic text about angelic protection.",
+      "refs": [
+        "Psalm 91:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the feast of the Holy Guardian Angels?",
+      "choices": [
+        "25 March",
+        "2 October",
+        "29 September",
+        "1 November"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "29 September honours Michael, Gabriel and Raphael.",
+      "refs": [
+        "Matthew 18:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who did an angel stop from sacrificing his son on the mountain?",
+      "choices": [
+        "Abraham",
+        "Noah",
+        "Jacob",
+        "David"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The angel called out to spare Isaac.",
+      "refs": [
+        "Genesis 22:11-12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism says that from infancy to death human life is surrounded by angels’…",
+      "choices": [
+        "Indifference",
+        "Watchful care and intercession",
+        "Judgement",
+        "Testing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Beside each believer stands an angel as protector and shepherd.",
+      "refs": [
+        "CCC 336",
+        "CCC 328"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

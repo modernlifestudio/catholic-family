@@ -10,13 +10,13 @@ This is a partial Phase A commit. The engineering and Saints pages are finished.
   - 2-4: 225 questions total (120 new Phase A), 30/104 quizzes at 5+ own questions
   - 5-7: 226 questions total (120 new Phase A), 30/104 quizzes at 5+ own questions
   - 8-11: 333 questions total (39 new Phase A), 20/104 quizzes at 5+ own questions
-  - 12-14: 255 questions total (80 new Phase A), 20/104 quizzes at 5+ own questions
-  - 15-18: 187 questions total (80 new Phase A), 20/104 quizzes at 5+ own questions
-- 40 new CCC paragraph numbers were checked against the paragraph text and added to `verified-ccc.json`. References that could not be checked were removed from the questions.
+  - 12-14: 275 questions total (100 new Phase A), 25/104 quizzes at 5+ own questions
+  - 15-18: 207 questions total (100 new Phase A), 25/104 quizzes at 5+ own questions
+- 48 new CCC paragraph numbers were checked against the paragraph text and added to `verified-ccc.json`. References that could not be checked were removed from the questions.
 - `src/logic/phaseA.test.ts`: the depth gate for the authored range, the age-shape, reference and wording checks, 50+ pages and 12+ Saints, a designed-PDF render of all 312 printables, and the Parent Gate ordering check.
 
 ## Not done yet (Phase A remainder)
-- Quizzes: 400 of 520 still need full sets of their own. Next orders by band: 2-4/5-7 from 31, 8-11 from 21, 12-14/15-18 from 21. `topUpQuiz` pooling **stays on** until every quiz reaches 5+. After that, remove it and raise `AUTHORED_THROUGH` to 104.
+- Quizzes: 390 of 520 still need full sets of their own. Next orders by band: 2-4/5-7 from 31, 8-11 from 21, 12-14/15-18 from 26. `topUpQuiz` pooling **stays on** until every quiz reaches 5+. After that, remove it and raise `AUTHORED_THROUGH` to 104.
 - Bible stories (312) have not been expanded yet. Band word totals are still 2-4 ≈ 2,993, 5-7 ≈ 3,784, 8-11 ≈ 5,583, 12-14 ≈ 6,404 and 15-18 ≈ 6,739.
 - Parent guides (144) have not been expanded yet. Each age folder averages about 150–180 words per guide.
 - Existing 42 Quiet Pages have not been redrawn. Game decks and the Prayer Formation shelf have not been deepened.

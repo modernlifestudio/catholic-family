@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What title means the Pope is the bishop of a particular city?",
+      "choices": [
+        "Bishop of Bethlehem",
+        "Bishop of Rome",
+        "Patriarch of Jerusalem",
+        "Archbishop of Canterbury"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Pope is Peter’s successor as Bishop of Rome.",
+      "refs": [
+        "CCC 882"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which ministers carry on the apostles’ mission of teaching, sanctifying and governing today?",
+      "choices": [
+        "The cardinals only",
+        "The kings",
+        "The bishops",
+        "The deacons"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Bishops continue the apostles’ mission.",
+      "refs": [
+        "CCC 861",
+        "CCC 862"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which apostle’s name was changed by Jesus to mean “rock”?",
+      "choices": [
+        "James",
+        "John",
+        "Simon, called Peter",
+        "Andrew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “On this rock I will build my Church.”",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Luke 22, Jesus prays that Peter’s faith will not fail and tells him to…",
+      "choices": [
+        "Strengthen his brothers",
+        "Leave the others",
+        "Stay silent",
+        "Return to fishing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter has a special role among the apostles.",
+      "refs": [
+        "Luke 22:32"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does the Church teach about the existence of angels?",
+      "choices": [
+        "It is optional folklore",
+        "Angels are souls of the dead",
+        "Angels are forces of nature",
+        "It is a truth of faith witnessed by Scripture and Tradition"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Catechism calls the existence of angels a truth of faith.",
+      "refs": [
+        "CCC 328",
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which angel announced the births of both John the Baptist and Jesus?",
+      "choices": [
+        "Raphael",
+        "Uriel",
+        "Gabriel",
+        "Michael"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gabriel appeared to Zechariah and to Mary.",
+      "refs": [
+        "Luke 1:19",
+        "Luke 1:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Acts 12, who leads Peter out of prison?",
+      "choices": [
+        "An angel of the Lord",
+        "A Roman soldier",
+        "John Mark",
+        "Paul"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The chains fell from his hands.",
+      "refs": [
+        "Acts 12:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do angels “always behold the face of the Father”?",
+      "choices": [
+        "They are judges",
+        "They are equal to God",
+        "They have bodies",
+        "They live in constant adoration of God while serving us"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Angels are servants and messengers who see God.",
+      "refs": [
+        "Matthew 18:10",
+        "CCC 329"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

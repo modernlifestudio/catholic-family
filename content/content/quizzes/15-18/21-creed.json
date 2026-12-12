@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Nicene Creed’s word “consubstantial” says the Son is…",
+      "choices": [
+        "A title given at his Baptism",
+        "Of the same substance as the Father",
+        "Created first of all things",
+        "Similar but lesser than the Father"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Nicaea (325) rejected Arius’ claim that the Son was created.",
+      "refs": [
+        "CCC 253",
+        "CCC 464"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Creed confesses “one, holy, catholic and apostolic” Church. These are called the Church’s…",
+      "choices": [
+        "Four rites",
+        "Four virtues",
+        "Four marks",
+        "Four councils"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They are signs that identify the Church Christ founded.",
+      "refs": [
+        "CCC 811",
+        "CCC 813"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Creed says Christ “descended into hell” (Apostles’ Creed). What does the Church mean?",
+      "choices": [
+        "He went to the realm of the dead to free the just who had gone before him",
+        "He was punished for his own sin",
+        "He visited the damned to suffer with them",
+        "It is a later legend"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ opened heaven’s gates to the righteous.",
+      "refs": [
+        "1 Peter 3:18-19",
+        "CCC 633"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Creed say Christ was “born of the Virgin Mary”?",
+      "choices": [
+        "It confesses God’s initiative in the Incarnation and Christ’s true humanity",
+        "It is only a poetic image",
+        "It denies his humanity",
+        "It refers to Mary’s own birth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The virginal conception is a sign that the Son comes from God.",
+      "refs": [
+        "Luke 1:34-35"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism says the Beatitudes “depict the countenance of…”",
+      "choices": [
+        "The early Church only",
+        "Jesus Christ",
+        "Moses",
+        "The prophets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They portray Christ’s own life and charity.",
+      "refs": [
+        "CCC 1717"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What desire do the Beatitudes respond to, according to the Catechism?",
+      "choices": [
+        "The desire for wealth",
+        "The fear of punishment",
+        "A desire to be admired",
+        "The natural desire for happiness placed in us by God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "God alone can satisfy it.",
+      "refs": [
+        "CCC 1718"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which beatitude promises “the kingdom of heaven” twice, at the start and end?",
+      "choices": [
+        "Those who mourn and those who hunger",
+        "The poor in spirit and the persecuted for righteousness",
+        "The meek and the merciful",
+        "The pure in heart and the peacemakers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The kingdom frames the whole list.",
+      "refs": [
+        "Matthew 5:3",
+        "Matthew 5:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Luke’s version of the Beatitudes is set where?",
+      "choices": [
+        "On a level place (the Sermon on the Plain)",
+        "On a boat",
+        "In the Temple",
+        "At the Last Supper"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Luke pairs blessings with woes.",
+      "refs": [
+        "Luke 6:17-26"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

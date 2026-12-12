@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "In the first beatitude, Jesus calls blessed those who know they need God. How does Matthew word it?",
+      "choices": [
+        "Blessed are the clever",
+        "Blessed are the strong",
+        "Blessed are the poor in spirit",
+        "Blessed are the rich in faith"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Humility makes room for the kingdom.",
+      "refs": [
+        "Matthew 5:3",
+        "CCC 2546"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said those who hunger and thirst for righteousness will be…",
+      "choices": [
+        "Satisfied",
+        "Forgotten",
+        "Punished",
+        "Rich"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God fills those who long for what is right.",
+      "refs": [
+        "Matthew 5:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which beatitude promises inheriting the earth?",
+      "choices": [
+        "Blessed are the merciful",
+        "Blessed are the peacemakers",
+        "Blessed are the meek",
+        "Blessed are those who mourn"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Meekness is strength under control.",
+      "refs": [
+        "Matthew 5:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do the Beatitudes tell us about suffering for doing right?",
+      "choices": [
+        "It never happens to Christians",
+        "Those persecuted for righteousness are blessed",
+        "We should avoid all trouble",
+        "It means we did wrong"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus promises the kingdom to them.",
+      "refs": [
+        "Matthew 5:10-12"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

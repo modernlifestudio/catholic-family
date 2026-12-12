@@ -21,6 +21,73 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which two creeds are most used by Catholics?",
+      "choices": [
+        "The Lutheran and the Anglican",
+        "The Ten Commandments and the Beatitudes",
+        "The Apostles’ Creed and the Nicene Creed",
+        "The Athanasian and the Roman"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Apostles’ Creed is the old baptismal creed of Rome; the Nicene Creed comes from the first great councils.",
+      "refs": [
+        "CCC 194"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Creed says we believe in “the resurrection of the body”. What does that mean?",
+      "choices": [
+        "It refers only to Jesus",
+        "At the end of time our bodies will be raised and reunited with our souls",
+        "Only our souls live on",
+        "We come back as someone else"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God will raise our bodies in glory.",
+      "refs": [
+        "1 Corinthians 15:42-44",
+        "CCC 1022"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does “catholic” mean in “one, holy, catholic and apostolic Church”?",
+      "choices": [
+        "Strict",
+        "Universal, for every people and place",
+        "Roman only",
+        "Old-fashioned"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church is sent to the whole world.",
+      "refs": [
+        "CCC 830",
+        "CCC 831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Creed is divided into three main parts. Each focuses on…",
+      "choices": [
+        "One Gospel",
+        "One Person of the Holy Trinity",
+        "One century of history",
+        "One sacrament"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Father and creation, Son and redemption, Spirit and sanctification.",
+      "refs": [
+        "CCC 253",
+        "Matthew 28:19"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

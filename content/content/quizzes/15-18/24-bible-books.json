@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does Dei Verbum teach about the human authors of Scripture?",
+      "choices": [
+        "God used them as true authors, so their writing is God’s word in human words",
+        "They were passive dictation machines",
+        "They wrote only their own opinions",
+        "They did not exist"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Inspiration respects the human author.",
+      "refs": [
+        "CCC 105",
+        "CCC 106"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many books are in the Catholic Old Testament?",
+      "choices": [
+        "27",
+        "73",
+        "46",
+        "39"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Catholic Bibles include the deuterocanonical books.",
+      "refs": [
+        "CCC 120"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The four senses of Scripture are the literal and three spiritual senses: allegorical, moral and…",
+      "choices": [
+        "Historical",
+        "Poetic",
+        "Prophetic",
+        "Anagogical"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The anagogical sense points to our eternal destiny.",
+      "refs": [
+        "CCC 117"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who has the task of authentically interpreting the word of God?",
+      "choices": [
+        "The state",
+        "The Magisterium, serving the word",
+        "Each reader alone",
+        "Scholars only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Magisterium is not above the word but serves it.",
+      "refs": [
+        "CCC 86"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],
