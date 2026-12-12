@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Who spoke to Joseph in his dreams?",
+      "choices": [
+        "An angel",
+        "A fish",
+        "A king"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "An angel told Joseph to take care of Mary and Jesus.",
+      "refs": [
+        "Matthew 1:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph took Mary and Jesus to Egypt to keep them…",
+      "choices": [
+        "Busy",
+        "Hidden for ever",
+        "Safe"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph protected his family from danger.",
+      "refs": [
+        "Matthew 2:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph was kind, quiet and…",
+      "choices": [
+        "Lazy",
+        "Good",
+        "Grumpy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Bible calls Joseph a just, good man.",
+      "refs": [
+        "Matthew 1:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph and Mary found Jesus in the…",
+      "choices": [
+        "Market",
+        "Temple",
+        "Forest"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They found Jesus in the Temple, his Father’s house.",
+      "refs": [
+        "Luke 2:46"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

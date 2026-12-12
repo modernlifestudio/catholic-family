@@ -21,6 +21,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Mark’s Gospel is traditionally linked to the preaching of…",
+      "choices": [
+        "Thomas",
+        "Peter",
+        "Paul",
+        "James"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Early writers say Mark recorded Peter’s preaching.",
+      "refs": [
+        "1 Peter 5:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does Jesus often tell people to keep quiet about his miracles in Mark?",
+      "choices": [
+        "So his identity is understood through the cross, not just wonders",
+        "He was shy",
+        "To avoid taxes",
+        "He was not sure"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Scholars call it the “Messianic secret”.",
+      "refs": [
+        "Mark 8:30-31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who in Mark is the first human to call Jesus “Son of God” after his death?",
+      "choices": [
+        "Pilate",
+        "A Roman centurion",
+        "Peter",
+        "Mary Magdalene"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A Gentile sees the truth at the cross.",
+      "refs": [
+        "Mark 15:39"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mark is widely held by scholars to be the…",
+      "choices": [
+        "Earliest written Gospel",
+        "Last Gospel",
+        "A letter",
+        "A prophecy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Matthew and Luke seem to draw on Mark.",
+      "refs": [
+        "CCC 126"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

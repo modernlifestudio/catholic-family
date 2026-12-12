@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What is the precept about Sundays?",
+      "choices": [
+        "Attend Mass on Sundays and holy days",
+        "Fast every Sunday",
+        "Visit a shrine weekly",
+        "Read a book"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Sunday Mass is the heart of Christian life.",
+      "refs": [
+        "CCC 2042"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The early Christians gathered on the first day of the week to…",
+      "choices": [
+        "Trade",
+        "Play",
+        "Break bread",
+        "Fish"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Acts shows the Sunday Eucharist.",
+      "refs": [
+        "Acts 20:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -22,6 +22,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does Mary’s question “How can this be?” show?",
+      "choices": [
+        "Faith that seeks understanding, not disbelief",
+        "Doubt",
+        "Refusal",
+        "Fear only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary trusts while asking.",
+      "refs": [
+        "Luke 1:34",
+        "CCC 494"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the Visitation an image of Christian mission?",
+      "choices": [
+        "It is about John only",
+        "Mary carries Christ to others in charity",
+        "It is a social visit only",
+        "It is about travel"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church brings Christ to the world.",
+      "refs": [
+        "Luke 1:39-45"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why did Mary and Joseph offer two turtledoves at the Presentation?",
+      "choices": [
+        "They loved birds",
+        "It was required of kings",
+        "It replaced Baptism",
+        "It was the offering of the poor under the Law"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Holy Family was humble.",
+      "refs": [
+        "Luke 2:24",
+        "Leviticus 12:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Anna the prophetess, in the Temple, is significant because…",
+      "choices": [
+        "She was a Roman",
+        "She proclaimed the child to all awaiting redemption",
+        "She was Mary’s mother",
+        "She was a queen"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "She embodies faithful waiting.",
+      "refs": [
+        "Luke 2:38"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

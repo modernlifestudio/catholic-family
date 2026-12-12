@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many Churches did Jesus start?",
+      "choices": [
+        "One",
+        "Five",
+        "None"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus built one Church on Peter.",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Mass, we all pray to the same…",
+      "choices": [
+        "God",
+        "Toy",
+        "Teacher"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The whole Church is one family praying to one God.",
+      "refs": [
+        "Ephesians 4:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus prayed that his friends would all be…",
+      "choices": [
+        "One",
+        "Cross",
+        "Apart"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed, “That they may all be one.”",
+      "refs": [
+        "John 17:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church is like one body. Who is the head?",
+      "choices": [
+        "Jesus",
+        "The cook",
+        "The cat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the head and we are the body.",
+      "refs": [
+        "Colossians 1:18"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

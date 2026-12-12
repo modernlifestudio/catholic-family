@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is the Eucharistic Prayer addressed to the Father?",
+      "choices": [
+        "It is addressed to the priest",
+        "It is addressed to the people",
+        "It is addressed to the saints",
+        "The Church offers Christ’s sacrifice to the Father in the Holy Spirit"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Mass is Trinitarian.",
+      "refs": [
+        "GIRM 78",
+        "CCC 1366"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the “epiclesis” in the Eucharistic Prayer?",
+      "choices": [
+        "The collection",
+        "The homily",
+        "The invocation of the Holy Spirit to sanctify the gifts",
+        "The final blessing"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The priest extends his hands over the gifts.",
+      "refs": [
+        "GIRM 78"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Sign of Peace come before Communion in the Roman Rite?",
+      "choices": [
+        "It is random",
+        "It ends the Mass",
+        "It is optional for everyone always",
+        "Unity and charity are expressed before sharing the one Bread"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Reconciliation precedes the offering.",
+      "refs": [
+        "GIRM 82",
+        "Matthew 5:23-24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Concluding Rites send the faithful out to…",
+      "choices": [
+        "Live and proclaim what they have celebrated",
+        "Leave quickly",
+        "Chat only",
+        "Collect money"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Mass” comes from “missa”, sending.",
+      "refs": [
+        "GIRM 90"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

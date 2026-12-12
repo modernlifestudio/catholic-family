@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The Eucharistic Prayer ends with the Great…",
+      "choices": [
+        "Alleluia",
+        "Gloria",
+        "Hosanna",
+        "Amen"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The people affirm the whole prayer.",
+      "refs": [
+        "GIRM 78"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Breaking the consecrated Host is called the…",
+      "choices": [
+        "Fraction",
+        "Offertory",
+        "Homily",
+        "Collect"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The breaking of bread shows we share one Bread.",
+      "refs": [
+        "GIRM 80"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

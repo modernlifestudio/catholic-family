@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Prudence is called the charioteer of the virtues because it…",
+      "choices": [
+        "Rules alone",
+        "Is the least important",
+        "Guides the other virtues",
+        "Drives fast"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Prudence steers our choices.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before a big decision, what is a prudent step?",
+      "choices": [
+        "Copy a friend",
+        "Pray, gather facts and seek wise advice",
+        "Act at once",
+        "Ignore your conscience"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prudence weighs options carefully.",
+      "refs": [
+        "Proverbs 15:22"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

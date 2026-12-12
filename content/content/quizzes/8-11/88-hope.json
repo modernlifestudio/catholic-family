@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The opposite of hope that gives up on God’s mercy is…",
+      "choices": [
+        "Faith",
+        "Joy",
+        "Courage",
+        "Despair"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Hope trusts God’s promises.",
+      "refs": [
+        "CCC 1817"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says hope does not disappoint because God’s love has been poured into our…",
+      "choices": [
+        "Hearts",
+        "Hands",
+        "Cups",
+        "Houses"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit fills us with hope.",
+      "refs": [
+        "Romans 5:5"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

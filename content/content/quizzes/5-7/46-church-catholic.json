@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The word “catholic” means…",
+      "choices": [
+        "Very old",
+        "Very big building",
+        "Universal, for everyone"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church is for all people.",
+      "refs": [
+        "CCC 830"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In what language is Mass said?",
+      "choices": [
+        "Only English",
+        "Only Latin",
+        "In many languages around the world"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mass is said in many languages everywhere.",
+      "refs": [
+        "Revelation 7:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Go and make disciples of all…”",
+      "choices": [
+        "Towns",
+        "Friends",
+        "Nations"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church is sent to everyone.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A missionary is someone who…",
+      "choices": [
+        "Builds castles",
+        "Tells people far away about Jesus",
+        "Collects stamps"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Missionaries share the faith in every land.",
+      "refs": [
+        "Mark 16:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

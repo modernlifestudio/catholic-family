@@ -21,6 +21,74 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church tie holy days to the Eucharist rather than simply to private devotion?",
+      "choices": [
+        "It is a legal formality",
+        "The Eucharist is the source and summit of Christian life, so the whole community celebrates the mystery together",
+        "Private devotion is forbidden",
+        "Attendance figures matter most"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Holy days extend Sunday’s logic to central mysteries.",
+      "refs": [
+        "CCC 1324",
+        "CCC 2042"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Solemnity of Saints Peter and Paul (29 June) celebrates which reality of the Church?",
+      "choices": [
+        "The Exodus",
+        "Her foundation on the apostolic witness of Peter and Paul in Rome",
+        "The end of the school year",
+        "A Marian apparition"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Both apostles were martyred in Rome.",
+      "refs": [
+        "Matthew 16:18",
+        "CCC 857"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What theological point does Epiphany emphasise?",
+      "choices": [
+        "The end of Lent",
+        "Christ is revealed to the Gentiles, so salvation is for all nations",
+        "Christ’s second coming",
+        "The founding of Rome"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Magi represent the nations.",
+      "refs": [
+        "Matthew 2:1-2",
+        "CCC 831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Ascension is celebrated forty days after Easter. What does it reveal about human nature?",
+      "choices": [
+        "Christ’s glorified humanity now shares the Father’s glory, our destiny too",
+        "Humanity is left behind",
+        "Jesus stopped being human",
+        "It is only symbolic"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Where the Head has gone, the Body hopes to follow.",
+      "refs": [
+        "Ephesians 2:6",
+        "Acts 1:9"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

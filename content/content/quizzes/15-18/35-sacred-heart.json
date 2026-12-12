@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism says Jesus knew and loved each of us with a human heart during his life and Passion. Why does this matter?",
+      "choices": [
+        "It is only poetic",
+        "It applies to apostles only",
+        "It denies his divinity",
+        "Christ’s love is personal, not abstract"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He “loved me and gave himself for me”.",
+      "refs": [
+        "CCC 478",
+        "Galatians 2:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Old Testament promise is often linked to the Sacred Heart?",
+      "choices": [
+        "“Vanity of vanities”",
+        "“I will give you a new heart”",
+        "“Let there be light”",
+        "“Am I my brother’s keeper?”"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Ezekiel foresees God transforming hearts.",
+      "refs": [
+        "Ezekiel 36:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why was Sacred Heart devotion a response to Jansenism in the 1600s?",
+      "choices": [
+        "It stressed God’s tender, merciful love against a harsh, fearful spirituality",
+        "It encouraged rigorism",
+        "It discouraged Communion",
+        "It was political only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus invites frequent Communion and trust.",
+      "refs": [
+        "Matthew 11:28-29"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Enthroning the Sacred Heart in a home expresses…",
+      "choices": [
+        "Wealth",
+        "Recognising Christ as King of the family",
+        "Superstition",
+        "Decoration"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The family consecrates itself to his love.",
+      "refs": [
+        "Joshua 24:15"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

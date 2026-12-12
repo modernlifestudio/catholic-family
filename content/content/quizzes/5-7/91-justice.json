@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Justice gives God and others what they are…",
+      "choices": [
+        "Due",
+        "Hoping for",
+        "Hiding"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Justice gives each their due.",
+      "refs": [
+        "CCC 1807"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does God ask us to do, says the prophet Micah?",
+      "choices": [
+        "Do justice, love kindness, walk humbly with God",
+        "Win always",
+        "Stay home"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Micah sums up a good life.",
+      "refs": [
+        "Micah 6:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If someone is left out of a game, justice and kindness mean we…",
+      "choices": [
+        "Laugh",
+        "Invite them in",
+        "Keep them out"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Everyone deserves respect.",
+      "refs": [
+        "Philippians 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Paying for what we take from a shop is an act of…",
+      "choices": [
+        "Luck",
+        "Justice",
+        "Charity only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Justice respects what belongs to others.",
+      "refs": [
+        "CCC 2412"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

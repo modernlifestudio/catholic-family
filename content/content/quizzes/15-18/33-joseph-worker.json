@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Catholic social teaching affirms workers have a right to…",
+      "choices": [
+        "Work without dignity",
+        "A just wage and to form associations such as unions",
+        "No rest",
+        "Any wage the market sets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Leo XIII and later popes defended these rights.",
+      "refs": [
+        "CCC 2427",
+        "James 5:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does Genesis suggest about work before the Fall?",
+      "choices": [
+        "Humans were placed in the garden to till and keep it, so work is not a curse",
+        "Work began only after sin",
+        "Work is punishment",
+        "God did not intend work"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Toil became hard after sin, but work itself is good.",
+      "refs": [
+        "Genesis 2:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "John Paul II’s 1981 encyclical on human work is called…",
+      "choices": [
+        "Laborem Exercens",
+        "Evangelium Vitae",
+        "Fides et Ratio",
+        "Redemptor Hominis"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It teaches the priority of labour over capital.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is Joseph a model for Christians who work in unseen roles?",
+      "choices": [
+        "He wrote Scripture",
+        "He served faithfully and silently in God’s plan",
+        "He became famous",
+        "He performed miracles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Holiness is often hidden.",
+      "refs": [
+        "Matthew 1:24",
+        "CCC 533"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

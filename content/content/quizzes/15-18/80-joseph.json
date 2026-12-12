@@ -22,6 +22,70 @@
       "difficulty": 3,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Why does Matthew’s genealogy name Joseph rather than Mary?",
+      "choices": [
+        "Women were never named",
+        "By error",
+        "Legal descent through Joseph made Jesus heir of David",
+        "Mary was not Jewish"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Matthew does name four other women.",
+      "refs": [
+        "Matthew 1:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph’s dreams in Matthew echo which Old Testament Joseph?",
+      "choices": [
+        "Jonah",
+        "Joseph son of Jacob, who also dreamt and went to Egypt",
+        "Joseph of Arimathea",
+        "Joshua"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Both protect God’s people.",
+      "refs": [
+        "Genesis 37:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope Francis described Joseph as a father with “creative courage”. What does that mean?",
+      "choices": [
+        "He turned problems into opportunities with trust in God",
+        "He was an artist",
+        "He took risks for fame",
+        "He invented tools"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "From Patris Corde.",
+      "refs": [
+        "Matthew 2:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is Joseph patron of a happy death?",
+      "choices": [
+        "He never died",
+        "He was a martyr",
+        "He was a doctor",
+        "Tradition holds he died with Jesus and Mary beside him"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He is invoked for the dying.",
+      "refs": [
+        "Luke 2:51"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

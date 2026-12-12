@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The Presentation in the Temple fulfilled which law?",
+      "choices": [
+        "Consecration of the firstborn son",
+        "Sabbath rest",
+        "Dietary laws",
+        "Jubilee year"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary and Joseph followed the Law of Moses.",
+      "refs": [
+        "Luke 2:22-23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Simeon told Mary that a sword would pierce…",
+      "choices": [
+        "Joseph",
+        "The child",
+        "Her soul",
+        "The Temple"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He foretold her sorrow at the cross.",
+      "refs": [
+        "Luke 2:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Finding in the Temple shows Jesus’ awareness that God is his…",
+      "choices": [
+        "Judge only",
+        "Father",
+        "Teacher only",
+        "King"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“I must be in my Father’s house.”",
+      "refs": [
+        "Luke 2:49"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Tertullian called the Our Father a summary of…",
+      "choices": [
+        "The Law of Moses",
+        "The Creed",
+        "The Psalms",
+        "The whole Gospel"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Catechism quotes him.",
+      "refs": [
+        "CCC 2761"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The first three petitions focus on God; the last four on…",
+      "choices": [
+        "Mary",
+        "Our needs",
+        "Angels",
+        "The saints"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus teaches us to put God first.",
+      "refs": [
+        "CCC 2803"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Thy kingdom come” refers mainly to…",
+      "choices": [
+        "A royal family",
+        "A country",
+        "The final coming of God’s reign",
+        "A political party"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray for Christ’s return and his reign now.",
+      "refs": [
+        "CCC 2803",
+        "Matthew 6:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

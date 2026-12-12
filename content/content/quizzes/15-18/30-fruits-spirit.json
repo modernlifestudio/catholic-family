@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "How does Aquinas describe the fruits of the Spirit?",
+      "choices": [
+        "Rewards for effort alone",
+        "Virtuous acts in which we delight, as the first fruits of glory",
+        "Feelings only",
+        "Natural talents"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Fruits are delightful because they flow from grace.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which fruit most directly contradicts the culture of instant gratification?",
+      "choices": [
+        "Joy",
+        "Goodness",
+        "Faithfulness",
+        "Patience"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Patience waits for God’s timing.",
+      "refs": [
+        "Galatians 5:22",
+        "James 5:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does Paul say “against such there is no law”?",
+      "choices": [
+        "Life in the Spirit fulfils the Law’s purpose from within",
+        "Christians ignore all laws",
+        "Fruits are illegal",
+        "Law is evil"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit writes the law on our hearts.",
+      "refs": [
+        "Galatians 5:23",
+        "Jeremiah 31:33"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Discernment of whether a movement is from the Spirit can look for…",
+      "choices": [
+        "Popularity",
+        "Speed of growth",
+        "Wealth",
+        "Fruits such as peace, charity and humility"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus: “By their fruits you will know them.”",
+      "refs": [
+        "Matthew 7:20"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which criteria does the Church use before approving an apparition?",
+      "choices": [
+        "Profit",
+        "Consistency with faith and morals, the seers’ honesty and spiritual fruits",
+        "Crowd size",
+        "Media coverage"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Approval only means it is worthy of belief.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why would the Church never approve a private revelation claiming to surpass Christ?",
+      "choices": [
+        "It would be too popular",
+        "It is a legal issue",
+        "Revelation is complete in Christ",
+        "Popes dislike novelty"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "No new public revelation is expected before Christ’s return.",
+      "refs": [
+        "CCC 67",
+        "Hebrews 1:1-2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The so-called “third secret of Fatima”, published in 2000, was interpreted by the Vatican as…",
+      "choices": [
+        "A hoax",
+        "A prophetic vision of the Church’s suffering in the twentieth century",
+        "An end-of-world date",
+        "A new dogma"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Cardinal Ratzinger wrote a theological commentary.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Fatima’s call to “reparation” echoes which Pauline idea?",
+      "choices": [
+        "Completing in our flesh what is lacking in Christ’s afflictions for the Church",
+        "Salvation by works alone",
+        "Faith without love",
+        "Rejecting suffering"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Suffering offered in love shares in Christ’s work.",
+      "refs": [
+        "Colossians 1:24"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

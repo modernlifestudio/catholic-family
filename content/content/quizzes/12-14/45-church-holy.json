@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why are there sinners in a holy Church?",
+      "choices": [
+        "Holiness is pretend",
+        "The Church is holy through Christ, yet embraces sinners who need purification",
+        "The Church is not holy",
+        "Sinners are not members"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "She is at once holy and always in need of purification.",
+      "refs": [
+        "CCC 827"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who is the model of the Church’s holiness?",
+      "choices": [
+        "Mary",
+        "The Pope",
+        "Saint Peter",
+        "The angels"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary is already the all-holy one.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Vatican II taught the “universal call to holiness” in which document?",
+      "choices": [
+        "Dei Verbum",
+        "Nostra Aetate",
+        "Inter Mirifica",
+        "Lumen Gentium"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Chapter 5 says every Christian is called to perfect charity.",
+      "refs": [
+        "Matthew 5:48"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

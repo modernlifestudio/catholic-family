@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The Assumption means Mary was taken up to heaven…",
+      "choices": [
+        "Body and soul",
+        "Only in spirit",
+        "On a cloud for a day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary shares fully in Jesus’ Resurrection.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Glorious Mystery is the Assumption?",
+      "choices": [
+        "The fourth",
+        "The first",
+        "The second"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Assumption is the fourth Glorious Mystery.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Assumption gives us hope that we will also…",
+      "choices": [
+        "Rise with Jesus",
+        "Never die",
+        "Fly"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary shows where God wants to bring us.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Pope declared the Assumption a dogma in 1950?",
+      "choices": [
+        "Pope Francis",
+        "Saint Peter",
+        "Pope Pius XII"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Pope Pius XII proclaimed it.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

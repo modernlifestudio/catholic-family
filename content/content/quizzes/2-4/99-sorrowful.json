@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Where did Jesus pray before he died?",
+      "choices": [
+        "On a boat",
+        "In a garden",
+        "At the beach"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed in the Garden of Gethsemane.",
+      "refs": [
+        "Mark 14:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The soldiers put a crown of…",
+      "choices": [
+        "Flowers on Jesus",
+        "Gold on Jesus",
+        "Thorns on Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus wore a crown of thorns for us.",
+      "refs": [
+        "John 19:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who helped Jesus carry his cross?",
+      "choices": [
+        "Herod",
+        "Pilate",
+        "Simon"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Simon of Cyrene helped carry the cross.",
+      "refs": [
+        "Mark 15:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said the greatest love is to give your life for your…",
+      "choices": [
+        "Toys",
+        "Pets",
+        "Friends"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave his life out of love for us.",
+      "refs": [
+        "John 15:13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

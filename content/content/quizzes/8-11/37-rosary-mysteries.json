@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "On which days are the Sorrowful Mysteries usually prayed?",
+      "choices": [
+        "Tuesdays and Fridays",
+        "Mondays and Saturdays",
+        "Sundays only",
+        "Thursdays only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Friday recalls Christ’s death.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Rosary is called a “compendium of the Gospel” because…",
+      "choices": [
+        "It meditates on Jesus’ life",
+        "It replaces the Bible",
+        "It was written by Paul",
+        "It is very long"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Each mystery is a Gospel event.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What prayer ends each decade?",
+      "choices": [
+        "The Glory Be",
+        "The Creed",
+        "The Act of Contrition",
+        "Grace"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Glory Be praises the Trinity.",
+      "refs": [
+        "CCC 2639"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What little prayer can we say to Jesus?",
+      "choices": [
+        "“Jesus, I trust in you”",
+        "“Jesus, go away”",
+        "“I don’t need you”"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This short prayer tells Jesus we believe in his love.",
+      "refs": [
+        "Psalm 56:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we say sorry to God, what does he do?",
+      "choices": [
+        "Stops loving us",
+        "Laughs",
+        "Forgives us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God is full of mercy and always forgives a sorry heart.",
+      "refs": [
+        "1 John 1:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God’s love goes on for…",
+      "choices": [
+        "Ever and ever",
+        "One day",
+        "One minute"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“His mercy endures for ever.”",
+      "refs": [
+        "Psalm 136:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Divine Mercy picture, what comes from Jesus’ heart?",
+      "choices": [
+        "Rays of light",
+        "Bubbles",
+        "Balloons"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The red and pale rays remind us of Jesus’ great love and mercy.",
+      "refs": [
+        "John 19:34"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which Pope created the feast of Christ the King in 1925?",
+      "choices": [
+        "Pope Paul VI",
+        "Pope Pius XI",
+        "Pope Francis",
+        "Pope Benedict XV"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He wanted Christ to reign in a troubled world.",
+      "refs": [
+        "Revelation 19:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the parable of the sheep and goats, the King judges by…",
+      "choices": [
+        "How rich we were",
+        "Our clothes",
+        "Our power",
+        "How we treated the least"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ the King identifies with the needy.",
+      "refs": [
+        "Matthew 25:40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said his kingdom is not from this world when speaking to…",
+      "choices": [
+        "Caiaphas",
+        "Pilate",
+        "Herod",
+        "Peter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is King of truth.",
+      "refs": [
+        "John 18:36"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

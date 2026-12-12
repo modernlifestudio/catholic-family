@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why did Jesus give a sacrament of forgiveness rather than only private prayer?",
+      "choices": [
+        "Private prayer is useless",
+        "To keep secrets",
+        "Sin wounds our relationship with God and the Church; the sacrament reconciles both",
+        "To create jobs"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Reconciliation has an ecclesial dimension.",
+      "refs": [
+        "CCC 1421",
+        "CCC 1423"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the sacramental seal?",
+      "choices": [
+        "A wax stamp",
+        "A blessing",
+        "A penance",
+        "The priest’s absolute duty never to reveal what is confessed"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "There are no exceptions.",
+      "refs": [
+        "CCC 1467"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is a mortal sin?",
+      "choices": [
+        "Grave matter committed with full knowledge and deliberate consent",
+        "Any small mistake",
+        "A sin only adults commit",
+        "A sin that cannot be forgiven"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mortal sin destroys charity but can be forgiven in Confession.",
+      "refs": [
+        "1 John 5:16-17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

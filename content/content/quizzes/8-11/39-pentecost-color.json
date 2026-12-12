@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Pentecost was first a Jewish harvest festival called the Feast of…",
+      "choices": [
+        "Tabernacles",
+        "Lights",
+        "Purim",
+        "Weeks"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It celebrated the harvest and the gift of the Law.",
+      "refs": [
+        "Acts 2:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The fire at Pentecost reminds us of God appearing to Moses in a…",
+      "choices": [
+        "Burning bush",
+        "Whale",
+        "Flood",
+        "Tower"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God showed himself in fire that did not burn up.",
+      "refs": [
+        "Exodus 3:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Pentecost sequence hymn begins “Come, Holy Spirit”?",
+      "choices": [
+        "Ave Maria",
+        "Te Deum",
+        "Salve Regina",
+        "Veni, Sancte Spiritus"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Golden Sequence is sung at Pentecost.",
+      "refs": [
+        "CCC 731"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

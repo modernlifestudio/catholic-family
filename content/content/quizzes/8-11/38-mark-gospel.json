@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Mark’s Gospel begins with which person preparing the way?",
+      "choices": [
+        "Mary",
+        "Abraham",
+        "Moses",
+        "John the Baptist"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mark starts with John in the wilderness.",
+      "refs": [
+        "Mark 1:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is Mark’s Gospel symbolised by?",
+      "choices": [
+        "An eagle",
+        "An ox",
+        "A man",
+        "A lion"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mark opens with a voice crying in the wilderness, like a lion’s roar.",
+      "refs": [
+        "Mark 1:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which word does Mark use again and again to show Jesus acting quickly?",
+      "choices": [
+        "Tomorrow",
+        "Immediately",
+        "Slowly",
+        "Perhaps"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mark’s Gospel is fast-paced.",
+      "refs": [
+        "Mark 1:18"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

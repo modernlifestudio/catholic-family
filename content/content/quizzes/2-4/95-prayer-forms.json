@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "“Sorry, God” is a prayer of…",
+      "choices": [
+        "Saying hello",
+        "Saying goodbye",
+        "Saying sorry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We can tell God we are sorry.",
+      "refs": [
+        "Psalm 51:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Please, God, help Grandma” is a prayer of…",
+      "choices": [
+        "Asking",
+        "Thanking",
+        "Singing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We can ask God for what others need.",
+      "refs": [
+        "Philippians 4:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“God, you are wonderful!” is a prayer of…",
+      "choices": [
+        "Praise",
+        "Asking",
+        "Sorry"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Praise tells God how great he is.",
+      "refs": [
+        "CCC 2639"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can pray anywhere, even when we are…",
+      "choices": [
+        "Only at school",
+        "In bed or in the car",
+        "Never"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God hears us everywhere.",
+      "refs": [
+        "1 Thessalonians 5:17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

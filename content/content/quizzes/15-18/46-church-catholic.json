@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does the axiom “outside the Church there is no salvation” mean properly understood?",
+      "choices": [
+        "Non-Catholics are all damned",
+        "Only clergy are saved",
+        "It has no meaning",
+        "All salvation comes from Christ through his Church, though those inculpably ignorant may be saved"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Catechism explains it positively.",
+      "refs": [
+        "John 14:6",
+        "1 Timothy 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which apostle reached the Indian subcontinent according to strong tradition?",
+      "choices": [
+        "Bartholomew",
+        "Thomas",
+        "Philip",
+        "Jude"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saint Thomas Christians trace their origins to him.",
+      "refs": [
+        "John 20:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Inculturation means…",
+      "choices": [
+        "Western culture only",
+        "Banning local customs",
+        "The Gospel taking root in a culture and purifying it",
+        "Abandoning doctrine"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Missionaries like Ricci and Cyril and Methodius practised it.",
+      "refs": [
+        "Acts 17:22-23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church’s catholicity is shown at Pentecost by…",
+      "choices": [
+        "People of many nations hearing the Gospel",
+        "A single language",
+        "Exclusion of Gentiles",
+        "A political alliance"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Universality was there from the beginning.",
+      "refs": [
+        "Acts 2:9-11"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why did Pius XII consult the world’s bishops before defining the Assumption?",
+      "choices": [
+        "For publicity",
+        "By law",
+        "To verify the Church’s universal belief",
+        "For a vote"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Most bishops affirmed it.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Eastern feast corresponds to the Assumption?",
+      "choices": [
+        "Pascha",
+        "The Dormition (“falling asleep”) of the Theotokos",
+        "Theophany",
+        "Transfiguration"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is celebrated on 15 August too.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Assumption affirms the goodness of the body because…",
+      "choices": [
+        "Only souls are saved",
+        "Matter is illusion",
+        "God wills our bodies to share in glory",
+        "Bodies are evil"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We profess the resurrection of the body.",
+      "refs": [
+        "1 Corinthians 15:42-44"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Revelation 11:19–12:1 relate to the Assumption?",
+      "choices": [
+        "It describes Noah",
+        "It refers to Rome",
+        "It is unrelated",
+        "The ark of the covenant seen in heaven, followed by the woman clothed with the sun, suggests Mary"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mary is the new Ark carrying the Word.",
+      "refs": [
+        "Revelation 11:19",
+        "Revelation 12:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

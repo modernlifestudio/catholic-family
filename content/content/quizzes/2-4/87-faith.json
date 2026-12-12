@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "We say “I believe” when we pray the…",
+      "choices": [
+        "Alphabet",
+        "Weather",
+        "Creed"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "In the Creed we say what we believe.",
+      "refs": [
+        "CCC 1814"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Abraham trusted God and left his home. He had great…",
+      "choices": [
+        "Camels only",
+        "Faith",
+        "Luggage"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Abraham believed God’s promise.",
+      "refs": [
+        "Hebrews 11:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Faith is a gift from…",
+      "choices": [
+        "God",
+        "A shop",
+        "A friend at school"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith is a gift God gives us.",
+      "refs": [
+        "Ephesians 2:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can ask, “Jesus, help me to…”",
+      "choices": [
+        "Hide",
+        "Believe",
+        "Forget"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“I believe; help my unbelief!”",
+      "refs": [
+        "Mark 9:24"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

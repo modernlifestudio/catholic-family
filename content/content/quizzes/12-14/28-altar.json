@@ -21,6 +21,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why is the altar central in a Catholic church?",
+      "choices": [
+        "It holds hymn books",
+        "It is where notices are read",
+        "It is both the altar of sacrifice and the table of the Lord",
+        "It is just a decorative table"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The altar represents Christ himself.",
+      "refs": [
+        "Hebrews 13:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is a relic placed in or under an altar traditionally a reminder of?",
+      "choices": [
+        "Decoration",
+        "A donor’s name",
+        "The early Church celebrating Mass over martyrs’ tombs",
+        "Luck"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Martyrs united their sacrifice to Christ’s.",
+      "refs": [
+        "Revelation 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The sacristy is the room where…",
+      "choices": [
+        "Confessions are always heard",
+        "Vestments and sacred vessels are kept and prepared",
+        "Weddings take place",
+        "The choir sings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Priests and servers prepare there before Mass.",
+      "refs": [
+        "GIRM 274"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What should we do when passing in front of the tabernacle?",
+      "choices": [
+        "Hurry past",
+        "Kneel on both knees for a minute",
+        "Genuflect on the right knee",
+        "Wave"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Genuflection is an act of adoration.",
+      "refs": [
+        "GIRM 274"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

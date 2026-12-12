@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What is the “character” of Confirmation?",
+      "choices": [
+        "A nickname",
+        "A permanent spiritual seal, so it is received only once",
+        "A temporary blessing",
+        "A certificate"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Like Baptism, it marks the soul for ever.",
+      "refs": [
+        "CCC 1304"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Eastern Catholic Churches, when is Confirmation (Chrismation) usually given?",
+      "choices": [
+        "Immediately after Baptism, even to infants",
+        "At age 18",
+        "At marriage",
+        "Never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "East and West emphasise different aspects.",
+      "refs": [
+        "Acts 8:14-17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does a sponsor at Confirmation do?",
+      "choices": [
+        "Pays fees",
+        "Chooses the name",
+        "Speaks instead of the candidate",
+        "Supports the candidate’s faith life"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Ideally the sponsor is the baptismal godparent.",
+      "refs": [
+        "Proverbs 27:17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

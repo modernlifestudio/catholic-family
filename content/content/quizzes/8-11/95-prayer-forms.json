@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Praying silently with the heart, gazing on God, is called…",
+      "choices": [
+        "Recitation",
+        "Distraction",
+        "Contemplation",
+        "Petition"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Contemplative prayer is loving attention to God.",
+      "refs": [
+        "Psalm 46:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Using Scripture to think and pray about God’s Word is called…",
+      "choices": [
+        "Gossip",
+        "Debate",
+        "Meditation",
+        "Daydreaming"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Meditation engages thought, imagination and desire.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Vatican I taught that God can be known with certainty by…",
+      "choices": [
+        "Science alone",
+        "Not at all",
+        "The natural light of human reason from created things",
+        "Feelings alone"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Revelation completes what reason can know.",
+      "refs": [
+        "Romans 1:20",
+        "CCC 159"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint John Paul II’s encyclical on faith and reason is called…",
+      "choices": [
+        "Veritatis Splendor",
+        "Redemptor Hominis",
+        "Sollicitudo Rei Socialis",
+        "Fides et Ratio"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It opens with the image of two wings.",
+      "refs": [
+        "CCC 159"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is faith described as “certain”?",
+      "choices": [
+        "It is proven by science",
+        "It is a feeling",
+        "It rests on God who cannot deceive, though it may seem obscure to us",
+        "It removes all questions"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Doubt and difficulty are not the same.",
+      "refs": [
+        "Hebrews 11:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does Hebrews 11 list as heroes of faith?",
+      "choices": [
+        "Abel, Noah, Abraham, Moses and others",
+        "Roman emperors",
+        "The apostles only",
+        "Greek philosophers"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith is trusting God’s promises.",
+      "refs": [
+        "Hebrews 11:4-8"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

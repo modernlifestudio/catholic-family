@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why do Protestant and Catholic Christians differ on praying for the dead?",
+      "choices": [
+        "Disagreement about purgatory and the canon including 2 Maccabees",
+        "Catholics worship the dead",
+        "Protestants don’t believe in heaven",
+        "No real reason"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Catholics follow ancient practice.",
+      "refs": [
+        "2 Maccabees 12:46",
+        "CCC 1032"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the Church’s teaching on cremation?",
+      "choices": [
+        "Ashes may be scattered anywhere",
+        "It is required",
+        "It is permitted if not chosen to deny faith in the resurrection, with ashes kept in a sacred place",
+        "It is forbidden"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Respect for the body continues after death.",
+      "refs": [
+        "1 Corinthians 15:42-44"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A Requiem Mass takes its name from the opening words…",
+      "choices": [
+        "Requiem means sadness",
+        "Requiem is Latin for funeral",
+        "It is a composer’s name",
+        "Requiem aeternam, “Eternal rest”"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The prayer for eternal rest is ancient.",
+      "refs": [
+        "CCC 958"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does praying for the dead reflect the Communion of Saints?",
+      "choices": [
+        "It shows we are disconnected",
+        "It is only grief therapy",
+        "It replaces God’s judgment",
+        "Love and prayer cross the boundary of death in Christ"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We remain one family.",
+      "refs": [
+        "CCC 958",
+        "Romans 14:8"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

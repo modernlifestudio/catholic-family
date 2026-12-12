@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Mass begin with the Penitential Act?",
+      "choices": [
+        "It is optional decoration",
+        "To acknowledge sin and prepare to celebrate worthily",
+        "To make us feel guilty",
+        "Because the priest is late"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We come humbly before God.",
+      "refs": [
+        "GIRM 46",
+        "CCC 1348"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Collect is so called because it…",
+      "choices": [
+        "Gathers the prayers of the assembly into one",
+        "Collects money",
+        "Collects hymn books",
+        "Lists names"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The priest invites us to pray in silence first.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The word “apostle” means one who is…",
+      "choices": [
+        "Sent",
+        "Sleepy",
+        "Strong"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus sent the apostles out to preach.",
+      "refs": [
+        "Mark 3:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who is the Pope the successor of?",
+      "choices": [
+        "Saint Paul",
+        "Moses",
+        "Saint Peter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Pope follows after Peter, the rock.",
+      "refs": [
+        "CCC 881"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Bishops today follow after the…",
+      "choices": [
+        "Kings",
+        "Apostles",
+        "Prophets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Bishops are successors of the apostles.",
+      "refs": [
+        "CCC 862"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which apostle denied Jesus three times but became leader of the Church?",
+      "choices": [
+        "John",
+        "Thomas",
+        "Peter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus forgave Peter and asked him to feed his sheep.",
+      "refs": [
+        "John 21:17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

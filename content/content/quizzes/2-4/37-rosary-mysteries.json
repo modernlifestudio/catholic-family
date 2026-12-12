@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What do our fingers move along as we pray the Rosary?",
+      "choices": [
+        "A ball",
+        "A spoon",
+        "Beads"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We move along the beads as we pray each prayer.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer do we say most on the Rosary?",
+      "choices": [
+        "A nursery rhyme",
+        "The Hail Mary",
+        "Happy Birthday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We say the Hail Mary on each small bead.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A happy story we think about on the Rosary is…",
+      "choices": [
+        "A trip to the shops",
+        "A cartoon",
+        "Baby Jesus being born"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Joyful Mysteries remember Jesus’ birth.",
+      "refs": [
+        "Luke 2:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who prays the Rosary with us like a mother?",
+      "choices": [
+        "A dinosaur",
+        "A pirate",
+        "Mary"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary helps us know and love her Son Jesus.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

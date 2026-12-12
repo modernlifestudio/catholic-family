@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Detachment from riches means…",
+      "choices": [
+        "Not letting things control our hearts",
+        "Owning nothing ever",
+        "Throwing things away",
+        "Being careless"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus calls us to hearts free for God.",
+      "refs": [
+        "CCC 2547"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Blessed are you poor, for yours is the kingdom of God” in which Gospel?",
+      "choices": [
+        "Mark",
+        "John",
+        "Acts",
+        "Luke"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Luke’s Sermon on the Plain has four blessings.",
+      "refs": [
+        "Luke 6:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

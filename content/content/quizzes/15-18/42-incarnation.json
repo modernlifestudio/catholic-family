@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is the “hypostatic union”?",
+      "choices": [
+        "Mary’s union with God",
+        "The Church’s union with the Pope",
+        "A mystical feeling",
+        "The union of divine and human natures in the one Person of the Word"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ is one Person, two natures.",
+      "refs": [
+        "CCC 464",
+        "CCC 466"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Docetism wrongly claimed that Jesus…",
+      "choices": [
+        "Was an angel",
+        "Only seemed to have a human body",
+        "Was only human",
+        "Had two persons"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John stresses Jesus came in the flesh.",
+      "refs": [
+        "1 John 4:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Incarnation give dignity to the material world?",
+      "choices": [
+        "God took on matter, so creation is not evil but can be a means of grace",
+        "Matter is illusion",
+        "Matter is evil",
+        "It is unrelated"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This underlies sacramental life.",
+      "refs": [
+        "John 1:14",
+        "CCC 1084"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Christ had a human will as well as a divine will. Which council affirmed this?",
+      "choices": [
+        "Nicaea I",
+        "Vatican I",
+        "Constantinople III (681)",
+        "Trent"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Against monothelitism.",
+      "refs": [
+        "Luke 22:42"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

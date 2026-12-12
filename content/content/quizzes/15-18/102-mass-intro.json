@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Mass begin with a procession?",
+      "choices": [
+        "It is optional always",
+        "It shows the pilgrim people of God journeying to the altar",
+        "For decoration",
+        "To fill time"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The entrance chant accompanies it.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Kyrie is unusual in the Latin Mass because…",
+      "choices": [
+        "It is in Hebrew",
+        "It is sung by the priest alone",
+        "It comes at the end",
+        "It is in Greek, a reminder of the early Church"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It has been retained for centuries.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the sprinkling rite sometimes replace the Penitential Act on Sundays?",
+      "choices": [
+        "It is a modern innovation only",
+        "It recalls Baptism, especially in Easter time",
+        "It is a cleaning ritual",
+        "It is for hot days"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Baptism is the first forgiveness.",
+      "refs": [
+        "GIRM 46",
+        "CCC 1213"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the Gloria’s omission in Advent and Lent signal?",
+      "choices": [
+        "A penitential, expectant season awaiting its return at Christmas or Easter",
+        "A mistake",
+        "Shortage of time",
+        "Loss of joy forever"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Its return is all the more joyful.",
+      "refs": [
+        "GIRM 53"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

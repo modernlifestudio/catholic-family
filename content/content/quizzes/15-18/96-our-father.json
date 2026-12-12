@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is the Our Father called the “Lord’s Prayer”?",
+      "choices": [
+        "It comes from Jesus himself",
+        "It is about rulers",
+        "It was written by Peter",
+        "It is only for clergy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It is the model of all prayer.",
+      "refs": [
+        "CCC 2759"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does “who art in heaven” mean?",
+      "choices": [
+        "God’s majesty and presence in the hearts of the just, not a distant location",
+        "God lives in the sky",
+        "God is far away",
+        "It is metaphorical only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Heaven is God’s way of being.",
+      "refs": [
+        "CCC 2803",
+        "Matthew 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In early Christian liturgy, the Our Father was given to catechumens…",
+      "choices": [
+        "At death",
+        "At ordination",
+        "As they prepared for Baptism",
+        "At their wedding"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The “handing over” of the Lord’s Prayer is ancient.",
+      "refs": [
+        "CCC 2759"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Deliver us from evil” refers in Greek to…",
+      "choices": [
+        "Enemies only",
+        "Illness only",
+        "The Evil One, Satan, as well as evil in general",
+        "Bad weather"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray for deliverance from all evil.",
+      "refs": [
+        "Matthew 6:13",
+        "CCC 2846"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

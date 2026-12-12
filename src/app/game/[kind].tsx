@@ -7,6 +7,11 @@ import { bumpRotation, loadRotation } from '../../state/gameRotation';
 import { bibleStories, discussions, planSource, quizzes, resolveCycle, saints, virtueLessons } from '../../content/catalog';
 import {
   MASS_PARTS,
+  MASS_STEPS,
+  massStepCount,
+  massStepRound,
+  massStepsInOrder,
+  type MassStep,
   citationRound,
   massOrderIsCorrect,
   matchRound,
@@ -81,7 +86,7 @@ export default function GameScreen() {
   if (kind === 'mass-prep') return <MassPrep key={seed} rng={rng} age={ageBand} />;
   if (kind === 'journal') return <Journal age={ageBand} />;
   if (kind === 'reflection') return <Reflection key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
-  if (kind === 'calendar' || kind === 'symbols') return <QuestionGame key={seed} rng={rng} theme={kind === 'calendar' ? 'liturgical' : 'symbol'} age={ageBand} />;
+  if (kind === 'calendar' || kind === 'symbols') return <QuestionGame key={seed} rng={rng} theme={kind === 'calendar' ? 'liturgical' : 'symbol'} age={ageBand} onNext={() => setRound(round + 1)} />;
   if (kind === 'virtue') {
     const date = family?.previewDate ?? localIso();
     const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
@@ -105,10 +110,46 @@ type DeckOptions = {
   month: number;
 };
 
+
+/** One card in an ordering game: number, title, and two quiet arrow controls. No boxy button rows. */
+function OrderRow({ index, title, detail, onUp, onDown, settled }: { index: number; title: string; detail?: string; onUp: () => void; onDown: () => void; settled?: boolean }) {
+  const arrow = (label: string, glyph: string, onPress: () => void) => (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label + ': ' + title}
+      onPress={onPress}
+      hitSlop={8}
+      style={{ width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.line, backgroundColor: colors.surface }}
+    >
+      <AppText color={colors.ink}>{glyph}</AppText>
+    </Pressable>
+  );
+  return (
+    <Card>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <View style={{ width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: tiles.saint }}>
+          <AppText color={tiles.saint}>{String(index + 1)}</AppText>
+        </View>
+        <View style={{ flex: 1, gap: 4 }}>
+          <AppText variant="heading">{title}</AppText>
+          {detail ? <AppText variant="small">{detail}</AppText> : null}
+        </View>
+        {settled ? null : (
+          <View style={{ gap: 6 }}>
+            {arrow('Move up', '↑', onUp)}
+            {arrow('Move down', '↓', onDown)}
+          </View>
+        )}
+      </View>
+    </Card>
+  );
+}
+
 /** Calm choices: size of the board and which saints. No timers, scores or streaks. */
-function DeckBar({ options, packs }: { options: DeckOptions; packs: boolean }) {
+function DeckBar({ options, packs, age }: { options: DeckOptions; packs: boolean; age?: AgeBand }) {
   return (
     <View style={{ gap: 8 }}>
+      {age ? <AppText variant="small">{`Sized for ages ${age.replace('-', '–')}. Gentle, Standard or Stretch only changes how many cards there are.`}</AppText> : null}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {GAME_LEVELS.map((level) => (
           <Chip key={level} label={LEVEL_LABELS[level]} selected={options.level === level} onPress={() => options.setLevel(level)} />
@@ -176,7 +217,7 @@ function Memory({ rng, age, options }: { rng: () => number; age: AgeBand; option
   return (
     <Screen back title="Memory cards" kicker="Name and patronage">
       <AppText variant="small">Turn two cards. Match a saint’s name with a care they are known for.</AppText>
-      <DeckBar options={options} packs />
+      <DeckBar age={age} options={options} packs />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {deck.map((card) => {
           const open = up.includes(card.key) || known.includes(card.pairId);
@@ -198,14 +239,14 @@ function Memory({ rng, age, options }: { rng: () => number; age: AgeBand; option
                 borderColor: colors.line,
               }}
             >
-              <AppText color={open ? colors.ink : '#F7F1E6'} style={{ textAlign: 'center' }}>
-                {open ? card.face : '·'}
+              <AppText color={open ? colors.ink : colors.gold} style={{ textAlign: 'center', fontSize: open ? undefined : 20 }}>
+                {open ? card.face : '✝'}
               </AppText>
             </Pressable>
           );
         })}
       </View>
-      {won ? <AppText variant="heading">All pairs found.</AppText> : null}
+      {won ? <AppText variant="heading">All pairs found. Ask one of these saints to pray for your family today.</AppText> : null}
       <Button label="New deck" tone="secondary" onPress={options.onNewDeck} />
     </Screen>
   );
@@ -234,17 +275,9 @@ function Order({ rng, age, title = 'Bible story order', options }: { rng: () => 
   return (
     <Screen back title={title} kicker="From the Bible stories">
       <AppText>{round.prompt}</AppText>
-      <DeckBar options={options} packs={false} />
+      <DeckBar age={age} options={options} packs={false} />
       {items.map((item, index) => (
-        <Card key={item.id}>
-          <AppText variant="heading">
-            {index + 1}. {item.title}
-          </AppText>
-          <View style={{ flexDirection: 'row', gap: 8 }}>
-            <Button label="Up" tone="secondary" onPress={() => move(index, -1)} />
-            <Button label="Down" tone="secondary" onPress={() => move(index, 1)} />
-          </View>
-        </Card>
+        <OrderRow key={item.id} index={index} title={item.title} onUp={() => move(index, -1)} onDown={() => move(index, 1)} />
       ))}
       <Button
         label="Check order"
@@ -281,7 +314,7 @@ function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options
   return (
     <Screen back title="Saints Match" kicker="Names and patronage">
       <AppText>Tap a saint, then the care they are known for.</AppText>
-      <DeckBar options={options} packs />
+      <DeckBar age={age} options={options} packs />
       <View style={{ flexDirection: 'row', gap: 10 }}>
         <View style={{ flex: 1, gap: 8 }}>
           {pairs.map((pair) => {
@@ -323,10 +356,12 @@ function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options
                 borderRadius: 16,
                 padding: 10,
                 justifyContent: 'center',
-                backgroundColor: tiles.saint,
+                backgroundColor: colors.surface,
+                borderWidth: 1,
+                borderColor: tiles.saint,
               }}
             >
-              <AppText color="#ffffff" style={{ textAlign: 'center' }}>
+              <AppText color={colors.ink} style={{ textAlign: 'center' }}>
                 {patronage}
               </AppText>
             </Pressable>
@@ -335,6 +370,7 @@ function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options
       </View>
       {note ? <AppText>{note}</AppText> : null}
       {done.length === pairs.length && pairs.length > 0 ? <AppText variant="heading">Every pair is found.</AppText> : null}
+      <Button label="New deck" tone="secondary" onPress={options.onNewDeck} />
     </Screen>
   );
 }
@@ -375,7 +411,7 @@ function Colouring({ age }: { age: string }) {
   return <Redirect href="/quiet-pages" />;
 }
 
-function QuestionGame({ rng, theme, age }: { rng: () => number; theme: 'liturgical' | 'symbol'; age: string }) {
+function QuestionGame({ rng, theme, age, onNext }: { rng: () => number; theme: 'liturgical' | 'symbol'; age: string; onNext: () => void }) {
   const questions = useMemo(
     () => questionsFromQuizzes(quizzes.filter((quiz) => quiz.ageGroup === age), theme, 5, rng),
     [rng, theme, age],
@@ -393,6 +429,8 @@ function QuestionGame({ rng, theme, age }: { rng: () => number; theme: 'liturgic
     return (
       <Screen back title={theme === 'liturgical' ? 'Liturgical challenge' : 'Symbol cards'}>
         <AppText variant="heading">That is the end of this set.</AppText>
+        <AppText variant="small">{`Each set draws five fresh questions from this age’s quizzes (ages ${age.replace('-', '–')}).`}</AppText>
+        <Button label="Another set" onPress={onNext} />
       </Screen>
     );
   }
@@ -412,7 +450,7 @@ function QuestionGame({ rng, theme, age }: { rng: () => number; theme: 'liturgic
       ))}
       {picked != null ? (
         <>
-          <AppText>Stored answer: “{question.choices[question.answerIndex]}”.</AppText>
+          <AppText>{picked === question.answerIndex ? `Yes. “${question.choices[question.answerIndex]}” is right.` : `Good thinking. The answer is “${question.choices[question.answerIndex]}”.`}</AppText>
           <Button
             label={index + 1 < questions.length ? 'Next question' : 'Done'}
             onPress={() => {
@@ -462,33 +500,85 @@ function MassPrep({ rng, age }: { rng: () => number; age: AgeBand }) {
   const [items, setItems] = useState(() => shuffle([...MASS_PARTS], rng));
   const [message, setMessage] = useState<string | null>(null);
   const [pickedGospel, setPickedGospel] = useState<string | null>(null);
-  const move = (index: number, delta: number) => {
-    const next = [...items];
+  const count = massStepCount(age);
+  const [stepRound, setStepRound] = useState<number | null>(null);
+  const [steps, setSteps] = useState<MassStep[]>([]);
+  const [stepsDone, setStepsDone] = useState(false);
+  const [stepMessage, setStepMessage] = useState<string | null>(null);
+  const startFor = (round: number) => (round * count) % (MASS_STEPS.length - count + 1);
+  const openSteps = (round: number) => {
+    setStepRound(round);
+    setSteps(massStepRound(age, rng, startFor(round)));
+    setStepsDone(false);
+    setStepMessage(null);
+  };
+  const swap = <T,>(list: T[], index: number, delta: number): T[] | null => {
     const target = index + delta;
-    if (target < 0 || target >= next.length) return;
+    if (target < 0 || target >= list.length) return null;
+    const next = [...list];
     [next[index], next[target]] = [next[target], next[index]];
-    setItems(next);
+    return next;
+  };
+  const move = (index: number, delta: number) => {
+    const next = swap(items, index, delta);
+    if (next) setItems(next);
+  };
+  const moveStep = (index: number, delta: number) => {
+    const next = swap(steps, index, delta);
+    if (next) setSteps(next);
   };
   const refs = (plan.mass?.scriptureRefs ?? []).filter(Boolean);
+  const ordered = [...steps].sort((a, b) => MASS_STEPS.indexOf(a) - MASS_STEPS.indexOf(b));
   return (
     <Screen back title="Mass prep" kicker="The shape of the Mass">
       <AppText>Put the four principal parts in the order the Roman Rite keeps them.</AppText>
       {items.map((item, index) => (
-        <Card key={item}>
-          <AppText variant="heading">
-            {index + 1}. {item}
-          </AppText>
-          <View style={{ flexDirection: 'row', gap: 8 }}>
-            <Button label="Up" tone="secondary" onPress={() => move(index, -1)} />
-            <Button label="Down" tone="secondary" onPress={() => move(index, 1)} />
-          </View>
-        </Card>
+        <OrderRow key={item} index={index} title={item} onUp={() => move(index, -1)} onDown={() => move(index, 1)} />
       ))}
       <Button
         label="Check the order"
         onPress={() => setMessage(massOrderIsCorrect(items) ? 'Yes. That is the order.' : 'Not yet. The Word comes before the Eucharist.')}
       />
       {message ? <AppText>{message}</AppText> : null}
+      <Card>
+        <AppText variant="heading">Step by step</AppText>
+        <AppText variant="small">
+          {MASS_STEPS.length} moments of the Mass, a few at a time. Each round picks up where the last one ended, so you walk through the whole Mass.
+        </AppText>
+        {stepRound === null ? <Button label="Begin step by step" onPress={() => openSteps(0)} /> : null}
+      </Card>
+      {stepRound !== null ? (
+        <>
+          <AppText variant="small">From {ordered[0]?.part}{ordered[ordered.length - 1]?.part !== ordered[0]?.part ? ' into ' + ordered[ordered.length - 1]?.part : ''}. Put these in order.</AppText>
+          {steps.map((step, index) => (
+            <OrderRow
+              key={step.step}
+              index={index}
+              title={step.step}
+              detail={stepsDone ? step.what : undefined}
+              settled={stepsDone}
+              onUp={() => moveStep(index, -1)}
+              onDown={() => moveStep(index, 1)}
+            />
+          ))}
+          {!stepsDone ? (
+            <Button
+              label="Check these steps"
+              onPress={() => {
+                if (massStepsInOrder(steps)) {
+                  setStepsDone(true);
+                  setStepMessage('Yes. Here is what happens at each moment.');
+                } else {
+                  setStepMessage('Not quite. Think about what has to come first. ' + ordered[0].step + ' starts this run.');
+                }
+              }}
+            />
+          ) : (
+            <Button label="Next steps of the Mass" tone="secondary" onPress={() => openSteps(stepRound + 1)} />
+          )}
+          {stepMessage ? <AppText>{stepMessage}</AppText> : null}
+        </>
+      ) : null}
       {gospel && refs.length > 1 ? (
         <Card>
           <AppText variant="heading">Which citation is the Gospel this Sunday? The text is not here.</AppText>

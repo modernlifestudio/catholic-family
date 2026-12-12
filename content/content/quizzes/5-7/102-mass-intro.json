@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What does the priest kiss when he arrives at the altar?",
+      "choices": [
+        "The floor",
+        "The altar",
+        "The book"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The altar stands for Christ.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The prayer “Lord, have mercy” is in Greek called the…",
+      "choices": [
+        "Kyrie",
+        "Credo",
+        "Sanctus"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Kyrie asks God’s mercy.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Gloria begins with the song of the angels at…",
+      "choices": [
+        "Easter",
+        "Jesus’ birth",
+        "Jesus’ baptism"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Glory to God in the highest.”",
+      "refs": [
+        "Luke 2:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do we make the Sign of the Cross at the start of Mass?",
+      "choices": [
+        "To begin in God’s name",
+        "For luck",
+        "To wave hello"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We gather in the name of the Trinity.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

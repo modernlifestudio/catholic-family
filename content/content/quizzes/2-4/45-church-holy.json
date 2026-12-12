@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who is the holiest one of all?",
+      "choices": [
+        "God",
+        "A superhero",
+        "A pop star"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God alone is perfectly holy, and he shares his holiness with us.",
+      "refs": [
+        "Leviticus 19:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Holy people in heaven are called…",
+      "choices": [
+        "Saints",
+        "Giants",
+        "Pirates"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Saints are holy friends of God in heaven.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who helps us to be holy each day?",
+      "choices": [
+        "A lucky coin",
+        "The Holy Spirit",
+        "A magic wand"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit lives in us and helps us to love.",
+      "refs": [
+        "1 Corinthians 3:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can be holy by being…",
+      "choices": [
+        "Greedy",
+        "Kind and loving",
+        "Mean"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Being holy means loving God and other people.",
+      "refs": [
+        "Mark 12:30-31"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

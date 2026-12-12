@@ -21,6 +21,74 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why are the Luminous Mysteries called “mysteries of light”?",
+      "choices": [
+        "They were prayed at dawn",
+        "They avoid suffering",
+        "They reveal Christ’s public ministry as the light of the world",
+        "They involve candles"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the light of the world.",
+      "refs": [
+        "John 8:12",
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Some Protestants object that the Rosary is “vain repetition”. How might a Catholic respond?",
+      "choices": [
+        "Repetition can be loving meditation, like the angels’ unceasing “Holy, holy, holy”",
+        "Repetition is magic",
+        "The Bible forbids praying twice",
+        "Catholics admit it is vain"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus warned against empty words, not persistent prayer.",
+      "refs": [
+        "Revelation 4:8",
+        "Matthew 6:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Hail Mary’s first half comes from…",
+      "choices": [
+        "Acts",
+        "Gabriel’s and Elizabeth’s greetings in Luke 1",
+        "The Psalms",
+        "Revelation"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The second half is the Church’s petition.",
+      "refs": [
+        "Luke 1:28",
+        "Luke 1:42",
+        "CCC 2676"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint is traditionally associated with spreading the Rosary in the thirteenth century?",
+      "choices": [
+        "Saint Benedict",
+        "Saint Ignatius",
+        "Saint Francis Xavier",
+        "Saint Dominic"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Dominicans promoted it widely.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

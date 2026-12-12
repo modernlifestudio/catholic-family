@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Saint Paul says no eye has seen what God has prepared for…",
+      "choices": [
+        "Angels only",
+        "Those who love him",
+        "Kings only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Heaven is beyond what we can imagine.",
+      "refs": [
+        "1 Corinthians 2:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In heaven we will see God…",
+      "choices": [
+        "From far away",
+        "Never",
+        "Face to face"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We will see God as he is.",
+      "refs": [
+        "1 Corinthians 13:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "To the good thief on the cross, Jesus said, “Today you will be with me in…”",
+      "choices": [
+        "Jerusalem",
+        "Galilee",
+        "Paradise"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus promised him heaven.",
+      "refs": [
+        "Luke 23:43"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Will there be crying and pain in heaven?",
+      "choices": [
+        "Yes, a little",
+        "Only on Mondays",
+        "No"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God makes all things new.",
+      "refs": [
+        "Revelation 21:4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The Letter of James says “mercy triumphs over…”",
+      "choices": [
+        "Pride",
+        "Wealth",
+        "Judgment",
+        "Weakness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Those who show mercy will find mercy.",
+      "refs": [
+        "James 2:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the parable of the unforgiving servant, the debt forgiven was enormous compared with…",
+      "choices": [
+        "Nothing",
+        "The tiny debt he refused to forgive",
+        "His wages",
+        "The king’s land"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God’s forgiveness should make us forgiving.",
+      "refs": [
+        "Matthew 18:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism says the heart of the Beatitudes is the desire for…",
+      "choices": [
+        "Comfort",
+        "Control",
+        "Happiness that God alone can fulfil",
+        "Fame"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God placed this desire in us.",
+      "refs": [
+        "CCC 1718"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -33,6 +33,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which Old Testament book provides early evidence for praying for the dead?",
+      "choices": [
+        "Joel",
+        "2 Maccabees",
+        "Esther",
+        "Ruth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Judas Maccabeus made atonement for the dead.",
+      "refs": [
+        "2 Maccabees 12:46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "From the earliest times the Church has honoured the dead by offering…",
+      "choices": [
+        "Silence only",
+        "The Eucharistic sacrifice",
+        "Only flowers",
+        "Money to graves"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prayer helps them reach the beatific vision.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "An inscription in early Christian catacombs often asked readers to…",
+      "choices": [
+        "Leave quietly",
+        "Buy a plot",
+        "Sing loudly",
+        "Pray for the departed"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Early Christians prayed for their dead.",
+      "refs": [
+        "CCC 958"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "How does the Catechism describe the vocation of all people regarding chastity?",
+      "choices": [
+        "Only religious",
+        "Only married people",
+        "Nobody now",
+        "Everyone is called to chastity according to their state of life"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Chastity looks different for single, married and consecrated people.",
+      "refs": [
+        "CCC 2337",
+        "CCC 2348"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the difference between the “unitive” and “procreative” meanings of sexual love?",
+      "choices": [
+        "Both are optional",
+        "Union of spouses and openness to life, which belong together",
+        "They are unrelated",
+        "Only one matters"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Humanae Vitae teaches their inseparability.",
+      "refs": [
+        "Genesis 2:24",
+        "Genesis 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Church describe the body as having a “nuptial meaning”?",
+      "choices": [
+        "It is shameful",
+        "It is unimportant",
+        "It expresses the call to self-giving love",
+        "It is only biological"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John Paul II developed this idea.",
+      "refs": [
+        "Genesis 2:23-24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which virtue helps young people form healthy relationships?",
+      "choices": [
+        "Pressure",
+        "Chastity, which integrates sexuality within the whole person",
+        "Indifference",
+        "Secrecy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It builds trust and respect.",
+      "refs": [
+        "CCC 2337",
+        "1 Thessalonians 4:3-4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

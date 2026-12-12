@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Fortitude even enables a person to…",
+      "choices": [
+        "Act without fear always",
+        "Be reckless",
+        "Face death for a just cause",
+        "Avoid every difficulty"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Martyrdom is its highest expression.",
+      "refs": [
+        "CCC 1808",
+        "CCC 2473"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which English martyrs died for the faith under the Tudors?",
+      "choices": [
+        "Augustine and Aidan",
+        "Thomas More and John Fisher",
+        "Bede and Cuthbert",
+        "Alfred and Edward"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They refused to deny papal authority in 1535.",
+      "refs": [
+        "Matthew 10:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Fortitude differs from recklessness because it…",
+      "choices": [
+        "Seeks attention",
+        "Avoids all risk",
+        "Is guided by reason and the good",
+        "Ignores danger"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "True courage is prudent.",
+      "refs": [
+        "CCC 1808"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many requests are in the Our Father?",
+      "choices": [
+        "Seven",
+        "Three",
+        "Ten"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Our Father has seven petitions.",
+      "refs": [
+        "CCC 2803"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Our daily bread” means we ask God for…",
+      "choices": [
+        "Money",
+        "What we need each day",
+        "Lots of cake"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We trust God for each day’s needs.",
+      "refs": [
+        "CCC 2830"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we pray “lead us not into temptation”, what are we asking?",
+      "choices": [
+        "Take us on a trip",
+        "Help us not to give in to sin",
+        "Make us bored"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We ask God’s help against temptation.",
+      "refs": [
+        "CCC 2846"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We call God “Our Father” because Jesus made us his…",
+      "choices": [
+        "Visitors",
+        "Brothers and sisters",
+        "Servants"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Through Jesus we are God’s children.",
+      "refs": [
+        "CCC 2759"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

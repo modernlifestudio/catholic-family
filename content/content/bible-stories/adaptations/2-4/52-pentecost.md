@@ -12,6 +12,25 @@ review_status: approved_draft
 
 # Pentecost
 
-The Holy Spirit came as wind and fire. The Church began to preach Jesus with joy.
+Jesus' friends were waiting in a room upstairs, praying together. Mary was with them.
 
-**Pray:** Thank You, God, for loving us. Amen.
+Suddenly there was a big noise, like a rushing wind! Whoosh! Whoosh! It filled the whole house.
+
+Then little flames, like tiny candle flames, came and rested over each friend's head. Flicker, flicker! But nobody got burned.
+
+It was the Holy Spirit! Jesus had sent Him, just as He promised.
+
+The Holy Spirit made Jesus' friends feel happy and brave. They ran outside and began telling everyone about Jesus. And people from lots of different countries could understand them in their own languages! Hello! Bonjour! Hola!
+
+Peter, who used to be scared, stood up and told a great big crowd, "Jesus is alive! Come and be baptised!"
+
+That day, three thousand people were baptised! It was the birthday of the Church. Happy birthday, Church!
+
+The Holy Spirit comes to us too, to make us brave and happy.
+
+## Wonder together
+
+- Can you make a big whoosh like the wind, then wiggle your fingers like little flames?
+- Can you say hello in another language?
+
+**Pray:** Come, Holy Spirit, make me brave and happy. Amen.

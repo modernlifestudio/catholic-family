@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Catholic means the Church is for…",
+      "choices": [
+        "Just one town",
+        "Everyone",
+        "Grown-ups only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church is for every person in every place.",
+      "refs": [
+        "CCC 831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus told his friends to go and teach…",
+      "choices": [
+        "All the world",
+        "Only their friends",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus sent his friends to every nation.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Do people in other countries go to Mass too?",
+      "choices": [
+        "No, never",
+        "Only on the moon",
+        "Yes, all over the world"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Catholics pray at Mass in every land and in many languages.",
+      "refs": [
+        "CCC 830"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Catholics in other lands speak different…",
+      "choices": [
+        "Animals",
+        "Colours",
+        "Languages"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s family speaks many languages but shares one faith.",
+      "refs": [
+        "Revelation 7:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

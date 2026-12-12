@@ -12,6 +12,25 @@ review_status: approved_draft
 
 # Ezekiel and the Dry Bones
 
-Ezekiel saw dry bones come alive by God's word and Spirit. God brings life where there seems to be none.
+God's people were sad, sad, sad. They felt like old dry bones with no hope left.
 
-**Pray:** Thank You, God, for loving us. Amen.
+So God showed Ezekiel a picture. Ezekiel was standing in a big valley, full of dry bones. Lots and lots of bones, everywhere!
+
+God asked, "Ezekiel, can these bones live?" Ezekiel said, "Only You know, God."
+
+God said, "Talk to the bones. Tell them I will make them live!" So Ezekiel talked to the bones.
+
+Then came a noise. Rattle, rattle, clatter, clatter! The bones joined together, bone to bone! Toe bone to foot bone, foot bone to leg bone... Then skin covered them all up.
+
+But they were not breathing yet. God said, "Call the breath!" So Ezekiel said, "Come, breath!" Whooo, in came the breath of God!
+
+They stood up, alive! A great big crowd of people!
+
+God said, "I will put My Spirit in My people, and they will live and be happy again."
+
+## Wonder together
+
+- Can you take a big breath in and blow it out slowly, whooo?
+- Let's wiggle our toes, then our feet, then our legs, all the way up!
+
+**Pray:** Holy Spirit, fill me with Your breath of life. Amen.

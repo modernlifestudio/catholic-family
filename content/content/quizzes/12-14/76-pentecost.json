@@ -33,6 +33,56 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "What sign did the Spirit give at Pentecost that reversed Babel?",
+      "choices": [
+        "Thunder",
+        "A flood",
+        "Everyone heard in their own language",
+        "Everyone spoke one language"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Gospel unites humanity.",
+      "refs": [
+        "Acts 2:6",
+        "Genesis 11:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "John’s Gospel calls the Holy Spirit the “Paraclete”, meaning…",
+      "choices": [
+        "Messenger",
+        "Advocate, Counsellor",
+        "Fire",
+        "King"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit stands beside us.",
+      "refs": [
+        "John 14:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism says by his coming at Pentecost, the Spirit makes the Church…",
+      "choices": [
+        "Manifest to the world",
+        "Invisible",
+        "Optional",
+        "Only Jewish"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Pentecost begins the age of the Church.",
+      "refs": [
+        "CCC 731",
+        "CCC 732"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -22,6 +22,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "According to Catholic teaching, work has dignity because…",
+      "choices": [
+        "Work earns money only",
+        "Machines need us",
+        "Rest is lazy",
+        "The worker is a person made in God’s image"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Work is for the person, not the person for work.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul worked with his hands as a…",
+      "choices": [
+        "Carpenter",
+        "Fisherman",
+        "Shepherd",
+        "Tentmaker"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Paul supported himself so as not to burden others.",
+      "refs": [
+        "Acts 18:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope Leo XIII’s 1891 encyclical on workers’ rights is called…",
+      "choices": [
+        "Laudato Si’",
+        "Humanae Vitae",
+        "Lumen Gentium",
+        "Rerum Novarum"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It began modern Catholic social teaching.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Hidden Life of Jesus at Nazareth shows that ordinary family life and work can be…",
+      "choices": [
+        "Only preparation",
+        "Holy",
+        "Wasted time",
+        "Less important than miracles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus sanctified daily work by living it.",
+      "refs": [
+        "CCC 533"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does Catholic teaching say about paying fair taxes?",
+      "choices": [
+        "Christians are exempt",
+        "It is optional",
+        "It is a duty in justice to contribute to the common good",
+        "Avoiding them is clever"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“Render to Caesar.”",
+      "refs": [
+        "Mark 12:17",
+        "Romans 13:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Fast fashion and exploitative supply chains raise which moral issue?",
+      "choices": [
+        "Only style",
+        "Nothing",
+        "Only price",
+        "Justice to workers and care for creation"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Consumers share responsibility.",
+      "refs": [
+        "James 5:4",
+        "CCC 2409"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is restitution required after theft?",
+      "choices": [
+        "Justice requires returning what was taken or its equivalent",
+        "Saying sorry is enough",
+        "Only if caught",
+        "Never required"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Zacchaeus restored fourfold.",
+      "refs": [
+        "Luke 19:8",
+        "CCC 2412"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint John Chrysostom said not to share our wealth with the poor is to…",
+      "choices": [
+        "Save them",
+        "Steal from them",
+        "Help them",
+        "Be prudent"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Catechism quotes him on the universal destination of goods.",
+      "refs": [
+        "Luke 16:19-21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

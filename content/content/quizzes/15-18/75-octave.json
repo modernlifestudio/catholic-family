@@ -21,6 +21,70 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church read Acts during the Easter season?",
+      "choices": [
+        "It replaces the Gospels",
+        "It shows the risen Christ alive in his Church through the Spirit",
+        "It is shorter",
+        "It was written first"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Acts tells of the apostles’ witness.",
+      "refs": [
+        "Acts 1:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Easter Sequence “Victimae Paschali Laudes”, who is asked “What did you see on the way?”",
+      "choices": [
+        "Mary Magdalene",
+        "Peter",
+        "Thomas",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "She is the apostle to the apostles.",
+      "refs": [
+        "John 20:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope Francis raised Mary Magdalene’s memorial to a feast in 2016 because…",
+      "choices": [
+        "She wrote a Gospel",
+        "She was a queen",
+        "She founded Rome",
+        "She was the first witness of the Resurrection"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "She was sent to announce the Resurrection.",
+      "refs": [
+        "John 20:17-18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Thomas’ doubt followed by belief illustrates…",
+      "choices": [
+        "Faith requires sight",
+        "Thomas was faithless",
+        "Faith as a gift that can grow through encounter",
+        "Doubt as permanent"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“Blessed are those who have not seen.”",
+      "refs": [
+        "John 20:29"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

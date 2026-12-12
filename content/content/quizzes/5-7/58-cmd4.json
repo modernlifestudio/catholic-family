@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The fourth commandment promises that those who honour their parents will have…",
+      "choices": [
+        "No chores",
+        "Long life",
+        "Lots of toys"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Honour your father and your mother, that your days may be long.”",
+      "refs": [
+        "Exodus 20:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Besides parents, who else do we respect under the fourth commandment?",
+      "choices": [
+        "Nobody else",
+        "Only friends",
+        "Teachers and others who care for us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We honour all who rightly look after us.",
+      "refs": [
+        "CCC 2199"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When Jesus was twelve, after the Temple he went home and was…",
+      "choices": [
+        "Grumpy",
+        "Lost again",
+        "Obedient to his parents"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus honoured Mary and Joseph.",
+      "refs": [
+        "Luke 2:51"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says, “Children, obey your parents, for this pleases the…”",
+      "choices": [
+        "Teacher",
+        "Lord",
+        "Neighbours"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Obeying parents pleases God.",
+      "refs": [
+        "Colossians 3:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

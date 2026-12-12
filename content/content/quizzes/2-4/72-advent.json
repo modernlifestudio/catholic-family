@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "How many candles are on the Advent wreath?",
+      "choices": [
+        "One",
+        "Four",
+        "Ten"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We light one more candle each Sunday of Advent.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Advent we get ready for…",
+      "choices": [
+        "Summer holidays",
+        "Easter eggs",
+        "Baby Jesus at Christmas"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Advent is waiting time before Christmas.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who was waiting for baby Jesus to be born?",
+      "choices": [
+        "A dragon",
+        "Mary and Joseph",
+        "The Easter bunny"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary and Joseph waited for Jesus with love.",
+      "refs": [
+        "Luke 2:4-5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who said, “Get ready for the Lord!”?",
+      "choices": [
+        "Pharaoh",
+        "John the Baptist",
+        "Goliath"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John told people to get their hearts ready for Jesus.",
+      "refs": [
+        "Mark 1:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

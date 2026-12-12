@@ -22,6 +22,70 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is the purpose of the homily according to the GIRM?",
+      "choices": [
+        "To make notices",
+        "To entertain",
+        "To explain the readings and apply them to life",
+        "To share opinions"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It is part of the liturgy itself.",
+      "refs": [
+        "GIRM 55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the Gospel given the highest honour among the readings?",
+      "choices": [
+        "It is the oldest",
+        "It is easiest to understand",
+        "It presents Christ’s own words and deeds",
+        "It is the longest"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Candles and incense may accompany it.",
+      "refs": [
+        "GIRM 134"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the Universal Prayer express?",
+      "choices": [
+        "Requests for Mass times",
+        "Thanks for the priest",
+        "The faithful exercising their baptismal priesthood by interceding for all",
+        "Personal wishes only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray for Church, world, those in need and the local community.",
+      "refs": [
+        "GIRM 69"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Church use the Nicene Creed on Sundays?",
+      "choices": [
+        "To affirm the faith defined at Nicaea and Constantinople",
+        "It is shorter",
+        "It is newer",
+        "It is optional for priests only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Apostles’ Creed may also be used.",
+      "refs": [
+        "GIRM 68"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

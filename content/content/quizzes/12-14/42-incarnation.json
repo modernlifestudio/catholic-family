@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which council in 451 taught that Christ is one Person in two natures?",
+      "choices": [
+        "Chalcedon",
+        "Trent",
+        "Vatican I",
+        "Jerusalem"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Chalcedon affirmed true God and true man, without confusion.",
+      "refs": [
+        "John 1:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "John 1 calls Jesus “the Word”. In Greek this is…",
+      "choices": [
+        "Agape",
+        "Ekklesia",
+        "Kyrios",
+        "Logos"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Logos is God’s eternal Word made flesh.",
+      "refs": [
+        "John 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why could only a God-man save us?",
+      "choices": [
+        "Humans could save themselves",
+        "It was random",
+        "As man he could represent us; as God his offering has infinite worth",
+        "Angels were busy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saint Anselm and the Fathers reflected on this.",
+      "refs": [
+        "CCC 461",
+        "CCC 464"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

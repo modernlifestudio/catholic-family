@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Baptism frees us from original sin and…",
+      "choices": [
+        "Hunger",
+        "Illness",
+        "All personal sin",
+        "Homework"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Baptism forgives all sins.",
+      "refs": [
+        "CCC 1263"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Can Baptism be repeated?",
+      "choices": [
+        "Yes, every year",
+        "Yes, if we move house",
+        "Only twice",
+        "No, it marks the soul for ever"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Baptism gives an indelible character.",
+      "refs": [
+        "CCC 1272"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

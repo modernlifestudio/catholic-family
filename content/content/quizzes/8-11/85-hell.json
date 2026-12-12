@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus warned about hell because he…",
+      "choices": [
+        "Wants to scare us",
+        "Likes punishment",
+        "Was angry",
+        "Loves us and wants us to choose life"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Warnings are a sign of love.",
+      "refs": [
+        "CCC 1033"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the story of the rich man and Lazarus, the rich man ignored…",
+      "choices": [
+        "A king",
+        "A priest",
+        "A poor man at his gate",
+        "His brothers"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Ignoring the poor has eternal consequences.",
+      "refs": [
+        "Luke 16:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

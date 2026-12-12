@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is the first Joyful Mystery?",
+      "choices": [
+        "The Annunciation",
+        "The Nativity",
+        "The Visitation"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Gabriel’s visit to Mary.",
+      "refs": [
+        "Luke 1:30-31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Visitation, who leapt for joy inside Elizabeth?",
+      "choices": [
+        "Baby John",
+        "Baby Jesus",
+        "A lamb"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John leapt at Mary’s greeting.",
+      "refs": [
+        "Luke 1:41"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Temple, holy old Simeon took baby Jesus and said he was a…",
+      "choices": [
+        "Little king of Rome",
+        "Shepherd boy",
+        "Light for all nations"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Simeon praised God for Jesus.",
+      "refs": [
+        "Luke 2:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many Joyful Mysteries are there?",
+      "choices": [
+        "Seven",
+        "Five",
+        "Three"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Each set has five mysteries.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The Church is holy because her founder, Jesus, is…",
+      "choices": [
+        "Old",
+        "Strong",
+        "Holy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ makes the Church holy.",
+      "refs": [
+        "Ephesians 5:25-26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Is everyone in the Church already perfect?",
+      "choices": [
+        "Yes, always",
+        "Only on Sundays",
+        "No, we are sinners growing in holiness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church is holy, yet she has sinners who are still being made holy.",
+      "refs": [
+        "CCC 827"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God says, “Be holy, for I am…”",
+      "choices": [
+        "Strong",
+        "King",
+        "Holy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God calls everyone to holiness.",
+      "refs": [
+        "1 Peter 1:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sacraments help us grow holy?",
+      "choices": [
+        "Only Baptism",
+        "All seven sacraments",
+        "None"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The sacraments give us God’s grace.",
+      "refs": [
+        "CCC 1131"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

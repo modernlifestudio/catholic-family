@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Every person’s life is a gift from…",
+      "choices": [
+        "The shop",
+        "The rain",
+        "God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God gives life, so we treat every person with care.",
+      "refs": [
+        "CCC 2258"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If we feel cross, we should…",
+      "choices": [
+        "Hit",
+        "Kick",
+        "Use kind words, not hands"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God wants us to keep each other safe.",
+      "refs": [
+        "Matthew 5:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who does God want us to look after?",
+      "choices": [
+        "Only us",
+        "Everyone, even tiny babies",
+        "Only big people"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Every person is precious to God.",
+      "refs": [
+        "Psalm 139:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Blessed are the…”",
+      "choices": [
+        "Bullies",
+        "Peacemakers",
+        "Fighters"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus loves people who make peace.",
+      "refs": [
+        "Matthew 5:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

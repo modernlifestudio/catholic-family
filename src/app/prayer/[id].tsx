@@ -13,12 +13,14 @@ import { completedOn, tasksFor } from '../../logic/family';
 import { prayerLocked } from '../../logic/premium';
 import { previewText } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
+import { formationBridge } from '../../prayerbook/bridge';
+import { bookPrayerLocked } from '../../prayerbook/library';
 
 export default function PrayerScreen() {
   const { id, prompt } = useLocalSearchParams<{ id: string; prompt?: string }>();
   const prayer = id ? getPrayer(id) : null;
   const promptItem = prompt ? prompts.find((item) => item.id === prompt) : null;
-  const { isPremium, saved, toggleSaved, markProgress, markTask, family, progressFor, childId } = useFamily();
+  const { isPremium, saved, toggleSaved, markProgress, markTask, family, progressFor, childId, ageBand } = useFamily();
   const [justPrayed, setJustPrayed] = useState(false);
   const t = useT();
   const lang = normalizeLang(family?.language);
@@ -85,6 +87,30 @@ export default function PrayerScreen() {
         />
       ) : null}
       {!locked && justPrayed ? <Banner text={t('prayed_saved')} /> : null}
+      {(() => {
+        const next = formationBridge(prayer.shelf, prayer.title, ageBand, (family?.contentAccess ?? 'age-matched') === 'all-ages');
+        if (!next.prayers.length) return null;
+        return (
+          <View style={{ gap: 8 }}>
+            <AppText variant="heading">Keep praying</AppText>
+            <AppText variant="small">When this prayer feels familiar, these from the Prayer Book are a good next step.</AppText>
+            {next.prayers.map((item) => (
+              <Card key={item.id} onPress={() => router.push({ pathname: '/prayer-book/[id]', params: { id: item.id } })}>
+                <AppText variant="heading">{item.t}</AppText>
+                <AppText variant="small">{bookPrayerLocked(item, isPremium) ? item.s + ' · Premium' : item.s}</AppText>
+              </Card>
+            ))}
+            {next.chapters.map((chapter) => (
+              <Button
+                key={chapter.id}
+                label={chapter.title}
+                tone="secondary"
+                onPress={() => router.push({ pathname: '/prayer-book/chapter/[id]', params: { id: chapter.id } })}
+              />
+            ))}
+          </View>
+        );
+      })()}
       <Sources scriptureRefs={prayer.scriptureRefs} cccRefs={prayer.cccRefs} sources={prayer.sources} />
     </Screen>
   );

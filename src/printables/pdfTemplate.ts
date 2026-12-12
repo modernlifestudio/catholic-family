@@ -36,8 +36,10 @@ function writingLines(n: number): string {
 function bodyToHtml(md: string): string {
   const out: string[] = [];
   let list: string[] = [];
+  let ordered = false;
   const flush = () => {
-    if (list.length) out.push('<ul>' + list.map((li) => '<li>' + inline(li) + '</li>').join('') + '</ul>');
+    const tag = ordered ? 'ol' : 'ul';
+    if (list.length) out.push('<' + tag + '>' + list.map((li) => '<li>' + inline(li) + '</li>').join('') + '</' + tag + '>');
     list = [];
   };
   for (const raw of md.split('\n')) {
@@ -46,8 +48,14 @@ function bodyToHtml(md: string): string {
     if (/^#\s/.test(line)) continue;
     const h = line.match(/^#{2,3}\s+(.*)/);
     if (h) { flush(); out.push('<h3>' + inline(h[1]) + '</h3>'); continue; }
-    const li = line.match(/^(?:[-*]|\d+\.)\s+(.*)/);
-    if (li) { list.push(li[1]); continue; }
+    const li = line.match(/^([-*]|\d+\.)\s+(.*)/);
+    if (li) {
+      const isOrdered = /\d/.test(li[1]);
+      if (list.length && isOrdered !== ordered) flush();
+      ordered = isOrdered;
+      list.push(li[2]);
+      continue;
+    }
     flush();
     out.push('<p>' + inline(line) + '</p>');
   }
@@ -68,13 +76,14 @@ const STYLE = '@page { size: A4; margin: 14mm; } * { box-sizing: border-box; } '
   '.rule { border: 0; border-top: 1px solid #B08D4A; margin: 10px 0 12px; } ' +
   '.meta { display: flex; gap: 14px; flex-wrap: wrap; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 11px; color: #3E4C68; } ' +
   '.meta span { border: 1px solid #E3D6BC; border-radius: 12px; padding: 2px 10px; background: #FBF6EC; } ' +
-  '.plate { border: 1.5px solid #1B2A4A; border-radius: 10px; margin: 12px auto; width: 150mm; height: 150mm; padding: 6mm; background: #fff; } ' +
+  '.plate { border: 1.5px solid #1B2A4A; border-radius: 10px; margin: 12px auto; width: 118mm; height: 118mm; padding: 5mm; background: #fff; } ' +
+  '.plate.small { width: 72mm; height: 72mm; margin: 6px auto; padding: 4mm; } ' +
   '.task { border: 1px solid #E3D6BC; border-radius: 8px; padding: 10px 12px; margin: 10px 0; page-break-inside: avoid; background: #fff; } ' +
   '.task h2 { font-size: 15px; font-weight: normal; margin: 0 0 6px; } .task h2 b { color: #8C6A32; font-weight: normal; margin-right: 6px; } ' +
   '.wl { border-bottom: 1px solid #9AA3B5; height: 30px; } ' +
-  '.box { border: 1.5px dashed #9AA3B5; border-radius: 8px; height: 60mm; margin-top: 6px; } ' +
+  '.box { border: 1.5px dashed #9AA3B5; border-radius: 8px; height: 32mm; margin-top: 6px; } ' +
   '.check { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 14px; } .check i { width: 14px; height: 14px; border: 1.5px solid #1B2A4A; border-radius: 3px; display: inline-block; } ' +
-  '.trace { font-size: 54px; letter-spacing: .08em; color: transparent; -webkit-text-stroke: 1.2px #9AA3B5; text-align: center; margin: 8px 0; } ' +
+  '.trace { font-size: 40px; letter-spacing: .08em; color: transparent; -webkit-text-stroke: 1.2px #9AA3B5; text-align: center; margin: 2px 0; } ' +
   '.note { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 11.5px; color: #3E4C68; background: #FBF6EC; border-left: 3px solid #B08D4A; padding: 8px 10px; margin: 10px 0; } ' +
   '.guide p, .guide li { font-size: 13px; line-height: 1.55; } .guide h3 { font-size: 16px; font-weight: normal; color: #7A1F2B; margin: 14px 0 4px; } ' +
   '.foot { position: absolute; left: 22px; right: 22px; bottom: 8px; display: flex; justify-content: space-between; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9px; color: #8A93A6; border-top: 1px solid #E3D6BC; padding-top: 4px; }';
@@ -95,9 +104,9 @@ export function printableHtml(input: PdfInput): string {
     main = '<div class="guide">' + bodyToHtml(input.body ?? '') + '</div>';
   } else {
     const art = input.plate ? plateSvg(input.plate) : colouringSvg(model.symbol, input.theme).replace(/^<\?xml[^>]*>\s*/, '');
-    const plate = kind === 'colouring' || kind === 'trace' ? '<div class="plate">' + art + '</div>' : '';
+    const plate = kind === 'colouring' || kind === 'trace' ? '<div class="plate' + (kind === 'trace' ? ' small' : '') + '">' + art + '</div>' : '';
     const trace = kind === 'trace' ? '<div class="trace">' + esc(input.theme) + '</div>' : '';
-    const linesPer = kind === 'colouring' ? 1 : kind === 'trace' ? 2 : kind === 'puzzle' ? 3 : 4;
+    const linesPer = kind === 'colouring' ? 1 : kind === 'trace' ? 1 : kind === 'puzzle' ? 3 : 4;
     const tasks = model.prompts
       .map((p, i) => '<div class="task"><h2><b>' + (i + 1) + '</b>' + esc(p) + '</h2>' + (kind === 'trace' && i === 1 ? '<div class="box"></div>' : writingLines(linesPer)) + '</div>')
       .join('');

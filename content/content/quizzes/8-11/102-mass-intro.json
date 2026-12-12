@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The Introductory Rites end with which prayer?",
+      "choices": [
+        "The Creed",
+        "The Our Father",
+        "The Sanctus",
+        "The Collect (Opening Prayer)"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Collect gathers our prayers.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Penitential Act prepares us to…",
+      "choices": [
+        "Sing loudly",
+        "Sit down",
+        "Celebrate the sacred mysteries",
+        "Leave early"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We ask mercy before hearing God’s Word.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -28,6 +28,8 @@ export default function PrintableScreen() {
   }
   const locked = printableLocked(item.weekNumber, isPremium);
   const save = async () => {
+    // Printing and sharing leave the app, so a parent must pass the gate first on every platform.
+    if (!(await requireParent())) return;
     const kind = packKind(item.ageGroup);
     let h = 0;
     for (const ch of item.theme) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
@@ -57,7 +59,6 @@ export default function PrintableScreen() {
       );
       return;
     }
-    if (!(await requireParent())) return;
     const file = await Print.printToFileAsync({ html });
     const canShare = await Sharing.isAvailableAsync();
     if (canShare) await Sharing.shareAsync(file.uri, { mimeType: 'application/pdf', UTI: 'com.adobe.pdf' });

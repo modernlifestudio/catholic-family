@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "On which day do we celebrate Saint Joseph the Worker?",
+      "choices": [
+        "25 December",
+        "1 November",
+        "1 May"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saint Joseph the Worker is on 1 May.",
+      "refs": [
+        "Matthew 13:55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What town did Joseph, Mary and Jesus live in?",
+      "choices": [
+        "London",
+        "Nazareth",
+        "Rome"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Holy Family lived and worked in Nazareth.",
+      "refs": [
+        "Luke 2:39"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph shows us that working hard is a way to…",
+      "choices": [
+        "Be bossy",
+        "Serve God and our family",
+        "Get rich fast"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Work done with love honours God.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we do our homework carefully, we can offer it to…",
+      "choices": [
+        "The TV",
+        "Nobody",
+        "God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Whatever we do, we can do it for the Lord.",
+      "refs": [
+        "Colossians 3:23"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which Old Testament woman said “Your people shall be my people”?",
+      "choices": [
+        "Miriam",
+        "Ruth",
+        "Esther",
+        "Deborah"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Ruth, a foreigner, was welcomed into Israel.",
+      "refs": [
+        "Ruth 1:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church teaches that wealthier nations should welcome migrants…",
+      "choices": [
+        "Only tourists",
+        "Only if rich",
+        "As far as they are able",
+        "Never"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Welcoming the foreigner is a duty of justice and charity.",
+      "refs": [
+        "CCC 2241"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

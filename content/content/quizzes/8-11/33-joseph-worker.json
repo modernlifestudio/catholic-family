@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which Pope created the feast of Saint Joseph the Worker in 1955?",
+      "choices": [
+        "Pope Pius XII",
+        "Pope John XXIII",
+        "Pope Gregory the Great",
+        "Pope Leo I"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It gave Christian meaning to May Day.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church teaches that human work shares in God’s work of…",
+      "choices": [
+        "Judgment",
+        "Rest",
+        "Creation",
+        "Destruction"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Through work we cooperate with the Creator.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Mark’s Gospel, people in Nazareth called Jesus “the…”",
+      "choices": [
+        "Fisherman",
+        "Shepherd",
+        "Tax collector",
+        "Carpenter"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus learned Joseph’s trade.",
+      "refs": [
+        "Mark 6:3"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

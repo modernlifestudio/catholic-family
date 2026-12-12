@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Giving a fair day’s pay for a fair day’s work is part of which commandment?",
+      "choices": [
+        "The seventh",
+        "The third",
+        "The ninth",
+        "The first"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Justice in work honours the seventh commandment.",
+      "refs": [
+        "CCC 2409"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Wasting food or damaging school property goes against…",
+      "choices": [
+        "Good manners only",
+        "Respect for property and creation",
+        "Nothing at all",
+        "Only the fourth commandment"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are stewards, not owners, of God’s gifts.",
+      "refs": [
+        "CCC 2415"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint lived in poverty and asked God to help him rebuild his Church?",
+      "choices": [
+        "Saint Bede",
+        "Saint Francis of Assisi",
+        "Saint Thomas More",
+        "Saint Jerome"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Francis gave up riches to follow Christ.",
+      "refs": [
+        "Matthew 19:21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

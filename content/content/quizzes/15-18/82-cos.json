@@ -21,6 +21,71 @@
       "difficulty": 3,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "What does Hebrews 12:1 imply about the saints?",
+      "choices": [
+        "They ignore earth",
+        "They compete with us",
+        "They form a cloud of witnesses encouraging us",
+        "They are asleep"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church on earth runs with heaven’s support.",
+      "refs": [
+        "Hebrews 12:1",
+        "CCC 956"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is veneration of relics not superstition?",
+      "choices": [
+        "They replace prayer",
+        "They grant wishes",
+        "It honours the bodies that were temples of the Spirit, pointing to God",
+        "Relics are magic"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Acts records healing through Paul’s handkerchiefs.",
+      "refs": [
+        "Acts 19:11-12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the distinction between dulia, hyperdulia and latria?",
+      "choices": [
+        "Three councils",
+        "Honour for saints, special honour for Mary, and worship for God alone",
+        "Three kinds of prayer books",
+        "Three Marian titles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Worship belongs only to God.",
+      "refs": [
+        "Matthew 4:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How do the Church militant, suffering and triumphant relate?",
+      "choices": [
+        "Three councils",
+        "Three Eastern rites",
+        "They are the Church on earth, in purgatory and in heaven, united in charity",
+        "Three rival churches"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Charity binds all three.",
+      "refs": [
+        "CCC 954"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

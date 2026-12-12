@@ -12,6 +12,23 @@ review_status: approved_draft
 
 # The Good Samaritan
 
-A kind stranger helped a hurt man when others walked by. Jesus says: go and do likewise.
+Jesus told a story about being kind.
 
-**Pray:** Thank You, God, for loving us. Amen.
+A man was walking down a long, rocky road. Suddenly, some robbers jumped out! They hurt him and took all his things. Poor man! He lay by the road, hurt and sad. "Help!" he called.
+
+Along came a priest. Step, step, step. He saw the hurt man... and he walked right past.
+
+Along came another man who worked at the temple. Step, step, step. He saw the hurt man... and he walked right past too.
+
+Then along came a man from Samaria, riding his donkey. Clip-clop, clip-clop. Samaritans and the hurt man's people did not usually get along. But the Samaritan stopped. "Oh, you poor thing!" he said.
+
+He gently cleaned the man's sore places and put on bandages. He lifted him onto his donkey and took him to an inn. He took care of him all night, and he paid for him to stay until he was better.
+
+Jesus said, "Who was a good neighbour? The one who was kind. Go and be kind like him!"
+
+## Wonder together
+
+- Can you put a pretend bandage on a teddy, like the Good Samaritan?
+- Who could you be kind to today?
+
+**Pray:** Jesus, help me stop and be kind to everyone. Amen.

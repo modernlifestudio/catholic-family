@@ -21,6 +21,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which encyclical created the feast of Christ the King?",
+      "choices": [
+        "Pacem in Terris",
+        "Mit brennender Sorge",
+        "Quas Primas",
+        "Rerum Novarum"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Pius XI wrote it in 1925 amid rising secularism and dictatorships.",
+      "refs": [
+        "Revelation 19:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus’ kingship is different from earthly power because it is shown most clearly…",
+      "choices": [
+        "In wealth",
+        "On the cross",
+        "In battles",
+        "In palaces"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christ reigns by self-giving love.",
+      "refs": [
+        "John 19:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Daniel’s vision, one “like a son of man” receives…",
+      "choices": [
+        "A temple",
+        "A sword",
+        "A crown of gold only",
+        "An everlasting dominion"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus applies this title to himself.",
+      "refs": [
+        "Daniel 7:13-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Thy kingdom come” connects the Our Father with which feast’s theme?",
+      "choices": [
+        "Christ the King",
+        "All Souls",
+        "Epiphany",
+        "Candlemas"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We pray for Christ’s reign of love to come fully.",
+      "refs": [
+        "CCC 2803"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -50,6 +50,38 @@
         "Holy Saturday: the Lord rests in the tomb",
         "Easter Sunday: the Resurrection"
       ]
+    },
+    {
+      "prompt": "At the Holy Thursday Mass, after Communion, the Blessed Sacrament is taken to the…",
+      "choices": [
+        "Font",
+        "Porch",
+        "Altar of repose",
+        "Sacristy safe"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We watch with Jesus as in Gethsemane.",
+      "refs": [
+        "Matthew 26:40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Easter Vigil Liturgy of the Word can include up to how many Old Testament readings?",
+      "choices": [
+        "Twelve",
+        "Four",
+        "Seven",
+        "Two"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They trace salvation history from creation.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

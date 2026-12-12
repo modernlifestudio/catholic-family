@@ -33,6 +33,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism says the interior penance of the Christian can be expressed in many ways, above all…",
+      "choices": [
+        "Music, art and games",
+        "Fasting, prayer and almsgiving",
+        "Silence, sport and study",
+        "Travel, reading and rest"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "These three express conversion.",
+      "refs": [
+        "CCC 1434"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Lent was historically the final preparation of whom for Easter Baptism?",
+      "choices": [
+        "Kings",
+        "Monks",
+        "Catechumens",
+        "Priests"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The RCIA/OCIA still follows this pattern.",
+      "refs": [
+        "CCC 1438"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which day in Lent is marked by rose vestments?",
+      "choices": [
+        "Laetare Sunday (4th Sunday)",
+        "Palm Sunday",
+        "Ash Wednesday",
+        "First Sunday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Laetare means “rejoice”.",
+      "refs": [
+        "Isaiah 66:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

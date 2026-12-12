@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many times does Jesus say we should forgive?",
+      "choices": [
+        "Never",
+        "Again and again",
+        "Only once"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus told Peter to forgive seventy times seven.",
+      "refs": [
+        "Matthew 18:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Our Father we ask God to forgive us as we…",
+      "choices": [
+        "Forget others",
+        "Tease others",
+        "Forgive others"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We ask God to help us forgive like he forgives us.",
+      "refs": [
+        "Matthew 6:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After saying “I forgive you,” we can…",
+      "choices": [
+        "Get even",
+        "Be friends again",
+        "Stay cross for ever"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Forgiving helps us be friends again.",
+      "refs": [
+        "Ephesians 4:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On the cross, Jesus asked his Father to ___ the people who hurt him.",
+      "choices": [
+        "Forgive",
+        "Punish",
+        "Forget"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “Father, forgive them.”",
+      "refs": [
+        "Luke 23:34"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

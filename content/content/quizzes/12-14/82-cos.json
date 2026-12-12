@@ -32,6 +32,55 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "The Communion of Saints has two meanings: communion in holy things and…",
+      "choices": [
+        "Communion among holy persons",
+        "Common property",
+        "Shared buildings",
+        "Common language"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Both meanings are linked.",
+      "refs": [
+        "CCC 954"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why can saints in heaven intercede for us?",
+      "choices": [
+        "They earned power",
+        "They are angels",
+        "They are united with Christ and their love continues",
+        "They are gods"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Death does not break the bond of charity.",
+      "refs": [
+        "CCC 956",
+        "Hebrews 12:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Hebrews says we are surrounded by a great…",
+      "choices": [
+        "Desert",
+        "Cloud of witnesses",
+        "Army",
+        "Crowd of angels"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The saints cheer us on.",
+      "refs": [
+        "Hebrews 12:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

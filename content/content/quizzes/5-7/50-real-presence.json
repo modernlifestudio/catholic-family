@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "In Holy Communion we receive…",
+      "choices": [
+        "Jesus himself",
+        "A symbol only",
+        "Plain bread"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus is truly present in the Eucharist.",
+      "refs": [
+        "CCC 1374"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where is the Blessed Sacrament kept in church?",
+      "choices": [
+        "In the porch",
+        "In a cupboard",
+        "In the tabernacle"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The tabernacle holds the consecrated Hosts.",
+      "refs": [
+        "CCC 1379"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said whoever eats the bread he gives will live…",
+      "choices": [
+        "Until lunch",
+        "For ever",
+        "For a week"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the Bread of Life.",
+      "refs": [
+        "John 6:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Time spent praying before the Blessed Sacrament is called…",
+      "choices": [
+        "Adoration",
+        "Recess",
+        "Rehearsal"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "In adoration we keep Jesus company.",
+      "refs": [
+        "CCC 1378"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

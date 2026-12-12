@@ -44,6 +44,38 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "The good works and prayers of all members of the Church help one another. This is a sharing in…",
+      "choices": [
+        "Spiritual goods",
+        "Money",
+        "Grades",
+        "Food"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "In the Communion of Saints, holiness is shared.",
+      "refs": [
+        "CCC 954"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint said she would spend her heaven doing good on earth?",
+      "choices": [
+        "Saint Clare",
+        "Saint Thérèse of Lisieux",
+        "Saint Joan of Arc",
+        "Saint Monica"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Little Flower promised to keep helping us.",
+      "refs": [
+        "CCC 956"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

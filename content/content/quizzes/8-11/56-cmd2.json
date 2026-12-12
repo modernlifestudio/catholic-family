@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "A solemn promise made to God is called a…",
+      "choices": [
+        "Wish",
+        "Riddle",
+        "Rule",
+        "Vow"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We must keep promises made in God’s name.",
+      "refs": [
+        "Psalm 116:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Blasphemy means…",
+      "choices": [
+        "Speaking against God with hatred or contempt",
+        "Praying aloud",
+        "Singing badly",
+        "Forgetting a prayer"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Blasphemy directly offends God’s name.",
+      "refs": [
+        "CCC 2148"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

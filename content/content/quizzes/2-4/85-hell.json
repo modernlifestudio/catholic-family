@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God made us free to choose to love…",
+      "choices": [
+        "Him",
+        "Nobody",
+        "Only ourselves"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God wants us to choose him freely.",
+      "refs": [
+        "Deuteronomy 30:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God wants everyone to go to…",
+      "choices": [
+        "The shops",
+        "Nowhere",
+        "Heaven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God wants all people to be saved.",
+      "refs": [
+        "1 Timothy 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If we turn away from God, he always wants us to…",
+      "choices": [
+        "Hide",
+        "Come back",
+        "Stay away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God waits for us, like the father of the lost son.",
+      "refs": [
+        "Luke 15:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Hell is being far away from…",
+      "choices": [
+        "School",
+        "God",
+        "Home"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Hell means choosing to be away from God for ever.",
+      "refs": [
+        "CCC 1033"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

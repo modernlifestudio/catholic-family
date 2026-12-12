@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What is the first step of a good Confession?",
+      "choices": [
+        "Asking for a penance",
+        "Leaving quickly",
+        "Choosing a priest’s name",
+        "Examining our conscience"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We prayerfully look back at what we have done.",
+      "refs": [
+        "CCC 1454"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The three acts of the penitent are contrition, confession and…",
+      "choices": [
+        "Payment",
+        "Satisfaction (doing the penance)",
+        "Celebration",
+        "Silence"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are sorry, we confess, and we make amends.",
+      "refs": [
+        "CCC 1450"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The words of forgiveness the priest says are called…",
+      "choices": [
+        "The Gloria",
+        "The Collect",
+        "Absolution",
+        "The Creed"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Absolution is God’s pardon through the priest.",
+      "refs": [
+        "John 20:23"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

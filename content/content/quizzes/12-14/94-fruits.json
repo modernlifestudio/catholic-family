@@ -15,6 +15,70 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which three fruits did tradition add to Paul’s nine?",
+      "choices": [
+        "Prudence, justice and fortitude",
+        "Generosity, modesty and chastity",
+        "Wisdom, counsel and piety",
+        "Faith, hope and charity"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Vulgate lists twelve.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Long-suffering” in older translations refers to which fruit?",
+      "choices": [
+        "Joy",
+        "Kindness",
+        "Self-control",
+        "Patience"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It means bearing hardship without bitterness.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which teaching of Jesus best explains how fruits grow?",
+      "choices": [
+        "The wedding feast",
+        "The vine and the branches",
+        "The lost sheep",
+        "The talents"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Apart from Christ we can do nothing.",
+      "refs": [
+        "John 15:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If someone shows the gifts of the Spirit but no charity, Paul says they are…",
+      "choices": [
+        "Saints",
+        "Prophets",
+        "Perfect",
+        "Nothing"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Love is the greatest gift.",
+      "refs": [
+        "1 Corinthians 13:2"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

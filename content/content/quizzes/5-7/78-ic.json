@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The Immaculate Conception means Mary was free from sin from…",
+      "choices": [
+        "Her wedding",
+        "Age seven",
+        "The first moment of her life"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God preserved Mary from original sin.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Is the Immaculate Conception about Jesus’ conception or Mary’s?",
+      "choices": [
+        "Joseph’s",
+        "Mary’s",
+        "Jesus’"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is about Mary being conceived without sin.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On which date is the Immaculate Conception?",
+      "choices": [
+        "2 February",
+        "8 December",
+        "15 August"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is a holy day in Advent.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Lourdes, Mary told Saint Bernadette, “I am the Immaculate…”",
+      "choices": [
+        "Conception",
+        "Queen",
+        "Lady"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary named herself at Lourdes in 1858.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

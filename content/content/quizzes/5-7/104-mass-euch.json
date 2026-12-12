@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The part of Mass where gifts are brought up is called the…",
+      "choices": [
+        "Homily",
+        "Gloria",
+        "Presentation of the Gifts"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Bread and wine are brought to the altar.",
+      "refs": [
+        "GIRM 72"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The great prayer in which bread becomes Jesus is the…",
+      "choices": [
+        "Eucharistic Prayer",
+        "Creed",
+        "Kyrie"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Eucharistic Prayer is the heart of Mass.",
+      "refs": [
+        "GIRM 78"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The priest raises the Host after the consecration so we can…",
+      "choices": [
+        "Check it",
+        "Count it",
+        "Adore Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We adore Christ truly present.",
+      "refs": [
+        "CCC 1378"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Communion Rite begins with which prayer?",
+      "choices": [
+        "The Gloria",
+        "The Creed",
+        "The Our Father"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray the Lord’s Prayer before Communion.",
+      "refs": [
+        "GIRM 80"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

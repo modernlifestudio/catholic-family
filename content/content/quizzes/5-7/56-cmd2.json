@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Using God’s name to make a promise we don’t keep breaks which commandment?",
+      "choices": [
+        "The tenth",
+        "The fourth",
+        "The second"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s name must never be used falsely.",
+      "refs": [
+        "Exodus 20:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does “hallowed” mean in the Our Father?",
+      "choices": [
+        "Holy",
+        "Hidden",
+        "Happy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We pray that God’s name is kept holy.",
+      "refs": [
+        "Matthew 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If a friend uses God’s name in a bad way, we can…",
+      "choices": [
+        "Laugh",
+        "Copy them",
+        "Gently say “That name is special”"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We can help others respect God’s name.",
+      "refs": [
+        "CCC 2142"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the name of Jesus, Saint Paul says every knee should…",
+      "choices": [
+        "Bend",
+        "Run",
+        "Shake"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ name deserves deep respect.",
+      "refs": [
+        "Philippians 2:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

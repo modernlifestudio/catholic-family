@@ -33,6 +33,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What is perjury?",
+      "choices": [
+        "Forgetting a name",
+        "Making a false promise under oath",
+        "Swearing in anger",
+        "Praying loudly"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Perjury uses God as witness to a lie.",
+      "refs": [
+        "Leviticus 19:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Let what you say be simply ‘Yes’ or ‘No’,” teaching…",
+      "choices": [
+        "Silence",
+        "Never to speak",
+        "Use of slang",
+        "Truthfulness without oaths"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Honest speech honours God.",
+      "refs": [
+        "Matthew 5:37"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do Christians take a saint’s name at Baptism or Confirmation?",
+      "choices": [
+        "To hide their own name",
+        "It is required by law",
+        "To have a patron and model of holiness",
+        "For fashion"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God calls each by name.",
+      "refs": [
+        "Isaiah 43:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

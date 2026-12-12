@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The first Luminous Mystery is the…",
+      "choices": [
+        "Transfiguration",
+        "Last Supper",
+        "Baptism of Jesus",
+        "Wedding at Cana"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Father’s voice called Jesus his beloved Son.",
+      "refs": [
+        "Matthew 3:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the third Luminous Mystery Jesus calls people to…",
+      "choices": [
+        "Build a tower",
+        "Stay silent",
+        "Repent and believe the Gospel",
+        "Leave the Church"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus proclaims the kingdom.",
+      "refs": [
+        "Mark 1:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

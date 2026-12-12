@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Fortitude is another word for…",
+      "choices": [
+        "Speed",
+        "Cleverness",
+        "Courage"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Fortitude helps us do good when it is hard.",
+      "refs": [
+        "CCC 1808"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which queen bravely spoke to the king to save her people?",
+      "choices": [
+        "Esther",
+        "Jezebel",
+        "Sheba"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Esther risked her life for her people.",
+      "refs": [
+        "Esther 4:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Stephen bravely spoke about Jesus and is the first…",
+      "choices": [
+        "Martyr",
+        "Pope",
+        "Bishop"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Stephen forgave those who stoned him.",
+      "refs": [
+        "Acts 7:59-60"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saying no when friends want to do something wrong takes…",
+      "choices": [
+        "Nothing",
+        "Money",
+        "Courage"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Doing right under pressure takes fortitude.",
+      "refs": [
+        "Joshua 1:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Lent reminds us of the Israelites’ forty years in the…",
+      "choices": [
+        "Desert",
+        "City",
+        "Sea",
+        "Mountains"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Forty is a time of testing and preparation.",
+      "refs": [
+        "Deuteronomy 8:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On which days do adult Catholics fast in Lent?",
+      "choices": [
+        "Christmas Day",
+        "Every day",
+        "Ash Wednesday and Good Friday",
+        "Every Sunday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Fasting is a penitential practice.",
+      "refs": [
+        "CCC 1438"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

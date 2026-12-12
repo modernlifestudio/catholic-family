@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which angel brought good news to Mary?",
+      "choices": [
+        "Gabriel",
+        "Michael",
+        "Raphael"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Gabriel announced Jesus’ birth.",
+      "refs": [
+        "Luke 1:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which angel helped Tobias on his journey?",
+      "choices": [
+        "Gabriel",
+        "Michael",
+        "Raphael"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Raphael guided and protected Tobias.",
+      "refs": [
+        "Tobit 5:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Guardian angels help us to…",
+      "choices": [
+        "Do our homework for us",
+        "Win prizes",
+        "Stay close to God and safe"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Our angel guides and protects us.",
+      "refs": [
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "An angel freed Peter from…",
+      "choices": [
+        "Prison",
+        "A boat",
+        "A cave"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The angel opened the prison gates.",
+      "refs": [
+        "Acts 12:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

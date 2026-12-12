@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "How do Catholics reconcile hell with God’s love?",
+      "choices": [
+        "Love respects freedom, even the freedom to reject love",
+        "God does not love some",
+        "Hell is temporary",
+        "Hell is a metaphor only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God wills all to be saved.",
+      "refs": [
+        "CCC 1033",
+        "1 Timothy 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Can the Church declare that any particular person is in hell?",
+      "choices": [
+        "Yes, regularly",
+        "Only for kings",
+        "Only for heretics",
+        "No, the Church never does so"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It canonises saints but never declares damnation.",
+      "refs": [
+        "CCC 1037"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is teaching about hell an urgent call to conversion?",
+      "choices": [
+        "It replaces love",
+        "It is optional",
+        "Our choices have eternal consequences",
+        "It is to frighten children"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ warnings come from love.",
+      "refs": [
+        "Matthew 7:13-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does C. S. Lewis mean by “the doors of hell are locked on the inside”?",
+      "choices": [
+        "The damned choose self over God",
+        "God locks them in",
+        "Hell has no doors",
+        "It is a joke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "A literary image of self-exclusion.",
+      "refs": [
+        "CCC 1033"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

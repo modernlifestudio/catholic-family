@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Prudence is called “right reason in action”, a phrase from…",
+      "choices": [
+        "Galileo",
+        "Napoleon",
+        "Saint Thomas Aquinas, following Aristotle",
+        "Shakespeare"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Prudence applies principles to real situations.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which is NOT a part of prudence?",
+      "choices": [
+        "Docility (openness to advice)",
+        "Rash haste",
+        "Memory",
+        "Foresight"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prudence avoids hasty judgment.",
+      "refs": [
+        "Proverbs 14:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Prudence is not timidity or fear but…",
+      "choices": [
+        "Avoiding all risk",
+        "Doing nothing",
+        "Following the crowd",
+        "Wisely choosing the right means to a good end"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It guides conscience.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

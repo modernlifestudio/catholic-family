@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Believing in lucky charms or horoscopes is against the first commandment because…",
+      "choices": [
+        "It is science",
+        "It is a game",
+        "It trusts in things instead of God",
+        "It is fun"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We put our trust in God alone.",
+      "refs": [
+        "CCC 2111"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The first commandment calls us to faith, hope and…",
+      "choices": [
+        "Speed",
+        "Pride",
+        "Charity",
+        "Wealth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We adore God with all three theological virtues.",
+      "refs": [
+        "CCC 2088"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

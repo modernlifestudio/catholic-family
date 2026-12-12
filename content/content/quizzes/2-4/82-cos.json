@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Saints in heaven are friends who…",
+      "choices": [
+        "Forget us",
+        "Tease us",
+        "Pray for us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The saints love us and pray for us.",
+      "refs": [
+        "CCC 956"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We, the saints in heaven and people who have died are all one big…",
+      "choices": [
+        "Queue",
+        "Football team",
+        "Family in God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Communion of Saints is God’s whole family.",
+      "refs": [
+        "CCC 954"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint loved animals and called them brothers and sisters?",
+      "choices": [
+        "Saint Francis",
+        "Saint Peter",
+        "Saint Paul"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Saint Francis praised God for all creatures.",
+      "refs": [
+        "Psalm 148:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can ask Mary and the saints to…",
+      "choices": [
+        "Buy us toys",
+        "Pray for us",
+        "Do our chores"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Asking the saints to pray for us is like asking a friend.",
+      "refs": [
+        "James 5:16"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does Jesus’ statement about little ones’ angels imply about children?",
+      "choices": [
+        "Only good children have angels",
+        "Each child is precious and protected by God",
+        "Children are angels",
+        "Angels are children"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Contempt for little ones offends God.",
+      "refs": [
+        "Matthew 18:10",
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does Catholic teaching consider devils fallen angels?",
+      "choices": [
+        "They are myths",
+        "They freely and irrevocably rejected God",
+        "God created them evil",
+        "They are human souls"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Their choice is final, unlike ours in this life.",
+      "refs": [
+        "2 Peter 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer to Saint Michael did Pope Leo XIII compose?",
+      "choices": [
+        "The Angelus",
+        "The Memorare",
+        "The Te Deum",
+        "“Saint Michael the Archangel, defend us in battle”"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It was prayed after Low Mass for decades.",
+      "refs": [
+        "Revelation 12:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Angelus prayer commemorates…",
+      "choices": [
+        "The angel’s announcement to Mary and the Incarnation",
+        "Guardian angels",
+        "Saint Michael",
+        "The Ascension"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It is traditionally prayed at 6am, noon and 6pm.",
+      "refs": [
+        "Luke 1:26-38"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

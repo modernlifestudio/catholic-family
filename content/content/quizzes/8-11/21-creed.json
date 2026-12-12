@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Why is it called the Apostles’ Creed?",
+      "choices": [
+        "It was found in a cave",
+        "It lists the apostles’ names",
+        "It sums up the faith handed down from the apostles",
+        "The apostles wrote it on one day"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It is the ancient baptismal creed of the Church of Rome, summing up apostolic faith.",
+      "refs": [
+        "CCC 194"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Creed, Jesus “suffered under” which Roman governor?",
+      "choices": [
+        "Caesar Augustus",
+        "Caiaphas",
+        "Pontius Pilate",
+        "Herod"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Naming Pilate roots our faith in real history.",
+      "refs": [
+        "John 19:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Creed says Jesus “descended into hell”. This means he went to…",
+      "choices": [
+        "A cave",
+        "Purgatory to stay",
+        "The dead who waited for him before his Resurrection",
+        "The place of the damned to suffer"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ went down to free the just who had died before him.",
+      "refs": [
+        "CCC 633"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

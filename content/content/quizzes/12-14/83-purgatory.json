@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Purgatory is distinct from hell because…",
+      "choices": [
+        "It has no God",
+        "It is temporary purification for the saved",
+        "It is permanent",
+        "It has no hope"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Those in purgatory are certain of heaven.",
+      "refs": [
+        "CCC 1030",
+        "CCC 1031"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which council formally taught the doctrine of purgatory against the Reformers?",
+      "choices": [
+        "Nicaea",
+        "Vatican II",
+        "Chalcedon",
+        "Trent"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Trent reaffirmed it in 1563.",
+      "refs": [
+        "CCC 1031"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Revelation says nothing unclean shall enter the heavenly city, supporting the idea that…",
+      "choices": [
+        "Sin does not matter",
+        "Purification is needed before heaven",
+        "Heaven is empty",
+        "Everyone is lost"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God perfects his friends.",
+      "refs": [
+        "Revelation 21:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

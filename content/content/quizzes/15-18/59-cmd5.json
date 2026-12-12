@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church oppose euthanasia even when motivated by compassion?",
+      "choices": [
+        "Intentionally ending innocent life is gravely wrong; palliative care honours dignity",
+        "Suffering is good in itself",
+        "Doctors should never relieve pain",
+        "Life has no value when ill"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Refusing overzealous treatment is different.",
+      "refs": [
+        "CCC 2258",
+        "Deuteronomy 30:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did Pope Francis change in the Catechism’s teaching on the death penalty in 2018?",
+      "choices": [
+        "It was left unchanged",
+        "It was approved for minor crimes",
+        "It is now called inadmissible because it attacks human dignity",
+        "It was made mandatory"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Paragraph 2267 was revised.",
+      "refs": [
+        "Ezekiel 33:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Just war criteria include last resort, serious prospects of success and…",
+      "choices": [
+        "Economic gain",
+        "National pride",
+        "Revenge",
+        "Proportionality, so the damage does not exceed the evil removed"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "War is a grave last resort.",
+      "refs": [
+        "Matthew 5:9",
+        "CCC 2258"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does self-harm matter morally and pastorally?",
+      "choices": [
+        "It is always fully culpable",
+        "Each person’s life and body are precious gifts, and those suffering deserve compassionate help",
+        "It is only a private matter",
+        "It should be ignored"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Seek help from trusted adults and professionals.",
+      "refs": [
+        "1 Corinthians 6:19",
+        "CCC 2258"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

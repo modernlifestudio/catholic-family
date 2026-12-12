@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why did Jesus, who was sinless, receive John’s baptism?",
+      "choices": [
+        "By mistake",
+        "To identify with sinners and fulfil all righteousness",
+        "He needed forgiveness",
+        "To become God"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "His baptism foreshadows his Passion.",
+      "refs": [
+        "Matthew 3:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Transfiguration, which two Old Testament figures appeared?",
+      "choices": [
+        "Moses and Elijah",
+        "Abraham and David",
+        "Isaiah and Jeremiah",
+        "Noah and Adam"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They represent the Law and the Prophets.",
+      "refs": [
+        "Mark 9:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Cana is significant as Jesus’ first “sign” in John because it…",
+      "choices": [
+        "Was a party",
+        "Was secret",
+        "Was his last miracle",
+        "Revealed his glory, and his disciples believed"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "John calls miracles “signs” pointing to Jesus.",
+      "refs": [
+        "John 2:11"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

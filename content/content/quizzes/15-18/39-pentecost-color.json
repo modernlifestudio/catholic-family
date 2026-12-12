@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why do the Acts writers present Pentecost as fifty days after Passover?",
+      "choices": [
+        "It matches Roman holidays",
+        "It mirrors Sinai, where the Law was given after the Exodus; now the Spirit writes the new law on hearts",
+        "Coincidence",
+        "It was harvest time only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The New Covenant fulfils the Old.",
+      "refs": [
+        "Acts 2:1",
+        "Jeremiah 31:33"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The gifts of the Holy Spirit listed in Isaiah 11 describe first of all…",
+      "choices": [
+        "Prophets only",
+        "Angels",
+        "The Messiah",
+        "Kings of Babylon"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christians share in Christ’s anointing.",
+      "refs": [
+        "Isaiah 11:2",
+        "CCC 1831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The charisms in 1 Corinthians 12 are given for…",
+      "choices": [
+        "Personal fame",
+        "Entertainment",
+        "Only the clergy",
+        "The common good of the Church"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Charisms build up the Body.",
+      "refs": [
+        "1 Corinthians 12:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Nicene Creed, the Holy Spirit “has spoken through the…”",
+      "choices": [
+        "Angels only",
+        "Prophets",
+        "Emperors",
+        "Philosophers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit inspired Scripture.",
+      "refs": [
+        "2 Peter 1:21"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

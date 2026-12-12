@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which apostle wrote about anointing the sick with oil?",
+      "choices": [
+        "Peter",
+        "James",
+        "Jude"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "James wrote, “Is any among you sick?”",
+      "refs": [
+        "James 5:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Anointing of the Sick gives sick people…",
+      "choices": [
+        "Medals",
+        "Strength, peace and courage",
+        "Homework"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The sacrament comforts and strengthens.",
+      "refs": [
+        "CCC 1520"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who can give the Anointing of the Sick?",
+      "choices": [
+        "A doctor",
+        "A priest",
+        "A teacher"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Only priests give this sacrament.",
+      "refs": [
+        "James 5:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus sent out his apostles and they anointed sick people with…",
+      "choices": [
+        "Oil",
+        "Water",
+        "Honey"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The apostles anointed many sick people.",
+      "refs": [
+        "Mark 6:13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

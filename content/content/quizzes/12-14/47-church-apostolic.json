@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What is apostolic succession?",
+      "choices": [
+        "Popular votes",
+        "The unbroken handing on of the apostles’ authority through bishops",
+        "A list of famous saints",
+        "A race"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Bishops are ordained by bishops back to the apostles.",
+      "refs": [
+        "CCC 861",
+        "CCC 862"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul tells Timothy to hand on what he heard to…",
+      "choices": [
+        "Nobody",
+        "Only family",
+        "The emperor",
+        "Faithful men who will teach others"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "This shows succession of teaching.",
+      "refs": [
+        "2 Timothy 2:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which early writer listed the bishops of Rome back to Peter to defend true teaching?",
+      "choices": [
+        "Saint Patrick",
+        "Saint Bede",
+        "Saint Columba",
+        "Saint Irenaeus"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "In Against Heresies (c. 180) he appealed to succession.",
+      "refs": [
+        "CCC 857"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

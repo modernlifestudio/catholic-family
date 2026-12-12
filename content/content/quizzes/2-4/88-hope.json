@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Hope means we look forward to…",
+      "choices": [
+        "Nothing",
+        "Heaven with God",
+        "Bedtime"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We hope for heaven because God promised it.",
+      "refs": [
+        "CCC 1817"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After the big flood, God put in the sky a…",
+      "choices": [
+        "Rainbow",
+        "Rocket",
+        "Kite"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The rainbow is a sign of God’s promise.",
+      "refs": [
+        "Genesis 9:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we feel sad, we can remember God is…",
+      "choices": [
+        "Asleep",
+        "With us",
+        "Far away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God is always with us, so we can hope.",
+      "refs": [
+        "Matthew 28:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God always keeps his…",
+      "choices": [
+        "Promises",
+        "Secrets",
+        "Socks"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God is faithful and keeps every promise.",
+      "refs": [
+        "Hebrews 10:23"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

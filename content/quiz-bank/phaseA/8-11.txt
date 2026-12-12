@@ -37,3 +37,193 @@
 19-works-mercy|Jesus said when we give alms we should not let our left hand know what…|Our right hand is doing;;Our feet are doing;;Our friends think;;The priest says|Give quietly, for God, not for praise.|Matthew 6:3
 20-creation|What did God make on the fourth day?|The sun, moon and stars;;Fish and birds;;Plants;;People|God set lights in the sky.|Genesis 1:14-19
 20-creation|What does it mean that humans are “stewards” of creation?|We care for God’s world, which is not ours to waste;;We own the earth;;We can do anything we like;;Animals look after us|God entrusted the earth to us.|Genesis 2:15; CCC 2415
+21-creed|Why is it called the Apostles’ Creed?|It sums up the faith handed down from the apostles;;The apostles wrote it on one day;;It was found in a cave;;It lists the apostles’ names|It is the ancient baptismal creed of the Church of Rome, summing up apostolic faith.|CCC 194
+21-creed|In the Creed, Jesus “suffered under” which Roman governor?|Pontius Pilate;;Herod;;Caesar Augustus;;Caiaphas|Naming Pilate roots our faith in real history.|John 19:16
+21-creed|The Creed says Jesus “descended into hell”. This means he went to…|The dead who waited for him before his Resurrection;;The place of the damned to suffer;;A cave;;Purgatory to stay|Christ went down to free the just who had died before him.|CCC 633
+22-guardian|When is the feast of the Guardian Angels?|2 October;;29 September;;1 November;;25 March|The Church honours our guardian angels on 2 October.|CCC 336
+22-guardian|Which Psalm says God “will give his angels charge of you to guard you”?|Psalm 91;;Psalm 23;;Psalm 1;;Psalm 150|Psalm 91 speaks of angels guarding us.|Psalm 91:11
+22-guardian|Angels are pure…|Spirits created by God;;People who have died;;Gods themselves;;Stars|Angels are spiritual, personal creatures.|CCC 328
+23-pope|What is the Holy See?|The Pope’s office of governing the whole Church;;A special chair in every church;;The sea near Rome;;A painting|The Holy See is the authority of the Bishop of Rome.|CCC 882
+23-pope|Jesus gave Peter the “keys of the kingdom”. What do the keys show?|Authority to lead the Church;;He was a doorkeeper;;He owned a house;;He was a jailer|The keys are a sign of Peter’s special authority.|Matthew 16:19
+23-pope|How is a new Pope chosen?|By the cardinals in a conclave;;By a vote of all Catholics;;By the last Pope’s will;;By lottery|Cardinals gather in the Sistine Chapel to elect him.|CCC 881
+24-bible-books|The Bible has two main parts: the Old Testament and the…|New Testament;;Psalm Book;;Prophet Book;;Law Book|The New Testament tells of Jesus and the early Church.|CCC 120
+24-bible-books|Which book of the Bible is a collection of 150 songs and prayers?|Psalms;;Proverbs;;Genesis;;Acts|The Psalms are the prayer book of the Bible.|Psalm 150:6
+24-bible-books|Which New Testament book tells the story of the early Church after Pentecost?|Acts of the Apostles;;Revelation;;Romans;;Hebrews|Luke wrote Acts as the sequel to his Gospel.|Acts 1:1
+25-beatitudes|Counting from the poor in spirit to the persecuted, how many Beatitudes does Matthew list?|Eight;;Ten;;Three;;Twelve|Matthew lists eight Beatitudes (with a ninth blessing for the persecuted).|Matthew 5:3-10
+25-beatitudes|The Beatitudes describe the way to true…|Happiness with God;;Wealth;;Fame;;Popularity|They point us to the joy of God’s kingdom.|CCC 1716
+25-beatitudes|“Blessed are the meek, for they shall inherit the…”|Earth;;Kingdom;;Money;;Throne|Meekness is gentle strength.|Matthew 5:5
+26-holy-days|Which holy day celebrates Jesus going up to heaven?|The Ascension;;The Assumption;;The Annunciation;;Epiphany|The Ascension is forty days after Easter.|Acts 1:9
+26-holy-days|On a Holy Day of Obligation, Catholics are asked to…|Go to Mass;;Stay in bed;;Fast all day;;Work extra hard|Holy days are celebrated like Sundays.|CCC 2042
+26-holy-days|Which holy day on 6 January remembers the wise men?|Epiphany;;Pentecost;;Candlemas;;All Saints|Epiphany shows Jesus to the nations.|Matthew 2:11
+27-confession-parts|What is the first step of a good Confession?|Examining our conscience;;Asking for a penance;;Leaving quickly;;Choosing a priest’s name|We prayerfully look back at what we have done.|CCC 1454
+27-confession-parts|The three acts of the penitent are contrition, confession and…|Satisfaction (doing the penance);;Celebration;;Silence;;Payment|We are sorry, we confess, and we make amends.|CCC 1450
+27-confession-parts|The words of forgiveness the priest says are called…|Absolution;;The Creed;;The Gloria;;The Collect|Absolution is God’s pardon through the priest.|John 20:23
+28-altar|What is the small dish that holds the Hosts at Mass?|Paten;;Chalice;;Cruet;;Font|The paten holds the bread; the chalice holds the wine.|CCC 1378
+28-altar|Where in a church is Baptism usually celebrated?|At the font;;At the lectern;;In the sacristy;;In the porch|The font holds the baptismal water.|CCC 1213
+28-altar|What is the stand from which the readings are proclaimed?|The ambo (lectern);;The altar;;The tabernacle;;The credence table|God’s Word is proclaimed from the ambo.|GIRM 55
+29-liturgical-colors|Which colour may be worn on Gaudete and Laetare Sundays?|Rose;;Green;;Black;;Blue|Rose shows joy halfway through Advent and Lent.|GIRM 346
+29-liturgical-colors|Why is green used in Ordinary Time?|It stands for hope and growth;;It is cheap;;It matches grass on altars;;It means sadness|Green reminds us to grow in faith.|GIRM 346
+30-fruits-spirit|The opposite of the fruits of the Spirit, Saint Paul says, are the works of the…|Flesh;;Law;;Church;;Angels|Paul contrasts life in the Spirit with selfish living.|Galatians 5:19-22
+30-fruits-spirit|Which fruit helps you keep a promise to a friend?|Faithfulness;;Envy;;Pride;;Anger|Faithfulness makes us trustworthy.|Galatians 5:22
+30-fruits-spirit|The fruits of the Spirit grow in us when we…|Stay close to Jesus;;Work alone;;Avoid prayer;;Win arguments|“Abide in me, and I in you.”|John 15:4
+31-corporal-mercy|Which corporal work of mercy did Joseph of Arimathea do for Jesus?|Bury the dead;;Feed the hungry;;Visit prisoners;;Give alms|He laid Jesus in his own tomb.|Matthew 27:59-60
+31-corporal-mercy|Which saint is famous for cutting his cloak in half for a beggar?|Saint Martin of Tours;;Saint Peter;;Saint Benedict;;Saint Augustine|Martin later dreamt that Christ wore the half-cloak.|Matthew 25:36
+31-corporal-mercy|Visiting prisoners is a work of mercy because Jesus said…|“I was in prison and you came to me”;;“Prisons are bad”;;“Stay away”;;“Prisoners are lost”|Christ is present in those who are imprisoned.|Matthew 25:36
+32-spiritual-mercy|“Admonish the sinner” means…|Gently help someone turn from wrong;;Shout at them;;Tell everyone;;Ignore it|Correct with love and humility.|Galatians 6:1
+32-spiritual-mercy|“Counsel the doubtful” means we…|Give good advice to someone unsure;;Tell them to stop asking;;Confuse them;;Make fun of them|Good advice is a gift of mercy.|Proverbs 12:15
+32-spiritual-mercy|How many spiritual works of mercy are there?|Seven;;Five;;Ten;;Twelve|There are seven spiritual and seven corporal works.|CCC 2447
+33-joseph-worker|Which Pope created the feast of Saint Joseph the Worker in 1955?|Pope Pius XII;;Pope John XXIII;;Pope Gregory the Great;;Pope Leo I|It gave Christian meaning to May Day.|CCC 2427
+33-joseph-worker|The Church teaches that human work shares in God’s work of…|Creation;;Destruction;;Judgment;;Rest|Through work we cooperate with the Creator.|CCC 2427
+33-joseph-worker|In Mark’s Gospel, people in Nazareth called Jesus “the…”|Carpenter;;Fisherman;;Shepherd;;Tax collector|Jesus learned Joseph’s trade.|Mark 6:3
+34-fatima|What happened on 13 October 1917 at Fatima?|The Miracle of the Sun;;A great flood;;A church was built;;A war ended|Thousands saw the sun dance in the sky.|CCC 67
+34-fatima|Which two Fatima children were canonised in 2017?|Francisco and Jacinta;;Lucia and Jacinta;;Francisco and Lucia;;All three|Pope Francis canonised them at Fatima.|CCC 828
+34-fatima|Are private revelations like Fatima part of the deposit of faith?|No, they help us live the Gospel more fully;;Yes, like Scripture;;They replace the Bible;;They add new doctrines|They do not add to the faith but can help us live it.|CCC 67
+35-sacred-heart|The feast of the Sacred Heart is on a…|Friday;;Monday;;Saturday;;Wednesday|It falls on the Friday after the Second Sunday after Pentecost.|CCC 478
+35-sacred-heart|Jesus asked for Holy Communion on the first Friday of how many months in a row?|Nine;;Three;;Twelve;;Forty|The Nine First Fridays honour his Heart.|CCC 478
+35-sacred-heart|At the cross, a soldier pierced Jesus’ side and out flowed…|Blood and water;;Tears;;Oil;;Wine|The Church sees the sacraments flowing from his heart.|John 19:34
+36-divine-mercy|What is the Divine Mercy Chaplet prayed on?|Rosary beads;;A candle;;A ribbon;;A cross only|It is prayed on ordinary rosary beads.|CCC 2708
+36-divine-mercy|At what hour do we remember Jesus’ death and mercy?|3 o’clock in the afternoon;;Midnight;;Noon;;6 in the morning|Jesus died around the ninth hour, 3pm.|Mark 15:34
+36-divine-mercy|Which Pope canonised Faustina and set up Divine Mercy Sunday?|Saint John Paul II;;Benedict XVI;;Pius X;;Leo XIII|He canonised her in 2000.|John 20:22-23
+37-rosary-mysteries|On which days are the Sorrowful Mysteries usually prayed?|Tuesdays and Fridays;;Mondays and Saturdays;;Sundays only;;Thursdays only|Friday recalls Christ’s death.|CCC 2708
+37-rosary-mysteries|The Rosary is called a “compendium of the Gospel” because…|It meditates on Jesus’ life;;It replaces the Bible;;It was written by Paul;;It is very long|Each mystery is a Gospel event.|CCC 971
+37-rosary-mysteries|What prayer ends each decade?|The Glory Be;;The Creed;;The Act of Contrition;;Grace|The Glory Be praises the Trinity.|CCC 2639
+38-mark-gospel|Mark’s Gospel begins with which person preparing the way?|John the Baptist;;Mary;;Abraham;;Moses|Mark starts with John in the wilderness.|Mark 1:4
+38-mark-gospel|What is Mark’s Gospel symbolised by?|A lion;;An eagle;;An ox;;A man|Mark opens with a voice crying in the wilderness, like a lion’s roar.|Mark 1:3
+38-mark-gospel|Which word does Mark use again and again to show Jesus acting quickly?|Immediately;;Slowly;;Perhaps;;Tomorrow|Mark’s Gospel is fast-paced.|Mark 1:18
+39-pentecost-color|Pentecost was first a Jewish harvest festival called the Feast of…|Weeks;;Tabernacles;;Lights;;Purim|It celebrated the harvest and the gift of the Law.|Acts 2:1
+39-pentecost-color|The fire at Pentecost reminds us of God appearing to Moses in a…|Burning bush;;Whale;;Flood;;Tower|God showed himself in fire that did not burn up.|Exodus 3:2
+39-pentecost-color|Which Pentecost sequence hymn begins “Come, Holy Spirit”?|Veni, Sancte Spiritus;;Ave Maria;;Te Deum;;Salve Regina|The Golden Sequence is sung at Pentecost.|CCC 731
+40-christ-king|Which Pope created the feast of Christ the King in 1925?|Pope Pius XI;;Pope Francis;;Pope Benedict XV;;Pope Paul VI|He wanted Christ to reign in a troubled world.|Revelation 19:16
+40-christ-king|In the parable of the sheep and goats, the King judges by…|How we treated the least;;How rich we were;;Our clothes;;Our power|Christ the King identifies with the needy.|Matthew 25:40
+40-christ-king|Jesus said his kingdom is not from this world when speaking to…|Pilate;;Herod;;Peter;;Caiaphas|Jesus is King of truth.|John 18:36
+41-trinity|The Trinity is called a mystery because…|We could only know it by God revealing it;;Nobody believes it;;It is a riddle game;;It is a secret code|We know it only because God revealed himself.|CCC 234
+41-trinity|“The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit” is from…|2 Corinthians;;Genesis;;Psalms;;Jonah|Paul’s blessing names all three Persons.|2 Corinthians 13:14
+41-trinity|Are the Father, Son and Holy Spirit three gods?|No, one God in three Persons;;Yes;;Only two are God;;They take turns being God|The three Persons share one divine nature.|CCC 253
+42-incarnation|Which feast on 25 March celebrates the Incarnation?|The Annunciation;;The Assumption;;Candlemas;;All Souls|Nine months before Christmas.|Luke 1:31
+42-incarnation|Why did the Word become flesh?|To save us and show God’s love;;To become rich;;To rule Rome;;To build a temple|The Son became man for our salvation.|CCC 461
+42-incarnation|Who said, “Let it be to me according to your word”?|Mary;;Elizabeth;;Anna;;Sarah|Mary’s yes welcomed the Incarnation.|Luke 1:38
+43-paschal|Jesus is called the Lamb of God because…|He was sacrificed like the Passover lamb;;He liked sheep;;He was gentle only;;He lived on a farm|John the Baptist pointed to Jesus as the Lamb.|John 1:29
+43-paschal|At the Last Supper Jesus celebrated which Jewish feast?|Passover;;Hanukkah;;Purim;;Yom Kippur|The Passover remembered freedom from Egypt.|Luke 22:15
+43-paschal|In the Paschal Mystery, Jesus passed from death to…|New life;;Sleep;;Ghostly life;;Old age|By dying and rising Jesus opened new life for us.|CCC 571
+44-church-one|What breaks the Church’s visible unity, sadly?|Divisions such as schism and heresy;;Many languages;;Different hymns;;Many parishes|The Church prays and works for Christian unity.|John 17:21
+44-church-one|Prayer and work for Christian unity are called…|Ecumenism;;Evangelism;;Catechism;;Monasticism|Catholics work for unity with all Christians.|John 17:21
+45-church-holy|Who in the Church is called to holiness?|Everyone;;Only priests;;Only nuns;;Only the Pope|All the baptised are called to be saints.|Matthew 5:48
+45-church-holy|The Church’s official declaration that someone is a saint is called…|Canonisation;;Ordination;;Confirmation;;Coronation|Canonised saints are models and intercessors.|CCC 828
+46-church-catholic|The Church is catholic because Christ is present in her and she is sent to…|All people;;Only Europe;;Only Christians;;Only the rich|She is universal in two senses.|CCC 831
+46-church-catholic|Which apostle is the patron of missions to the nations in the Acts story of Cornelius?|Peter;;Thomas;;Jude;;Matthias|Peter learned the Gospel is for every nation.|Acts 10:34-35
+47-church-apostolic|Which apostle was chosen to replace Judas?|Matthias;;Paul;;Barnabas;;Stephen|The apostles drew lots and Matthias was chosen.|Acts 1:26
+47-church-apostolic|The Church keeps the teaching of the apostles through Scripture and…|Tradition;;Rumour;;Novels;;Newspapers|Sacred Tradition and Scripture hand on the faith.|CCC 857
+48-baptism|Baptism frees us from original sin and…|All personal sin;;Homework;;Hunger;;Illness|Baptism forgives all sins.|CCC 1263
+48-baptism|Can Baptism be repeated?|No, it marks the soul for ever;;Yes, every year;;Yes, if we move house;;Only twice|Baptism gives an indelible character.|CCC 1272
+49-confirmation|In Acts, how did the apostles give the Holy Spirit to new believers?|By laying on hands;;By sprinkling ashes;;By singing;;By writing letters|Confirmation continues this laying on of hands.|Acts 8:17
+49-confirmation|Confirmation completes the grace of which sacrament?|Baptism;;Marriage;;Anointing;;Holy Orders|Confirmation perfects baptismal grace.|CCC 1285
+50-real-presence|In John 6, Jesus said, “My flesh is true food and my blood is true…”|Drink;;Light;;Water;;Gift|Jesus speaks plainly about the Eucharist.|John 6:55
+50-real-presence|After the consecration, do the bread and wine just look like Jesus?|They truly become his Body and Blood, while still looking like bread and wine;;They stay bread and wine;;They change shape;;They become a picture|Christ is really present under the appearances.|CCC 1376
+51-penance|The Church’s precept asks us to confess serious sins at least how often?|Once a year;;Once in life;;Every day;;Never|This is a precept of the Church.|CCC 1457
+51-penance|What is a firm purpose of amendment?|Really meaning to try not to sin again;;Fixing a book;;Paying money;;Writing a note|True sorrow includes resolve to change.|CCC 1451
+52-anointing|Which oil is used in the Anointing of the Sick?|Oil of the Sick;;Chrism;;Oil of Catechumens;;Cooking oil|The bishop blesses the Oil of the Sick on Holy Thursday.|CCC 1514
+52-anointing|Can the Anointing of the Sick be received more than once?|Yes, when seriously ill again;;Never;;Only at birth;;Only on Sundays|It may be repeated if illness returns or worsens.|CCC 1514
+53-orders|Deacons are ordained mainly for…|Service;;Ruling;;Fighting;;Singing only|Deacon comes from the Greek for servant.|Acts 6:3
+53-orders|Holy Orders leaves a permanent spiritual…|Character;;Scar;;Tattoo;;Medal|Like Baptism, it cannot be repeated.|Hebrews 7:17
+54-matrimony|Christian marriage is a sign of the love between…|Christ and the Church;;Two kingdoms;;Two families only;;Angels|Paul compares marriage to Christ’s love.|Ephesians 5:25
+54-matrimony|Three marks of marriage are unity, permanence and openness to…|Children;;Travel;;Wealth;;Fame|Marriage is fruitful love.|CCC 1601
+55-cmd1|Believing in lucky charms or horoscopes is against the first commandment because…|It trusts in things instead of God;;It is fun;;It is science;;It is a game|We put our trust in God alone.|CCC 2111
+55-cmd1|The first commandment calls us to faith, hope and…|Charity;;Wealth;;Speed;;Pride|We adore God with all three theological virtues.|CCC 2088
+56-cmd2|A solemn promise made to God is called a…|Vow;;Wish;;Riddle;;Rule|We must keep promises made in God’s name.|Psalm 116:14
+56-cmd2|Blasphemy means…|Speaking against God with hatred or contempt;;Praying aloud;;Singing badly;;Forgetting a prayer|Blasphemy directly offends God’s name.|CCC 2148
+57-cmd3|What is the precept about Sundays?|Attend Mass on Sundays and holy days;;Fast every Sunday;;Visit a shrine weekly;;Read a book|Sunday Mass is the heart of Christian life.|CCC 2042
+57-cmd3|The early Christians gathered on the first day of the week to…|Break bread;;Fish;;Trade;;Play|Acts shows the Sunday Eucharist.|Acts 20:7
+58-cmd4|The family is the original cell of…|Society;;School;;Government only;;Sport|Families are the foundation of society.|Sirach 3:2
+58-cmd4|Grown-up children honour elderly parents by…|Caring for them;;Ignoring them;;Moving away for ever;;Arguing|Honour lasts all our life.|Sirach 3:12
+59-cmd5|Why is human life sacred?|Each person is made in God’s image;;People are clever;;Life is long;;The law says so|God is the Lord of life.|CCC 2258
+59-cmd5|Bullying online or in person goes against the fifth commandment because…|It harms a person’s wellbeing and dignity;;It is just teasing;;It makes friends;;It is allowed online|We respect every person’s dignity.|CCC 2284
+60-cmd6|Which virtue helps us integrate the gift of our body and love?|Chastity;;Prudence only;;Thrift;;Speed|Chastity is self-mastery for love.|CCC 2337
+60-cmd6|Saint Paul says our bodies are temples of the…|Holy Spirit;;City;;Angels;;Law|Our bodies are holy.|1 Corinthians 6:19
+61-cmd7|Giving a fair day’s pay for a fair day’s work is part of which commandment?|The seventh;;The third;;The ninth;;The first|Justice in work honours the seventh commandment.|CCC 2409
+61-cmd7|Wasting food or damaging school property goes against…|Respect for property and creation;;Nothing at all;;Only the fourth commandment;;Good manners only|We are stewards, not owners, of God’s gifts.|CCC 2415
+61-cmd7|Which saint lived in poverty and asked God to help him rebuild his Church?|Saint Francis of Assisi;;Saint Thomas More;;Saint Jerome;;Saint Bede|Francis gave up riches to follow Christ.|Matthew 19:21
+62-cmd8|Revealing someone’s faults to others without good reason is called…|Detraction;;Praise;;Discretion;;Prudence|Even true things can harm a reputation unjustly.|CCC 2477
+62-cmd8|Who is called “the father of lies” in John’s Gospel?|The devil;;Pilate;;Judas;;Herod|Jesus says the devil is a liar from the beginning.|John 8:44
+63-cmd9|The ninth commandment says you shall not covet your neighbour’s…|Wife;;Goods;;House only;;Ox only|It guards purity of heart and faithfulness in marriage.|Exodus 20:17
+63-cmd9|What helps us keep a pure heart?|Prayer, the sacraments and guarding our eyes;;Watching anything;;Ignoring our conscience;;Secrets|Purity is a gift and a choice.|CCC 2518
+64-cmd10|Jesus said, “Take heed, and beware of all…”|Covetousness;;Kindness;;Prayer;;Fasting|Life does not consist in possessions.|Luke 12:15
+64-cmd10|In the parable of the rich fool, the man built bigger…|Barns;;Boats;;Churches;;Walls|He stored up treasure for himself, not God.|Luke 12:18
+65-beat-poor|Detachment from riches means…|Not letting things control our hearts;;Owning nothing ever;;Throwing things away;;Being careless|Jesus calls us to hearts free for God.|CCC 2547
+65-beat-poor|Jesus said, “Blessed are you poor, for yours is the kingdom of God” in which Gospel?|Luke;;Mark;;John;;Acts|Luke’s Sermon on the Plain has four blessings.|Luke 6:20
+66-beat-mercy|Which parable shows a father’s mercy to a son who wasted his inheritance?|The Prodigal Son;;The Sower;;The Talents;;The Lost Coin|The father runs to embrace him.|Luke 15:20
+66-beat-mercy|Mercy and justice in God are…|Perfectly united;;Opposites that fight;;Unrelated;;Only for saints|God is just and merciful.|CCC 1846
+67-feed-hungry|The miracle of the loaves is the only one found in…|All four Gospels;;Only John;;Only Mark;;Acts|Every Gospel tells of it.|John 6:11
+67-feed-hungry|Which early Church practice shared food so none were in need?|Holding goods in common;;Feasting only on Sundays;;Selling to strangers;;Hiding food|The first Christians shared with those in need.|Acts 2:44-45
+68-welcome|Which Old Testament woman said “Your people shall be my people”?|Ruth;;Esther;;Deborah;;Miriam|Ruth, a foreigner, was welcomed into Israel.|Ruth 1:16
+68-welcome|The Church teaches that wealthier nations should welcome migrants…|As far as they are able;;Never;;Only tourists;;Only if rich|Welcoming the foreigner is a duty of justice and charity.|CCC 2241
+69-pray-dead|What is an indulgence?|A removal of temporal punishment due to forgiven sin;;Permission to sin;;A payment to enter heaven;;A type of candle|Indulgences can be offered for the dead.|CCC 1032
+69-pray-dead|At a funeral Mass, the Easter candle reminds us of…|Christ’s Resurrection;;A birthday;;The Advent wreath;;Christmas|We hope the deceased will share Christ’s victory.|John 11:25
+70-forgive|After Jesus forgave Peter, he asked him three times…|“Do you love me?”;;“Are you sorry?”;;“Where were you?”;;“Will you fish?”|Peter’s three denials were healed by three loves.|John 21:17
+70-forgive|Does forgiving mean we must pretend the hurt didn’t happen?|No, it means choosing not to hold it against them;;Yes;;Only if they pay;;Only if they ask twice|Forgiveness is a choice of the will.|Colossians 3:13
+71-lit-year|The liturgical year centres on…|The mystery of Christ;;Seasons of weather;;School terms;;Saints only|The year unfolds Christ’s whole life.|CCC 1171
+71-lit-year|What is the high point of the liturgical year?|The Easter Triduum;;Christmas Eve;;New Year;;Ordinary Time|Easter is the feast of feasts.|CCC 1169
+72-advent|The “O Antiphons” are sung during the last days before…|Christmas;;Easter;;Pentecost;;Lent|They call on Jesus by Old Testament titles.|Isaiah 11:1
+72-advent|Advent prepares us for Christ’s coming at Christmas and his…|Second coming at the end of time;;Baptism;;Ascension;;Trial|Advent has two meanings.|CCC 524
+73-lent|Lent reminds us of the Israelites’ forty years in the…|Desert;;City;;Sea;;Mountains|Forty is a time of testing and preparation.|Deuteronomy 8:2
+73-lent|On which days do adult Catholics fast in Lent?|Ash Wednesday and Good Friday;;Every Sunday;;Christmas Day;;Every day|Fasting is a penitential practice.|CCC 1438
+74-triduum|At the Easter Vigil, the deacon or cantor sings the great Easter proclamation called the…|Exsultet;;Gloria;;Sanctus;;Magnificat|It praises the light of Christ.|CCC 1169
+74-triduum|On Holy Thursday Jesus gave his new commandment to…|Love one another;;Fast;;Travel;;Build|“Love one another as I have loved you.”|John 13:34
+75-octave|Which reading is used for Easter Monday and throughout the Octave at Mass?|Acts of the Apostles;;Leviticus;;Lamentations;;Esther|Acts shows the risen Lord at work in the Church.|Acts 2:32
+75-octave|Thomas declared, “My Lord and my God!” on which day?|The eighth day after Easter;;Pentecost;;Good Friday;;Ascension|This is read on the Second Sunday of Easter.|John 20:26-28
+76-pentecost|In John’s Gospel, the risen Jesus breathed on the apostles and said…|“Receive the Holy Spirit”;;“Go to sleep”;;“Wait for me”;;“Be quiet”|John links Easter with the gift of the Spirit.|John 20:22
+76-pentecost|Pentecost reverses the confusion of languages at the Tower of…|Babel;;Jericho;;David;;London|At Babel people were divided; at Pentecost they understood.|Genesis 11:9
+77-theotokos|The title “Mother of God” protects the truth that Jesus is…|One divine Person, true God and true man;;Only a man;;Only God in appearance;;Two persons|Mary’s title is really about Jesus.|CCC 495
+77-theotokos|Which early Christian prayer to Mary asks for her protection?|Sub tuum praesidium (We fly to your protection);;Te Deum;;Gloria;;Sanctus|It is one of the oldest Marian prayers.|CCC 971
+78-ic|Which Pope defined the Immaculate Conception in 1854?|Pope Pius IX;;Pope Pius XII;;Pope John Paul II;;Pope Leo XIII|He declared it in Ineffabilis Deus.|CCC 491
+78-ic|Mary was saved from sin by the merits of…|Jesus her Son;;Her own effort;;Her parents;;The angels|Even Mary needed and received Christ’s saving grace.|CCC 491
+79-assumption|Which Glorious Mystery comes right after Pentecost?|The Assumption;;The Coronation;;The Ascension;;The Resurrection|It is the fourth Glorious Mystery.|CCC 966
+79-assumption|In Revelation 12 a woman is seen clothed with the…|Sun;;Stars only;;Clouds;;Rainbow|The Church sees Mary in this woman.|Revelation 12:1
+80-joseph|Saint Joseph’s main feast day is…|19 March;;1 May;;25 December;;15 August|March 19 is the Solemnity of Saint Joseph.|Matthew 1:24
+80-joseph|In 2020–21 Pope Francis wrote a letter about Joseph called…|Patris Corde (With a Father’s Heart);;Laudato Si’;;Fratelli Tutti;;Lumen Fidei|He declared a Year of Saint Joseph.|Matthew 1:20
+81-g-angels|Which archangel is the patron of the sick and travellers?|Raphael;;Michael;;Gabriel;;Uriel|Raphael means “God heals”.|Tobit 12:15
+81-g-angels|Which archangel is shown fighting the dragon?|Michael;;Raphael;;Gabriel;;None|Michael leads the angels against evil.|Revelation 12:7
+82-cos|The good works and prayers of all members of the Church help one another. This is a sharing in…|Spiritual goods;;Money;;Grades;;Food|In the Communion of Saints, holiness is shared.|CCC 954
+82-cos|Which saint said she would spend her heaven doing good on earth?|Saint Thérèse of Lisieux;;Saint Joan of Arc;;Saint Monica;;Saint Clare|The Little Flower promised to keep helping us.|CCC 956
+83-purgatory|Saint Paul speaks of being saved “as through…”|Fire;;Water;;A gate;;A storm|Christians have seen in this a picture of purification.|1 Corinthians 3:15
+83-purgatory|Is purgatory a second chance to choose God?|No, it is purification for those already saved;;Yes;;Only for children;;It is the same as hell|All in purgatory are assured of heaven.|CCC 1030
+84-heaven|What does Revelation say God will do in the new heaven and new earth?|Dwell with his people;;Leave for ever;;Sleep;;Hide|“Behold, the dwelling of God is with men.”|Revelation 21:3
+84-heaven|Heaven is the fulfilment of our deepest longing for…|Happiness;;Fame;;Money;;Sleep|We were made for God.|CCC 1024
+85-hell|Jesus warned about hell because he…|Loves us and wants us to choose life;;Wants to scare us;;Likes punishment;;Was angry|Warnings are a sign of love.|CCC 1033
+85-hell|In the story of the rich man and Lazarus, the rich man ignored…|A poor man at his gate;;His brothers;;A king;;A priest|Ignoring the poor has eternal consequences.|Luke 16:20
+86-p-judgment|After the particular judgment, a soul goes to heaven, purgatory or…|Hell;;Back to earth;;Another planet;;Limbo|Each receives their eternal reward.|CCC 1022
+86-p-judgment|Saint Paul says we must all appear before the judgment seat of…|Christ;;Caesar;;Moses;;The angels|Christ is our judge.|2 Corinthians 5:10
+87-faith|Faith and reason are…|Friends that never truly contradict;;Enemies;;The same thing;;Unimportant|God is the source of both.|CCC 159
+87-faith|Which Gospel scene shows a Roman centurion with great faith?|Healing his servant from a distance;;Feeding five thousand;;Wedding at Cana;;Transfiguration|Jesus praised his faith.|Matthew 8:10
+88-hope|The opposite of hope that gives up on God’s mercy is…|Despair;;Faith;;Joy;;Courage|Hope trusts God’s promises.|CCC 1817
+88-hope|Saint Paul says hope does not disappoint because God’s love has been poured into our…|Hearts;;Hands;;Cups;;Houses|The Holy Spirit fills us with hope.|Romans 5:5
+89-charity|Saint Paul says love “bears all things, believes all things, hopes all things…”|Endures all things;;Wins all things;;Owns all things;;Forgets all things|Love never ends.|1 Corinthians 13:7
+89-charity|Charity is the “form” of all virtues, meaning it…|Brings all virtues to perfection;;Replaces them;;Is a rule book;;Is optional|Love perfects every virtue.|CCC 1827
+90-prudence|Prudence is called the charioteer of the virtues because it…|Guides the other virtues;;Drives fast;;Rules alone;;Is the least important|Prudence steers our choices.|CCC 1806
+90-prudence|Before a big decision, what is a prudent step?|Pray, gather facts and seek wise advice;;Act at once;;Ignore your conscience;;Copy a friend|Prudence weighs options carefully.|Proverbs 15:22
+91-justice|Social justice is about respect for the…|Dignity and rights of every person;;Biggest companies;;Strongest teams;;Rich only|Justice builds a fair society.|CCC 1807
+91-justice|The prophet Amos said, “Let justice roll down like…”|Waters;;Stones;;Fire;;Thunder|God desires justice for the poor.|Amos 5:24
+92-fortitude|Which young saint led French armies and was faithful to death?|Saint Joan of Arc;;Saint Bernadette;;Saint Rose;;Saint Agnes|Joan showed courage and trust in God.|CCC 1808
+92-fortitude|Saint Paul says, “I can do all things in him who…”|Strengthens me;;Sees me;;Pays me;;Teaches me|Our strength comes from Christ.|Philippians 4:13
+93-temperance|Daniel and his friends chose simple food instead of the king’s rich food and were…|Healthier;;Weaker;;Punished;;Sick|Temperance brought strength.|Daniel 1:15
+93-temperance|Temperance helps us master our desires and keeps them within the limits of…|What is good and honourable;;Whatever we want;;What friends do;;What adverts say|Temperance brings balance.|CCC 1809
+94-fruits|Gentleness as a fruit of the Spirit is sometimes called…|Meekness;;Weakness;;Silence;;Laziness|Meekness is strength under control.|Galatians 5:23
+94-fruits|The fruits of the Spirit are perfections the Holy Spirit forms in us as the first fruits of…|Eternal glory;;Exams;;Harvest;;Hard work alone|They are a foretaste of heaven.|CCC 1832
+95-prayer-forms|Praying silently with the heart, gazing on God, is called…|Contemplation;;Petition;;Recitation;;Distraction|Contemplative prayer is loving attention to God.|Psalm 46:10
+95-prayer-forms|Using Scripture to think and pray about God’s Word is called…|Meditation;;Daydreaming;;Gossip;;Debate|Meditation engages thought, imagination and desire.|CCC 2708
+96-our-father|The Our Father is found in Matthew and which other Gospel?|Luke;;Mark;;John;;Acts|Luke gives a shorter version.|Luke 11:2-4
+96-our-father|“Thy will be done on earth as it is in heaven” asks that we…|Unite our will to God’s;;Get our own way;;Stop praying;;Forget heaven|We pray to do God’s will.|CCC 2824
+97-joyful|Which Joyful Mystery teaches us about humble service?|The Visitation;;The Finding in the Temple;;The Nativity;;The Presentation|Mary hurried to help Elizabeth.|Luke 1:39
+98-luminous|The first Luminous Mystery is the…|Baptism of Jesus;;Wedding at Cana;;Transfiguration;;Last Supper|The Father’s voice called Jesus his beloved Son.|Matthew 3:17
+98-luminous|In the third Luminous Mystery Jesus calls people to…|Repent and believe the Gospel;;Leave the Church;;Build a tower;;Stay silent|Jesus proclaims the kingdom.|Mark 1:15
+99-sorrowful|What is the third Sorrowful Mystery?|The Crowning with Thorns;;The Scourging;;The Crucifixion;;The Agony|Soldiers mocked Jesus as king.|Matthew 27:29
+99-sorrowful|In Gethsemane, Jesus’ sweat became like drops of…|Blood;;Water;;Oil;;Wine|Jesus suffered deep anguish.|Luke 22:44
+100-glorious|At the Ascension, angels said Jesus would come back…|In the same way;;Never;;In a boat;;As a baby|Christ will return in glory.|Acts 1:11
+100-glorious|The Glorious Mysteries help us meditate on…|Christ’s victory and Mary’s glory;;Christ’s childhood;;His public ministry;;His Passion|They fill us with hope.|CCC 971
+101-year-b|In Mark, what does Jesus say after the storm: “Why are you afraid? Have you no…”|Faith;;Food;;Boat;;Map|Jesus calls the disciples to trust.|Mark 4:40
+101-year-b|In Mark, which apostle first says, “You are the Christ”?|Peter;;John;;Andrew;;Philip|Peter’s confession is the turning point of Mark.|Mark 8:29
+102-mass-intro|The Introductory Rites end with which prayer?|The Collect (Opening Prayer);;The Creed;;The Our Father;;The Sanctus|The Collect gathers our prayers.|GIRM 46
+102-mass-intro|The Penitential Act prepares us to…|Celebrate the sacred mysteries;;Leave early;;Sing loudly;;Sit down|We ask mercy before hearing God’s Word.|GIRM 46
+103-mass-word|The response between the readings is the…|Responsorial Psalm;;Gloria;;Creed;;Hymn|We answer God’s Word with a psalm.|GIRM 55
+103-mass-word|Why do we sign our forehead, lips and heart before the Gospel?|To ask that God’s Word be in our minds, on our lips and in our hearts;;For luck;;Out of habit only;;To wipe our face|It is a prayer without words.|GIRM 134
+104-mass-euch|The Eucharistic Prayer ends with the Great…|Amen;;Alleluia;;Gloria;;Hosanna|The people affirm the whole prayer.|GIRM 78
+104-mass-euch|Breaking the consecrated Host is called the…|Fraction;;Offertory;;Homily;;Collect|The breaking of bread shows we share one Bread.|GIRM 80

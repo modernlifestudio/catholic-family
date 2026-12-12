@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God made families to be full of…",
+      "choices": [
+        "Love",
+        "Fights",
+        "Secrets"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God made families to love each other faithfully.",
+      "refs": [
+        "Genesis 2:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Our bodies are a gift from God, so we look after them with…",
+      "choices": [
+        "Mess",
+        "Care",
+        "Unkindness"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our bodies are good gifts from God.",
+      "refs": [
+        "1 Corinthians 6:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who made us boys and girls?",
+      "choices": [
+        "Nobody",
+        "God",
+        "A factory"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God made us male and female, and it is very good.",
+      "refs": [
+        "Genesis 1:27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A husband and wife love each other and stay…",
+      "choices": [
+        "Together",
+        "Apart",
+        "Grumpy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God asks husbands and wives to be faithful.",
+      "refs": [
+        "Mark 10:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

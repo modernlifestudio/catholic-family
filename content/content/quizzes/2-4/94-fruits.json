@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Love, joy and peace are fruits of the…",
+      "choices": [
+        "Holy Spirit",
+        "Apple tree",
+        "Shop"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit grows good fruit in us.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we feel happy that God loves us, that is the fruit of…",
+      "choices": [
+        "Sleepiness",
+        "Joy",
+        "Grumpiness"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joy is a fruit of the Spirit.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being gentle with a baby is the fruit of…",
+      "choices": [
+        "Gentleness",
+        "Roughness",
+        "Bossiness"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Gentleness is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus is the vine and we are the…",
+      "choices": [
+        "Rocks",
+        "Branches",
+        "Leaves on the floor"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "If we stay close to Jesus, we bear good fruit.",
+      "refs": [
+        "John 15:5"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

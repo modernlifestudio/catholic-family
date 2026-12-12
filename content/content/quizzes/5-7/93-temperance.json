@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Temperance is a virtue that helps us…",
+      "choices": [
+        "Use good things in the right amount",
+        "Never have fun",
+        "Have everything now"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Temperance brings balance.",
+      "refs": [
+        "CCC 1809"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus fasted in the desert for…",
+      "choices": [
+        "A year",
+        "Forty days",
+        "Three days"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Fasting trains self-control.",
+      "refs": [
+        "Matthew 4:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Turning off a game when time is up shows…",
+      "choices": [
+        "Laziness",
+        "Anger",
+        "Self-control"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Self-control is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Proverbs says a person who controls their temper is better than a…",
+      "choices": [
+        "King’s horse",
+        "Fast runner",
+        "Mighty warrior"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Self-control is true strength.",
+      "refs": [
+        "Proverbs 16:32"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

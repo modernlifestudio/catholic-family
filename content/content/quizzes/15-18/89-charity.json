@@ -22,6 +22,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does Aquinas call charity “friendship with God”?",
+      "choices": [
+        "It is a mutual love God freely offers us",
+        "It is a feeling of pity",
+        "It is charity donations",
+        "It is only human friendship"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus says “I have called you friends.”",
+      "refs": [
+        "John 15:15",
+        "CCC 1822"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the order of charity (ordo amoris)?",
+      "choices": [
+        "Love self first",
+        "Love strangers only",
+        "Love God first, then neighbour, with special duties to those closest",
+        "Love everyone identically"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Charity is universal yet ordered.",
+      "refs": [
+        "Mark 12:30-31",
+        "1 Timothy 5:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why can charity coexist with strong disagreement?",
+      "choices": [
+        "Charity wills the other’s good, even while challenging their views",
+        "Charity means always agreeing",
+        "Disagreement is hatred",
+        "Charity avoids truth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Speak the truth in love.",
+      "refs": [
+        "Ephesians 4:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which modern saint is often credited with the words “We can do small things with great love”?",
+      "choices": [
+        "Saint Teresa of Calcutta",
+        "Saint Faustina",
+        "Saint Pio",
+        "Saint Josemaría"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "A saying associated with her spirituality.",
+      "refs": [
+        "1 Corinthians 13:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

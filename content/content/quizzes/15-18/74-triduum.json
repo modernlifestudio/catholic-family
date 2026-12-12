@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is the Mass of the Lord’s Supper the start of one liturgical celebration over three days?",
+      "choices": [
+        "The Triduum is one unified celebration of the Paschal Mystery",
+        "Each day is separate",
+        "It saves time",
+        "By tradition only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "There is no dismissal on Thursday or Friday.",
+      "refs": [
+        "CCC 1168",
+        "CCC 1169"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Good Friday liturgy includes solemn intercessions for…",
+      "choices": [
+        "Only the sick",
+        "The Church, the Pope, Jews, unbelievers, rulers and all in need",
+        "Only Catholics",
+        "Only the clergy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We pray for the whole world beneath the Cross.",
+      "refs": [
+        "1 Timothy 2:1-4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the Easter Vigil called “the mother of all vigils”?",
+      "choices": [
+        "It began first",
+        "It is at midnight",
+        "It is the greatest celebration of the year, the night of the Resurrection",
+        "It is the longest"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saint Augustine used this phrase.",
+      "refs": [
+        "CCC 1169",
+        "Matthew 28:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What happens to the tabernacle on Good Friday?",
+      "choices": [
+        "It holds extra Hosts",
+        "It is empty, door open, as the Church keeps vigil at the Lord’s death",
+        "It is removed",
+        "It is covered in flowers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The empty tabernacle speaks loudly.",
+      "refs": [
+        "John 19:30"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

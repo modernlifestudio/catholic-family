@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who brought the boy with the loaves and fish to Jesus?",
+      "choices": [
+        "Thomas",
+        "Andrew",
+        "Judas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Andrew found the boy and told Jesus.",
+      "refs": [
+        "John 6:8-9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the desert, God fed his people with bread from heaven called…",
+      "choices": [
+        "Cake",
+        "Manna",
+        "Toast"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God sent manna every morning.",
+      "refs": [
+        "Exodus 16:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint gave food to the poor in Calcutta?",
+      "choices": [
+        "Saint Patrick",
+        "Saint Teresa of Calcutta",
+        "Saint George"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mother Teresa served the poorest of the poor.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The prayer we say before meals is called…",
+      "choices": [
+        "Grace",
+        "Creed",
+        "Confiteor"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We thank God for our food in grace.",
+      "refs": [
+        "1 Timothy 4:4-5"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

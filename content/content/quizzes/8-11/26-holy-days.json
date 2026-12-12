@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which holy day celebrates Jesus going up to heaven?",
+      "choices": [
+        "The Annunciation",
+        "Epiphany",
+        "The Ascension",
+        "The Assumption"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Ascension is forty days after Easter.",
+      "refs": [
+        "Acts 1:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On a Holy Day of Obligation, Catholics are asked to…",
+      "choices": [
+        "Stay in bed",
+        "Fast all day",
+        "Work extra hard",
+        "Go to Mass"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Holy days are celebrated like Sundays.",
+      "refs": [
+        "CCC 2042"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which holy day on 6 January remembers the wise men?",
+      "choices": [
+        "Pentecost",
+        "Candlemas",
+        "All Saints",
+        "Epiphany"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Epiphany shows Jesus to the nations.",
+      "refs": [
+        "Matthew 2:11"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

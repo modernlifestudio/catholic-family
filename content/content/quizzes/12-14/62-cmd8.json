@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Calumny differs from detraction because calumny…",
+      "choices": [
+        "Tells true faults",
+        "Praises someone",
+        "Keeps secrets",
+        "Spreads falsehoods that damage a reputation"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Both harm a person’s good name.",
+      "refs": [
+        "CCC 2477"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Is it always required to tell everything we know?",
+      "choices": [
+        "Only online",
+        "No, discretion and the right to privacy may justify silence, but we may not lie",
+        "Yes, always",
+        "Only to parents"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The right to the truth is not unconditional.",
+      "refs": [
+        "CCC 2483",
+        "Proverbs 11:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint, a Lord Chancellor of England, died rather than swear an oath against his conscience?",
+      "choices": [
+        "Saint Edmund",
+        "Saint Dunstan",
+        "Saint Thomas More",
+        "Saint Bede"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He was executed in 1535, “the King’s good servant, but God’s first”.",
+      "refs": [
+        "Matthew 5:37"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

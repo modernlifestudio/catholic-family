@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Hope is a theological virtue because it…",
+      "choices": [
+        "Is a sport skill",
+        "Has God as its object and comes from him",
+        "Is optimism",
+        "Is a mood"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Hope looks to eternal life.",
+      "refs": [
+        "CCC 1817"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope Benedict XVI’s encyclical on hope is called…",
+      "choices": [
+        "Deus Caritas Est",
+        "Caritas in Veritate",
+        "Lumen Fidei",
+        "Spe Salvi"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "“In hope we were saved.”",
+      "refs": [
+        "Romans 8:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which two sins oppose hope?",
+      "choices": [
+        "Despair and presumption",
+        "Gluttony and sloth",
+        "Pride and envy",
+        "Lust and greed"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "One loses hope; the other takes salvation for granted.",
+      "refs": [
+        "CCC 2091",
+        "CCC 2092"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

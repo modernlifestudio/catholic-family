@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "When someone is very sick, who can come to pray with them?",
+      "choices": [
+        "A painter",
+        "A postman",
+        "The priest"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The priest anoints sick people with holy oil and prays.",
+      "refs": [
+        "James 5:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the priest put on a sick person?",
+      "choices": [
+        "Sand",
+        "Holy oil",
+        "Paint"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The oil is a sign of God’s healing love.",
+      "refs": [
+        "CCC 1514"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus loved to…",
+      "choices": [
+        "Shout at sick people",
+        "Help sick people",
+        "Ignore sick people"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus healed many people who were sick.",
+      "refs": [
+        "Mark 1:34"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can pray for people who are…",
+      "choices": [
+        "Poorly",
+        "Only happy",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We can always pray for people who are unwell.",
+      "refs": [
+        "James 5:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

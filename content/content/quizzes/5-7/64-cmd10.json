@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The tenth commandment says not to covet your neighbour’s…",
+      "choices": [
+        "Love",
+        "Prayers",
+        "Goods"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We should not be greedy for what others have.",
+      "refs": [
+        "Exodus 20:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being sad because a friend has something good is called…",
+      "choices": [
+        "Hope",
+        "Envy",
+        "Joy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Envy makes us unhappy; God helps us rejoice with others.",
+      "refs": [
+        "CCC 2538"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Where your treasure is, there your heart will…”",
+      "choices": [
+        "Break",
+        "Be lost",
+        "Be also"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Our hearts should treasure God most.",
+      "refs": [
+        "Matthew 6:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What helps us beat envy?",
+      "choices": [
+        "Grabbing things",
+        "Sulking",
+        "Being thankful and happy for others"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gratitude and goodwill overcome envy.",
+      "refs": [
+        "CCC 2540"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

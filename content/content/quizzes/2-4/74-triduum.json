@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "On Holy Thursday, what did Jesus wash?",
+      "choices": [
+        "The dishes",
+        "The car",
+        "His friends’ feet"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus washed his friends’ feet to show us how to serve.",
+      "refs": [
+        "John 13:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Holy Thursday, Jesus shared a special meal called the…",
+      "choices": [
+        "Picnic",
+        "Last Supper",
+        "Big Breakfast"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At the Last Supper Jesus gave us the Eucharist.",
+      "refs": [
+        "Luke 22:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Holy Saturday night we light a big candle called the…",
+      "choices": [
+        "Torch",
+        "Easter candle",
+        "Birthday candle"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Easter candle shows Jesus is our light.",
+      "refs": [
+        "John 8:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After Good Friday comes…",
+      "choices": [
+        "Bedtime",
+        "Easter, when Jesus rose",
+        "Christmas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ sadness turned to joy on Easter morning.",
+      "refs": [
+        "Luke 24:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

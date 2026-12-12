@@ -33,6 +33,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Is Anointing only for the dying?",
+      "choices": [
+        "Only for priests",
+        "Only for children",
+        "No, for anyone in danger from sickness or old age",
+        "Yes"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It used to be called Extreme Unction.",
+      "refs": [
+        "CCC 1514"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What can the Anointing of the Sick unite the sufferer with?",
+      "choices": [
+        "Christ’s Passion",
+        "A hospital",
+        "Medical science only",
+        "Nothing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Suffering gains new meaning.",
+      "refs": [
+        "Colossians 1:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Anointing of the Sick, Penance and Viaticum together are sometimes called the…",
+      "choices": [
+        "Last Rites",
+        "First Rites",
+        "Easter Rites",
+        "Minor Rites"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Viaticum is Communion for the journey.",
+      "refs": [
+        "John 6:54"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Whose heart do we call the Sacred Heart?",
+      "choices": [
+        "A paper heart",
+        "Jesus’ heart",
+        "A teddy’s heart"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Sacred Heart is the heart of Jesus, full of love.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus’ heart is full of…",
+      "choices": [
+        "Nothing",
+        "Love for everyone",
+        "Grumpiness"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus loves each one of us with his whole heart.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Come to me and I will give you…”",
+      "choices": [
+        "A fright",
+        "Rest",
+        "Homework"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus says, “Come to me… and I will give you rest.”",
+      "refs": [
+        "Matthew 11:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus’ heart is gentle and…",
+      "choices": [
+        "Humble",
+        "Bossy",
+        "Noisy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus says, “I am gentle and humble in heart.”",
+      "refs": [
+        "Matthew 11:29"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

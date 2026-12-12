@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said, “Take heed, and beware of all…”",
+      "choices": [
+        "Kindness",
+        "Prayer",
+        "Fasting",
+        "Covetousness"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Life does not consist in possessions.",
+      "refs": [
+        "Luke 12:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the parable of the rich fool, the man built bigger…",
+      "choices": [
+        "Walls",
+        "Barns",
+        "Boats",
+        "Churches"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He stored up treasure for himself, not God.",
+      "refs": [
+        "Luke 12:18"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

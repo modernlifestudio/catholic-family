@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which Old Testament event is the Paschal Mystery’s main foreshadowing?",
+      "choices": [
+        "The Exodus Passover",
+        "The Flood",
+        "The Tower of Babel",
+        "David’s kingship"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The blood of the lamb saved Israel.",
+      "refs": [
+        "Exodus 12:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the liturgy, the Paschal Mystery is made present especially in…",
+      "choices": [
+        "Fasting",
+        "The Eucharist",
+        "Weddings only",
+        "Processions"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christ’s sacrifice is re-presented at every Mass.",
+      "refs": [
+        "CCC 1366"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says if Christ has not been raised, our faith is…",
+      "choices": [
+        "Still fine",
+        "Just ethics",
+        "Symbolic",
+        "In vain"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Resurrection is the foundation of faith.",
+      "refs": [
+        "1 Corinthians 15:14"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

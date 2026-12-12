@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Purgatory is for people who die as God’s friends but still need…",
+      "choices": [
+        "A holiday",
+        "Homework",
+        "To be made clean"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Purgatory purifies souls for heaven.",
+      "refs": [
+        "CCC 1030"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After purgatory, souls go to…",
+      "choices": [
+        "Hell",
+        "Heaven",
+        "Earth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Everyone in purgatory will reach heaven.",
+      "refs": [
+        "CCC 1030"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Bible tells of Judas Maccabeus offering prayers for…",
+      "choices": [
+        "Rain",
+        "Victory",
+        "The dead"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Praying for the dead is very old.",
+      "refs": [
+        "2 Maccabees 12:46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the best prayer we can offer for the dead?",
+      "choices": [
+        "A wish",
+        "A song about ourselves",
+        "The Mass"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church offers Masses for those who have died.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

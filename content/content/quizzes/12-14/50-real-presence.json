@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "“Transubstantiation” means the whole substance of bread and wine becomes Christ’s Body and Blood while…",
+      "choices": [
+        "The appearances change",
+        "Bread remains alongside",
+        "It is only symbolic",
+        "The appearances remain"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Council of Trent defined it.",
+      "refs": [
+        "CCC 1376"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After Jesus’ Bread of Life teaching, many disciples…",
+      "choices": [
+        "Ran to buy bread",
+        "Left him",
+        "Applauded",
+        "Fell asleep"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus did not soften his words.",
+      "refs": [
+        "John 6:66"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul warns that receiving the Eucharist unworthily means sinning against…",
+      "choices": [
+        "The priest",
+        "The community only",
+        "Tradition",
+        "The Body and Blood of the Lord"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He assumes real presence.",
+      "refs": [
+        "1 Corinthians 11:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

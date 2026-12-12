@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "“Admonish the sinner” means…",
+      "choices": [
+        "Ignore it",
+        "Gently help someone turn from wrong",
+        "Shout at them",
+        "Tell everyone"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Correct with love and humility.",
+      "refs": [
+        "Galatians 6:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Counsel the doubtful” means we…",
+      "choices": [
+        "Tell them to stop asking",
+        "Confuse them",
+        "Make fun of them",
+        "Give good advice to someone unsure"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Good advice is a gift of mercy.",
+      "refs": [
+        "Proverbs 12:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many spiritual works of mercy are there?",
+      "choices": [
+        "Five",
+        "Ten",
+        "Twelve",
+        "Seven"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "There are seven spiritual and seven corporal works.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

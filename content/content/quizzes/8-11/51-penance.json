@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The Church’s precept asks us to confess serious sins at least how often?",
+      "choices": [
+        "Once a year",
+        "Once in life",
+        "Every day",
+        "Never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This is a precept of the Church.",
+      "refs": [
+        "CCC 1457"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is a firm purpose of amendment?",
+      "choices": [
+        "Writing a note",
+        "Really meaning to try not to sin again",
+        "Fixing a book",
+        "Paying money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "True sorrow includes resolve to change.",
+      "refs": [
+        "CCC 1451"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

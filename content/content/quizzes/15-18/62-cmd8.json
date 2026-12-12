@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is the moral problem with “white lies”?",
+      "choices": [
+        "They are virtuous",
+        "They are not lies",
+        "Even small lies wound truth and trust",
+        "They are always harmless"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Charity seeks other ways.",
+      "refs": [
+        "CCC 2483",
+        "Ephesians 4:25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Sharing unverified rumours online can amount to…",
+      "choices": [
+        "Humour",
+        "Rash judgment and detraction",
+        "Journalism",
+        "Charity"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We must assume the best and check facts.",
+      "refs": [
+        "CCC 2477",
+        "Proverbs 18:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Church value the arts and media in relation to truth?",
+      "choices": [
+        "They should be banned",
+        "They are always deceptive",
+        "They are irrelevant",
+        "Beauty and accurate communication can reveal truth and serve the common good"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Truth includes beauty.",
+      "refs": [
+        "Philippians 4:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who were Ananias and Sapphira?",
+      "choices": [
+        "Prophets",
+        "Martyrs",
+        "Kings",
+        "A couple in Acts who lied to the apostles about a donation"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Their story shows the seriousness of deceit.",
+      "refs": [
+        "Acts 5:3-4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

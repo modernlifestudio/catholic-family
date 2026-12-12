@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why did the early Church practise public penance for grave sins like apostasy?",
+      "choices": [
+        "Grave sin wounded the whole community, so reconciliation had an ecclesial form",
+        "To humiliate sinners",
+        "Private confession was banned",
+        "For entertainment"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The form changed; the sacrament’s essence remained.",
+      "refs": [
+        "CCC 1421",
+        "2 Corinthians 2:6-8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What role does the Holy Spirit play in conversion according to John 16?",
+      "choices": [
+        "He only comforts",
+        "He convicts the world concerning sin, righteousness and judgment",
+        "He condemns without mercy",
+        "He has no role"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Conversion begins with grace.",
+      "refs": [
+        "John 16:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which form of the sacrament involves general absolution without individual confession?",
+      "choices": [
+        "Any time a priest chooses",
+        "A rite permitted only in grave necessity, with later individual confession of grave sins",
+        "The normal Sunday form",
+        "A youth retreat custom"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Individual confession remains the ordinary means.",
+      "refs": [
+        "CCC 1456"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is scrupulosity not the same as a tender conscience?",
+      "choices": [
+        "They are identical",
+        "Scrupulosity is holiness",
+        "Conscience is irrelevant",
+        "Scrupulosity sees sin where there is none and breeds fear; a formed conscience trusts God’s mercy"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "A confessor can guide scrupulous souls.",
+      "refs": [
+        "1 John 3:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

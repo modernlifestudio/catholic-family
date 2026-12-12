@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "In Mark, what does Jesus say after the storm: “Why are you afraid? Have you no…”",
+      "choices": [
+        "Map",
+        "Faith",
+        "Food",
+        "Boat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus calls the disciples to trust.",
+      "refs": [
+        "Mark 4:40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Mark, which apostle first says, “You are the Christ”?",
+      "choices": [
+        "Philip",
+        "Peter",
+        "John",
+        "Andrew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Peter’s confession is the turning point of Mark.",
+      "refs": [
+        "Mark 8:29"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

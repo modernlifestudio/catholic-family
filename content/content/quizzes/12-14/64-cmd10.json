@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which deadly sin is closely tied to the tenth commandment?",
+      "choices": [
+        "Gluttony",
+        "Greed (avarice)",
+        "Sloth",
+        "Wrath"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Avarice is a disordered love of riches.",
+      "refs": [
+        "CCC 2536"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Envy can lead to the gravest sins. Which Old Testament story shows envy leading to murder?",
+      "choices": [
+        "Ruth and Naomi",
+        "David and Jonathan",
+        "Elijah and Elisha",
+        "Cain and Abel"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Envy entered the first family.",
+      "refs": [
+        "Genesis 4:5-8",
+        "CCC 2538"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Paul says he has learned, in whatever state he is, to be…",
+      "choices": [
+        "Anxious",
+        "Wealthy",
+        "Content",
+        "Ambitious"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Contentment frees us from covetousness.",
+      "refs": [
+        "Philippians 4:11"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

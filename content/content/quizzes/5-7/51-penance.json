@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Another name for the Sacrament of Penance is…",
+      "choices": [
+        "Communion",
+        "Confession",
+        "Confirmation"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We confess our sins and receive God’s forgiveness.",
+      "refs": [
+        "CCC 1423"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we pray after confessing our sins?",
+      "choices": [
+        "An Act of Contrition",
+        "The Gloria",
+        "A birthday song"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We tell God we are sorry and will try again.",
+      "refs": [
+        "CCC 1451"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus gave his apostles power to forgive sins after he…",
+      "choices": [
+        "Was baptised",
+        "Rose from the dead",
+        "Was born"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "On Easter evening he breathed on them.",
+      "refs": [
+        "John 20:22-23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Does the priest ever tell anyone what we say in Confession?",
+      "choices": [
+        "Never",
+        "Sometimes",
+        "Only to friends"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The seal of Confession is completely secret.",
+      "refs": [
+        "CCC 1467"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

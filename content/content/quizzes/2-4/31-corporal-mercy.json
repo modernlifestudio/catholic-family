@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Someone is hungry. What can we give them?",
+      "choices": [
+        "Some food",
+        "A stone",
+        "Nothing at all"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus says when we feed hungry people, we feed him.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A friend is thirsty after playing. What can we do?",
+      "choices": [
+        "Bring them a drink of water",
+        "Hide the cup",
+        "Run away"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Giving a drink is a kind work of mercy Jesus loves.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Some children have no warm coat. What can we do?",
+      "choices": [
+        "Keep every coat",
+        "Give clothes we have grown out of",
+        "Laugh at them"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus says, “I was naked and you clothed me.”",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we help people who need food or care, who are we really helping?",
+      "choices": [
+        "A robot",
+        "Nobody",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus says whatever we do for others, we do for him.",
+      "refs": [
+        "Matthew 25:40"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

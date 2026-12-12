@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The liturgical year centres on…",
+      "choices": [
+        "School terms",
+        "Saints only",
+        "The mystery of Christ",
+        "Seasons of weather"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The year unfolds Christ’s whole life.",
+      "refs": [
+        "CCC 1171"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the high point of the liturgical year?",
+      "choices": [
+        "New Year",
+        "Ordinary Time",
+        "The Easter Triduum",
+        "Christmas Eve"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Easter is the feast of feasts.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What colour vestments does the priest wear at Pentecost?",
+      "choices": [
+        "White",
+        "Purple",
+        "Red"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Red reminds us of the fire of the Holy Spirit.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The name Pentecost means which day after Easter?",
+      "choices": [
+        "The fiftieth day",
+        "The tenth day",
+        "The fortieth day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Pentecost comes fifty days after Easter.",
+      "refs": [
+        "Acts 2:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Pentecost, Peter preached and how many were baptised?",
+      "choices": [
+        "Two",
+        "About three thousand",
+        "Ten"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "About three thousand people were baptised that day.",
+      "refs": [
+        "Acts 2:41"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is red the colour for Pentecost?",
+      "choices": [
+        "It matches roses",
+        "It reminds us of the Spirit’s fire",
+        "It is a happy birthday colour"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Tongues as of fire came on the apostles.",
+      "refs": [
+        "Acts 2:3"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

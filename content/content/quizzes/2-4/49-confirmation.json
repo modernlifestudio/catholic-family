@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "In Confirmation, the bishop puts holy oil on our…",
+      "choices": [
+        "Forehead",
+        "Feet",
+        "Elbow"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The bishop anoints us with holy oil called chrism.",
+      "refs": [
+        "CCC 1285"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Holy Spirit gives us gifts to help us be…",
+      "choices": [
+        "Brave and good",
+        "Bored",
+        "Grumpy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit’s gifts make us strong friends of Jesus.",
+      "refs": [
+        "Isaiah 11:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who usually gives Confirmation?",
+      "choices": [
+        "A pilot",
+        "A baby",
+        "The bishop"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The bishop, who follows the apostles, confirms us.",
+      "refs": [
+        "Acts 8:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Confirmation makes us strong to tell people about…",
+      "choices": [
+        "Monsters",
+        "Sweets",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit helps us share Jesus with others.",
+      "refs": [
+        "Acts 1:8"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

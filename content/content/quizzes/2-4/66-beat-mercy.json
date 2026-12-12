@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said the merciful will get…",
+      "choices": [
+        "Mercy",
+        "Toys",
+        "Medals"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Blessed are the merciful, for they shall obtain mercy.”",
+      "refs": [
+        "Matthew 5:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being merciful means being…",
+      "choices": [
+        "Mean",
+        "Kind and forgiving",
+        "Bossy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mercy is love that forgives and helps.",
+      "refs": [
+        "Luke 6:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Jesus’ story, who helped the hurt man by the road?",
+      "choices": [
+        "The Good Samaritan",
+        "A robber",
+        "A lion"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Samaritan stopped and cared for him.",
+      "refs": [
+        "Luke 10:33-34"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God is merciful. That means he…",
+      "choices": [
+        "Never listens",
+        "Stays cross",
+        "Forgives us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God is rich in mercy.",
+      "refs": [
+        "Ephesians 2:4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

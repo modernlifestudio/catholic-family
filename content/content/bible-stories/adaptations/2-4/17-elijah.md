@@ -12,6 +12,25 @@ review_status: approved_draft
 
 # Elijah and the Still Small Voice
 
-Elijah prayed and God answered with fire. Later God spoke in a quiet voice. Elijah listened.
+Elijah was God's helper. But a mean queen was cross with him, and Elijah was scared. He ran and ran into the desert.
 
-**Pray:** Thank You, God, for loving us. Amen.
+Elijah was very tired. He sat under a little tree and fell asleep. Zzz, zzz.
+
+An angel came and touched him. "Wake up, Elijah. Eat!" There was warm bread and a cup of water. Munch, munch, sip, sip. Elijah ate and slept again. The angel came back: "Eat some more. You have a long walk."
+
+Elijah walked all the way to God's mountain and went into a cave.
+
+Then a big wind came. Whoosh! But God was not in the wind.
+
+Then the ground shook. Rumble, rumble! But God was not in the shaking.
+
+Then came a fire. Crackle, crackle! But God was not in the fire.
+
+Then came a tiny, gentle whisper. Shhh... And there was God! Elijah covered his face and listened. God was kind to him and told him what to do next.
+
+## Wonder together
+
+- Can you make a whoosh, then a rumble, then a crackle, then a tiny whisper?
+- When is it quiet enough in our house to whisper to God?
+
+**Pray:** Gentle God, help me hear Your quiet voice. Amen.

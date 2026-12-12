@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What colour does the priest wear in Lent and Advent?",
+      "choices": [
+        "Pink spots",
+        "Purple",
+        "Green"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Purple is the colour for getting ready.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What colour is ordinary time, like growing grass?",
+      "choices": [
+        "Green",
+        "Black",
+        "Orange"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Green reminds us to grow in God’s love.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which big feast comes after Lent?",
+      "choices": [
+        "Bonfire Night",
+        "Easter",
+        "Halloween"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Lent gets us ready for Easter, when Jesus rose.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which feast is Jesus’ birthday?",
+      "choices": [
+        "Pentecost",
+        "Christmas",
+        "Easter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At Christmas we celebrate Jesus being born.",
+      "refs": [
+        "Luke 2:11"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -22,6 +22,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Saint Faustina’s Diary is classified as…",
+      "choices": [
+        "Canon law",
+        "Private revelation",
+        "Scripture",
+        "Dogma"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is approved, but not part of the deposit of faith.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Chaplet of Divine Mercy offers the Father…",
+      "choices": [
+        "Our merits alone",
+        "Money",
+        "Candles",
+        "The Body and Blood, Soul and Divinity of Jesus"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We unite ourselves to Christ’s sacrifice.",
+      "refs": [
+        "CCC 1367"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope Francis’ 2015 bull Misericordiae Vultus opened a…",
+      "choices": [
+        "Jubilee Year of Mercy",
+        "Council",
+        "New catechism",
+        "Synod on youth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It ran from December 2015 to November 2016.",
+      "refs": [
+        "Luke 6:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God’s mercy is greater than any sin, but receiving it requires…",
+      "choices": [
+        "Repentance and trust",
+        "Nothing at all",
+        "Perfection first",
+        "Payment"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mercy is offered; we must open our hearts.",
+      "refs": [
+        "CCC 1847"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

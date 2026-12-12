@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What was Joseph’s job?",
+      "choices": [
+        "A pilot",
+        "A king",
+        "A carpenter who made things from wood"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph worked with wood, and Jesus was called the carpenter’s son.",
+      "refs": [
+        "Matthew 13:55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who worked beside Joseph in the workshop?",
+      "choices": [
+        "A lion",
+        "A pirate",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus grew up helping Joseph in Nazareth.",
+      "refs": [
+        "Mark 6:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How can we help at home like Jesus helped Joseph?",
+      "choices": [
+        "Make more mess",
+        "Hide from jobs",
+        "Tidy our toys"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We can help our family with little jobs, just like Jesus did.",
+      "refs": [
+        "Luke 2:51"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What tool might Joseph have used?",
+      "choices": [
+        "A hammer",
+        "A spoon",
+        "A crayon"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "A carpenter uses tools like hammers and saws.",
+      "refs": [
+        "Matthew 13:55"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

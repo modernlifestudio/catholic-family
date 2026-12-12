@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is Confirmation sometimes called the sacrament of Christian maturity?",
+      "choices": [
+        "It ends formation",
+        "It marks graduation",
+        "It strengthens us for adult witness, though maturity in grace does not depend on age",
+        "It is only for adults"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Catechism notes age does not limit grace.",
+      "refs": [
+        "Acts 1:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the anointing with chrism signify?",
+      "choices": [
+        "Consecration and sharing in Christ’s mission as prophet, priest and king",
+        "Medicine",
+        "Beauty",
+        "Royal blood"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Christ” means “anointed one”.",
+      "refs": [
+        "CCC 1304",
+        "2 Corinthians 1:21-22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Latin Church normally reserve Confirmation to the bishop?",
+      "choices": [
+        "Priests are not allowed to pray",
+        "It is cheaper",
+        "Custom only",
+        "It shows the bond with the apostolic Church"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The bishop is the original minister.",
+      "refs": [
+        "CCC 1285",
+        "Acts 8:14-17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which gift of the Spirit is the reverential awe that keeps us from offending God?",
+      "choices": [
+        "Counsel",
+        "Knowledge",
+        "Fear of the Lord",
+        "Fortitude"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It is loving reverence, not terror.",
+      "refs": [
+        "Isaiah 11:2",
+        "CCC 1831"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

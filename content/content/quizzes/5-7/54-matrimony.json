@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Matrimony is another name for…",
+      "choices": [
+        "Confession",
+        "Marriage",
+        "Baptism"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "In Matrimony a man and woman become husband and wife.",
+      "refs": [
+        "CCC 1601"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who gives the Sacrament of Marriage to each other?",
+      "choices": [
+        "The guests",
+        "The photographer",
+        "The bride and groom"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The couple give the sacrament with their promises.",
+      "refs": [
+        "CCC 1623"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Cana, who told the servants, “Do whatever he tells you”?",
+      "choices": [
+        "Peter",
+        "Mary",
+        "Martha"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary trusted Jesus to help.",
+      "refs": [
+        "John 2:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A family is sometimes called the “domestic…”",
+      "choices": [
+        "Castle",
+        "Club",
+        "Church"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Families are little churches at home.",
+      "refs": [
+        "CCC 1601"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

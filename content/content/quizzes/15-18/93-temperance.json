@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which of the seven deadly sins does temperance most directly counter?",
+      "choices": [
+        "Gluttony and lust",
+        "Envy",
+        "Sloth",
+        "Pride"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It moderates the pleasures of food, drink and sexuality.",
+      "refs": [
+        "CCC 1809"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How might temperance apply to social media and gaming?",
+      "choices": [
+        "Secrecy",
+        "Ordered use that serves relationships, rest and duty",
+        "Total abstinence always",
+        "Unlimited use"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Freedom requires self-mastery.",
+      "refs": [
+        "1 Corinthians 6:12",
+        "CCC 1809"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism quotes Sirach: “Do not follow your base desires, but…”",
+      "choices": [
+        "Restrain your appetites",
+        "Follow every whim",
+        "Ignore conscience",
+        "Seek pleasure first"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Temperance is a biblical virtue.",
+      "refs": [
+        "Sirach 18:30",
+        "CCC 1809"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is humility often linked with temperance?",
+      "choices": [
+        "It moderates the desire for excessive self-esteem",
+        "It is unrelated",
+        "It increases pride",
+        "It is weakness"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Aquinas places humility under temperance.",
+      "refs": [
+        "Philippians 2:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

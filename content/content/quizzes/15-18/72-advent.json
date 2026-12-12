@@ -22,6 +22,72 @@
       "difficulty": 3,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Why are the O Antiphons significant?",
+      "choices": [
+        "They were written by Luther",
+        "They are modern",
+        "They are Easter chants",
+        "Each invokes Christ under an Old Testament title, and their initials reversed spell “Ero cras”, “Tomorrow I will come”"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They date back over a thousand years.",
+      "refs": [
+        "Isaiah 11:1",
+        "Isaiah 22:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Advent’s second focus, Christ’s coming in glory, is emphasised mostly in…",
+      "choices": [
+        "Christmas Eve",
+        "Its last days",
+        "Never",
+        "Its first weeks"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The final days focus on the Nativity.",
+      "refs": [
+        "Mark 13:33",
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which figure embodies Advent’s call to repentance?",
+      "choices": [
+        "Zacchaeus",
+        "John the Baptist",
+        "Herod",
+        "Pilate"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He proclaimed a baptism of repentance.",
+      "refs": [
+        "Luke 3:3-4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is Mary especially honoured in Advent?",
+      "choices": [
+        "She wrote Isaiah",
+        "She awaited the Messiah with perfect faith",
+        "She is the only saint",
+        "She replaces Christmas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary is the model of expectant faith.",
+      "refs": [
+        "Luke 1:45"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

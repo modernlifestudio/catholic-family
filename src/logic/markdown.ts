@@ -121,7 +121,10 @@ export function parseMarkdown(markdown: string): MdBlock[] {
     }
     flushList();
     flushQuote();
-    paragraph.push(line);
+    // A bold label line ("**Theme:** ...") starts its own line, and a hard break (two trailing spaces or a backslash) ends one.
+    if (paragraph.length && /^\*\*[^*]+:\*\*/.test(line)) flushParagraph();
+    paragraph.push(line.replace(/\\$/, ''));
+    if (/( {2,}|\\)$/.test(raw.replace(/\r$/, ''))) flushParagraph();
   }
   flushParagraph();
   flushList();

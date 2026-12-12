@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "How does respecting God’s name relate to respecting our own names?",
+      "choices": [
+        "Only God’s name matters",
+        "Names should be hidden",
+        "Our name is sacred too, given at Baptism and known by God",
+        "Names are meaningless"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God calls each of us by name.",
+      "refs": [
+        "Isaiah 43:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does it mean that God revealed his name to Moses as “I AM WHO AM”?",
+      "choices": [
+        "He has no name",
+        "He is a nameless force",
+        "He is like other gods",
+        "God is the source of all being, beyond any created reality"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The divine name inspires awe.",
+      "refs": [
+        "Exodus 3:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is a promise made with God as witness serious?",
+      "choices": [
+        "It costs money",
+        "It is magical",
+        "It calls on God’s truthfulness, so breaking it misuses his name",
+        "It is legally binding only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus urged truthful speech.",
+      "refs": [
+        "Matthew 5:33-37",
+        "CCC 2148"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Jewish practice, why was God’s name YHWH not spoken aloud?",
+      "choices": [
+        "It was too long",
+        "It was forbidden by Rome",
+        "Out of deep reverence for its holiness",
+        "It was forgotten"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This reverence shaped Christian practice too.",
+      "refs": [
+        "Exodus 20:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

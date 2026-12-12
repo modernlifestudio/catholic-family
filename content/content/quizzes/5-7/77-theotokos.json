@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "“Theotokos” is a Greek word meaning…",
+      "choices": [
+        "Star of the sea",
+        "God-bearer, Mother of God",
+        "Queen of angels"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary bore God the Son.",
+      "refs": [
+        "CCC 495"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Elizabeth called Mary “the mother of my…”",
+      "choices": [
+        "King",
+        "Lord",
+        "Friend"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Elizabeth knew Mary’s baby was the Lord.",
+      "refs": [
+        "Luke 1:43"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary’s song of praise is called the…",
+      "choices": [
+        "Magnificat",
+        "Gloria",
+        "Benedictus"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“My soul magnifies the Lord.”",
+      "refs": [
+        "Luke 1:46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is Mary called Mother of God?",
+      "choices": [
+        "Because her Son Jesus is God",
+        "Because she made God",
+        "Because she is older than God"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus is truly God, so Mary is his mother.",
+      "refs": [
+        "CCC 495"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

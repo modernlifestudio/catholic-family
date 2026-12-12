@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church describe marriage as a covenant rather than a contract?",
+      "choices": [
+        "Only for money",
+        "It is a total, faithful gift of persons mirroring God’s covenant love",
+        "Contracts are illegal",
+        "Covenants have no obligations"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God’s covenant with Israel is the model.",
+      "refs": [
+        "Hosea 2:19-20",
+        "CCC 1601"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which encyclical by Paul VI (1968) addressed the transmission of human life?",
+      "choices": [
+        "Ecclesiam Suam",
+        "Humanae Vitae",
+        "Populorum Progressio",
+        "Evangelii Nuntiandi"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It upheld the unity of the unitive and procreative meanings.",
+      "refs": [
+        "Genesis 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does “consent” mean as the essential element of marriage?",
+      "choices": [
+        "A feeling of love",
+        "A free, informed act of the will by which spouses give themselves to each other",
+        "Parents’ permission",
+        "Signing a form"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Without free consent there is no marriage.",
+      "refs": [
+        "Mark 10:7-9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Ephesians 5 calls marriage a “great mystery” because…",
+      "choices": [
+        "It is confusing",
+        "It is secret",
+        "It is rare",
+        "It refers to Christ and the Church"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Marriage is a sign of Christ’s love.",
+      "refs": [
+        "Ephesians 5:32"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

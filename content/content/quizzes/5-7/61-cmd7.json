@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The seventh commandment says…",
+      "choices": [
+        "You shall not lie",
+        "Keep the Sabbath",
+        "You shall not steal"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God asks us not to take what is not ours.",
+      "refs": [
+        "Exodus 20:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which tax collector gave back four times what he took?",
+      "choices": [
+        "Levi’s brother",
+        "Zacchaeus",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Zacchaeus made things right after meeting Jesus.",
+      "refs": [
+        "Luke 19:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Caring for animals and the earth is part of which commandment?",
+      "choices": [
+        "The first",
+        "The ninth",
+        "The seventh"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We look after God’s creation.",
+      "refs": [
+        "CCC 2415"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Copying a friend’s work and calling it ours is a kind of…",
+      "choices": [
+        "Stealing",
+        "Sharing",
+        "Helping"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Taking someone’s work is a kind of stealing.",
+      "refs": [
+        "CCC 2409"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

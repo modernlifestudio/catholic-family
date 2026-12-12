@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Prudence means thinking before we…",
+      "choices": [
+        "Sleep",
+        "Act",
+        "Eat cake"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prudence helps us choose what is good.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If we are not sure what to do, we can ask…",
+      "choices": [
+        "Nobody",
+        "A toy",
+        "A grown-up and God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Wise people ask for help.",
+      "refs": [
+        "Proverbs 12:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Jesus’ story, the wise man built his house on…",
+      "choices": [
+        "Rock",
+        "Sand",
+        "Jelly"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The wise man built on rock, and his house stood firm.",
+      "refs": [
+        "Matthew 7:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which king asked God for wisdom?",
+      "choices": [
+        "Herod",
+        "Pharaoh",
+        "Solomon"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Solomon asked God for a wise heart.",
+      "refs": [
+        "1 Kings 3:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

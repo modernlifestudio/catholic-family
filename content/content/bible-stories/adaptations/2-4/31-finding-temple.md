@@ -12,6 +12,23 @@ review_status: approved_draft
 
 # The Finding in the Temple
 
-Mary and Joseph found Jesus in the Temple listening and asking questions. Jesus went home and obeyed them.
+When Jesus was twelve years old, He went with Mary and Joseph to the big city of Jerusalem for a special feast. Lots of family and friends walked together.
 
-**Pray:** Thank You, God, for loving us. Amen.
+When it was time to go home, everybody set off. Walk, walk, walk. But where was Jesus?
+
+Mary and Joseph thought He was with His cousins. They looked. Not there! They looked with their friends. Not there! Oh no! Where was Jesus?
+
+Mary and Joseph hurried back to Jerusalem. They looked and looked for three whole days.
+
+At last they went into the temple, God's house. And there was Jesus! He was sitting with the teachers, listening and asking questions. Everyone was amazed at how clever He was.
+
+Mary said, "We were so worried!" Jesus said, "Didn't you know I would be in My Father's house?"
+
+Then Jesus went home with Mary and Joseph. He helped them and listened to them. And Jesus grew taller and wiser every day.
+
+## Wonder together
+
+- Let's play a little game of hide and seek. How does it feel to be found?
+- How can you help at home, like Jesus did?
+
+**Pray:** Jesus, help me listen and help at home, like You. Amen.

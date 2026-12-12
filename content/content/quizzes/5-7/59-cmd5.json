@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who was the first person in the Bible to hurt his brother?",
+      "choices": [
+        "Cain",
+        "Abel",
+        "Noah"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Cain hurt Abel out of jealousy.",
+      "refs": [
+        "Genesis 4:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said even being very angry and calling names is…",
+      "choices": [
+        "Funny",
+        "Wrong",
+        "Fine"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus asks us to control anger and make peace.",
+      "refs": [
+        "Matthew 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Looking after our own body by eating well and sleeping honours…",
+      "choices": [
+        "Only our friends",
+        "God’s gift of life",
+        "Nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our life is God’s gift to care for.",
+      "refs": [
+        "CCC 2258"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus told Peter to put his sword away. He wants us to be…",
+      "choices": [
+        "Peacemakers",
+        "Fighters",
+        "Bullies"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus chose peace, not violence.",
+      "refs": [
+        "Matthew 26:52"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

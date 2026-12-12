@@ -21,6 +21,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why is “bearing wrongs patiently” not the same as tolerating injustice?",
+      "choices": [
+        "Patience refuses revenge while still seeking what is right",
+        "It means doing nothing ever",
+        "It forbids reporting abuse",
+        "It is only for monks"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Patience and justice work together; protecting the vulnerable is also love.",
+      "refs": [
+        "Romans 12:17-21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint is famous for patiently praying for her son for years?",
+      "choices": [
+        "Saint Catherine",
+        "Saint Monica",
+        "Saint Agnes",
+        "Saint Lucy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Monica’s prayers bore fruit in Augustine’s conversion.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says if someone is caught in a fault, correct them in a spirit of…",
+      "choices": [
+        "Anger",
+        "Mockery",
+        "Suspicion",
+        "Gentleness"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Admonishing must be humble and gentle.",
+      "refs": [
+        "Galatians 6:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Comforting the sorrowful often means…",
+      "choices": [
+        "Telling them to cheer up",
+        "Being present and listening",
+        "Fixing everything instantly",
+        "Changing the subject"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Paul tells us to weep with those who weep.",
+      "refs": [
+        "Romans 12:15"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who taught us the Our Father?",
+      "choices": [
+        "Moses",
+        "Noah",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus taught his friends the Our Father.",
+      "refs": [
+        "Matthew 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Our Father we ask God to forgive our…",
+      "choices": [
+        "Toys",
+        "Shoes",
+        "Trespasses, the wrong things we did"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We ask God to forgive us.",
+      "refs": [
+        "Matthew 6:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Thy kingdom come” means we want God’s…",
+      "choices": [
+        "Money",
+        "Love to fill the world",
+        "Castle"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We pray for God’s kingdom of love.",
+      "refs": [
+        "Matthew 6:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Deliver us from evil” asks God to keep us…",
+      "choices": [
+        "Hungry",
+        "Safe from bad things",
+        "Busy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We ask God to protect us.",
+      "refs": [
+        "Matthew 6:13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

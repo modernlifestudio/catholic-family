@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is atheism’s relationship to the first commandment?",
+      "choices": [
+        "Rejecting or denying God’s existence is a sin against the virtue of religion, though culpability varies",
+        "It is neutral",
+        "It is required",
+        "It is irrelevant"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Believers must also examine how their witness affects others.",
+      "refs": [
+        "Psalm 14:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is “sacrilege”?",
+      "choices": [
+        "Profaning or treating unworthily the sacraments, sacred persons or places",
+        "Visiting a church",
+        "Missing a hymn",
+        "Praying silently"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It is especially grave against the Eucharist.",
+      "refs": [
+        "1 Corinthians 11:27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is consulting mediums or fortune-tellers forbidden?",
+      "choices": [
+        "It is only a game",
+        "It seeks hidden knowledge or power apart from God",
+        "It is expensive",
+        "It is boring"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Deuteronomy forbids divination.",
+      "refs": [
+        "Deuteronomy 18:10-12",
+        "CCC 2111"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which modern idols might replace God in practice?",
+      "choices": [
+        "Money, status, technology or self-image",
+        "Prayer",
+        "Scripture",
+        "The sacraments"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Anything absolutised can become an idol.",
+      "refs": [
+        "Matthew 6:24",
+        "CCC 2096"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -22,6 +22,72 @@
       "difficulty": 3,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "The fruits of the Spirit are signs that grace is…",
+      "choices": [
+        "Unnecessary",
+        "Bearing visible results in our character",
+        "Earned",
+        "Temporary"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Grace transforms the whole person.",
+      "refs": [
+        "CCC 1832",
+        "Galatians 5:25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does Paul use the singular “fruit” in Galatians 5:22?",
+      "choices": [
+        "He forgot others",
+        "It suggests one harvest of the Spirit expressed in many qualities",
+        "It was a typo",
+        "Only one fruit matters"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Love unifies them all.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How do the fruits relate to the Beatitudes?",
+      "choices": [
+        "Both describe the Christ-like character the Spirit forms in us",
+        "They contradict",
+        "They are unrelated",
+        "Beatitudes are rules only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Both reveal life in God.",
+      "refs": [
+        "CCC 1716",
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Generosity as a fruit of the Spirit is shown when…",
+      "choices": [
+        "We give to be seen",
+        "We give only to friends",
+        "We never give",
+        "We give time and goods freely without expecting return"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "God loves a cheerful giver.",
+      "refs": [
+        "2 Corinthians 9:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

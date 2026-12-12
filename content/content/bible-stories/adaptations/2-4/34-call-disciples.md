@@ -12,6 +12,23 @@ review_status: approved_draft
 
 # Jesus Calls the First Disciples
 
-Jesus called fishermen to follow Him. They left their nets and became His disciples.
+Jesus was walking by a big lake. Splish, splash went the little waves on the shore.
 
-**Pray:** Thank You, God, for loving us. Amen.
+He saw two brothers, Simon and Andrew, throwing their fishing net into the water. Swoosh! They were fishermen.
+
+Jesus called, "Come with Me! Follow Me, and I will teach you to catch people for God instead of fish!"
+
+And Simon and Andrew dropped their nets, plop, and followed Jesus straight away!
+
+A little further on, Jesus saw two more brothers, James and John, in their boat, fixing their nets. Jesus called them too: "Come, follow Me!" And they jumped out of the boat and followed Jesus.
+
+Now Jesus had four friends: Simon, Andrew, James and John. Can you count them? One, two, three, four!
+
+They walked with Jesus everywhere. They listened to Him and watched Him help people. They were His disciples, His special friends. Later, Jesus chose more friends, until there were twelve!
+
+## Wonder together
+
+- Let's play follow-the-leader. Can you follow me like the friends followed Jesus?
+- Can you count to four on your fingers for Jesus' first four friends?
+
+**Pray:** Jesus, I want to follow You. Amen.

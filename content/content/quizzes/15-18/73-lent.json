@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why do Catholics abstain from meat on Fridays in Lent?",
+      "choices": [
+        "It is a dietary rule only",
+        "To unite with Christ’s sacrifice on Friday by a simple, shared penance",
+        "Meat is sinful",
+        "Fish is holier"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Penitential days are kept on Fridays throughout the year.",
+      "refs": [
+        "CCC 1438"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Isaiah 58 critique fasting without justice?",
+      "choices": [
+        "Isaiah forbids fasting",
+        "It is unrelated",
+        "God rejects fasting that ignores the oppressed",
+        "Fasting is always pleasing"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "True fasting looses the bonds of injustice.",
+      "refs": [
+        "Isaiah 58:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the OCIA (formerly RCIA) connection with Lent?",
+      "choices": [
+        "A fasting rule",
+        "A collection",
+        "Adults preparing for Easter sacraments go through the Scrutinies",
+        "It is a parish committee"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The whole Church accompanies them.",
+      "refs": [
+        "CCC 1438"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Sunday Gospels of Lent in Year A (the woman at the well, the man born blind, Lazarus) are linked to…",
+      "choices": [
+        "Christmas",
+        "Pentecost",
+        "Advent",
+        "Baptismal themes of water, light and life"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They are used with the Scrutinies.",
+      "refs": [
+        "John 4:14",
+        "John 9:7",
+        "John 11:25"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

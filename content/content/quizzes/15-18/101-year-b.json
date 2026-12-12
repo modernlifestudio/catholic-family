@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which theme dominates Mark’s portrait of discipleship?",
+      "choices": [
+        "Following Jesus on the way of the cross",
+        "Wealth",
+        "Political power",
+        "Miracles only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Take up his cross and follow me.”",
+      "refs": [
+        "Mark 8:34"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do scholars think Mark wrote for a community facing persecution?",
+      "choices": [
+        "He was a soldier",
+        "He wrote in Latin",
+        "His focus on suffering, the cross and endurance",
+        "He mentions Nero by name"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mark encourages faithful endurance.",
+      "refs": [
+        "Mark 13:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Year B, which Gospel is read on Passion Sunday?",
+      "choices": [
+        "John’s",
+        "Mark’s Passion narrative",
+        "Matthew’s",
+        "Luke’s"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Year B uses Mark’s account.",
+      "refs": [
+        "Mark 14:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the “Messianic secret” in Mark ultimately about?",
+      "choices": [
+        "It is a mistranslation",
+        "Jesus’ identity is truly understood only at the cross and Resurrection",
+        "He was hiding",
+        "He doubted himself"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The centurion confesses him at his death.",
+      "refs": [
+        "Mark 9:9",
+        "Mark 15:39"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

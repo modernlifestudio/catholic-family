@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Mark’s Gospel portrays the disciples as often…",
+      "choices": [
+        "Rich and powerful",
+        "Slow to understand, encouraging honest discipleship",
+        "Perfect from the start",
+        "Absent"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Their failures show grace at work.",
+      "refs": [
+        "Mark 8:17-21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The “sandwich” technique in Mark (e.g. Jairus’ daughter and the bleeding woman) highlights…",
+      "choices": [
+        "Food",
+        "Geography",
+        "Politics",
+        "Faith as the connecting theme"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "One story interprets the other.",
+      "refs": [
+        "Mark 5:34",
+        "Mark 5:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which three Gospels are called “Synoptic”?",
+      "choices": [
+        "Mark, Luke and John",
+        "Matthew, John and Acts",
+        "All four",
+        "Matthew, Mark and Luke"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They share much material and viewpoint.",
+      "refs": [
+        "CCC 126"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus’ cry from the cross in Mark, “My God, my God, why have you forsaken me?”, quotes which psalm?",
+      "choices": [
+        "Psalm 150",
+        "Psalm 22, which ends in trust and praise",
+        "Psalm 1",
+        "Psalm 23"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus prays the psalm of the suffering righteous one.",
+      "refs": [
+        "Mark 15:34",
+        "Psalm 22:1"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which mystery opens the Glorious Mysteries?",
+      "choices": [
+        "Pentecost",
+        "The Resurrection",
+        "The Ascension"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus rose from the dead.",
+      "refs": [
+        "Mark 16:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many days after Easter did Jesus ascend?",
+      "choices": [
+        "Forty",
+        "Three",
+        "Fifty"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus ascended forty days after Easter.",
+      "refs": [
+        "Acts 1:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the fifth Glorious Mystery?",
+      "choices": [
+        "The Assumption",
+        "The Coronation of Mary",
+        "The Resurrection"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary is crowned Queen of heaven.",
+      "refs": [
+        "Revelation 12:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Ascension, Jesus went up and a cloud…",
+      "choices": [
+        "Thundered",
+        "Hid him from sight",
+        "Rained"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Angels said he would come again.",
+      "refs": [
+        "Acts 1:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

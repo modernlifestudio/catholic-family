@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What did Pope Francis summarise as the four verbs for responding to migrants?",
+      "choices": [
+        "Pray, wait, ignore, forget",
+        "Count, sort, house, return",
+        "Welcome, protect, promote and integrate",
+        "Admit, tax, monitor, deport"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They reflect both charity and prudence.",
+      "refs": [
+        "Leviticus 19:34",
+        "CCC 2241"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Hebrews 13:2 ground Christian hospitality?",
+      "choices": [
+        "Strangers are dangerous",
+        "Only family should be welcomed",
+        "Hospitality is optional",
+        "Some have entertained angels unawares"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Abraham’s hospitality at Mamre is the model.",
+      "refs": [
+        "Hebrews 13:2",
+        "Genesis 18:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the Holy Family’s flight to Egypt significant for migrants?",
+      "choices": [
+        "Christ himself experienced being a refugee",
+        "It was a holiday",
+        "It was a myth",
+        "It is unrelated"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church sees Christ in every displaced person.",
+      "refs": [
+        "Matthew 2:13-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint, an Italian-American immigrant, founded hospitals and schools for migrants?",
+      "choices": [
+        "Saint Kateri",
+        "Saint Elizabeth Seton",
+        "Saint Frances Xavier Cabrini",
+        "Saint Rose of Lima"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "She is patron saint of immigrants.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

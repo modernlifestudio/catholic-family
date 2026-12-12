@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Temperance applied to food and drink is opposed by…",
+      "choices": [
+        "Thankfulness",
+        "Fasting",
+        "Sharing",
+        "Gluttony and drunkenness"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Temperance keeps desires in balance.",
+      "refs": [
+        "CCC 1809"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Paul compares Christian discipline to an athlete who…",
+      "choices": [
+        "Avoids races",
+        "Exercises self-control in all things",
+        "Eats whatever he likes",
+        "Never trains"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The prize is imperishable.",
+      "refs": [
+        "1 Corinthians 9:25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In digital life, temperance helps us…",
+      "choices": [
+        "Use screens and social media in a balanced, purposeful way",
+        "Never use technology",
+        "Use it non-stop",
+        "Hide our use"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Freedom includes mastery of habits.",
+      "refs": [
+        "CCC 1809",
+        "Galatians 5:23"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

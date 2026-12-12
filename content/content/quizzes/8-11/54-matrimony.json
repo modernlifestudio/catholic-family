@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Christian marriage is a sign of the love between…",
+      "choices": [
+        "Christ and the Church",
+        "Two kingdoms",
+        "Two families only",
+        "Angels"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Paul compares marriage to Christ’s love.",
+      "refs": [
+        "Ephesians 5:25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Three marks of marriage are unity, permanence and openness to…",
+      "choices": [
+        "Children",
+        "Travel",
+        "Wealth",
+        "Fame"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Marriage is fruitful love.",
+      "refs": [
+        "CCC 1601"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

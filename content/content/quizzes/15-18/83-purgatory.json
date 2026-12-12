@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church speak of “temporal punishment” remaining after forgiveness?",
+      "choices": [
+        "It is a debt to the Church",
+        "Sin leaves disordered attachments that need healing even after guilt is forgiven",
+        "God refuses to forgive",
+        "Forgiveness is partial"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Purification heals what sin damaged.",
+      "refs": [
+        "CCC 1030",
+        "2 Samuel 12:13-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How did Pope Benedict XVI describe purgatory in Spe Salvi?",
+      "choices": [
+        "As limbo",
+        "As reincarnation",
+        "As the burning, healing encounter with Christ who transforms us",
+        "As a prison"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ’s gaze purifies.",
+      "refs": [
+        "1 Corinthians 3:13-15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Does the Church teach how long souls stay in purgatory?",
+      "choices": [
+        "Forever",
+        "No, earthly time measures do not apply",
+        "Yes, exactly 100 years",
+        "Exactly a week"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Purgatory is not measured by clocks.",
+      "refs": [
+        "CCC 1031"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do Catholics gain indulgences for the dead?",
+      "choices": [
+        "To buy salvation",
+        "To skip judgment",
+        "Because they are required",
+        "To help them through the Church’s treasury of grace in Christ"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Charity extends beyond death.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

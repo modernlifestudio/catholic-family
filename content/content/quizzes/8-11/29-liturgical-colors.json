@@ -61,6 +61,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which colour may be worn on Gaudete and Laetare Sundays?",
+      "choices": [
+        "Green",
+        "Black",
+        "Blue",
+        "Rose"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Rose shows joy halfway through Advent and Lent.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is green used in Ordinary Time?",
+      "choices": [
+        "It stands for hope and growth",
+        "It is cheap",
+        "It matches grass on altars",
+        "It means sadness"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Green reminds us to grow in faith.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What words are said at Baptism?",
+      "choices": [
+        "“Happy birthday”",
+        "“Welcome home”",
+        "“I baptise you in the name of the Father, and of the Son, and of the Holy Spirit”"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "These are the words Jesus gave us.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What colour is the garment given at Baptism?",
+      "choices": [
+        "White",
+        "Black",
+        "Red"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The white garment shows we are clean and new in Christ.",
+      "refs": [
+        "Galatians 3:27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sacrament is the first one we receive?",
+      "choices": [
+        "Baptism",
+        "Confirmation",
+        "Marriage"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Baptism is the door to the other sacraments.",
+      "refs": [
+        "CCC 1213"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who promises to help a baby grow in faith at Baptism?",
+      "choices": [
+        "Parents and godparents",
+        "The neighbours",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Godparents and parents promise to help the child follow Jesus.",
+      "refs": [
+        "CCC 1255"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

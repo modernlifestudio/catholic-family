@@ -22,6 +22,70 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which document is Clement of Rome’s letter (c. AD 96) important evidence for?",
+      "choices": [
+        "Early apostolic succession and Roman care for other Churches",
+        "The Gospel of Mark",
+        "The Creed",
+        "The Rosary"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Clement wrote to Corinth about appointed leaders.",
+      "refs": [
+        "CCC 861"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Magisterium is…",
+      "choices": [
+        "A building",
+        "A book",
+        "A council of laity",
+        "The teaching office of the Pope and bishops in communion with him"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It serves the Word of God, not above it.",
+      "refs": [
+        "CCC 86"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church is apostolic in three ways: built on the apostles, keeping their teaching, and…",
+      "choices": [
+        "Meeting in Jerusalem",
+        "Owning their relics",
+        "Being taught and guided by their successors",
+        "Using Greek"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Apostolicity spans foundation, doctrine and ministry.",
+      "refs": [
+        "CCC 857"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is apostolic succession important for the sacraments?",
+      "choices": [
+        "It ensures valid ordination and continuity of the apostolic ministry",
+        "It decides hymns",
+        "It is decorative",
+        "It sets dates"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Validity depends on the apostolic line.",
+      "refs": [
+        "2 Timothy 1:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

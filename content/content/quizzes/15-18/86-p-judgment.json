@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Catechism say the particular judgment happens “immediately” at death?",
+      "choices": [
+        "Judgment is a myth",
+        "Each soul’s eternal state is settled by its relationship with Christ at death",
+        "There is a waiting room",
+        "Souls sleep until the end"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The good thief heard “Today you will be with me”.",
+      "refs": [
+        "CCC 1022",
+        "Luke 23:43"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does the parable of the rich man and Lazarus support immediate judgment?",
+      "choices": [
+        "Both men experience their destinies right after death",
+        "It denies judgment",
+        "It is about money only",
+        "It describes reincarnation"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "There is a great chasm fixed.",
+      "refs": [
+        "Luke 16:22-26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why should Christians not fear judgment in a paralysing way?",
+      "choices": [
+        "Everyone is automatically saved",
+        "The Judge is the Redeemer who died for us",
+        "Judgment is fake",
+        "Works don’t matter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Perfect love casts out fear.",
+      "refs": [
+        "1 John 4:18",
+        "CCC 1022"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does Paul mean by “work out your salvation with fear and trembling”?",
+      "choices": [
+        "Earn salvation alone",
+        "Ignore grace",
+        "Take salvation seriously while trusting God who works in us",
+        "Live in terror"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God gives both the will and the work.",
+      "refs": [
+        "Philippians 2:12-13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

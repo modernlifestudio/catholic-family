@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "All Souls’ Day is on…",
+      "choices": [
+        "1 May",
+        "25 March",
+        "2 November"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "On All Souls’ Day we pray for all who have died.",
+      "refs": [
+        "CCC 958"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer for the dead begins “Eternal rest grant unto them”?",
+      "choices": [
+        "The Eternal Rest prayer",
+        "The Gloria",
+        "The Creed"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We ask God to give them rest and light.",
+      "refs": [
+        "CCC 958"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Praying for the dead is a work of mercy for the…",
+      "choices": [
+        "Soul",
+        "Garden",
+        "Weather"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It is a spiritual work of mercy.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do we visit graves and pray there?",
+      "choices": [
+        "To play",
+        "To picnic only",
+        "To remember and pray for loved ones"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Remembering with prayer is an act of love.",
+      "refs": [
+        "2 Maccabees 12:46"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

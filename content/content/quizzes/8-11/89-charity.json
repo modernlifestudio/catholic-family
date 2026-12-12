@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Saint Paul says love “bears all things, believes all things, hopes all things…”",
+      "choices": [
+        "Endures all things",
+        "Wins all things",
+        "Owns all things",
+        "Forgets all things"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love never ends.",
+      "refs": [
+        "1 Corinthians 13:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Charity is the “form” of all virtues, meaning it…",
+      "choices": [
+        "Replaces them",
+        "Is a rule book",
+        "Is optional",
+        "Brings all virtues to perfection"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Love perfects every virtue.",
+      "refs": [
+        "CCC 1827"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

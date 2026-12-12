@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Why is human life sacred?",
+      "choices": [
+        "People are clever",
+        "Life is long",
+        "The law says so",
+        "Each person is made in God’s image"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "God is the Lord of life.",
+      "refs": [
+        "CCC 2258"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Bullying online or in person goes against the fifth commandment because…",
+      "choices": [
+        "It is just teasing",
+        "It makes friends",
+        "It is allowed online",
+        "It harms a person’s wellbeing and dignity"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We respect every person’s dignity.",
+      "refs": [
+        "CCC 2284"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

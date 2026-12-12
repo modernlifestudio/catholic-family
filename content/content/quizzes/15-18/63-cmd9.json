@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Jesus taught that adultery can be committed in the heart. What does this show?",
+      "choices": [
+        "Feelings are sinful in themselves",
+        "Morality concerns inner desires as well as actions",
+        "Thoughts never matter",
+        "Only actions count"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Temptation is not sin; consenting to disordered desire is.",
+      "refs": [
+        "Matthew 5:28",
+        "CCC 2518"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the difference between temptation and sin?",
+      "choices": [
+        "Temptation is an attraction; sin requires consent",
+        "They are identical",
+        "Temptation is always mortal sin",
+        "Sin requires no choice"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus himself was tempted without sin.",
+      "refs": [
+        "Hebrews 4:15",
+        "CCC 2846"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does the Church view the struggle for purity?",
+      "choices": [
+        "As a lifelong battle supported by grace, prayer, sacraments and community",
+        "As hopeless",
+        "As instant",
+        "As unimportant"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God’s mercy accompanies the struggle.",
+      "refs": [
+        "Galatians 5:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Blessed are the pure in heart” promises they shall…",
+      "choices": [
+        "Be comforted",
+        "Be filled",
+        "See God",
+        "Inherit the earth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Purity opens our eyes to God.",
+      "refs": [
+        "Matthew 5:8",
+        "CCC 2518"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

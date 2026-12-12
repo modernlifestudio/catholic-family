@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What is the third Sorrowful Mystery?",
+      "choices": [
+        "The Crucifixion",
+        "The Agony",
+        "The Crowning with Thorns",
+        "The Scourging"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Soldiers mocked Jesus as king.",
+      "refs": [
+        "Matthew 27:29"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Gethsemane, Jesus’ sweat became like drops of…",
+      "choices": [
+        "Water",
+        "Oil",
+        "Wine",
+        "Blood"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus suffered deep anguish.",
+      "refs": [
+        "Luke 22:44"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

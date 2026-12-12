@@ -47,6 +47,57 @@
           "Ordained for service"
         ]
       ]
+    },
+    {
+      "prompt": "Why does the Church teach it has no authority to ordain women as priests?",
+      "choices": [
+        "Women are less holy",
+        "It is a cultural prejudice only",
+        "It is a temporary rule",
+        "It follows Christ’s choice of the Twelve and constant Tradition, as John Paul II affirmed"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Ordinatio Sacerdotalis (1994) taught this definitively.",
+      "refs": [
+        "Mark 3:14",
+        "CCC 1548"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What distinguishes the ministerial priesthood from the common priesthood?",
+      "choices": [
+        "It is superior in holiness",
+        "They are identical",
+        "It is purely administrative",
+        "It differs in essence, not only degree, serving the common priesthood"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Both share in Christ’s one priesthood.",
+      "refs": [
+        "1 Peter 2:9",
+        "CCC 1554"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Celibacy for Latin-rite priests is best understood as…",
+      "choices": [
+        "A discipline and gift expressing undivided love for Christ and the Kingdom",
+        "A dogma",
+        "A punishment",
+        "Universal in all rites"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Eastern Catholic Churches ordain married men.",
+      "refs": [
+        "Matthew 19:12",
+        "1 Corinthians 7:32"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

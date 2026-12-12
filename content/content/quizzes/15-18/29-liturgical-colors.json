@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which document regulates the colours of vestments for the Roman Rite?",
+      "choices": [
+        "Canon law only",
+        "The Catechism",
+        "Each parish",
+        "The General Instruction of the Roman Missal"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "GIRM 346 sets out the colours.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What may bishops’ conferences do regarding liturgical colours?",
+      "choices": [
+        "Propose adaptations suited to local cultures",
+        "Ban white",
+        "Invent new seasons",
+        "Nothing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Some adaptations are permitted with approval.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is violet, not black, normally used in Advent?",
+      "choices": [
+        "Rules forbid black always",
+        "Advent is hopeful preparation, not mourning",
+        "Black is too expensive",
+        "Violet is brighter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Violet signals penance and expectation.",
+      "refs": [
+        "GIRM 346",
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Masses for the dead, why might a priest choose white?",
+      "choices": [
+        "To express Easter hope in the Resurrection",
+        "Because black was lost",
+        "To celebrate a birthday",
+        "It is mandatory"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christian funerals are paschal.",
+      "refs": [
+        "GIRM 346",
+        "John 11:25"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

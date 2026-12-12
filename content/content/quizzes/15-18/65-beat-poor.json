@@ -22,6 +22,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism links poverty of heart with which petition of the Our Father?",
+      "choices": [
+        "Give us this day our daily bread",
+        "Thy kingdom come",
+        "Hallowed be thy name",
+        "Deliver us from evil"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We depend on God each day.",
+      "refs": [
+        "CCC 2546",
+        "CCC 2830"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does Matthew say “poor in spirit” while Luke says “poor”?",
+      "choices": [
+        "Luke is wrong",
+        "Matthew is wrong",
+        "Matthew stresses inner disposition; Luke stresses material poverty, and both matter",
+        "They contradict each other"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Together they show God’s care for the poor and the humble.",
+      "refs": [
+        "Matthew 5:3",
+        "Luke 6:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Christ is the model of poverty of spirit because he…",
+      "choices": [
+        "Owned land",
+        "Emptied himself and became poor for our sake",
+        "Was rich on earth",
+        "Avoided poverty"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Though he was rich, yet for your sake he became poor.”",
+      "refs": [
+        "2 Corinthians 8:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Voluntary poverty in religious life is lived through…",
+      "choices": [
+        "Ignoring others",
+        "A vow of poverty",
+        "Begging only",
+        "Refusing work"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Evangelical counsels witness to the Kingdom.",
+      "refs": [
+        "Matthew 19:21",
+        "CCC 2547"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

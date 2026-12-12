@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "After Jesus forgave Peter, he asked him three times…",
+      "choices": [
+        "“Where were you?”",
+        "“Will you fish?”",
+        "“Do you love me?”",
+        "“Are you sorry?”"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Peter’s three denials were healed by three loves.",
+      "refs": [
+        "John 21:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Does forgiving mean we must pretend the hurt didn’t happen?",
+      "choices": [
+        "Only if they pay",
+        "Only if they ask twice",
+        "No, it means choosing not to hold it against them",
+        "Yes"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Forgiveness is a choice of the will.",
+      "refs": [
+        "Colossians 3:13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Mark tells how Jesus calmed a storm. What did Jesus say?",
+      "choices": [
+        "“Go faster!”",
+        "“Be still!”",
+        "“Get louder!”"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus told the wind and waves, “Peace! Be still!”",
+      "refs": [
+        "Mark 4:39"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did Jesus do for the children who came to him?",
+      "choices": [
+        "Sent them away",
+        "Told them off",
+        "Hugged and blessed them"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus took the children in his arms and blessed them.",
+      "refs": [
+        "Mark 10:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus told a man who could not walk to…",
+      "choices": [
+        "Go to sleep",
+        "Get up and walk",
+        "Stay in bed"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus healed the man, and he picked up his mat and walked.",
+      "refs": [
+        "Mark 2:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mark’s book about Jesus is called a…",
+      "choices": [
+        "Comic",
+        "Menu",
+        "Gospel"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gospel means “good news” about Jesus.",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

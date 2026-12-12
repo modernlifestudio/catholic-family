@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The ninth commandment says you shall not covet your neighbour’s…",
+      "choices": [
+        "Ox only",
+        "Wife",
+        "Goods",
+        "House only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It guards purity of heart and faithfulness in marriage.",
+      "refs": [
+        "Exodus 20:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What helps us keep a pure heart?",
+      "choices": [
+        "Ignoring our conscience",
+        "Secrets",
+        "Prayer, the sacraments and guarding our eyes",
+        "Watching anything"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Purity is a gift and a choice.",
+      "refs": [
+        "CCC 2518"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

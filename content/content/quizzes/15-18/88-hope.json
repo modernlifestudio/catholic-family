@@ -22,6 +22,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "How is Christian hope different from optimism?",
+      "choices": [
+        "It is a mood",
+        "It needs good news",
+        "It rests on God’s promises in Christ, even when circumstances look bleak",
+        "It ignores problems"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Hope is anchored in God.",
+      "refs": [
+        "Romans 8:24-25",
+        "CCC 1817"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Old Testament figure hoped “against hope” in God’s promise of a son?",
+      "choices": [
+        "Absalom",
+        "Abraham",
+        "Saul",
+        "Jezebel"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Paul presents Abraham as a model of hope.",
+      "refs": [
+        "Romans 4:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does hope relate to social action?",
+      "choices": [
+        "It is only for the afterlife",
+        "It opposes work",
+        "Hope for the Kingdom inspires work for justice now",
+        "It makes action pointless"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Spe Salvi links hope and action.",
+      "refs": [
+        "CCC 1817",
+        "Matthew 6:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is despair considered a sin against hope rather than just a feeling?",
+      "choices": [
+        "Depression is sinful",
+        "Sadness is forbidden",
+        "It is a deliberate refusal to trust God’s goodness and mercy",
+        "Feelings are sins"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mental illness reduces culpability and deserves care.",
+      "refs": [
+        "CCC 2091"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

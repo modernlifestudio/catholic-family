@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God wants us to keep our thoughts…",
+      "choices": [
+        "Grumpy",
+        "Kind and good",
+        "Mean"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God helps us think good and loving thoughts.",
+      "refs": [
+        "Philippians 4:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Blessed are the pure in…”",
+      "choices": [
+        "Pocket",
+        "Heart",
+        "Shoes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus says the pure in heart will see God.",
+      "refs": [
+        "Matthew 5:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we see something unkind on a screen, we…",
+      "choices": [
+        "Copy it",
+        "Look away and tell a grown-up",
+        "Keep watching"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Keeping our eyes and heart clean pleases God.",
+      "refs": [
+        "Psalm 51:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can ask God, “Make my heart…”",
+      "choices": [
+        "Cold",
+        "Clean",
+        "Cross"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Create in me a clean heart, O God.”",
+      "refs": [
+        "Psalm 51:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

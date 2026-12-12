@@ -33,6 +33,56 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Who can baptise in an emergency?",
+      "choices": [
+        "Nobody",
+        "Anyone with the right intention using water and the Trinitarian formula",
+        "Only bishops",
+        "Only priests"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church allows this because Baptism is necessary.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church speaks of catechumens who die before Baptism being saved by their…",
+      "choices": [
+        "Nothing, they are lost",
+        "Explicit desire for Baptism, with repentance and charity",
+        "Good luck",
+        "Parents’ wealth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God is not bound by his sacraments.",
+      "refs": [
+        "CCC 1258",
+        "CCC 1260"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does infant Baptism teach about grace?",
+      "choices": [
+        "Grace must be earned first",
+        "Grace is only for adults",
+        "Baptism is just a naming ceremony",
+        "Grace is God’s free gift, given before we can earn it"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Whole households were baptised in Acts.",
+      "refs": [
+        "CCC 1250",
+        "Acts 16:33"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

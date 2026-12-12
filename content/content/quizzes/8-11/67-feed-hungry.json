@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The miracle of the loaves is the only one found in…",
+      "choices": [
+        "Acts",
+        "All four Gospels",
+        "Only John",
+        "Only Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Every Gospel tells of it.",
+      "refs": [
+        "John 6:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which early Church practice shared food so none were in need?",
+      "choices": [
+        "Hiding food",
+        "Holding goods in common",
+        "Feasting only on Sundays",
+        "Selling to strangers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The first Christians shared with those in need.",
+      "refs": [
+        "Acts 2:44-45"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

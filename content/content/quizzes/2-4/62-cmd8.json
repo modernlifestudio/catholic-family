@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "If we break a cup, we should…",
+      "choices": [
+        "Hide it",
+        "Tell the truth",
+        "Blame the dog"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Telling the truth is brave and good.",
+      "refs": [
+        "Ephesians 4:25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said he is the Way, the Truth and the…",
+      "choices": [
+        "Car",
+        "Road",
+        "Life"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the Truth.",
+      "refs": [
+        "John 14:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saying something that is not true is called a…",
+      "choices": [
+        "Story book",
+        "Lie",
+        "Song"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God wants us to be honest.",
+      "refs": [
+        "CCC 2483"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We use our words to be…",
+      "choices": [
+        "Tricky",
+        "Kind and true",
+        "Mean"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Good words help others and please God.",
+      "refs": [
+        "Ephesians 4:29"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

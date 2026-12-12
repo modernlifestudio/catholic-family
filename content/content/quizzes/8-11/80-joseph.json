@@ -43,6 +43,38 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Saint Joseph’s main feast day is…",
+      "choices": [
+        "1 May",
+        "25 December",
+        "15 August",
+        "19 March"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "March 19 is the Solemnity of Saint Joseph.",
+      "refs": [
+        "Matthew 1:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In 2020–21 Pope Francis wrote a letter about Joseph called…",
+      "choices": [
+        "Lumen Fidei",
+        "Patris Corde (With a Father’s Heart)",
+        "Laudato Si’",
+        "Fratelli Tutti"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He declared a Year of Saint Joseph.",
+      "refs": [
+        "Matthew 1:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

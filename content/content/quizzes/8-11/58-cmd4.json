@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The family is the original cell of…",
+      "choices": [
+        "Sport",
+        "Society",
+        "School",
+        "Government only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Families are the foundation of society.",
+      "refs": [
+        "Sirach 3:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Grown-up children honour elderly parents by…",
+      "choices": [
+        "Ignoring them",
+        "Moving away for ever",
+        "Arguing",
+        "Caring for them"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Honour lasts all our life.",
+      "refs": [
+        "Sirach 3:12"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

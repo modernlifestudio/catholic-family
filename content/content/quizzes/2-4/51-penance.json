@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "When we do something wrong, what do we say to God?",
+      "choices": [
+        "Sorry",
+        "Nothing",
+        "Hooray"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God loves to hear us say sorry.",
+      "refs": [
+        "Luke 15:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the story of the lost son, what did the father do?",
+      "choices": [
+        "Shut the door",
+        "Hid",
+        "Ran and hugged him"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The father ran to hug his son, just as God welcomes us back.",
+      "refs": [
+        "Luke 15:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who listens when grown-ups go to Confession?",
+      "choices": [
+        "A goat",
+        "The priest",
+        "A shopkeeper"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The priest listens and gives God’s forgiveness.",
+      "refs": [
+        "John 20:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does God feel when we come back to him?",
+      "choices": [
+        "Cross",
+        "Sleepy",
+        "Happy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "There is joy in heaven when someone says sorry.",
+      "refs": [
+        "Luke 15:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

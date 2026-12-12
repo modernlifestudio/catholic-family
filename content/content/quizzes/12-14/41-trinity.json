@@ -33,6 +33,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which early heresy denied that the Son is fully God?",
+      "choices": [
+        "Pelagianism",
+        "Donatism",
+        "Gnosticism",
+        "Arianism"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Council of Nicaea (325) answered Arius.",
+      "refs": [
+        "John 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The word “consubstantial” in the Creed means the Son is…",
+      "choices": [
+        "A part of the Father",
+        "Of the same substance as the Father",
+        "Similar to the Father",
+        "Created first"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Nicaea affirmed the Son’s full divinity.",
+      "refs": [
+        "John 10:30"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which analogy for the Trinity risks the heresy that God just wears three “masks”?",
+      "choices": [
+        "The Sign of the Cross",
+        "One actor playing three roles",
+        "A family of love",
+        "The Creed’s words"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Modalism wrongly says the Persons are only modes.",
+      "refs": [
+        "CCC 253"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

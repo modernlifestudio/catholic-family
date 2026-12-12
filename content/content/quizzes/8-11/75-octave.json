@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which reading is used for Easter Monday and throughout the Octave at Mass?",
+      "choices": [
+        "Leviticus",
+        "Lamentations",
+        "Esther",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Acts shows the risen Lord at work in the Church.",
+      "refs": [
+        "Acts 2:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Thomas declared, “My Lord and my God!” on which day?",
+      "choices": [
+        "Good Friday",
+        "Ascension",
+        "The eighth day after Easter",
+        "Pentecost"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This is read on the Second Sunday of Easter.",
+      "refs": [
+        "John 20:26-28"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

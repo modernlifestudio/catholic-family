@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "At a wedding, the bride and groom give each other…",
+      "choices": [
+        "Shoes",
+        "Spoons",
+        "Rings"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The rings are a sign of their promise.",
+      "refs": [
+        "CCC 1601"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus went to a wedding at…",
+      "choices": [
+        "Cana",
+        "The seaside",
+        "The zoo"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus and Mary went to a wedding at Cana.",
+      "refs": [
+        "John 2:1-2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At a wedding, husband and wife promise to love each other…",
+      "choices": [
+        "For an hour",
+        "For ever",
+        "For a day"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Married people promise to love each other for life.",
+      "refs": [
+        "Mark 10:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who helps a husband and wife love each other?",
+      "choices": [
+        "A robot",
+        "God",
+        "A clown"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God is with married people and helps them love.",
+      "refs": [
+        "CCC 1601"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

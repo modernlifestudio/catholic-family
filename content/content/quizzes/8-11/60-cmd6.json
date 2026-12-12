@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which virtue helps us integrate the gift of our body and love?",
+      "choices": [
+        "Chastity",
+        "Prudence only",
+        "Thrift",
+        "Speed"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Chastity is self-mastery for love.",
+      "refs": [
+        "CCC 2337"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says our bodies are temples of the…",
+      "choices": [
+        "Angels",
+        "Law",
+        "Holy Spirit",
+        "City"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Our bodies are holy.",
+      "refs": [
+        "1 Corinthians 6:19"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -43,6 +43,38 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Gentleness as a fruit of the Spirit is sometimes called…",
+      "choices": [
+        "Silence",
+        "Laziness",
+        "Meekness",
+        "Weakness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Meekness is strength under control.",
+      "refs": [
+        "Galatians 5:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The fruits of the Spirit are perfections the Holy Spirit forms in us as the first fruits of…",
+      "choices": [
+        "Hard work alone",
+        "Eternal glory",
+        "Exams",
+        "Harvest"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They are a foretaste of heaven.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

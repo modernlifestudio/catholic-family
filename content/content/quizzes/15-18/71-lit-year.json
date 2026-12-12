@@ -40,6 +40,55 @@
         "Easter",
         "Ordinary Time after Pentecost"
       ]
+    },
+    {
+      "prompt": "How does the liturgical year make past events present?",
+      "choices": [
+        "It predicts the future",
+        "Christ’s mysteries are made present so we may share in them",
+        "It is a memory exercise",
+        "It re-enacts as drama only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Liturgy is a living memorial.",
+      "refs": [
+        "CCC 1163",
+        "CCC 1171"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which feast closes the Christmas season in the current Roman calendar?",
+      "choices": [
+        "Epiphany",
+        "Candlemas",
+        "Ash Wednesday",
+        "The Baptism of the Lord"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Ordinary Time begins afterwards.",
+      "refs": [
+        "Mark 1:9-11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saints’ feasts are usually kept on what day?",
+      "choices": [
+        "Their birth date",
+        "Their ordination",
+        "Random dates",
+        "The anniversary of their death, their “birthday” into heaven"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Church celebrates their passage to God.",
+      "refs": [
+        "Psalm 116:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

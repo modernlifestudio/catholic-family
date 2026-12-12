@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The eighth commandment says, “You shall not bear false…”",
+      "choices": [
+        "Clothes",
+        "Witness",
+        "Weight"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We must not lie about others.",
+      "refs": [
+        "Exodus 20:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saying unkind things about someone behind their back is called…",
+      "choices": [
+        "Praise",
+        "Gossip",
+        "Kindness"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Gossip harms people’s good name.",
+      "refs": [
+        "CCC 2477"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “The truth will make you…”",
+      "choices": [
+        "Free",
+        "Rich",
+        "Tired"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Truth sets us free.",
+      "refs": [
+        "John 8:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says to speak the truth in…",
+      "choices": [
+        "Love",
+        "Anger",
+        "Secret"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Truth should be told kindly.",
+      "refs": [
+        "Ephesians 4:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

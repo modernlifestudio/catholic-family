@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The dogma of the Assumption was defined in which apostolic constitution?",
+      "choices": [
+        "Humani Generis",
+        "Munificentissimus Deus",
+        "Ineffabilis Deus",
+        "Lumen Gentium"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Pius XII defined it in 1950.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Does the dogma say whether Mary died before her Assumption?",
+      "choices": [
+        "No, it denies it",
+        "It says she is still on earth",
+        "It leaves the question open",
+        "Yes, explicitly"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Both views exist in Tradition.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Assumption is an anticipation of…",
+      "choices": [
+        "The resurrection of all Christians",
+        "Mary’s birth",
+        "Jesus’ baptism",
+        "Pentecost"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary shares fully in her Son’s Resurrection.",
+      "refs": [
+        "CCC 966",
+        "1 Corinthians 15:23"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

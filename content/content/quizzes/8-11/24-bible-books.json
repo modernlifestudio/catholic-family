@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The Bible has two main parts: the Old Testament and the…",
+      "choices": [
+        "Prophet Book",
+        "Law Book",
+        "New Testament",
+        "Psalm Book"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The New Testament tells of Jesus and the early Church.",
+      "refs": [
+        "CCC 120"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which book of the Bible is a collection of 150 songs and prayers?",
+      "choices": [
+        "Proverbs",
+        "Genesis",
+        "Acts",
+        "Psalms"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Psalms are the prayer book of the Bible.",
+      "refs": [
+        "Psalm 150:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which New Testament book tells the story of the early Church after Pentecost?",
+      "choices": [
+        "Romans",
+        "Hebrews",
+        "Acts of the Apostles",
+        "Revelation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Luke wrote Acts as the sequel to his Gospel.",
+      "refs": [
+        "Acts 1:1"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

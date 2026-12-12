@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Purgatory is where God gets people ready for…",
+      "choices": [
+        "Heaven",
+        "School",
+        "A party"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God makes people clean and ready to see him.",
+      "refs": [
+        "CCC 1030"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Our prayers can help people who have…",
+      "choices": [
+        "Gone to bed",
+        "Died",
+        "Gone on holiday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We pray for those who have died to reach heaven.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A Mass can be said for someone who has…",
+      "choices": [
+        "Died",
+        "Lost a toy",
+        "Had a birthday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church offers Mass for those who have died.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In purgatory, God’s love makes people…",
+      "choices": [
+        "Clean and ready for him",
+        "Grumpy",
+        "Lost"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God’s love gets them ready to be happy with him.",
+      "refs": [
+        "CCC 1031"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

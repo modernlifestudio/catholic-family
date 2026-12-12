@@ -21,6 +21,72 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Sorrow for sin that comes from loving God above all is called…",
+      "choices": [
+        "Perfect contrition",
+        "Attrition",
+        "Scrupulosity",
+        "Indifference"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Perfect contrition comes from charity; imperfect contrition from other motives such as fear.",
+      "refs": [
+        "CCC 1452"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is imperfect contrition (attrition)?",
+      "choices": [
+        "Only for priests",
+        "Sorrow from fear of punishment or sin’s ugliness, which is still a gift of God",
+        "No sorrow at all",
+        "A sin in itself"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Attrition is enough for forgiveness in the sacrament.",
+      "refs": [
+        "CCC 1453"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sins must be confessed in the sacrament?",
+      "choices": [
+        "All mortal sins remembered after careful examination",
+        "Only the smallest",
+        "Only sins from this week",
+        "Only sins against others"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Confessing venial sins is also strongly recommended.",
+      "refs": [
+        "CCC 1456",
+        "CCC 1458"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the penance given by the priest aim to do?",
+      "choices": [
+        "Pay for forgiveness",
+        "Embarrass us",
+        "Replace sorrow",
+        "Help repair harm and heal the sinner"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Satisfaction helps us make amends and grow.",
+      "refs": [
+        "CCC 1459",
+        "CCC 1460"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

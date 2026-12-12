@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "How many Sundays are in Advent?",
+      "choices": [
+        "Four",
+        "Six",
+        "Two"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Advent has four Sundays.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prophet foretold “a virgin shall conceive and bear a son”?",
+      "choices": [
+        "Elijah",
+        "Isaiah",
+        "Jonah"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Isaiah prophesied Emmanuel.",
+      "refs": [
+        "Isaiah 7:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Advent is a time of joyful…",
+      "choices": [
+        "Fasting forty days",
+        "Summer fun",
+        "Waiting and getting ready"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We prepare for Jesus’ coming.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did John the Baptist eat in the desert?",
+      "choices": [
+        "Bread and jam",
+        "Fish and chips",
+        "Locusts and wild honey"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John lived simply to prepare the way.",
+      "refs": [
+        "Mark 1:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

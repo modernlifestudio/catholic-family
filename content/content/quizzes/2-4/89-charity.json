@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which is the greatest: faith, hope or love?",
+      "choices": [
+        "Love",
+        "Hope",
+        "Faith"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“The greatest of these is love.”",
+      "refs": [
+        "1 Corinthians 13:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Love is patient and…",
+      "choices": [
+        "Kind",
+        "Rude",
+        "Bossy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Love is patient and kind.”",
+      "refs": [
+        "1 Corinthians 13:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God is…",
+      "choices": [
+        "Love",
+        "Cross",
+        "Lonely"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Saint John wrote, “God is love.”",
+      "refs": [
+        "1 John 4:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We show love when we…",
+      "choices": [
+        "Share and help",
+        "Grab and push",
+        "Tease"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love shows in kind actions.",
+      "refs": [
+        "CCC 1822"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

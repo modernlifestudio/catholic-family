@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is the Catechism’s view of the meaning of sickness?",
+      "choices": [
+        "It is meaningless",
+        "It is an illusion",
+        "It can lead to anguish but also to maturity and a search for God",
+        "It is always punishment for personal sin"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus rejected the idea that illness always follows personal sin.",
+      "refs": [
+        "John 9:2-3",
+        "CCC 1514"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Viaticum means…",
+      "choices": [
+        "A burial rite",
+        "A blessing of oil",
+        "A funeral hymn",
+        "Communion given to the dying as food for the journey"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It is the last sacrament of the Christian.",
+      "refs": [
+        "John 6:54"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why may the elderly be anointed even if not acutely ill?",
+      "choices": [
+        "It is a birthday blessing",
+        "It replaces Confession",
+        "Frailty of old age itself can place a person in danger",
+        "Everyone over 60 must be"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The sacrament strengthens against discouragement.",
+      "refs": [
+        "CCC 1514"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which effect of the sacrament corresponds to forgiveness?",
+      "choices": [
+        "The forgiveness of sins if the sick person could not confess",
+        "Guaranteed physical cure",
+        "Canonisation",
+        "Ordination"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "James mentions forgiveness of sins.",
+      "refs": [
+        "James 5:15",
+        "CCC 1520"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

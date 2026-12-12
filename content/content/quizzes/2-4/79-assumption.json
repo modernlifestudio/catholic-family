@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God took Mary to heaven, body and…",
+      "choices": [
+        "Shoes",
+        "Shadow",
+        "Soul"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary was taken up to heaven, body and soul.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In heaven, Mary is our…",
+      "choices": [
+        "Mother and Queen",
+        "Cook",
+        "Stranger"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary is Queen of heaven and loves us as a mother.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We celebrate the Assumption in the summer, on 15…",
+      "choices": [
+        "March",
+        "October",
+        "August"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Assumption is on 15 August.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where is Mary now?",
+      "choices": [
+        "Asleep",
+        "In heaven with Jesus",
+        "On the moon"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary is with Jesus in heaven, praying for us.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who came to visit three children at Fatima?",
+      "choices": [
+        "Mary, Jesus’ mother",
+        "A dragon",
+        "A clown"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary appeared to Lucia, Francisco and Jacinta at Fatima.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What were the Fatima children looking after when Mary came?",
+      "choices": [
+        "Cars",
+        "Rockets",
+        "Sheep"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Lucia, Francisco and Jacinta were shepherds caring for sheep.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary asked the children to pray for…",
+      "choices": [
+        "Sunny days only",
+        "Peace in the world",
+        "More toys"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary asked for prayers for peace and for people to come back to God.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What prayer beads did Mary ask us to pray at Fatima?",
+      "choices": [
+        "A necklace of sweets",
+        "The Rosary",
+        "A skipping rope"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary asked the children to pray the Rosary every day.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

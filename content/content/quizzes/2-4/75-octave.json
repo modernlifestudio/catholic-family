@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "For how many days do we celebrate Easter like one big day?",
+      "choices": [
+        "Two",
+        "One",
+        "Eight"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Easter Octave is eight days of Easter joy.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What happy word do we sing again and again at Easter?",
+      "choices": [
+        "Uh-oh",
+        "Alleluia",
+        "Hush"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We sing Alleluia because Jesus is risen!",
+      "refs": [
+        "Revelation 19:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who did not believe until he saw Jesus’ hands?",
+      "choices": [
+        "Andrew",
+        "Thomas",
+        "Peter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus showed Thomas his hands, and Thomas believed.",
+      "refs": [
+        "John 20:27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did Jesus say when he came to his friends after rising?",
+      "choices": [
+        "“Peace be with you”",
+        "“Go home”",
+        "“Who are you?”"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus brought his friends peace and joy.",
+      "refs": [
+        "John 20:19"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

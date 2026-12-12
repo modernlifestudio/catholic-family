@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said, “Follow me and I will make you fishers of…”",
+      "choices": [
+        "Frogs",
+        "Crabs",
+        "People"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus called Simon and Andrew.",
+      "refs": [
+        "Mark 1:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus took a little girl’s hand and said, “Little girl…”",
+      "choices": [
+        "Go away",
+        "Be quiet",
+        "Get up"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus raised Jairus’ daughter to life.",
+      "refs": [
+        "Mark 5:41"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus helped a blind man named Bartimaeus to…",
+      "choices": [
+        "See",
+        "Run",
+        "Sing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Bartimaeus could see and followed Jesus.",
+      "refs": [
+        "Mark 10:52"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said the Kingdom of God is like a tiny…",
+      "choices": [
+        "Pebble",
+        "Raindrop",
+        "Mustard seed"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The tiny seed grows into a big plant.",
+      "refs": [
+        "Mark 4:31"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

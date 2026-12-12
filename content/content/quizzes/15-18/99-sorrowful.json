@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is the scourging at the pillar linked to Isaiah 53?",
+      "choices": [
+        "It is metaphorical only",
+        "“By his stripes we are healed” foretells Christ’s suffering for us",
+        "It is unrelated",
+        "Isaiah describes Rome"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Suffering Servant prophecy.",
+      "refs": [
+        "Isaiah 53:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the meaning of the crown of thorns in light of Genesis 3?",
+      "choices": [
+        "Decoration",
+        "Roman custom only",
+        "Punishment for Peter",
+        "Christ takes on the curse of thorns brought by sin"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He bears creation’s curse.",
+      "refs": [
+        "Genesis 3:18",
+        "John 19:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Stations of the Cross developed from…",
+      "choices": [
+        "A modern invention",
+        "Pilgrims walking the route of Christ’s Passion in Jerusalem",
+        "A Roman game",
+        "Medieval theatre only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Franciscans spread the devotion.",
+      "refs": [
+        "Luke 23:27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Jesus’ “It is finished” complete his mission?",
+      "choices": [
+        "He gave up",
+        "He was exhausted",
+        "It meant his life was over",
+        "He fully accomplished the Father’s work of redemption"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Greek “tetelestai” means accomplished.",
+      "refs": [
+        "John 19:30"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

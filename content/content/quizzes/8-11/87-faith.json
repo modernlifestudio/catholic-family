@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Faith and reason are…",
+      "choices": [
+        "The same thing",
+        "Unimportant",
+        "Friends that never truly contradict",
+        "Enemies"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God is the source of both.",
+      "refs": [
+        "CCC 159"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Gospel scene shows a Roman centurion with great faith?",
+      "choices": [
+        "Feeding five thousand",
+        "Wedding at Cana",
+        "Transfiguration",
+        "Healing his servant from a distance"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus praised his faith.",
+      "refs": [
+        "Matthew 8:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

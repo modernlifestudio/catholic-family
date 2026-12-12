@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The Church’s year begins on the first Sunday of…",
+      "choices": [
+        "Lent",
+        "Easter",
+        "Advent"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Advent starts the liturgical year.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What colour is worn at Christmas and Easter?",
+      "choices": [
+        "White or gold",
+        "Purple",
+        "Green"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "White is for joy and glory.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which season is the longest in the Church year?",
+      "choices": [
+        "Ordinary Time",
+        "Lent",
+        "Advent"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Ordinary Time fills the weeks outside the big seasons.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What colour is worn on Good Friday?",
+      "choices": [
+        "Red",
+        "Green",
+        "White"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Red remembers Jesus’ Passion.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

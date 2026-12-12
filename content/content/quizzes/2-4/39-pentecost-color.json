@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who came to the friends of Jesus at Pentecost?",
+      "choices": [
+        "The Holy Spirit",
+        "A storm cloud",
+        "A giant"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus sent the Holy Spirit to help his friends.",
+      "refs": [
+        "Acts 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Pentecost there was a sound like a big…",
+      "choices": [
+        "Cow",
+        "Wind",
+        "Drum"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit came with a sound like a rushing wind.",
+      "refs": [
+        "Acts 2:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After the Holy Spirit came, the friends of Jesus were…",
+      "choices": [
+        "Hiding",
+        "Brave and full of joy",
+        "Sleepy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit made them brave to tell everyone about Jesus.",
+      "refs": [
+        "Acts 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pentecost is sometimes called the Church’s…",
+      "choices": [
+        "Bath day",
+        "Birthday",
+        "Bedtime"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At Pentecost the Church began to share the Good News with everyone.",
+      "refs": [
+        "CCC 731"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

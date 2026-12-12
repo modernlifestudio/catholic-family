@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God’s holy name is very special. How do we treat it?",
+      "choices": [
+        "With love and respect",
+        "As a silly joke",
+        "As a word to shout crossly"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We speak God’s name with love because it is holy.",
+      "refs": [
+        "Exodus 20:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we say Jesus’ name, we say it…",
+      "choices": [
+        "To be naughty",
+        "Kindly, with love",
+        "Crossly"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ name is precious, so we say it gently.",
+      "refs": [
+        "Philippians 2:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When can we use God’s name?",
+      "choices": [
+        "When we pray",
+        "When we are angry",
+        "When we tease"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We use God’s name to pray and praise him.",
+      "refs": [
+        "CCC 2142"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Our Father we say God’s name is…",
+      "choices": [
+        "Hallowed, which means holy",
+        "Funny",
+        "Forgotten"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Hallowed be thy name” means God’s name is holy.",
+      "refs": [
+        "Matthew 6:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

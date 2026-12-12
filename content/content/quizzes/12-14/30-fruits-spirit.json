@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "How do the fruits of the Spirit differ from the gifts of the Spirit?",
+      "choices": [
+        "They are identical",
+        "Fruits come only at Confirmation",
+        "Gifts are only for clergy",
+        "Gifts dispose us to follow the Spirit; fruits are the results visible in our lives"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Gifts are given; fruits grow from cooperating with them.",
+      "refs": [
+        "CCC 1830",
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which list in Galatians 5 does the Church’s tradition expand from nine to twelve?",
+      "choices": [
+        "The fruits of the Spirit",
+        "The Beatitudes",
+        "The Commandments",
+        "The works of mercy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Tradition adds generosity, modesty and chastity.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “By their fruits you will know them.” He was warning about…",
+      "choices": [
+        "Tax collectors",
+        "Children",
+        "False prophets",
+        "Farmers"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Lives reveal what is really in a heart.",
+      "refs": [
+        "Matthew 7:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which fruit is the opposite of the “works of the flesh” such as jealousy and anger?",
+      "choices": [
+        "Envy",
+        "Rivalry",
+        "Pride",
+        "Peace"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Spirit produces peace where the flesh produces strife.",
+      "refs": [
+        "Galatians 5:20-22"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

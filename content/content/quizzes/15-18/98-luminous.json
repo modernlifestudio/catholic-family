@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does the Transfiguration reveal before the Passion?",
+      "choices": [
+        "Jesus becoming God",
+        "An illusion",
+        "Christ’s divine glory, strengthening the apostles for the cross",
+        "A ghost"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Father says “Listen to him”.",
+      "refs": [
+        "Mark 9:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the institution of the Eucharist a Luminous Mystery?",
+      "choices": [
+        "It is at night",
+        "It involves candles",
+        "It is joyful only",
+        "Christ gives himself as food, illuminating the meaning of his sacrifice"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "“Do this in remembrance of me.”",
+      "refs": [
+        "Luke 22:19",
+        "CCC 1366"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the theological meaning of the proclamation of the Kingdom with the call to conversion?",
+      "choices": [
+        "Political revolution",
+        "Moral advice only",
+        "Future only",
+        "God’s reign arrives in Jesus and demands a change of heart"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus forgave sins as sign of the Kingdom.",
+      "refs": [
+        "Mark 1:15",
+        "Mark 2:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "John Paul II said the Luminous Mysteries fill a gap between the Joyful and Sorrowful because…",
+      "choices": [
+        "They add saints",
+        "They focus on Mary only",
+        "They replace the Glorious",
+        "They contemplate Jesus’ public life"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They complete the Rosary as a compendium of the Gospel.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

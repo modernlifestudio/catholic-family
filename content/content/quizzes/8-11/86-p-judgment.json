@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "After the particular judgment, a soul goes to heaven, purgatory or…",
+      "choices": [
+        "Back to earth",
+        "Another planet",
+        "Limbo",
+        "Hell"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Each receives their eternal reward.",
+      "refs": [
+        "CCC 1022"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says we must all appear before the judgment seat of…",
+      "choices": [
+        "Caesar",
+        "Moses",
+        "The angels",
+        "Christ"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ is our judge.",
+      "refs": [
+        "2 Corinthians 5:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

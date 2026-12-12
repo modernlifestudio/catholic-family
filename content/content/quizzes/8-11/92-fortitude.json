@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which young saint led French armies and was faithful to death?",
+      "choices": [
+        "Saint Rose",
+        "Saint Agnes",
+        "Saint Joan of Arc",
+        "Saint Bernadette"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joan showed courage and trust in God.",
+      "refs": [
+        "CCC 1808"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says, “I can do all things in him who…”",
+      "choices": [
+        "Pays me",
+        "Teaches me",
+        "Strengthens me",
+        "Sees me"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Our strength comes from Christ.",
+      "refs": [
+        "Philippians 4:13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who visited Mary to tell her about baby Jesus?",
+      "choices": [
+        "A wise man",
+        "The angel Gabriel",
+        "A shepherd"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This is the first Joyful Mystery.",
+      "refs": [
+        "Luke 1:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary went to visit her cousin…",
+      "choices": [
+        "Ruth",
+        "Esther",
+        "Elizabeth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary visited Elizabeth, who was expecting John.",
+      "refs": [
+        "Luke 1:39-40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary and Joseph took baby Jesus to the…",
+      "choices": [
+        "Beach",
+        "Market",
+        "Temple"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They presented Jesus to God in the Temple.",
+      "refs": [
+        "Luke 2:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who was found teaching in the Temple at twelve years old?",
+      "choices": [
+        "John",
+        "Jesus",
+        "Peter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary and Joseph found Jesus in the Temple.",
+      "refs": [
+        "Luke 2:46"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

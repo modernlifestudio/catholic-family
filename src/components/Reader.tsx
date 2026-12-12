@@ -37,7 +37,7 @@ export function Reader({
         </View>
       ) : null}
       {children}
-      {body ? <Markdown markdown={body} teaser={locked} /> : null}
+      {body ? <Markdown markdown={body} teaser={locked} hideTitle /> : null}
       {locked ? <PremiumPanel /> : null}
       {meta ? <Sources {...meta} /> : null}
     </Screen>

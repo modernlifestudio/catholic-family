@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Justice means being…",
+      "choices": [
+        "Greedy",
+        "Sneaky",
+        "Fair"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Justice gives everyone what is right.",
+      "refs": [
+        "CCC 1807"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we play a game, we take…",
+      "choices": [
+        "Everything",
+        "Turns",
+        "All the goes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Taking turns is fair and kind.",
+      "refs": [
+        "Philippians 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God asks us to do what is…",
+      "choices": [
+        "Right and fair",
+        "Easy and mean",
+        "Silly"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God loves justice.",
+      "refs": [
+        "Micah 6:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If we broke a friend’s toy, a fair thing is to…",
+      "choices": [
+        "Blame them",
+        "Say sorry and help fix it",
+        "Run away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Putting things right is part of justice.",
+      "refs": [
+        "CCC 2412"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

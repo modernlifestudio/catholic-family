@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What happened on 13 October 1917 at Fatima?",
+      "choices": [
+        "A great flood",
+        "A church was built",
+        "A war ended",
+        "The Miracle of the Sun"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Thousands saw the sun dance in the sky.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which two Fatima children were canonised in 2017?",
+      "choices": [
+        "Francisco and Lucia",
+        "All three",
+        "Francisco and Jacinta",
+        "Lucia and Jacinta"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Pope Francis canonised them at Fatima.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Are private revelations like Fatima part of the deposit of faith?",
+      "choices": [
+        "No, they help us live the Gospel more fully",
+        "Yes, like Scripture",
+        "They replace the Bible",
+        "They add new doctrines"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They do not add to the faith but can help us live it.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The title “Mother of God” protects the truth that Jesus is…",
+      "choices": [
+        "One divine Person, true God and true man",
+        "Only a man",
+        "Only God in appearance",
+        "Two persons"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary’s title is really about Jesus.",
+      "refs": [
+        "CCC 495"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which early Christian prayer to Mary asks for her protection?",
+      "choices": [
+        "Te Deum",
+        "Gloria",
+        "Sanctus",
+        "Sub tuum praesidium (We fly to your protection)"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It is one of the oldest Marian prayers.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which oil is used in the Anointing of the Sick?",
+      "choices": [
+        "Cooking oil",
+        "Oil of the Sick",
+        "Chrism",
+        "Oil of Catechumens"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The bishop blesses the Oil of the Sick on Holy Thursday.",
+      "refs": [
+        "CCC 1514"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Can the Anointing of the Sick be received more than once?",
+      "choices": [
+        "Only on Sundays",
+        "Yes, when seriously ill again",
+        "Never",
+        "Only at birth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It may be repeated if illness returns or worsens.",
+      "refs": [
+        "CCC 1514"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

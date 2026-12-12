@@ -33,6 +33,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The Hebrew Scriptures repeatedly command care for the stranger because…",
+      "choices": [
+        "Israel had been strangers in Egypt",
+        "Strangers were rich",
+        "It was polite",
+        "Kings ordered it"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Memory of exile grounds hospitality.",
+      "refs": [
+        "Leviticus 19:34"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who welcomed the apostles and became the first convert in Europe?",
+      "choices": [
+        "Phoebe",
+        "Lydia",
+        "Priscilla",
+        "Tabitha"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Lydia urged Paul to stay at her house.",
+      "refs": [
+        "Acts 16:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Catholic teaching says migrants have a duty to…",
+      "choices": [
+        "Never work",
+        "Keep separate",
+        "Respect the laws and heritage of the country that receives them",
+        "Ignore local laws"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Duties exist on both sides.",
+      "refs": [
+        "CCC 2241"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

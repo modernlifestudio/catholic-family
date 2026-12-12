@@ -43,6 +43,38 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "The “O Antiphons” are sung during the last days before…",
+      "choices": [
+        "Lent",
+        "Christmas",
+        "Easter",
+        "Pentecost"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They call on Jesus by Old Testament titles.",
+      "refs": [
+        "Isaiah 11:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Advent prepares us for Christ’s coming at Christmas and his…",
+      "choices": [
+        "Ascension",
+        "Trial",
+        "Second coming at the end of time",
+        "Baptism"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Advent has two meanings.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

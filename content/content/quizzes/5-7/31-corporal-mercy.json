@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said, “I was sick and you…”",
+      "choices": [
+        "Forgot me",
+        "Laughed at me",
+        "Visited me"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Visiting the sick is a corporal work of mercy.",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Feeding, clothing, visiting: how many works of mercy for the body does the Church list?",
+      "choices": [
+        "Three",
+        "Ten",
+        "Seven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "There are seven works of mercy for the body.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Giving a home to someone with nowhere to sleep is which kind of mercy?",
+      "choices": [
+        "Buy new shoes",
+        "Shelter the homeless",
+        "Win a race"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Giving shelter cares for people’s bodies.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Your class collects tins for a food bank. Which work of mercy is that?",
+      "choices": [
+        "Feed the hungry",
+        "Bury the dead",
+        "Visit prisoners"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Sharing food feeds the hungry, just as Jesus asked.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which virtue is shown by an anchor?",
+      "choices": [
+        "Justice",
+        "Hope",
+        "Faith"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Hope keeps our soul steady like an anchor.",
+      "refs": [
+        "Hebrews 6:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Hope trusts that God will give us heaven and the…",
+      "choices": [
+        "Biggest house",
+        "Easiest life",
+        "Help to get there"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We hope for heaven and grace.",
+      "refs": [
+        "CCC 1817"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The prophet Jeremiah said God’s plans give us a future and a…",
+      "choices": [
+        "Hope",
+        "Fright",
+        "Riddle"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God plans good for us.",
+      "refs": [
+        "Jeremiah 29:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we are worried, Saint Peter says to cast all our cares on God because…",
+      "choices": [
+        "He is far away",
+        "He cares for us",
+        "He is busy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We hope because God loves us.",
+      "refs": [
+        "1 Peter 5:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

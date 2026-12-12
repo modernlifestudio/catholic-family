@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "In John 6, Jesus said, “My flesh is true food and my blood is true…”",
+      "choices": [
+        "Water",
+        "Gift",
+        "Drink",
+        "Light"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus speaks plainly about the Eucharist.",
+      "refs": [
+        "John 6:55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After the consecration, do the bread and wine just look like Jesus?",
+      "choices": [
+        "They stay bread and wine",
+        "They change shape",
+        "They become a picture",
+        "They truly become his Body and Blood, while still looking like bread and wine"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ is really present under the appearances.",
+      "refs": [
+        "CCC 1376"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

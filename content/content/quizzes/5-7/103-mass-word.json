@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "On Sundays, how many readings are there before the Gospel?",
+      "choices": [
+        "Two, plus a psalm",
+        "Five",
+        "None"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "First reading, psalm, second reading, then the Gospel.",
+      "refs": [
+        "GIRM 55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After the readings, the priest explains them in the…",
+      "choices": [
+        "Dismissal",
+        "Homily",
+        "Offertory"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The homily helps us live God’s Word.",
+      "refs": [
+        "GIRM 55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After the homily on Sunday we stand and say the…",
+      "choices": [
+        "Gloria",
+        "Creed",
+        "Our Father"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We profess our faith in the Creed.",
+      "refs": [
+        "GIRM 68"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The prayers for the Church and the world are called the…",
+      "choices": [
+        "Offertory",
+        "Grace",
+        "Prayer of the Faithful"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray for all needs.",
+      "refs": [
+        "GIRM 69"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

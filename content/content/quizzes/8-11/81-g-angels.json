@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which archangel is the patron of the sick and travellers?",
+      "choices": [
+        "Gabriel",
+        "Uriel",
+        "Raphael",
+        "Michael"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Raphael means “God heals”.",
+      "refs": [
+        "Tobit 12:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which archangel is shown fighting the dragon?",
+      "choices": [
+        "Raphael",
+        "Gabriel",
+        "None",
+        "Michael"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Michael leads the angels against evil.",
+      "refs": [
+        "Revelation 12:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

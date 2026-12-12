@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is the Trinity called the “central mystery of Christian faith and life”?",
+      "choices": [
+        "It was defined first",
+        "It is only for theologians",
+        "It is the mystery of God in himself, the source of all other mysteries",
+        "It is the hardest maths"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "All doctrine flows from who God is.",
+      "refs": [
+        "CCC 234"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“God is love” (1 John 4:8) points to the Trinity because…",
+      "choices": [
+        "It refers to the Father alone",
+        "Love requires a lover, a beloved and the love between them, eternally in God",
+        "God needs creation to love",
+        "Love is a feeling"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God is an eternal communion of love.",
+      "refs": [
+        "1 John 4:8",
+        "CCC 233"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Filioque (“and the Son”) in the Western Creed concerns…",
+      "choices": [
+        "Mary’s role",
+        "The Church’s founding",
+        "The procession of the Holy Spirit",
+        "The birth of Christ"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It has been a point of East–West discussion.",
+      "refs": [
+        "John 15:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which early Father wrote the major work De Trinitate using the analogy of memory, understanding and will?",
+      "choices": [
+        "Saint Augustine",
+        "Saint Patrick",
+        "Saint Benedict",
+        "Saint Bede"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Augustine explored the image of the Trinity in the soul.",
+      "refs": [
+        "Genesis 1:26"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

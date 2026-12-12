@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who was a brave boy who faced the giant Goliath?",
+      "choices": [
+        "David",
+        "Jonah",
+        "Noah"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "David trusted God and was brave.",
+      "refs": [
+        "1 Samuel 17:45"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God says, “Be strong and…”",
+      "choices": [
+        "Sleepy",
+        "Brave",
+        "Cross"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God told Joshua not to be afraid, for God is with him.",
+      "refs": [
+        "Joshua 1:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we feel scared, we can pray, “God, help me be…”",
+      "choices": [
+        "Brave",
+        "Bossy",
+        "Loud"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God gives us courage.",
+      "refs": [
+        "CCC 1808"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Daniel was safe with the…",
+      "choices": [
+        "Ducks",
+        "Lions",
+        "Bees"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Daniel trusted God, and God shut the lions’ mouths.",
+      "refs": [
+        "Daniel 6:22"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

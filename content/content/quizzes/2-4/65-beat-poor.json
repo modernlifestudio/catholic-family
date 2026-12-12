@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said the poor in spirit will have the…",
+      "choices": [
+        "Biggest house",
+        "Most sweets",
+        "Kingdom of heaven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus promises heaven to people who trust God.",
+      "refs": [
+        "Matthew 5:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being poor in spirit means we know we need…",
+      "choices": [
+        "More toys",
+        "God",
+        "Nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We trust God for everything.",
+      "refs": [
+        "CCC 2546"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who gives us all our good things?",
+      "choices": [
+        "Ourselves",
+        "Nobody",
+        "God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Every good gift comes from God.",
+      "refs": [
+        "James 1:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A little child trusts their mum. We can trust…",
+      "choices": [
+        "A stranger",
+        "Nobody",
+        "God our Father"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants us to trust God like little children.",
+      "refs": [
+        "Matthew 18:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -21,6 +21,70 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why can the Church’s holiness not be measured simply by its members’ behaviour?",
+      "choices": [
+        "Members are perfect",
+        "Holiness is pretend",
+        "Behaviour proves nothing",
+        "Her holiness comes from Christ and the Spirit, while members are still being sanctified"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Church is holy and always in need of purification.",
+      "refs": [
+        "CCC 827"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is “heroic virtue” in the canonisation process?",
+      "choices": [
+        "Physical bravery",
+        "Fame",
+        "Long life",
+        "Faith, hope, charity and the cardinal virtues lived to an extraordinary degree"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It must be proven before beatification of non-martyrs.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the Church require, ordinarily, for beatification of a non-martyr?",
+      "choices": [
+        "Two popes’ signatures",
+        "A vote",
+        "A book",
+        "One approved miracle after death"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "A second miracle is needed for canonisation.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How should Catholics respond to scandals in the Church?",
+      "choices": [
+        "Leave faith entirely",
+        "Seek truth and justice, protect the vulnerable and pursue repentance and reform",
+        "Hide them",
+        "Deny them"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christ purifies his Church.",
+      "refs": [
+        "Ephesians 5:26-27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

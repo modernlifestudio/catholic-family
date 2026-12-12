@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Blessing and adoration, as forms of prayer, express…",
+      "choices": [
+        "Asking for things",
+        "Complaints",
+        "Rituals only",
+        "Our response to God’s gifts and our creatureliness before him"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Adoration acknowledges God as Creator.",
+      "refs": [
+        "CCC 2626"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is “prayer of petition” at its best?",
+      "choices": [
+        "Magic",
+        "Demanding",
+        "Asking for what we need, above all forgiveness and the Kingdom",
+        "Bargaining"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus invites us to ask.",
+      "refs": [
+        "Matthew 7:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Catechism say every event and need can become an offering of thanksgiving?",
+      "choices": [
+        "Christians give thanks in all circumstances, united with Christ",
+        "Only good events count",
+        "Thanks is only for meals",
+        "Thanks is optional"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Paul urges continual thanksgiving.",
+      "refs": [
+        "1 Thessalonians 5:18",
+        "CCC 2638"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Psalms are often called the school of prayer because…",
+      "choices": [
+        "They are about kings",
+        "They are only for priests",
+        "They express every human emotion before God",
+        "They are short"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ himself prayed the Psalms.",
+      "refs": [
+        "Psalm 22:1",
+        "Psalm 150:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

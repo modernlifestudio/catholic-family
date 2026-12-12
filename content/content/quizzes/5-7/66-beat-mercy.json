@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which servant was forgiven a huge debt but would not forgive a small one?",
+      "choices": [
+        "The prodigal son",
+        "The unforgiving servant",
+        "The Good Samaritan"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus teaches us to forgive as we are forgiven.",
+      "refs": [
+        "Matthew 18:32-33"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Be merciful, even as your Father is…”",
+      "choices": [
+        "Merciful",
+        "Strong",
+        "Busy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We copy God’s mercy.",
+      "refs": [
+        "Luke 6:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which is an act of mercy?",
+      "choices": [
+        "Helping someone who fell over",
+        "Laughing at them",
+        "Walking past"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mercy helps people in need.",
+      "refs": [
+        "Luke 10:37"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Beatitudes are found in Jesus’ Sermon on the…",
+      "choices": [
+        "Mount",
+        "Sea",
+        "Boat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus taught the Beatitudes on a mountain.",
+      "refs": [
+        "Matthew 5:1-2"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

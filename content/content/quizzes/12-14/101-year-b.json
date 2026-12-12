@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "In Year B, Mark’s Gospel is so short that several summer Sundays read from…",
+      "choices": [
+        "Acts 2",
+        "John 6",
+        "Luke 15",
+        "Matthew 5"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Bread of Life discourse fills five Sundays.",
+      "refs": [
+        "John 6:51"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mark’s Gospel ends with the women fleeing the tomb in fear; the longer ending adds…",
+      "choices": [
+        "The Beatitudes",
+        "Appearances of the risen Jesus and the Great Commission",
+        "A genealogy",
+        "The Lord’s Prayer"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church accepts the longer ending as canonical.",
+      "refs": [
+        "Mark 16:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

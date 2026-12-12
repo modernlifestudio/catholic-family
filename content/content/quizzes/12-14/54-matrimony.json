@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church teach that a valid, consummated sacramental marriage cannot be dissolved?",
+      "choices": [
+        "Jesus taught what God has joined no one may separate",
+        "It is a cultural habit",
+        "Rome dislikes change",
+        "It is just a contract"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Marriage reflects Christ’s faithful love.",
+      "refs": [
+        "Mark 10:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is an annulment?",
+      "choices": [
+        "A blessing",
+        "A finding that a valid marriage never existed",
+        "A Catholic divorce",
+        "A fine"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Tribunals examine the consent at the wedding.",
+      "refs": [
+        "Matthew 19:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which book of the Bible poetically celebrates married love?",
+      "choices": [
+        "The Song of Songs",
+        "Lamentations",
+        "Leviticus",
+        "Numbers"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It has been read as a picture of God’s love.",
+      "refs": [
+        "Song of Songs 8:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

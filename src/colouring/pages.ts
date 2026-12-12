@@ -1,6 +1,7 @@
 import type { AgeBand } from '../content/types';
 import { PAGES_WAVE3 } from './pages2';
 import { PAGES_SAINTS, SAINT_PAGE_IDS } from './pages3';
+import { enrichPage } from './enrich';
 import { BACKGROUND, circle, cross, ellipse, poly, rect, ring, rrect, star } from './shapes';
 
 /** A colouring region: one tap fills it. Regions are drawn in order, so later ones sit on top. */
@@ -258,7 +259,7 @@ const PAGES_WAVE2: ColouringPage[] = [
   },
 ];
 
-export const PAGES: ColouringPage[] = [...PAGES_WAVE2, ...PAGES_WAVE3, ...PAGES_SAINTS];
+export const PAGES: ColouringPage[] = [...[...PAGES_WAVE2, ...PAGES_WAVE3].map(enrichPage), ...PAGES_SAINTS];
 
 export const CATEGORIES = ['At Mass', 'Saints', 'Sacraments', 'Liturgical Seasons', 'Scripture Stories', 'Marian & Symbols'] as const;
 export type Category = (typeof CATEGORIES)[number];

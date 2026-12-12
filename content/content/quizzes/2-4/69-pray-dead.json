@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "When someone we love dies, we can say, “Eternal rest…”",
+      "choices": [
+        "Grant them, O Lord",
+        "Is boring",
+        "Go away"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We ask God to bring them into his peace.",
+      "refs": [
+        "CCC 958"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In November we remember people who have…",
+      "choices": [
+        "Gone to school",
+        "Died",
+        "Gone shopping"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "November is a special month to pray for those who have died.",
+      "refs": [
+        "2 Maccabees 12:46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where do we hope people who die will go?",
+      "choices": [
+        "Nowhere",
+        "Heaven with God",
+        "The moon"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We pray that they will be happy with God for ever.",
+      "refs": [
+        "John 14:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can light a candle and say a prayer for…",
+      "choices": [
+        "Grandparents who have died",
+        "Our shoes",
+        "The weather"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Praying for those who have died is a work of love.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

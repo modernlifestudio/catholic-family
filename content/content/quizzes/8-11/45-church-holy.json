@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Who in the Church is called to holiness?",
+      "choices": [
+        "Everyone",
+        "Only priests",
+        "Only nuns",
+        "Only the Pope"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "All the baptised are called to be saints.",
+      "refs": [
+        "Matthew 5:48"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church’s official declaration that someone is a saint is called…",
+      "choices": [
+        "Confirmation",
+        "Coronation",
+        "Canonisation",
+        "Ordination"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Canonised saints are models and intercessors.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

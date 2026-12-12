@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who gives us a guardian angel?",
+      "choices": [
+        "Santa",
+        "A shop",
+        "God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God gives each of us an angel to look after us.",
+      "refs": [
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can say a little prayer to our…",
+      "choices": [
+        "Guardian angel",
+        "Toothbrush",
+        "Pillow"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Angel of God, my guardian dear…”",
+      "refs": [
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said children’s angels always see…",
+      "choices": [
+        "The clouds",
+        "God’s face",
+        "The sea"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our angels are always close to God.",
+      "refs": [
+        "Matthew 18:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Angels are God’s…",
+      "choices": [
+        "Toys",
+        "Messengers and helpers",
+        "Pets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Angels serve God and help us.",
+      "refs": [
+        "CCC 329"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

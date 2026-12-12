@@ -46,6 +46,51 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which day begins Lent?",
+      "choices": [
+        "Palm Sunday",
+        "Good Friday",
+        "Ash Wednesday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Lent begins with ashes on Ash Wednesday.",
+      "refs": [
+        "Joel 2:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said when you fast, don’t look…",
+      "choices": [
+        "Hungry",
+        "Tired",
+        "Gloomy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Fast quietly for God, not to be seen.",
+      "refs": [
+        "Matthew 6:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which word do we stop singing during Lent?",
+      "choices": [
+        "Amen",
+        "Holy",
+        "Alleluia"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We save the Alleluia for Easter.",
+      "refs": [
+        "CCC 1438"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

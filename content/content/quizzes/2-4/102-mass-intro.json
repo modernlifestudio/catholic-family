@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "At the start of Mass, we make the…",
+      "choices": [
+        "Funny face",
+        "Sign of the Cross",
+        "Shape of a star"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We begin Mass in the name of the Trinity.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who walks in at the start of Mass?",
+      "choices": [
+        "A clown",
+        "A dog",
+        "The priest"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The priest and servers process to the altar.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the start of Mass we say sorry to…",
+      "choices": [
+        "God",
+        "The chair",
+        "The car"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We ask God’s mercy at the start of Mass.",
+      "refs": [
+        "GIRM 46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What happy song of praise do we sing on Sundays outside Lent and Advent?",
+      "choices": [
+        "Happy Birthday",
+        "A lullaby",
+        "The Gloria"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Gloria praises God, like the angels at Christmas.",
+      "refs": [
+        "GIRM 53"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

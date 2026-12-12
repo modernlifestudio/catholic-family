@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which Gospel is read most on Sundays in Year B?",
+      "choices": [
+        "Luke",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Year B follows Mark’s Gospel.",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Mark, Jesus healed Simon Peter’s mother-in-law of a…",
+      "choices": [
+        "Broken leg",
+        "Cough",
+        "Fever"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "She got up and served them.",
+      "refs": [
+        "Mark 1:31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Mark, a woman was healed by touching Jesus’…",
+      "choices": [
+        "Cloak",
+        "Hand",
+        "Sandal"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Her faith healed her.",
+      "refs": [
+        "Mark 5:27-28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Year B, John’s chapter 6 about the Bread of Life is read in…",
+      "choices": [
+        "Summer",
+        "Advent",
+        "Lent"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "In Year B, Mark is joined by John 6 in summer.",
+      "refs": [
+        "John 6:35"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

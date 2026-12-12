@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "“Comfort the sorrowful” means we…",
+      "choices": [
+        "Cheer up someone who is sad",
+        "Tell them to stop crying",
+        "Walk away"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We help sad people feel God’s love.",
+      "refs": [
+        "2 Corinthians 1:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Teaching a younger child how to make the Sign of the Cross is…",
+      "choices": [
+        "Being bossy",
+        "Instructing the ignorant",
+        "Showing off"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Teaching others about God is a spiritual work of mercy.",
+      "refs": [
+        "Matthew 28:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which of these helps someone’s soul?",
+      "choices": [
+        "Pray for the living and the dead",
+        "Clean your bike",
+        "Eat your lunch"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Prayer is a gift for the soul.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Bearing wrongs patiently means we…",
+      "choices": [
+        "Stay calm when someone annoys us",
+        "Get our own back",
+        "Shout loudly"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Patience is a kind work of mercy.",
+      "refs": [
+        "Colossians 3:12-13"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

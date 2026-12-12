@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which early Christian text calls Sunday “the Lord’s Day”?",
+      "choices": [
+        "Revelation 1:10",
+        "Genesis 1:1",
+        "Psalm 23",
+        "Leviticus 23"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John was “in the Spirit on the Lord’s day”.",
+      "refs": [
+        "Revelation 1:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is Sunday also called the “eighth day”?",
+      "choices": [
+        "It is longer",
+        "It comes after Saturday’s eight hours",
+        "It was added later",
+        "It is the day of the new creation in Christ’s Resurrection"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The eighth day symbolises eternity.",
+      "refs": [
+        "CCC 2174"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Sunday Mass is the foundation of Christian practice because the Eucharist is…",
+      "choices": [
+        "Optional",
+        "Source and summit of the Christian life",
+        "Short",
+        "A social event"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The whole of Christian life flows to and from the Eucharist.",
+      "refs": [
+        "CCC 1324",
+        "CCC 2177"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

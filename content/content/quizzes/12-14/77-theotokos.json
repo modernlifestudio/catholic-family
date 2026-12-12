@@ -33,6 +33,56 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which heresy denied that Mary should be called Theotokos?",
+      "choices": [
+        "Arianism",
+        "Pelagianism",
+        "Montanism",
+        "Nestorianism"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Ephesus (431) affirmed Christ’s unity and Mary’s title.",
+      "refs": [
+        "CCC 495",
+        "CCC 466"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary’s role is always to…",
+      "choices": [
+        "Rule the Church",
+        "Be worshipped",
+        "Point to and lead to Christ",
+        "Replace Christ"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Catholics honour Mary but worship God alone.",
+      "refs": [
+        "CCC 971",
+        "John 2:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says “God sent forth his Son, born of a…”",
+      "choices": [
+        "King",
+        "Woman",
+        "Angel",
+        "Cloud"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "An early hint at Mary’s role in the Incarnation.",
+      "refs": [
+        "Galatians 4:4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

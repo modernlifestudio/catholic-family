@@ -32,6 +32,54 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "The rose candle on the third Sunday of Advent marks Gaudete Sunday. “Gaudete” means…",
+      "choices": [
+        "Pray",
+        "Rejoice",
+        "Repent",
+        "Wait"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "From “Rejoice in the Lord always”.",
+      "refs": [
+        "Philippians 4:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which three figures are especially central in Advent readings?",
+      "choices": [
+        "Peter, Paul and James",
+        "Adam, Noah and Abraham",
+        "Isaiah, John the Baptist and Mary",
+        "Moses, David and Solomon"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They prepare the way for Christ.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Advent’s final days before Christmas begin on…",
+      "choices": [
+        "1 December",
+        "24 December",
+        "8 December",
+        "17 December"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The O Antiphons start on 17 December.",
+      "refs": [
+        "Isaiah 7:14"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

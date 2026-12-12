@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The “universal destination of goods” means…",
+      "choices": [
+        "Nobody may own anything",
+        "The rich may keep everything",
+        "Goods belong to the state",
+        "God gave the earth’s goods for the whole human race, while private property is still legitimate"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Ownership carries responsibility to the common good.",
+      "refs": [
+        "CCC 2409",
+        "Acts 4:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Illegally downloading paid music or games is morally a form of…",
+      "choices": [
+        "Sharing",
+        "Fair use always",
+        "Charity",
+        "Theft"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Taking what belongs to others without consent breaks the seventh commandment.",
+      "refs": [
+        "CCC 2409"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope Francis’ encyclical Laudato Si’ links the seventh commandment to…",
+      "choices": [
+        "Architecture",
+        "Care for our common home",
+        "Banking law",
+        "Sports"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Abusing creation harms present and future generations.",
+      "refs": [
+        "CCC 2415"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Abraham welcomed three visitors and gave them…",
+      "choices": [
+        "A telling-off",
+        "Food and rest",
+        "Nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Abraham’s welcome was a blessing.",
+      "refs": [
+        "Genesis 18:4-5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Bible says some people welcomed angels without…",
+      "choices": [
+        "Food",
+        "Knowing it",
+        "Asking"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Be kind to strangers.",
+      "refs": [
+        "Hebrews 13:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary, Joseph and Jesus had to flee to Egypt. They were…",
+      "choices": [
+        "Soldiers",
+        "Refugees",
+        "Tourists"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Holy Family knew what it is to be a stranger.",
+      "refs": [
+        "Matthew 2:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A new child joins your class and doesn’t speak English yet. You can…",
+      "choices": [
+        "Laugh",
+        "Smile and show them around",
+        "Ignore them"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A friendly welcome is Christ-like.",
+      "refs": [
+        "CCC 2241"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

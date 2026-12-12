@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Faith is believing in God and all he has…",
+      "choices": [
+        "Told us",
+        "Hidden",
+        "Forgotten"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We trust what God has revealed.",
+      "refs": [
+        "CCC 1814"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said even faith as small as a mustard seed can move a…",
+      "choices": [
+        "Bed",
+        "Mountain",
+        "Car"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Even small faith is powerful.",
+      "refs": [
+        "Matthew 17:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who stepped out of the boat and walked on water to Jesus?",
+      "choices": [
+        "John",
+        "James",
+        "Peter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Peter walked while he trusted Jesus.",
+      "refs": [
+        "Matthew 14:29"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Faith is the assurance of things hoped for” is from which book?",
+      "choices": [
+        "Genesis",
+        "Psalms",
+        "Hebrews"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Hebrews 11 is the great chapter of faith.",
+      "refs": [
+        "Hebrews 11:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

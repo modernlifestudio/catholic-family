@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Daniel and his friends chose simple food instead of the king’s rich food and were…",
+      "choices": [
+        "Weaker",
+        "Punished",
+        "Sick",
+        "Healthier"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Temperance brought strength.",
+      "refs": [
+        "Daniel 1:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Temperance helps us master our desires and keeps them within the limits of…",
+      "choices": [
+        "What friends do",
+        "What adverts say",
+        "What is good and honourable",
+        "Whatever we want"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Temperance brings balance.",
+      "refs": [
+        "CCC 1809"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism describes hell as a state of definitive self-exclusion from…",
+      "choices": [
+        "Earth",
+        "Church buildings",
+        "Happiness for a time",
+        "Communion with God and the blessed"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Hell is chosen, not imposed.",
+      "refs": [
+        "CCC 1033"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God predestines no one to go to hell. This rules out the idea that…",
+      "choices": [
+        "Freedom exists",
+        "Repentance is possible",
+        "Mercy is real",
+        "Some are created for damnation"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Free will is real.",
+      "refs": [
+        "CCC 1037"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus used the image of “Gehenna”, which was…",
+      "choices": [
+        "A river",
+        "A temple",
+        "A valley outside Jerusalem associated with fire and rubbish",
+        "A city"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It vividly symbolised ruin.",
+      "refs": [
+        "Mark 9:43"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

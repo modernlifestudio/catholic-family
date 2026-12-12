@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What did the people make in the desert instead of worshipping God?",
+      "choices": [
+        "A golden calf",
+        "A big tent",
+        "A boat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They worshipped a statue, which broke the first commandment.",
+      "refs": [
+        "Exodus 32:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Putting a game or toy before God is like making it a…",
+      "choices": [
+        "False god",
+        "Present",
+        "Prayer"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Nothing should come before God.",
+      "refs": [
+        "Exodus 20:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God said, “I am the Lord your God.” What do we owe him?",
+      "choices": [
+        "Nothing",
+        "Money",
+        "Worship and love"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We adore God alone.",
+      "refs": [
+        "CCC 2096"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which part of the day can we give to God first?",
+      "choices": [
+        "The morning with a prayer",
+        "No time",
+        "Only bedtime once a year"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Starting the day with prayer puts God first.",
+      "refs": [
+        "Psalm 5:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

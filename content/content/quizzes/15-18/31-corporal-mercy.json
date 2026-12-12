@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does Catholic social teaching insist on both charity and justice?",
+      "choices": [
+        "Justice cancels charity",
+        "Charity is optional",
+        "Charity meets immediate needs; justice addresses structures causing them",
+        "They are identical"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Both express love of neighbour.",
+      "refs": [
+        "CCC 2447",
+        "Amos 5:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Matthew 25, why are those condemned surprised?",
+      "choices": [
+        "They never prayed",
+        "They failed to recognise Christ in the needy",
+        "They had committed crimes",
+        "They had no money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Neglect itself can be grave.",
+      "refs": [
+        "Matthew 25:44-45"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Didache, an early Christian text, says almsgiving should be…",
+      "choices": [
+        "Public to win praise",
+        "Generous yet discerning",
+        "Forbidden",
+        "Only to family"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus warned against giving to be seen.",
+      "refs": [
+        "Matthew 6:2-4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is visiting the imprisoned still relevant even for the guilty?",
+      "choices": [
+        "It shortens sentences",
+        "Every person retains God-given dignity and can repent",
+        "They are all innocent",
+        "It is a legal duty"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mercy does not wait for merit.",
+      "refs": [
+        "Matthew 25:36",
+        "Hebrews 13:3"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which Old Testament prophet multiplied loaves for a hundred men, foreshadowing Jesus?",
+      "choices": [
+        "Nahum",
+        "Obadiah",
+        "Elisha",
+        "Jonah"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“They shall eat and have some left.”",
+      "refs": [
+        "2 Kings 4:42-44"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "John links the feeding of the five thousand with which discourse?",
+      "choices": [
+        "The Light of the World",
+        "The Bread of Life",
+        "The Good Shepherd",
+        "The True Vine"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The sign points to the Eucharist.",
+      "refs": [
+        "John 6:35",
+        "CCC 1374"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does food waste in wealthy societies raise a moral question?",
+      "choices": [
+        "Goods are destined for all, and waste ignores the hungry",
+        "Waste is economically efficient",
+        "It has no moral dimension",
+        "Food is private only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Pope Francis has called food waste a kind of theft from the poor.",
+      "refs": [
+        "CCC 2409",
+        "Proverbs 22:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Eucharist commits us to the poor, says the Catechism, because…",
+      "choices": [
+        "To receive Christ’s Body we must recognise Christ in the poorest",
+        "It is a social meal only",
+        "The poor cannot receive",
+        "It replaces charity"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Communion and charity are inseparable.",
+      "refs": [
+        "1 Corinthians 11:20-22",
+        "Matthew 25:40"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

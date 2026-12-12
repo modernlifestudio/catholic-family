@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What breaks the Church’s visible unity, sadly?",
+      "choices": [
+        "Different hymns",
+        "Many parishes",
+        "Divisions such as schism and heresy",
+        "Many languages"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church prays and works for Christian unity.",
+      "refs": [
+        "John 17:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Prayer and work for Christian unity are called…",
+      "choices": [
+        "Catechism",
+        "Monasticism",
+        "Ecumenism",
+        "Evangelism"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Catholics work for unity with all Christians.",
+      "refs": [
+        "John 17:21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

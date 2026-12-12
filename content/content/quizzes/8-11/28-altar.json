@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What is the small dish that holds the Hosts at Mass?",
+      "choices": [
+        "Cruet",
+        "Font",
+        "Paten",
+        "Chalice"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The paten holds the bread; the chalice holds the wine.",
+      "refs": [
+        "CCC 1378"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where in a church is Baptism usually celebrated?",
+      "choices": [
+        "At the font",
+        "At the lectern",
+        "In the sacristy",
+        "In the porch"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The font holds the baptismal water.",
+      "refs": [
+        "CCC 1213"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the stand from which the readings are proclaimed?",
+      "choices": [
+        "The tabernacle",
+        "The credence table",
+        "The ambo (lectern)",
+        "The altar"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s Word is proclaimed from the ambo.",
+      "refs": [
+        "GIRM 55"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

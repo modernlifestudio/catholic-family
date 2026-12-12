@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which Old Testament group known as the “anawim” trusted God in poverty?",
+      "choices": [
+        "The Romans",
+        "The poor of the Lord",
+        "The Pharisees",
+        "The Sadducees"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary’s Magnificat sings of God lifting up the lowly.",
+      "refs": [
+        "Luke 1:52-53"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus told the rich young man to sell everything and…",
+      "choices": [
+        "Follow him",
+        "Build a temple",
+        "Become a Pharisee",
+        "Wait"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The man went away sad because he had many possessions.",
+      "refs": [
+        "Mark 10:21-22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism says Jesus calls the poor in spirit to give up…",
+      "choices": [
+        "Attachment to riches, as a condition for the kingdom",
+        "All family love",
+        "Prayer",
+        "Work"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Detachment is needed to enter the kingdom.",
+      "refs": [
+        "CCC 2546",
+        "CCC 2547"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

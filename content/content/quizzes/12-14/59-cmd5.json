@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why is direct abortion gravely wrong in Catholic teaching?",
+      "choices": [
+        "It is unpopular",
+        "It is expensive",
+        "It is new",
+        "Human life must be protected from conception"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The fifth commandment protects the innocent.",
+      "refs": [
+        "Jeremiah 1:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Legitimate self-defence is allowed because…",
+      "choices": [
+        "Revenge is good",
+        "Anger is holy",
+        "Violence is fun",
+        "Protecting one’s life is not willing the death of the attacker"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Defence must use proportionate means.",
+      "refs": [
+        "Exodus 22:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Scandal means…",
+      "choices": [
+        "A secret",
+        "An attitude or behaviour that leads another to sin",
+        "A news story",
+        "A rude word"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus warns strongly against causing little ones to sin.",
+      "refs": [
+        "Matthew 18:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The third commandment says, “Remember to keep holy the…”",
+      "choices": [
+        "Sabbath day",
+        "Holiday",
+        "Birthday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "For Christians, Sunday is the Lord’s Day.",
+      "refs": [
+        "Exodus 20:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do Christians keep Sunday instead of Saturday?",
+      "choices": [
+        "Shops are shut",
+        "Jesus rose on Sunday",
+        "Saturday is too busy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Sunday is the day of the Resurrection.",
+      "refs": [
+        "CCC 2174"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Besides Mass, a good way to spend Sunday is…",
+      "choices": [
+        "Arguing",
+        "Resting and visiting family",
+        "Lots of extra work"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Sunday is for worship, rest and kindness.",
+      "refs": [
+        "CCC 2184"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On what day did God rest after creating the world?",
+      "choices": [
+        "The first day",
+        "The third day",
+        "The seventh day"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God blessed the seventh day and made it holy.",
+      "refs": [
+        "Genesis 2:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

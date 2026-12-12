@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many days is Lent?",
+      "choices": [
+        "Forty",
+        "Two",
+        "One hundred"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Lent is forty days, like Jesus’ forty days in the desert.",
+      "refs": [
+        "Matthew 4:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Ash Wednesday, what goes on our forehead?",
+      "choices": [
+        "A sticker",
+        "Ashes in a cross",
+        "Glitter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The ashes remind us to turn back to God.",
+      "refs": [
+        "Joel 2:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Lent we can give…",
+      "choices": [
+        "To people who need help",
+        "Nothing",
+        "Only to ourselves"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Giving to the poor is part of Lent.",
+      "refs": [
+        "Matthew 6:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where did Jesus go for forty days to pray?",
+      "choices": [
+        "The desert",
+        "The seaside",
+        "A castle"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed and fasted in the desert.",
+      "refs": [
+        "Matthew 4:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

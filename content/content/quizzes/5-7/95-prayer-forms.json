@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What are the main kinds of prayer?",
+      "choices": [
+        "Shouting and sulking",
+        "Only asking",
+        "Blessing, asking, thanking and praise"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church names several forms of prayer.",
+      "refs": [
+        "CCC 2626"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Praying for someone else is called…",
+      "choices": [
+        "Decoration",
+        "Intercession",
+        "Celebration"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We ask God on behalf of others.",
+      "refs": [
+        "1 Timothy 2:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Thank you, God, for my family” is a prayer of…",
+      "choices": [
+        "Petition",
+        "Thanksgiving",
+        "Sorrow"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Thanksgiving thanks God for his gifts.",
+      "refs": [
+        "CCC 2638"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus told us to pray in secret to our Father in our…",
+      "choices": [
+        "Car",
+        "Classroom",
+        "Room"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God sees and hears quiet prayer.",
+      "refs": [
+        "Matthew 6:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

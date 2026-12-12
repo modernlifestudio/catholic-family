@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "In heaven, will anyone be sad?",
+      "choices": [
+        "Only on Mondays",
+        "No, God wipes every tear",
+        "Yes, all the time"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God will wipe away every tear.",
+      "refs": [
+        "Revelation 21:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said he was going to get a place ready for us in his Father’s…",
+      "choices": [
+        "Shed",
+        "House",
+        "Garage"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is getting a place ready for us.",
+      "refs": [
+        "John 14:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who do we hope to see in heaven?",
+      "choices": [
+        "Nobody",
+        "God, Mary and the saints",
+        "Monsters"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Heaven is being with God and all who love him.",
+      "refs": [
+        "CCC 1024"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How long does heaven last?",
+      "choices": [
+        "One day",
+        "One week",
+        "For ever"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Heaven is happiness that never ends.",
+      "refs": [
+        "CCC 1024"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

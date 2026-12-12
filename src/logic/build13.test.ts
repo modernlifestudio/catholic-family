@@ -5,7 +5,7 @@ import { quizzes } from '../content/catalog';
 import { CATEGORIES } from '../colouring/pages';
 import { gameLineup } from './lineup';
 import { quizLocked } from './premium';
-import { topUpQuiz, MIN_SESSION_QUESTIONS } from './quiz';
+import { MIN_SESSION_QUESTIONS } from './quiz';
 import { GOSPEL_CUES, listenFor } from '../mass/listen';
 import { sundays } from '../content/catalog';
 import { lightColors } from '../theme/tokens';
@@ -26,16 +26,18 @@ test('Build 13: every Sunday Gospel has listen-for words', () => {
   assert.match(read('src/app/mass-follow.tsx'), /Listen for these words/);
 });
 
-test('Build 13: quiz sessions are topped up and never leak locked quizzes', () => {
+test('Build 14: every quiz stands on its own questions, with no cross-quiz pooling', () => {
   for (const band of ['2-4', '5-7', '8-11', '12-14', '15-18']) {
-    const q = quizzes.find((x) => x.ageGroup === band)!;
-    const premium = topUpQuiz(q, quizzes, () => true);
-    assert.ok(premium.questions.length >= MIN_SESSION_QUESTIONS, band);
-    assert.equal(new Set(premium.questions.map((x) => x.prompt)).size, premium.questions.length);
-    const free = topUpQuiz(q, quizzes, (o) => !quizLocked(o.order, false));
-    const allowed = new Set(quizzes.filter((o) => o.ageGroup === band && !quizLocked(o.order, false)).flatMap((o) => o.questions.map((x) => x.prompt)));
-    for (const x of free.questions) assert.ok(allowed.has(x.prompt) || q.questions.includes(x), band);
+    const list = quizzes.filter((x) => x.ageGroup === band);
+    assert.equal(list.length, 104, band);
+    for (const q of list) {
+      assert.ok(q.questions.length >= MIN_SESSION_QUESTIONS, q.id + ' has ' + q.questions.length);
+      assert.equal(new Set(q.questions.map((x) => x.prompt)).size, q.questions.length, 'repeated prompt in ' + q.id);
+    }
   }
+  const screen = read('src/app/quiz/[id].tsx');
+  assert.doesNotMatch(screen, /topUpQuiz/);
+  assert.doesNotMatch(read('src/logic/quiz.ts'), /topUpQuiz/);
 });
 
 test('Build 13: colouring opens for 2-4, 5-7 and 8-11, with category filters', () => {

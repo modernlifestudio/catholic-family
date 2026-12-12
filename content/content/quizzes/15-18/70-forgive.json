@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What did Jesus mean by “turn the other cheek”?",
+      "choices": [
+        "Be weak",
+        "Never defend others",
+        "Refuse retaliation while keeping dignity",
+        "Accept all abuse silently"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Non-retaliation breaks the cycle of revenge.",
+      "refs": [
+        "Matthew 5:39"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is forgiveness linked with healing in psychology and faith alike?",
+      "choices": [
+        "Resentment is healthy",
+        "Holding resentment harms the one who holds it",
+        "It is not linked",
+        "Forgiveness causes harm"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Grace heals the heart.",
+      "refs": [
+        "Ephesians 4:31-32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which modern pope visited and forgave the man who shot him?",
+      "choices": [
+        "Saint John Paul II",
+        "Paul VI",
+        "Benedict XVI",
+        "John XXIII"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He met Mehmet Ali Ağca in prison in 1983.",
+      "refs": [
+        "Matthew 5:44"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism says the petition “forgive us… as we forgive” is “astonishing” because…",
+      "choices": [
+        "It is mistranslated",
+        "God’s mercy cannot penetrate a heart that refuses to forgive",
+        "It is optional",
+        "It is about money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Hardness of heart blocks grace.",
+      "refs": [
+        "CCC 2840",
+        "Matthew 6:14-15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

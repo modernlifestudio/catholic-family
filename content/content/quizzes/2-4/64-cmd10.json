@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Instead of wanting what others have, we can say…",
+      "choices": [
+        "“That’s not fair!”",
+        "“Thank you, God, for what I have”",
+        "“I want it!”"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Being thankful makes us happy with God’s gifts.",
+      "refs": [
+        "1 Thessalonians 5:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Wanting someone else’s things too much is called…",
+      "choices": [
+        "Envy",
+        "Kindness",
+        "Sharing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God helps us to be glad for others instead.",
+      "refs": [
+        "CCC 2538"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God gives us what we really…",
+      "choices": [
+        "Need",
+        "Want every minute",
+        "Never use"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God loves us and takes care of us.",
+      "refs": [
+        "Matthew 6:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the best treasure of all?",
+      "choices": [
+        "A pile of sweets",
+        "God’s love",
+        "A big toy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus says to store up treasure in heaven.",
+      "refs": [
+        "Matthew 6:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

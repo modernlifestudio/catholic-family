@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "In what sense is mercy “the greatest of the virtues” in relation to our neighbour, according to Aquinas?",
+      "choices": [
+        "It needs no justice",
+        "It is a feeling",
+        "It most resembles God’s own action of relieving misery",
+        "It replaces charity"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Aquinas reflects on mercy as divine.",
+      "refs": [
+        "Luke 6:36",
+        "CCC 1846"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does the parable of the Pharisee and the tax collector illustrate mercy?",
+      "choices": [
+        "God rewards the proud",
+        "Prayer is pointless",
+        "Tax collectors are always saved",
+        "God exalts the humble sinner who begs for mercy"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "“God, be merciful to me a sinner!”",
+      "refs": [
+        "Luke 18:13-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Restorative justice approaches in prisons reflect which Beatitude?",
+      "choices": [
+        "Blessed are the persecuted",
+        "Blessed are the merciful",
+        "Blessed are the meek",
+        "Blessed are those who mourn"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They seek repair as well as accountability.",
+      "refs": [
+        "Matthew 5:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mercy shown to enemies most clearly imitates…",
+      "choices": [
+        "Christ on the cross",
+        "Political strategy",
+        "Weakness",
+        "Indifference"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed for his executioners.",
+      "refs": [
+        "Luke 23:34",
+        "Romans 5:8"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

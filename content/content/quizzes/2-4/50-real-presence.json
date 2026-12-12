@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "At Mass, the bread becomes…",
+      "choices": [
+        "Toast",
+        "Cake",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The bread and wine become Jesus’ Body and Blood.",
+      "refs": [
+        "CCC 1374"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A little red light near the tabernacle tells us…",
+      "choices": [
+        "The shop is open",
+        "Jesus is here",
+        "It is bedtime"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The sanctuary lamp shows that Jesus is present.",
+      "refs": [
+        "CCC 1379"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “This is my…”",
+      "choices": [
+        "Body",
+        "Hat",
+        "Shoe"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "At the Last Supper Jesus said, “This is my body.”",
+      "refs": [
+        "Luke 22:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we pass the tabernacle, we can bow or…",
+      "choices": [
+        "Wave",
+        "Genuflect",
+        "Jump"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Bending one knee says hello to Jesus with love.",
+      "refs": [
+        "CCC 1378"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

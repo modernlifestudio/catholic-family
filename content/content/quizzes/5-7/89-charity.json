@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Charity is loving God above all and our neighbour as…",
+      "choices": [
+        "A stranger",
+        "Nobody",
+        "Ourselves"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Charity is the greatest commandment.",
+      "refs": [
+        "Mark 12:31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which of these is charity in action?",
+      "choices": [
+        "Sharing your lunch with a friend who forgot theirs",
+        "Hiding your snack",
+        "Bragging"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Real love shows itself in kind actions.",
+      "refs": [
+        "1 John 3:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says if we have no love we are like a noisy…",
+      "choices": [
+        "Car",
+        "Gong",
+        "Lion"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Without love, great deeds are empty.",
+      "refs": [
+        "1 Corinthians 13:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “Love one another as I have…”",
+      "choices": [
+        "Told you",
+        "Seen you",
+        "Loved you"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is our model of love.",
+      "refs": [
+        "John 13:34"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

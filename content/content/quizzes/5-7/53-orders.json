@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What are the three levels of Holy Orders?",
+      "choices": [
+        "Teacher, pupil and head",
+        "Bishop, priest and deacon",
+        "King, prince and knight"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "These are the three degrees of Holy Orders.",
+      "refs": [
+        "CCC 1554"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Last Supper Jesus said, “Do this in…”",
+      "choices": [
+        "Memory of me",
+        "A hurry",
+        "Secret"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave the apostles the gift of priesthood.",
+      "refs": [
+        "Luke 22:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who ordains a new priest?",
+      "choices": [
+        "Another child",
+        "A bishop",
+        "The mayor"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Bishops ordain priests by laying on hands.",
+      "refs": [
+        "CCC 1554"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can pray that God calls young people to be…",
+      "choices": [
+        "Priests and religious sisters and brothers",
+        "Famous",
+        "Rich"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus asked us to pray for more workers.",
+      "refs": [
+        "Matthew 9:38"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -21,6 +21,70 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Who, in medieval debates, gave a key argument for the Immaculate Conception (“preservative redemption”)?",
+      "choices": [
+        "Thomas Aquinas",
+        "Peter Abelard",
+        "Anselm",
+        "Blessed John Duns Scotus"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He argued God could preserve Mary by Christ’s merits.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Immaculate Conception matter for our own hope?",
+      "choices": [
+        "It denies redemption",
+        "It is a minor detail",
+        "It shows what grace can achieve, the Church’s perfect model",
+        "It separates Mary from us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary is the first of the redeemed.",
+      "refs": [
+        "Ephesians 1:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Bernadette of Lourdes heard Mary name herself “the Immaculate Conception” in…",
+      "choices": [
+        "1917",
+        "1950",
+        "1858, four years after the dogma",
+        "1830"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The illiterate girl did not understand the term.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How do Eastern Christians often express Mary’s holiness?",
+      "choices": [
+        "By calling her a prophet only",
+        "By calling her Panagia, “All-Holy”",
+        "By denying it",
+        "By ignoring her"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "East and West share deep Marian devotion.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

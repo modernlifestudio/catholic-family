@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "On Easter Sunday, Jesus…",
+      "choices": [
+        "Rose from the dead",
+        "Went to sleep",
+        "Went fishing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus is alive! He rose on Easter Sunday.",
+      "refs": [
+        "Matthew 28:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus gave his life on the…",
+      "choices": [
+        "Cross",
+        "Swing",
+        "Boat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus died on the cross because he loves us.",
+      "refs": [
+        "John 19:30"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Easter morning, what did the women find at Jesus’ tomb?",
+      "choices": [
+        "A party",
+        "A sleeping lion",
+        "The stone rolled away and the tomb empty"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The women came early and found that Jesus was not there: he is risen!",
+      "refs": [
+        "Luke 24:2-3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Easter we sing a happy word. What is it?",
+      "choices": [
+        "Oops",
+        "Alleluia",
+        "Goodbye"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Alleluia means “Praise God!” because Jesus is alive.",
+      "refs": [
+        "Psalm 150:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

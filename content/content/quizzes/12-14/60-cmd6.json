@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Chastity is called a school of…",
+      "choices": [
+        "Repression",
+        "Shame",
+        "Fear",
+        "Self-mastery and true freedom"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Self-mastery frees us to love.",
+      "refs": [
+        "Galatians 5:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pornography offends chastity because it…",
+      "choices": [
+        "Is just entertainment",
+        "Harms nobody",
+        "Is private",
+        "Treats persons as objects"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It damages the dignity of all involved.",
+      "refs": [
+        "Matthew 5:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope John Paul II’s teaching on human love and the body is called the…",
+      "choices": [
+        "Rerum Novarum",
+        "Summa Theologiae",
+        "Baltimore Catechism",
+        "Theology of the Body"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Given in weekly audiences, 1979–1984.",
+      "refs": [
+        "Genesis 1:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

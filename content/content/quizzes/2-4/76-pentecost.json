@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "At Pentecost, little flames rested on…",
+      "choices": [
+        "Each friend of Jesus",
+        "The roof",
+        "A cake"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Tongues like fire rested on each of them.",
+      "refs": [
+        "Acts 2:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who did Jesus promise to send to help us?",
+      "choices": [
+        "A knight",
+        "A unicorn",
+        "The Holy Spirit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus promised the Holy Spirit as our Helper.",
+      "refs": [
+        "John 14:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Pentecost the friends of Jesus could speak in many…",
+      "choices": [
+        "Squeaks",
+        "Whispers",
+        "Languages"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Everyone heard the Good News in their own language.",
+      "refs": [
+        "Acts 2:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Holy Spirit is sometimes shown as a…",
+      "choices": [
+        "Snake",
+        "Dove",
+        "Cat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At Jesus’ baptism the Spirit came like a dove.",
+      "refs": [
+        "Mark 1:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

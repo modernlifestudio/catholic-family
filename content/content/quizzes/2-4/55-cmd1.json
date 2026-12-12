@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God says, “Love me with all your…”",
+      "choices": [
+        "Heart",
+        "Shoes",
+        "Toys"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We love God with our whole heart.",
+      "refs": [
+        "Mark 12:30"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who made us and loves us most?",
+      "choices": [
+        "God",
+        "A teddy",
+        "The TV"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God made us and loves us more than anyone.",
+      "refs": [
+        "Psalm 139:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We talk to God when we…",
+      "choices": [
+        "Sneeze",
+        "Pray",
+        "Sleep"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Praying is talking with God.",
+      "refs": [
+        "Matthew 6:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many gods should we worship?",
+      "choices": [
+        "None",
+        "Only the one true God",
+        "Lots"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "There is only one God.",
+      "refs": [
+        "Exodus 20:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What is the difference between the particular and the final judgment?",
+      "choices": [
+        "They are the same",
+        "Final happens first",
+        "Particular is at each death; final is at Christ’s return for all",
+        "Particular is for saints only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "At the end, all will be revealed.",
+      "refs": [
+        "CCC 1022",
+        "Matthew 25:31-32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The parable of the talents teaches that at judgment we account for…",
+      "choices": [
+        "Our popularity",
+        "How we used God’s gifts",
+        "Our bank balance",
+        "Our looks"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Each must use the gifts entrusted to them.",
+      "refs": [
+        "Matthew 25:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Hebrews says it is appointed for people to die once, and after that comes…",
+      "choices": [
+        "Reincarnation",
+        "Nothing",
+        "Sleep",
+        "Judgment"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Catholics reject reincarnation.",
+      "refs": [
+        "Hebrews 9:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

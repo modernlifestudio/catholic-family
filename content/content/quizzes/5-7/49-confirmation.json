@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is the holy oil used in Confirmation called?",
+      "choices": [
+        "Olive spread",
+        "Chrism",
+        "Butter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The bishop anoints with chrism.",
+      "refs": [
+        "CCC 1285"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Confirmation, the bishop says, “Be sealed with the Gift of the…”",
+      "choices": [
+        "Church",
+        "Angels",
+        "Holy Spirit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit seals us.",
+      "refs": [
+        "CCC 1285"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Wisdom and courage are two of the Spirit’s gifts. How many gifts are there in all?",
+      "choices": [
+        "Seven",
+        "Three",
+        "Twelve"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Wisdom, understanding, counsel, fortitude, knowledge, piety and fear of the Lord.",
+      "refs": [
+        "CCC 1831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Confirmation we often choose the name of a…",
+      "choices": [
+        "Football player",
+        "Saint",
+        "Cartoon"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A saint’s name gives us a heavenly friend.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

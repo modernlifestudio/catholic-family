@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "When we die, we will meet…",
+      "choices": [
+        "Jesus",
+        "A stranger",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus will meet us and look at our hearts with love.",
+      "refs": [
+        "CCC 1022"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus will ask, “Did you love…”",
+      "choices": [
+        "Only sweets",
+        "Your toys",
+        "God and other people"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "In the end, Jesus looks at our love.",
+      "refs": [
+        "Matthew 25:40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Every day we can get ready for Jesus by…",
+      "choices": [
+        "Forgetting God",
+        "Loving others",
+        "Being mean"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Living with love gets us ready to meet Jesus.",
+      "refs": [
+        "1 John 4:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Does God see the good things we do in secret?",
+      "choices": [
+        "Only some",
+        "Yes",
+        "No"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God sees what is done in secret.",
+      "refs": [
+        "Matthew 6:4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

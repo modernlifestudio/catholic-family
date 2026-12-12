@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which Pope added the Luminous Mysteries?",
+      "choices": [
+        "Saint John Paul II",
+        "Saint Peter",
+        "Pope Leo XIII"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He added them in 2002.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which apostles saw the Transfiguration?",
+      "choices": [
+        "Peter, James and John",
+        "Judas and Thomas",
+        "Matthew and Andrew"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Three apostles saw Jesus shine.",
+      "refs": [
+        "Mark 9:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What was Jesus’ first miracle, a Luminous Mystery?",
+      "choices": [
+        "Changing water into wine at Cana",
+        "Walking on water",
+        "Raising Lazarus"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Cana is the second Luminous Mystery.",
+      "refs": [
+        "John 2:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The fifth Luminous Mystery is the…",
+      "choices": [
+        "Crowning with thorns",
+        "Institution of the Eucharist",
+        "Ascension"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave us his Body and Blood.",
+      "refs": [
+        "CCC 1366"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

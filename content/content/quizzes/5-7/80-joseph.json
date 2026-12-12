@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Joseph came from the family of King…",
+      "choices": [
+        "Herod",
+        "David",
+        "Saul"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph was of the house of David.",
+      "refs": [
+        "Matthew 1:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph is patron of the whole…",
+      "choices": [
+        "Navy",
+        "Post office",
+        "Church"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saint Joseph protects the Church as he protected Jesus.",
+      "refs": [
+        "Matthew 1:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Did Joseph say anything that is written in the Bible?",
+      "choices": [
+        "Yes, a long speech",
+        "Yes, a song",
+        "No, he is the quiet saint"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph shows faith by his actions.",
+      "refs": [
+        "Matthew 1:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph took Jesus and Mary to Bethlehem to be counted in the…",
+      "choices": [
+        "Temple choir",
+        "Census",
+        "Market"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The emperor ordered a census.",
+      "refs": [
+        "Luke 2:4-5"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

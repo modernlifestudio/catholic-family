@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is heaven described as communion rather than a reward?",
+      "choices": [
+        "It is earned by luck",
+        "It is a holiday",
+        "It is the fulfilment of our relationship with God, not payment for work",
+        "It is a paycheck"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Grace makes it possible.",
+      "refs": [
+        "CCC 1024",
+        "Romans 6:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the “resurrection of the body” mean for heaven?",
+      "choices": [
+        "Only souls are in heaven",
+        "Bodies are discarded",
+        "We become angels",
+        "We will be fully human, body and soul, glorified"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ’s risen body is the model.",
+      "refs": [
+        "1 Corinthians 15:42-44",
+        "Philippians 3:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Will we recognise loved ones in heaven?",
+      "choices": [
+        "Only family",
+        "Only saints",
+        "Christian hope trusts that love is fulfilled, not erased, in God",
+        "No, we forget everything"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The disciples recognised the risen Christ.",
+      "refs": [
+        "1 Thessalonians 4:17",
+        "Luke 24:31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which image of heaven does Revelation use most famously?",
+      "choices": [
+        "A sleeping world",
+        "A dark palace",
+        "The new Jerusalem",
+        "An empty cloud"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The city of God shines with his glory.",
+      "refs": [
+        "Revelation 21:2"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

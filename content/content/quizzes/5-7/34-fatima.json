@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Fatima, where Mary appeared, is a little town in which country?",
+      "choices": [
+        "Ireland",
+        "Portugal",
+        "France"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Fatima is a small town in Portugal.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What were the names of the Fatima children?",
+      "choices": [
+        "Lucia, Francisco and Jacinta",
+        "Peter, James and John",
+        "Mary, Martha and Lazarus"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary appeared to these three shepherd children in 1917.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In what year did Mary appear at Fatima?",
+      "choices": [
+        "2000",
+        "1917",
+        "1066"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary appeared at Fatima from May to October 1917.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary asked the Fatima children to make little sacrifices for…",
+      "choices": [
+        "Prizes",
+        "Sunny weather",
+        "Sinners to come back to God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Small sacrifices offered with love can help others.",
+      "refs": [
+        "Colossians 1:24"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

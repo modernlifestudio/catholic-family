@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The ninth commandment is about keeping our…",
+      "choices": [
+        "Pencils sharp",
+        "Thoughts and hearts pure",
+        "Rooms tidy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It asks for a pure heart.",
+      "refs": [
+        "CCC 2518"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "King David prayed, “Create in me a clean…”",
+      "choices": [
+        "Heart",
+        "House",
+        "Robe"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "David asked God for a pure heart.",
+      "refs": [
+        "Psalm 51:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What should we fill our minds with?",
+      "choices": [
+        "Whatever is good and lovely",
+        "Scary films",
+        "Mean jokes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Saint Paul says think about whatever is pure and lovely.",
+      "refs": [
+        "Philippians 4:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If we see something online that makes us uncomfortable, we…",
+      "choices": [
+        "Keep looking",
+        "Share it",
+        "Close it and tell a parent"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Protecting our eyes protects our hearts.",
+      "refs": [
+        "Matthew 6:22"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

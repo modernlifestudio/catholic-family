@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which three bonds keep the Church visibly united?",
+      "choices": [
+        "Geography, culture, politics",
+        "Profession of one faith, common worship and apostolic succession",
+        "One language, one building, one choir",
+        "Wealth, power, fame"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "These bonds maintain visible unity.",
+      "refs": [
+        "CCC 815"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Unity in the Church does not mean uniformity, because…",
+      "choices": [
+        "Rites are forbidden",
+        "Only one language is valid",
+        "Diverse gifts, rites and cultures serve one faith",
+        "Everyone must be identical"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "There are many Eastern Catholic Churches in communion with Rome.",
+      "refs": [
+        "1 Corinthians 12:4-5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Vatican II decree addresses Christian unity?",
+      "choices": [
+        "Sacrosanctum Concilium",
+        "Unitatis Redintegratio",
+        "Gaudium et Spes",
+        "Dei Verbum"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It encouraged ecumenical dialogue.",
+      "refs": [
+        "John 17:21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

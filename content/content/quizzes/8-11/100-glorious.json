@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "At the Ascension, angels said Jesus would come back…",
+      "choices": [
+        "As a baby",
+        "In the same way",
+        "Never",
+        "In a boat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christ will return in glory.",
+      "refs": [
+        "Acts 1:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Glorious Mysteries help us meditate on…",
+      "choices": [
+        "His public ministry",
+        "His Passion",
+        "Christ’s victory and Mary’s glory",
+        "Christ’s childhood"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They fill us with hope.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

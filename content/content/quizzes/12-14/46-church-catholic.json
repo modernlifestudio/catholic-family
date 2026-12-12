@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Who first called the Church “catholic” in writing, around AD 107?",
+      "choices": [
+        "Saint Ignatius of Antioch",
+        "Saint Augustine",
+        "Saint Jerome",
+        "Saint Thomas Aquinas"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He wrote, “Where Christ Jesus is, there is the Catholic Church.”",
+      "refs": [
+        "CCC 830"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church is catholic in two senses: Christ is present in her fully, and…",
+      "choices": [
+        "She is large",
+        "She is sent to the whole human race",
+        "She is very old",
+        "She is in Rome"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Fullness and universality together.",
+      "refs": [
+        "CCC 830",
+        "CCC 831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many particular Churches (rites) are in full communion with the Pope?",
+      "choices": [
+        "Seven",
+        "Over twenty, Latin and Eastern",
+        "Only one",
+        "Two"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "E.g. Maronite, Ukrainian Greek Catholic, Syro-Malabar.",
+      "refs": [
+        "1 Corinthians 12:4-5"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -61,6 +61,22 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which Joyful Mystery teaches us about humble service?",
+      "choices": [
+        "The Finding in the Temple",
+        "The Nativity",
+        "The Presentation",
+        "The Visitation"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mary hurried to help Elizabeth.",
+      "refs": [
+        "Luke 1:39"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

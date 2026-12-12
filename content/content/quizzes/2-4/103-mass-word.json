@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who reads the Gospel at Mass?",
+      "choices": [
+        "A baby",
+        "Nobody",
+        "The priest or deacon"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Gospel is read by the deacon or priest.",
+      "refs": [
+        "GIRM 134"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before the Gospel, we stand up and sing…",
+      "choices": [
+        "Hush",
+        "Goodnight",
+        "Alleluia"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We sing Alleluia to greet Jesus in the Gospel.",
+      "refs": [
+        "GIRM 62"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When the Bible is read at Mass, God is…",
+      "choices": [
+        "Speaking to us",
+        "Asleep",
+        "Far away"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God speaks to us in the readings.",
+      "refs": [
+        "GIRM 55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Mass we listen with our ears and our…",
+      "choices": [
+        "Elbows",
+        "Hearts",
+        "Shoes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We listen to God’s Word with love.",
+      "refs": [
+        "Luke 8:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

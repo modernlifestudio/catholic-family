@@ -32,6 +32,56 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Some object that Mary called God her “Saviour”. How does Catholic teaching answer?",
+      "choices": [
+        "She was saved by being preserved from sin in view of Christ’s merits",
+        "She did not need saving",
+        "She was mistaken",
+        "It refers to Joseph"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Prevention is a higher form of redemption.",
+      "refs": [
+        "CCC 491",
+        "Luke 1:47"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Greek word in Luke 1:28 is translated “full of grace”?",
+      "choices": [
+        "Kyrie",
+        "Kecharitomene",
+        "Agape",
+        "Logos"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It suggests a lasting state of grace.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary is called the “New Eve” because…",
+      "choices": [
+        "She wrote Genesis",
+        "She said yes to God where Eve said no",
+        "She lived in Eden",
+        "She was first created"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The early Fathers drew this parallel.",
+      "refs": [
+        "CCC 494",
+        "Genesis 3:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

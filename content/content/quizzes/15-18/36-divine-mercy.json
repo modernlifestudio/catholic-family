@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "How does the Catechism describe the relationship between mercy and conversion?",
+      "choices": [
+        "Conversion earns mercy",
+        "They are unrelated",
+        "God’s mercy is received when we confess our sins and turn back",
+        "Mercy forces conversion"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We must admit our faults.",
+      "refs": [
+        "CCC 1847",
+        "1 John 1:8-9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "John Paul II’s 1980 encyclical on the mercy of God is called…",
+      "choices": [
+        "Ut Unum Sint",
+        "Dives in Misericordia",
+        "Centesimus Annus",
+        "Veritatis Splendor"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Rich in mercy” from Ephesians 2:4.",
+      "refs": [
+        "Ephesians 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Divine Mercy image show rays from Christ’s pierced side?",
+      "choices": [
+        "A sunrise",
+        "Lightning",
+        "They recall the blood and water from his side, signs of the sacraments",
+        "Artistic flair"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John testifies to blood and water.",
+      "refs": [
+        "John 19:34"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mercy is not the same as excusing evil because…",
+      "choices": [
+        "It pretends sin is fine",
+        "It ignores justice entirely",
+        "It only applies to minor faults",
+        "It forgives the sinner while calling sin by its name"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus told the woman: “Go, and sin no more.”",
+      "refs": [
+        "John 8:11"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the priest add a little water to the wine?",
+      "choices": [
+        "To dilute it",
+        "For taste",
+        "It is accidental",
+        "To signify our union with Christ’s divinity and his humanity"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "An ancient custom rich in symbolism.",
+      "refs": [
+        "GIRM 72",
+        "John 19:34"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The words of consecration are taken from…",
+      "choices": [
+        "A hymn",
+        "The Last Supper accounts in Scripture",
+        "A poem",
+        "A council"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They echo Jesus’ own words.",
+      "refs": [
+        "1 Corinthians 11:23-25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Justin Martyr (c. 155) described the Mass to which audience?",
+      "choices": [
+        "Children",
+        "Bishops only",
+        "The Roman emperor",
+        "A synagogue"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "His account shows the Mass’s ancient shape.",
+      "refs": [
+        "CCC 1345"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

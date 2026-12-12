@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who ran to the tomb with Peter?",
+      "choices": [
+        "Judas",
+        "Thomas",
+        "John, the beloved disciple"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Two disciples ran; John got there first.",
+      "refs": [
+        "John 20:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which two disciples met the risen Jesus on the road?",
+      "choices": [
+        "Matthew and Judas",
+        "Two disciples going to Emmaus",
+        "Peter and Andrew in a boat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They knew Jesus when he broke the bread.",
+      "refs": [
+        "Luke 24:30-31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The last day of the Easter Octave is…",
+      "choices": [
+        "Christmas",
+        "Divine Mercy Sunday",
+        "Pentecost"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Octave ends on the Second Sunday of Easter.",
+      "refs": [
+        "John 20:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who was the first to see the risen Jesus in John’s Gospel?",
+      "choices": [
+        "Herod",
+        "Mary Magdalene",
+        "Pilate"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus called her by name in the garden.",
+      "refs": [
+        "John 20:16"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

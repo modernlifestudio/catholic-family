@@ -33,6 +33,54 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "Matthew calls Joseph a “just man”, meaning he…",
+      "choices": [
+        "Was wealthy",
+        "Faithfully lived God’s law with mercy",
+        "Was a judge",
+        "Was strict only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He chose to protect Mary from shame.",
+      "refs": [
+        "Matthew 1:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which title, from the Litany of Saint Joseph, calls him protector against evil?",
+      "choices": [
+        "Terror of demons",
+        "King of kings",
+        "Light of the world",
+        "Morning star"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Joseph guarded the Holy Family.",
+      "refs": [
+        "Matthew 2:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In 1870 Pope Pius IX declared Joseph patron of the…",
+      "choices": [
+        "Holy Land",
+        "Workers only",
+        "Papal States",
+        "Universal Church"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Joseph guards Christ’s Body, the Church.",
+      "refs": [
+        "Matthew 1:24"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

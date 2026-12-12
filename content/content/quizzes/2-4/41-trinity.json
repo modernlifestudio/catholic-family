@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God the Father, God the Son, God the Holy Spirit: how many Persons is that?",
+      "choices": [
+        "One hundred",
+        "Three",
+        "Ten"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God is one God in three Persons: Father, Son and Holy Spirit.",
+      "refs": [
+        "CCC 233"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who is God the Son?",
+      "choices": [
+        "Jesus",
+        "A star",
+        "A shepherd boy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus is God the Son, who became a man for us.",
+      "refs": [
+        "John 3:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When do we say “Father, Son and Holy Spirit”?",
+      "choices": [
+        "When we make the Sign of the Cross",
+        "When we eat cake",
+        "When we sneeze"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We bless ourselves in the name of the Holy Trinity.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many Gods are there?",
+      "choices": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "There is only one God, who is Father, Son and Holy Spirit.",
+      "refs": [
+        "CCC 234"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

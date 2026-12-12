@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "When is the feast of the Guardian Angels?",
+      "choices": [
+        "29 September",
+        "1 November",
+        "25 March",
+        "2 October"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Church honours our guardian angels on 2 October.",
+      "refs": [
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Psalm says God “will give his angels charge of you to guard you”?",
+      "choices": [
+        "Psalm 23",
+        "Psalm 1",
+        "Psalm 150",
+        "Psalm 91"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Psalm 91 speaks of angels guarding us.",
+      "refs": [
+        "Psalm 91:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Angels are pure…",
+      "choices": [
+        "People who have died",
+        "Gods themselves",
+        "Stars",
+        "Spirits created by God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Angels are spiritual, personal creatures.",
+      "refs": [
+        "CCC 328"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

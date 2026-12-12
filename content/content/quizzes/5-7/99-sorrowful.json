@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What happened in the second Sorrowful Mystery?",
+      "choices": [
+        "Jesus rose",
+        "Jesus was born",
+        "Jesus was scourged"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus suffered whipping for us.",
+      "refs": [
+        "John 19:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who did Jesus give Mary to at the cross?",
+      "choices": [
+        "Peter",
+        "Thomas",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“Behold, your mother.”",
+      "refs": [
+        "John 19:26-27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Sorrowful Mystery is the last?",
+      "choices": [
+        "The Crucifixion",
+        "The Agony in the Garden",
+        "The Carrying of the Cross"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus died on the cross.",
+      "refs": [
+        "Luke 23:46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Garden Jesus prayed, “Not my will, but yours…”",
+      "choices": [
+        "Be quick",
+        "Be done",
+        "Be easy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus trusted the Father fully.",
+      "refs": [
+        "Luke 22:42"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which saint, a Polish Franciscan, gave his life for another prisoner at Auschwitz?",
+      "choices": [
+        "Saint Maximilian Kolbe",
+        "Saint John Bosco",
+        "Saint Damien",
+        "Saint Peter Claver"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He took the place of a father of a family.",
+      "refs": [
+        "John 15:13",
+        "CCC 2473"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Fortitude includes perseverance, which means…",
+      "choices": [
+        "Remaining steadfast in good over time",
+        "Starting many things",
+        "Never resting",
+        "Avoiding change"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“He who endures to the end will be saved.”",
+      "refs": [
+        "Matthew 24:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does fortitude differ in daily life from dramatic heroism?",
+      "choices": [
+        "It only matters in war",
+        "It needs public recognition",
+        "It is reckless",
+        "It often means quietly doing what is right despite fear or fatigue"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Small faithful acts build courage.",
+      "refs": [
+        "CCC 1808"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Paul says “when I am weak, then I am strong”. What does this teach about fortitude?",
+      "choices": [
+        "Christian courage relies on grace, not self-sufficiency",
+        "Weakness is good in itself",
+        "Strength is bad",
+        "Paul was confused"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God’s power is made perfect in weakness.",
+      "refs": [
+        "2 Corinthians 12:9-10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

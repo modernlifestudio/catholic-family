@@ -31,6 +31,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The feast of the Sacred Heart is on a…",
+      "choices": [
+        "Wednesday",
+        "Friday",
+        "Monday",
+        "Saturday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It falls on the Friday after the Second Sunday after Pentecost.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus asked for Holy Communion on the first Friday of how many months in a row?",
+      "choices": [
+        "Nine",
+        "Three",
+        "Twelve",
+        "Forty"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Nine First Fridays honour his Heart.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the cross, a soldier pierced Jesus’ side and out flowed…",
+      "choices": [
+        "Blood and water",
+        "Tears",
+        "Oil",
+        "Wine"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church sees the sacraments flowing from his heart.",
+      "refs": [
+        "John 19:34"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

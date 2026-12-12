@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "In Acts, how did the apostles give the Holy Spirit to new believers?",
+      "choices": [
+        "By laying on hands",
+        "By sprinkling ashes",
+        "By singing",
+        "By writing letters"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Confirmation continues this laying on of hands.",
+      "refs": [
+        "Acts 8:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Confirmation completes the grace of which sacrament?",
+      "choices": [
+        "Anointing",
+        "Holy Orders",
+        "Baptism",
+        "Marriage"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Confirmation perfects baptismal grace.",
+      "refs": [
+        "CCC 1285"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

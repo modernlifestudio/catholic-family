@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "On Easter Sunday Jesus…",
+      "choices": [
+        "Went on holiday",
+        "Fell asleep",
+        "Rose from the dead"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus rose to new life.",
+      "refs": [
+        "Luke 24:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Pentecost God sent the…",
+      "choices": [
+        "Snow",
+        "Holy Spirit",
+        "Rain"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit came on the apostles and Mary.",
+      "refs": [
+        "Acts 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God took Mary up into…",
+      "choices": [
+        "A boat",
+        "Heaven",
+        "A tree"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary was taken up into heaven.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In heaven Mary was crowned as…",
+      "choices": [
+        "Queen",
+        "Cook",
+        "Gardener"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary is Queen of heaven.",
+      "refs": [
+        "Revelation 12:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

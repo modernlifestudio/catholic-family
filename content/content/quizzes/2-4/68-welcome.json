@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "When we welcome a stranger, Jesus says we are welcoming…",
+      "choices": [
+        "Him",
+        "Nobody",
+        "A ghost"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “I was a stranger and you welcomed me.”",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A child at the park is alone. What can we say?",
+      "choices": [
+        "“Go away”",
+        "Nothing",
+        "“Do you want to play?”"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "A kind welcome makes someone feel loved.",
+      "refs": [
+        "Romans 15:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When visitors come to our home, we can…",
+      "choices": [
+        "Hide all day",
+        "Shut the door",
+        "Smile and say hello"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Welcoming guests is a way of loving like Jesus.",
+      "refs": [
+        "Hebrews 13:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who welcomed Jesus into his house after climbing a tree?",
+      "choices": [
+        "Goliath",
+        "Noah",
+        "Zacchaeus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Zacchaeus happily welcomed Jesus home.",
+      "refs": [
+        "Luke 19:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

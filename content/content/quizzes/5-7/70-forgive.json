@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Joseph forgave his brothers who had sold him as a…",
+      "choices": [
+        "King",
+        "Shepherd",
+        "Slave"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph forgave them and saved his family.",
+      "refs": [
+        "Genesis 50:20-21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said to forgive not seven times but…",
+      "choices": [
+        "Once",
+        "Seventy times seven",
+        "Twice"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our forgiveness should have no limit.",
+      "refs": [
+        "Matthew 18:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Forgiving someone means we…",
+      "choices": [
+        "Let go of getting even",
+        "Pretend it didn’t happen",
+        "Stay cross"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Forgiveness lets go of revenge.",
+      "refs": [
+        "Ephesians 4:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said to pray for those who…",
+      "choices": [
+        "Are far away",
+        "Hurt us",
+        "Like us only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus says love and pray even for enemies.",
+      "refs": [
+        "Matthew 5:44"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

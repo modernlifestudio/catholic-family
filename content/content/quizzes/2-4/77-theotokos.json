@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Mary’s Son Jesus is…",
+      "choices": [
+        "A shepherd",
+        "God",
+        "Only a baby"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary is the Mother of God because Jesus is God.",
+      "refs": [
+        "CCC 495"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who said to Mary, “Blessed are you among women”?",
+      "choices": [
+        "Elizabeth",
+        "Martha",
+        "Eve"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary’s cousin Elizabeth was filled with joy.",
+      "refs": [
+        "Luke 1:42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary is our mother too. She loves us…",
+      "choices": [
+        "Very much",
+        "A little",
+        "Not at all"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave us Mary to be our mother.",
+      "refs": [
+        "John 19:27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On 1 January we celebrate Mary, Mother of…",
+      "choices": [
+        "The sea",
+        "Winter",
+        "God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "New Year’s Day is the feast of Mary, Mother of God.",
+      "refs": [
+        "CCC 495"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

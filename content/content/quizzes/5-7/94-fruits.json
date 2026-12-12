@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "How many fruits of the Spirit does the Church traditionally list?",
+      "choices": [
+        "Three",
+        "Twelve",
+        "Seven"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church lists twelve fruits.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul lists the fruits of the Spirit in his letter to the…",
+      "choices": [
+        "Romans",
+        "Hebrews",
+        "Galatians"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "See Galatians chapter 5.",
+      "refs": [
+        "Galatians 5:22-23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Staying calm while waiting a long time shows the fruit of…",
+      "choices": [
+        "Patience",
+        "Envy",
+        "Anger"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Patience is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said a good tree produces…",
+      "choices": [
+        "No fruit",
+        "Good fruit",
+        "Bad fruit"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Good actions show a good heart.",
+      "refs": [
+        "Matthew 7:17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

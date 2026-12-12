@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why do Catholic churches traditionally face east (ad orientem) where possible?",
+      "choices": [
+        "Christ, the rising Sun, is expected to come from the east",
+        "For better light",
+        "For heating",
+        "By accident"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Orientation expresses eschatological hope.",
+      "refs": [
+        "Malachi 4:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why are church buildings dedicated or consecrated with chrism?",
+      "choices": [
+        "To protect from fire",
+        "For decoration",
+        "To mark boundaries",
+        "They become sacred places set apart for God’s worship"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The altar and walls are anointed in the rite of dedication.",
+      "refs": [
+        "1 Kings 8:27-30"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the credence table used for?",
+      "choices": [
+        "Hymn books",
+        "The Paschal candle",
+        "Holding vessels and items needed for Mass before and after use",
+        "Signing registers"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It sits near the altar.",
+      "refs": [
+        "GIRM 72"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Paul says Christians themselves are God’s temple. How does that relate to church buildings?",
+      "choices": [
+        "Buildings are visible signs of the living Church built from living stones",
+        "Buildings are unnecessary",
+        "Only buildings are holy",
+        "They contradict each other"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter speaks of living stones.",
+      "refs": [
+        "1 Corinthians 3:16",
+        "1 Peter 2:5"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

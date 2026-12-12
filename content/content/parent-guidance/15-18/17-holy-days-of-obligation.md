@@ -9,15 +9,35 @@ ccc_refs: ["2177","2042"]
 sources: ["Canon 1246; USCCB complementary norms; USCCB 2027 Calendar","Age-specific parent coaching; approved_draft"]
 review_status: "approved_draft"
 ---
+
 # Holy Days of Obligation (USA)
 
-For parents of Ages 15–18. The doctrine is the same at every age. The way you sit with them is not.
+*For parents of ages 15–18.* Older teenagers need to take responsibility for keeping holy days as adults, including when they are working or studying away from home.
 
-## Give them the sources
-Compare the general law with the local calendar before you argue about whether a day “counts.” When in doubt, go to Mass.
+## What the Church teaches
+The first precept of the Church asks Catholics to attend Mass on Sundays and on holy days of obligation, and to rest from work that gets in the way of worship (CCC 2042). Sunday and the holy days are at the heart of the Church’s life (CCC 2177, 2185). Holy days are great feasts in the liturgical year, which celebrates the whole mystery of Christ (CCC 1163).
 
-## When to stop talking
-Leave room for a real objection. Answer from the Church’s teaching, not from anxiety. If they ask for a priest, help them find one. It worked if they can name the Catechism numbers on this page and one choice they will make about Holy Days of Obligation (USA).
+In the United States the holy days of obligation are: Mary, Mother of God (1 January); the Ascension (in most dioceses moved to the following Sunday); the Assumption of Mary into heaven (15 August, CCC 966); All Saints (1 November); the Immaculate Conception (8 December, CCC 491); and Christmas (25 December). When 1 January, 15 August or 1 November fall on a Saturday or Monday, the obligation to attend Mass is lifted in the US. The Immaculate Conception and Christmas are always obligatory. Check your diocese’s calendar each year, and if you live outside the US, check your own bishops’ conference.
 
-## Stay inside the Church’s teaching
-The Catechism numbers on the shared article still govern this page: 2177, 2042. If a question goes past them, say so and ask a priest or catechist. This page does not replace them.
+## What to say
+- **On responsibility:** “Soon you’ll be keeping holy days on your own. Let’s make sure you know how to find Mass times.”
+- **On work:** “If you’re working on a holy day, look for an early or late Mass. Many cities have them.”
+- **On meaning:** “The holy days walk through the whole story of salvation. They’re worth knowing.”
+- **On the Assumption:** “The Assumption shows what God promises all of us: body and soul in glory.”
+
+## Habits for a busy week
+- Encourage them to use a Mass-times website or app.
+- Let them plan the family’s celebration for one feast.
+- Talk about the doctrines behind the Marian feasts.
+- Invite them to a holy day Mass with you.
+
+## Pitfalls to avoid
+- Treating them as children.
+- Not preparing them for life away from home.
+- Focusing only on rules.
+
+## This week
+This week, show your teenager how to find Mass times when travelling, studying or working. Ask them to plan the family’s celebration for the next feast. Talk about the doctrine behind the Assumption or the Immaculate Conception. Invite them to the next holy day Mass.
+
+## When a question goes further
+The Catechism paragraphs behind this page are CCC 2042, CCC 2177, CCC 2185, CCC 966, CCC 491, CCC 1163. If a question goes past them, it is fine to say “I don’t know yet. Let’s find out together,” and then ask your parish priest or catechist. This guide supports your judgement as a parent. It does not replace the Church’s teaching.

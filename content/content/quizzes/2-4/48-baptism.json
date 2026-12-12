@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is poured on our head at Baptism?",
+      "choices": [
+        "Juice",
+        "Water",
+        "Milk"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The priest or deacon pours water as he says the words of Baptism.",
+      "refs": [
+        "CCC 1213"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Baptism we become God’s…",
+      "choices": [
+        "Visitors",
+        "Children",
+        "Pets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Baptism makes us children of God.",
+      "refs": [
+        "Galatians 3:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we get lit at our Baptism?",
+      "choices": [
+        "A candle",
+        "A fire engine",
+        "A bonfire"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The candle shows Jesus’ light shining in us.",
+      "refs": [
+        "John 8:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Baptism we become part of the Church…",
+      "choices": [
+        "Football team",
+        "Shop",
+        "Family"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Baptism welcomes us into God’s family, the Church.",
+      "refs": [
+        "CCC 1213"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

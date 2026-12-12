@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "“Triduum” means how many days?",
+      "choices": [
+        "Three",
+        "Seven",
+        "Forty"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Triduum is Holy Thursday evening to Easter Sunday evening.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Good Friday we come forward to show love for the…",
+      "choices": [
+        "Altar bells",
+        "Candles",
+        "Cross"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We venerate the cross on Good Friday.",
+      "refs": [
+        "John 19:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Easter Vigil, what is blessed for Baptisms?",
+      "choices": [
+        "Flowers",
+        "Water",
+        "Bread"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "New Christians are baptised at the Vigil.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Is Mass celebrated on Good Friday?",
+      "choices": [
+        "No, it is the one day without Mass",
+        "Yes, three times",
+        "Only at midnight"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Good Friday has a special service, not Mass.",
+      "refs": [
+        "John 19:30"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

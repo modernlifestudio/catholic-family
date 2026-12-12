@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "When is the feast of Christ the King?",
+      "choices": [
+        "The last Sunday before Advent",
+        "Easter Sunday",
+        "New Year’s Day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It ends the Church’s year.",
+      "refs": [
+        "Revelation 19:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pilate asked Jesus, “Are you a king?” Jesus said his kingdom is not of…",
+      "choices": [
+        "The angels",
+        "This world",
+        "Heaven"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ kingdom is a kingdom of truth and love.",
+      "refs": [
+        "John 18:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What sign was put above Jesus on the cross?",
+      "choices": [
+        "Shepherd",
+        "King of the Jews",
+        "Great Teacher"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Pilate wrote “Jesus of Nazareth, King of the Jews”.",
+      "refs": [
+        "John 19:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Jesus our King want us to live?",
+      "choices": [
+        "Collecting gold",
+        "Loving and serving others",
+        "Being in charge of everyone"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus the King came to serve.",
+      "refs": [
+        "Mark 10:45"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

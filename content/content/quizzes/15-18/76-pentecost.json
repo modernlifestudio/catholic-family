@@ -22,6 +22,72 @@
       "difficulty": 3,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "What is “the age of the Church” that Pentecost begins?",
+      "choices": [
+        "The time when Christ acts through the sacraments and his Body until he returns",
+        "A new church building era",
+        "A political empire",
+        "The end of time"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit makes Christ present.",
+      "refs": [
+        "CCC 1084",
+        "CCC 731"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Old Testament prophet foresaw dry bones revived by God’s breath?",
+      "choices": [
+        "Ezekiel",
+        "Habakkuk",
+        "Hosea",
+        "Zechariah"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit brings new life.",
+      "refs": [
+        "Ezekiel 37:9-10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Romans 8, the Spirit testifies with our spirit that we are…",
+      "choices": [
+        "Prophets",
+        "Angels",
+        "Children of God",
+        "Servants"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We cry “Abba, Father.”",
+      "refs": [
+        "Romans 8:15-16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the Spirit described with images like wind, fire, water and dove?",
+      "choices": [
+        "They are random",
+        "They are pagan",
+        "Each conveys a different aspect of his life-giving work",
+        "They are literal"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Spirit is beyond any one image.",
+      "refs": [
+        "John 3:8",
+        "Acts 2:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

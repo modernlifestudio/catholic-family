@@ -22,6 +22,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Peter’s Pentecost sermon quotes which prophet about the Spirit poured out on all flesh?",
+      "choices": [
+        "Jonah",
+        "Amos",
+        "Malachi",
+        "Joel"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Peter announces that Joel’s prophecy is fulfilled.",
+      "refs": [
+        "Acts 2:16-17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pentecost completes which season?",
+      "choices": [
+        "Lent",
+        "Advent",
+        "Ordinary Time",
+        "Easter"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The fifty days of Easter close at Pentecost.",
+      "refs": [
+        "CCC 731"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After Pentecost the first Christians devoted themselves to the apostles’ teaching, fellowship, the breaking of bread and…",
+      "choices": [
+        "The prayers",
+        "Fishing",
+        "Trade",
+        "Politics"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "These four marks shape Christian life.",
+      "refs": [
+        "Acts 2:42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pentecost reveals the Holy Trinity fully because…",
+      "choices": [
+        "The Son returns",
+        "Angels appear",
+        "The Spirit is poured out as a divine Person",
+        "The Father becomes man"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "With Pentecost the Trinity is fully revealed.",
+      "refs": [
+        "CCC 732"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

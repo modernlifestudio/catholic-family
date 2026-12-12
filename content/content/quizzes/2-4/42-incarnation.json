@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who was the mother of baby Jesus?",
+      "choices": [
+        "Mary",
+        "Sarah",
+        "Martha"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God chose Mary to be the mother of his Son.",
+      "refs": [
+        "Luke 1:31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where did Mary lay baby Jesus?",
+      "choices": [
+        "In a boat",
+        "In a tree",
+        "In a manger"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary laid Jesus in a manger because there was no room at the inn.",
+      "refs": [
+        "Luke 2:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus is God who came to be…",
+      "choices": [
+        "With us",
+        "Far away",
+        "Hidden for ever"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus is called Emmanuel, which means “God with us”.",
+      "refs": [
+        "Matthew 1:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who told Mary she would have baby Jesus?",
+      "choices": [
+        "A shepherd",
+        "A king",
+        "The angel Gabriel"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God sent the angel Gabriel with the good news.",
+      "refs": [
+        "Luke 1:26-27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

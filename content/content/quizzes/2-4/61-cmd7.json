@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "If we take a friend’s sweet without asking, we should…",
+      "choices": [
+        "Give it back and say sorry",
+        "Eat it quickly",
+        "Hide it"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Giving back what is not ours is what God asks.",
+      "refs": [
+        "Luke 19:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before we borrow something, we…",
+      "choices": [
+        "Ask first",
+        "Just grab it",
+        "Hide it"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Asking first shows respect for other people’s things.",
+      "refs": [
+        "Exodus 20:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God wants us to look after things that…",
+      "choices": [
+        "Belong to others",
+        "Are broken",
+        "We don’t like"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We take care of other people’s things.",
+      "refs": [
+        "CCC 2409"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Sharing what we have makes God…",
+      "choices": [
+        "Sad",
+        "Cross",
+        "Happy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God loves a cheerful giver.",
+      "refs": [
+        "2 Corinthians 9:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

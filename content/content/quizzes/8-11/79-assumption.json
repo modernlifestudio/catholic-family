@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which Glorious Mystery comes right after Pentecost?",
+      "choices": [
+        "The Ascension",
+        "The Resurrection",
+        "The Assumption",
+        "The Coronation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It is the fourth Glorious Mystery.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Revelation 12 a woman is seen clothed with the…",
+      "choices": [
+        "Clouds",
+        "Rainbow",
+        "Sun",
+        "Stars only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church sees Mary in this woman.",
+      "refs": [
+        "Revelation 12:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

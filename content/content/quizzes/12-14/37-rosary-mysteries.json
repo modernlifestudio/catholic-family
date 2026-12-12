@@ -21,6 +21,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which apostolic letter added the Luminous Mysteries?",
+      "choices": [
+        "Laudato Si’",
+        "Evangelii Gaudium",
+        "Humanae Vitae",
+        "Rosarium Virginis Mariae"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "John Paul II wrote it in 2002.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On which day are the Luminous Mysteries usually prayed?",
+      "choices": [
+        "Friday",
+        "Saturday",
+        "Thursday",
+        "Monday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Thursday recalls the Last Supper.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Rosary is Christ-centred because each mystery…",
+      "choices": [
+        "Lists Mary’s titles",
+        "Avoids Scripture",
+        "Ends with a hymn",
+        "Contemplates an event in Christ’s life with Mary"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We look at Christ through Mary’s eyes.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The great Marian victory at Lepanto in 1571 led to which feast on 7 October?",
+      "choices": [
+        "Candlemas",
+        "Our Lady of the Rosary",
+        "Our Lady of Lourdes",
+        "The Visitation"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Pope Pius V credited the Rosary prayed across Christendom.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

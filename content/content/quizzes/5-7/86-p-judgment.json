@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The particular judgment happens…",
+      "choices": [
+        "Right after each person dies",
+        "Every birthday",
+        "Never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Each soul meets Christ at death.",
+      "refs": [
+        "CCC 1022"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Matthew 25, the king asks whether we fed the hungry and…",
+      "choices": [
+        "Had money",
+        "Welcomed strangers",
+        "Won races"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We will be judged on love.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint John of the Cross said we will be judged on…",
+      "choices": [
+        "Our marks",
+        "Love",
+        "Our looks"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At the end, love is what counts.",
+      "refs": [
+        "CCC 1022"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sacrament helps us be ready to meet Jesus if we sin?",
+      "choices": [
+        "Marriage",
+        "Holy Orders",
+        "Confession"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Confession restores us to God’s friendship.",
+      "refs": [
+        "CCC 1423"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

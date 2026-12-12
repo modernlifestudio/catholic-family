@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The response between the readings is the…",
+      "choices": [
+        "Creed",
+        "Hymn",
+        "Responsorial Psalm",
+        "Gloria"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We answer God’s Word with a psalm.",
+      "refs": [
+        "GIRM 55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do we sign our forehead, lips and heart before the Gospel?",
+      "choices": [
+        "For luck",
+        "Out of habit only",
+        "To wipe our face",
+        "To ask that God’s Word be in our minds, on our lips and in our hearts"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It is a prayer without words.",
+      "refs": [
+        "GIRM 134"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

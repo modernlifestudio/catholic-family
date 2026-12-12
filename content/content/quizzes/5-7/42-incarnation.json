@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Incarnation means God’s Son became…",
+      "choices": [
+        "An angel",
+        "A star",
+        "A man"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Son of God took flesh and became man.",
+      "refs": [
+        "John 1:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the name Emmanuel mean?",
+      "choices": [
+        "Little lamb",
+        "God with us",
+        "King of kings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is Emmanuel, God with us.",
+      "refs": [
+        "Matthew 1:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who were the first visitors to baby Jesus, told by angels?",
+      "choices": [
+        "Fishermen",
+        "Shepherds",
+        "Soldiers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Angels told shepherds the good news.",
+      "refs": [
+        "Luke 2:15-16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When Gabriel visited Mary, she said yes. We call that day the…",
+      "choices": [
+        "Annunciation",
+        "Ascension",
+        "Assumption"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Annunciation is when God’s Son was conceived in Mary.",
+      "refs": [
+        "Luke 1:38"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

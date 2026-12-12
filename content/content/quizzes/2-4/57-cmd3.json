@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Where do we go on Sunday to praise God?",
+      "choices": [
+        "Bed all day",
+        "Mass",
+        "The dentist"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Sunday is the day we go to Mass with our church family.",
+      "refs": [
+        "CCC 2177"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God rested on the seventh day. Sunday can be a day to…",
+      "choices": [
+        "Be grumpy",
+        "Rest and be together",
+        "Work all day"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Sunday is a day of rest and family time.",
+      "refs": [
+        "Genesis 2:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus rose from the dead on which day?",
+      "choices": [
+        "Sunday",
+        "Tuesday",
+        "Friday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus rose on Sunday, so it is the Lord’s Day.",
+      "refs": [
+        "Mark 16:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Sunday we can thank God for…",
+      "choices": [
+        "Nothing",
+        "Only toys",
+        "Our family"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sunday is a happy day to thank God for all he gives.",
+      "refs": [
+        "CCC 2184"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

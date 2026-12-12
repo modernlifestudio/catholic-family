@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Revealing someone’s faults to others without good reason is called…",
+      "choices": [
+        "Prudence",
+        "Detraction",
+        "Praise",
+        "Discretion"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Even true things can harm a reputation unjustly.",
+      "refs": [
+        "CCC 2477"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who is called “the father of lies” in John’s Gospel?",
+      "choices": [
+        "Pilate",
+        "Judas",
+        "Herod",
+        "The devil"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus says the devil is a liar from the beginning.",
+      "refs": [
+        "John 8:44"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

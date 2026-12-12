@@ -65,8 +65,11 @@ function BlockView({ block }: { block: MdBlock }) {
   return <Inline text={block.text} />;
 }
 
-export function Markdown({ markdown, teaser }: { markdown: string; teaser?: boolean }) {
-  const blocks = parseMarkdown(markdown).filter((block) => block.type !== 'rule' || !teaser);
+/** hideTitle drops a leading "# Title" because the screen header already shows the title. */
+export function Markdown({ markdown, teaser, hideTitle }: { markdown: string; teaser?: boolean; hideTitle?: boolean }) {
+  const parsed = parseMarkdown(markdown);
+  const titled = hideTitle && parsed[0]?.type === 'heading' && parsed[0].level === 1 ? parsed.slice(1) : parsed;
+  const blocks = titled.filter((block) => block.type !== 'rule' || !teaser);
   const visible = teaser ? blocks.filter((block) => block.type !== 'rule').slice(0, 2) : blocks;
   if (!visible.length) return null;
   return (

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The bread and wine are put on the…",
+      "choices": [
+        "Altar",
+        "Floor",
+        "Swing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The gifts are placed on the altar.",
+      "refs": [
+        "GIRM 72"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the special moment the bread becomes…",
+      "choices": [
+        "Jesus’ Body",
+        "Toast",
+        "A biscuit"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The bread becomes the Body of Christ.",
+      "refs": [
+        "CCC 1374"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we receive Communion, we say…",
+      "choices": [
+        "Amen",
+        "Yuck",
+        "Hello"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Amen means “Yes, I believe it is Jesus.”",
+      "refs": [
+        "CCC 1348"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before Communion, we share a sign of…",
+      "choices": [
+        "Peace",
+        "Anger",
+        "Silliness"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We wish peace to those near us.",
+      "refs": [
+        "GIRM 82"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

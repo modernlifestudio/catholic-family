@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is the first word of Mark’s Gospel story about Jesus?",
+      "choices": [
+        "Beginning",
+        "Goodbye",
+        "Once"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“The beginning of the gospel of Jesus Christ.”",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Four friends lowered a man through the roof. Why?",
+      "choices": [
+        "So Jesus could heal him",
+        "To play a trick",
+        "To fix the roof"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Their faith brought the man to Jesus.",
+      "refs": [
+        "Mark 2:4-5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mark’s Gospel is one of how many Gospels?",
+      "choices": [
+        "Twelve",
+        "Four",
+        "Two"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Matthew, Mark, Luke and John.",
+      "refs": [
+        "CCC 126"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mark’s Gospel is the shortest. It ends with Jesus…",
+      "choices": [
+        "Asleep in a boat",
+        "Building a house",
+        "Risen from the dead"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mark tells of the empty tomb and the risen Lord.",
+      "refs": [
+        "Mark 16:6"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

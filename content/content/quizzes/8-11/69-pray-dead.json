@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What is an indulgence?",
+      "choices": [
+        "A type of candle",
+        "A removal of temporal punishment due to forgiven sin",
+        "Permission to sin",
+        "A payment to enter heaven"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Indulgences can be offered for the dead.",
+      "refs": [
+        "CCC 1032"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At a funeral Mass, the Easter candle reminds us of…",
+      "choices": [
+        "Christmas",
+        "Christ’s Resurrection",
+        "A birthday",
+        "The Advent wreath"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We hope the deceased will share Christ’s victory.",
+      "refs": [
+        "John 11:25"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus is a king who…",
+      "choices": [
+        "Wants gold",
+        "Loves and serves us",
+        "Is bossy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus came to serve and to give his life for us.",
+      "refs": [
+        "Mark 10:45"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does a king often wear on his head?",
+      "choices": [
+        "A crown",
+        "A sock",
+        "A bucket"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We picture Jesus with a crown because he is King of all.",
+      "refs": [
+        "Revelation 19:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus rode into Jerusalem on a little…",
+      "choices": [
+        "Car",
+        "Elephant",
+        "Donkey"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus, our gentle King, rode on a donkey.",
+      "refs": [
+        "Matthew 21:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus’ kingdom is full of…",
+      "choices": [
+        "Fighting",
+        "Shouting",
+        "Love and peace"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ kingdom is a kingdom of love, peace and joy.",
+      "refs": [
+        "Romans 14:17"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

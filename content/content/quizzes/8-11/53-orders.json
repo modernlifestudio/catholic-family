@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Deacons are ordained mainly for…",
+      "choices": [
+        "Singing only",
+        "Service",
+        "Ruling",
+        "Fighting"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Deacon comes from the Greek for servant.",
+      "refs": [
+        "Acts 6:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Holy Orders leaves a permanent spiritual…",
+      "choices": [
+        "Tattoo",
+        "Medal",
+        "Character",
+        "Scar"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Like Baptism, it cannot be repeated.",
+      "refs": [
+        "Hebrews 7:17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

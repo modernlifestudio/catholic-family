@@ -32,6 +32,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Forgiving someone does not always mean…",
+      "choices": [
+        "Praying for them",
+        "Wishing them well",
+        "Trusting them again immediately or ignoring justice",
+        "Letting go of revenge"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Forgiveness and reconciliation are related but distinct.",
+      "refs": [
+        "Romans 12:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which modern saint forgave the man who attacked her?",
+      "choices": [
+        "Saint Bernadette",
+        "Saint Rose of Lima",
+        "Saint Maria Goretti",
+        "Saint Thérèse"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Her attacker later repented and attended her canonisation.",
+      "refs": [
+        "Luke 23:34"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism says it is not in our power not to feel offence, but the heart that offers itself to the Holy Spirit can…",
+      "choices": [
+        "Forget everything",
+        "Avoid all pain",
+        "Never feel anger",
+        "Turn injury into compassion"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Forgiveness is possible with grace.",
+      "refs": [
+        "CCC 2843",
+        "CCC 2840"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

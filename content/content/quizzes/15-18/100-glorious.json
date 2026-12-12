@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is the Resurrection more than resuscitation?",
+      "choices": [
+        "He just woke up",
+        "It was a vision",
+        "It was a ghost",
+        "Christ rose to a glorified, transformed body that will never die"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Lazarus would die again; Christ will not.",
+      "refs": [
+        "1 Corinthians 15:20",
+        "Romans 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pentecost as a Glorious Mystery reveals…",
+      "choices": [
+        "The Church empowered by the Spirit for mission",
+        "The end of the apostles",
+        "A new law code",
+        "The Ascension"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit continues Christ’s work.",
+      "refs": [
+        "Acts 2:4",
+        "CCC 731"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Coronation of Mary reflects which promise to all the faithful?",
+      "choices": [
+        "Earthly power",
+        "Royalty by birth",
+        "Wealth",
+        "The crown of life for those who remain faithful"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We too are promised glory.",
+      "refs": [
+        "Revelation 2:10",
+        "2 Timothy 4:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why are the Glorious Mysteries prayed on Wednesdays and Sundays?",
+      "choices": [
+        "They are prayed daily only",
+        "Sunday is the day of Resurrection; tradition pairs Wednesday too",
+        "Random choice",
+        "Because of a council"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The weekly pattern follows John Paul II’s suggestion.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

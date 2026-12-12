@@ -12,6 +12,19 @@ review_status: approved_draft
 
 # God Calls Abraham
 
-God called Abraham to leave home and trust Him. Abraham believed God's promise of a big family and blessing for the world.
+Abraham and his wife Sarah lived in a tent with lots of sheep and goats. Baa, baa! Maa, maa!
 
-**Pray:** Thank You, God, for loving us. Amen.
+One day God spoke to Abraham. "Pack up your things. Go to a new land that I will show you." Abraham did not know where he was going, but he trusted God. So off they went, walk, walk, walk, with all their animals, over the dusty hills.
+
+Abraham and Sarah wished for a baby, but they were very old. One night God said, "Abraham, come outside. Look up!" Abraham looked up at the dark sky. Twinkle, twinkle, twinkle! So many stars, too many to count.
+
+"Your family will be as big as all those stars," said God.
+
+Abraham smiled. He believed God. And guess what? Sarah had a baby boy called Isaac! Abraham's family grew and grew, more than all the twinkly stars. God always keeps His promises.
+
+## Wonder together
+
+- I wonder how many stars Abraham could see. Can you try counting on your fingers?
+- Tonight, let's look out the window for a star and say thank You to God.
+
+**Pray:** Dear God, help me trust You, like Abraham. Amen.

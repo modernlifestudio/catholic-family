@@ -213,6 +213,56 @@ export function massOrderIsCorrect(items: string[]): boolean {
   return items.every((item, index) => item === MASS_PARTS[index]);
 }
 
+
+/** The Mass step by step, in the Roman Rite's order. Names and descriptions are our own words, not Missal text. */
+export type MassStep = { step: string; part: string; what: string };
+export const MASS_STEPS: MassStep[] = [
+  { step: 'Entrance procession', part: 'Introductory Rites', what: 'The priest and servers come to the altar while everyone sings. The priest kisses the altar.' },
+  { step: 'Sign of the Cross and greeting', part: 'Introductory Rites', what: 'We begin in the name of the Trinity, and the priest greets the people gathered.' },
+  { step: 'Penitential Act', part: 'Introductory Rites', what: 'We remember our sins together and ask for God’s mercy before we listen to him.' },
+  { step: 'Gloria', part: 'Introductory Rites', what: 'An ancient hymn of praise, sung on Sundays and feasts, but not in Advent or Lent.' },
+  { step: 'Collect', part: 'Introductory Rites', what: 'The priest gathers everyone’s silent prayers into one prayer for the day.' },
+  { step: 'First Reading', part: 'Liturgy of the Word', what: 'Usually from the Old Testament. It often links to the Gospel of the day.' },
+  { step: 'Responsorial Psalm', part: 'Liturgy of the Word', what: 'A psalm sung or said, with a short response that everyone repeats.' },
+  { step: 'Second Reading', part: 'Liturgy of the Word', what: 'On Sundays and solemnities, usually from a letter of an apostle.' },
+  { step: 'Gospel Acclamation', part: 'Liturgy of the Word', what: 'We stand and sing Alleluia (another acclamation in Lent) to welcome the Gospel.' },
+  { step: 'Gospel', part: 'Liturgy of the Word', what: 'A priest or deacon reads the words and deeds of Jesus. We trace small crosses on forehead, lips and heart.' },
+  { step: 'Homily', part: 'Liturgy of the Word', what: 'The priest or deacon explains the readings and how to live them this week.' },
+  { step: 'Profession of Faith', part: 'Liturgy of the Word', what: 'On Sundays and solemnities we say the Creed together: what the whole Church believes.' },
+  { step: 'Universal Prayer', part: 'Liturgy of the Word', what: 'We pray for the Church, the world, people in need and our own parish.' },
+  { step: 'Preparation of the gifts', part: 'Liturgy of the Eucharist', what: 'Bread and wine are brought to the altar, and the collection is taken.' },
+  { step: 'Prayer over the Offerings', part: 'Liturgy of the Eucharist', what: 'The priest asks God to accept the gifts and our own lives with them.' },
+  { step: 'Eucharistic Prayer', part: 'Liturgy of the Eucharist', what: 'The great prayer of thanks. At the consecration the bread and wine become the Body and Blood of Christ. It ends with the Great Amen.' },
+  { step: 'The Lord’s Prayer', part: 'Liturgy of the Eucharist', what: 'We pray the Our Father together, the prayer Jesus taught.' },
+  { step: 'Sign of Peace', part: 'Liturgy of the Eucharist', what: 'We offer one another a sign of Christ’s peace before Communion.' },
+  { step: 'Breaking of the Bread', part: 'Liturgy of the Eucharist', what: 'The priest breaks the Host while we sing the Lamb of God.' },
+  { step: 'Communion', part: 'Liturgy of the Eucharist', what: 'We receive Jesus, or come forward for a blessing, then pray quietly.' },
+  { step: 'Prayer after Communion', part: 'Liturgy of the Eucharist', what: 'The priest prays that Communion will bear fruit in our lives.' },
+  { step: 'Final blessing', part: 'Concluding Rites', what: 'The priest blesses everyone in the name of the Trinity.' },
+  { step: 'Dismissal', part: 'Concluding Rites', what: 'We are sent out to live the Mass at home, school and work.' },
+];
+
+/** How many steps a detailed round asks a child to order. Calm: no timer, no score. */
+export function massStepCount(age: AgeBand): number {
+  return { '2-4': 3, '5-7': 4, '8-11': 5, '12-14': 6, '15-18': 7 }[age];
+}
+
+/** A run of consecutive Mass steps, shuffled. Each round starts somewhere new, so the whole Mass gets covered over a session. */
+export function massStepRound(age: AgeBand, rng: Rng, start?: number): MassStep[] {
+  const count = massStepCount(age);
+  const max = MASS_STEPS.length - count;
+  const from = start === undefined ? Math.floor(rng() * (max + 1)) : Math.max(0, Math.min(max, start));
+  const run = MASS_STEPS.slice(from, from + count);
+  let mixed = shuffle(run, rng);
+  for (let tries = 0; tries < 5 && mixed.every((s, i) => s === run[i]); tries++) mixed = shuffle(run, rng);
+  return mixed;
+}
+
+export function massStepsInOrder(items: MassStep[]): boolean {
+  const idx = items.map((s) => MASS_STEPS.indexOf(s));
+  return idx.every((n, i) => n >= 0 && (i === 0 || n === idx[i - 1] + 1));
+}
+
 export type VirtueChoice = { label: string; fit: boolean };
 
 export type VirtueScene = {

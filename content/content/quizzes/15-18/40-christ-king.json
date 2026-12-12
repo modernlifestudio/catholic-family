@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What did Pius XI see as the root cause of conflict in his age that the feast of Christ the King addressed?",
+      "choices": [
+        "Economic growth",
+        "Societies pushing Christ out of public life",
+        "Too many feasts",
+        "Low church attendance only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He wrote in the aftermath of World War I.",
+      "refs": [
+        "Revelation 19:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Christ’s kingship relate to religious freedom?",
+      "choices": [
+        "Christ’s reign is proposed in truth and love, never by coercion",
+        "The Church must impose faith by law",
+        "Kingship denies freedom",
+        "Freedom is irrelevant"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith must be free to be genuine.",
+      "refs": [
+        "John 18:37"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Philippians 2 describes Christ’s exaltation following his…",
+      "choices": [
+        "Royal birth",
+        "Self-emptying obedience to death on a cross",
+        "Military conquest",
+        "Political election"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Humility is the path to glory.",
+      "refs": [
+        "Philippians 2:8-9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Christian’s participation in Christ’s kingly office is lived by…",
+      "choices": [
+        "Dominating others",
+        "Seeking political power",
+        "Wealth",
+        "Self-mastery and service to others"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "To serve is to reign.",
+      "refs": [
+        "1 Peter 2:9",
+        "Mark 10:43-44"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

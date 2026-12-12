@@ -21,6 +21,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Must Catholics believe in the Fatima apparitions?",
+      "choices": [
+        "Only priests",
+        "No, approved private revelations are worthy of belief but not required",
+        "Yes, like the Creed",
+        "Only Portuguese Catholics"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They help us live Revelation, not add to it.",
+      "refs": [
+        "CCC 67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Fatima message particularly emphasised…",
+      "choices": [
+        "Predicting lottery numbers",
+        "Leaving the Church",
+        "Prayer, penance and conversion",
+        "New doctrines"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary echoed Jesus’ call to repent and believe.",
+      "refs": [
+        "Mark 1:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Pope consecrated the world to the Immaculate Heart in 1984?",
+      "choices": [
+        "Saint John Paul II",
+        "Pius X",
+        "Paul VI",
+        "John XXIII"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He did so in union with the world’s bishops.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope John Paul II credited Our Lady of Fatima with saving his life after an assassination attempt on which feast day?",
+      "choices": [
+        "25 December",
+        "15 August",
+        "8 December",
+        "13 May, Our Lady of Fatima"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He was shot on 13 May 1981.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

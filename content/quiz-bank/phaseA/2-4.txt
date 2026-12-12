@@ -118,3 +118,299 @@
 30-fruits-spirit|Waiting nicely without fussing is called…|Patience;;Pushing;;Pouting|Patience is a fruit of the Spirit.|Galatians 5:22
 30-fruits-spirit|Being calm and making friends again is…|Peace;;Fighting;;Shouting|Peace is a fruit of the Spirit.|Galatians 5:22
 30-fruits-spirit|Being gentle with a baby or a pet shows…|Gentleness;;Roughness;;Rudeness|Gentleness is a fruit of the Spirit.|Galatians 5:23
+31-corporal-mercy|Someone is hungry. What can we give them?|Some food;;A stone;;Nothing at all|Jesus says when we feed hungry people, we feed him.|Matthew 25:35
+31-corporal-mercy|A friend is thirsty after playing. What can we do?|Bring them a drink of water;;Hide the cup;;Run away|Giving a drink is a kind work of mercy Jesus loves.|Matthew 25:35
+31-corporal-mercy|Some children have no warm coat. What can we do?|Give clothes we have grown out of;;Laugh at them;;Keep every coat|Jesus says, “I was naked and you clothed me.”|Matthew 25:36
+31-corporal-mercy|When we help people who need food or care, who are we really helping?|Jesus;;A robot;;Nobody|Jesus says whatever we do for others, we do for him.|Matthew 25:40
+32-spiritual-mercy|Your friend does something unkind and says sorry. What can you say?|“I forgive you”;;“Go away”;;“I’m telling”|Forgiving is a work of mercy for the heart.|Colossians 3:13
+32-spiritual-mercy|What can we do for our family every night?|Pray for them;;Forget them;;Shout at them|Praying for others is a gift we can give every day.|1 Timothy 2:1
+32-spiritual-mercy|A little one is scared of the dark. What can we do?|Comfort them with a cuddle;;Scare them more;;Turn away|Comforting someone who is sad or scared is mercy.|2 Corinthians 1:4
+32-spiritual-mercy|Someone bumps into us by accident. What can we be?|Patient and gentle;;Cross and grumpy;;Rough|Being patient with others is a kind work of mercy.|Ephesians 4:2
+33-joseph-worker|What was Joseph’s job?|A carpenter who made things from wood;;A pilot;;A king|Joseph worked with wood, and Jesus was called the carpenter’s son.|Matthew 13:55
+33-joseph-worker|Who worked beside Joseph in the workshop?|Jesus;;A lion;;A pirate|Jesus grew up helping Joseph in Nazareth.|Mark 6:3
+33-joseph-worker|How can we help at home like Jesus helped Joseph?|Tidy our toys;;Make more mess;;Hide from jobs|We can help our family with little jobs, just like Jesus did.|Luke 2:51
+33-joseph-worker|What tool might Joseph have used?|A hammer;;A spoon;;A crayon|A carpenter uses tools like hammers and saws.|Matthew 13:55
+34-fatima|Who came to visit three children at Fatima?|Mary, Jesus’ mother;;A dragon;;A clown|Mary appeared to Lucia, Francisco and Jacinta at Fatima.|CCC 67
+34-fatima|What were the Fatima children looking after when Mary came?|Sheep;;Cars;;Rockets|Lucia, Francisco and Jacinta were shepherds caring for sheep.|CCC 67
+34-fatima|Mary asked the children to pray for…|Peace in the world;;More toys;;Sunny days only|Mary asked for prayers for peace and for people to come back to God.|CCC 67
+34-fatima|What prayer beads did Mary ask us to pray at Fatima?|The Rosary;;A skipping rope;;A necklace of sweets|Mary asked the children to pray the Rosary every day.|CCC 971
+35-sacred-heart|Whose heart do we call the Sacred Heart?|Jesus’ heart;;A teddy’s heart;;A paper heart|The Sacred Heart is the heart of Jesus, full of love.|CCC 478
+35-sacred-heart|Jesus’ heart is full of…|Love for everyone;;Grumpiness;;Nothing|Jesus loves each one of us with his whole heart.|CCC 478
+35-sacred-heart|Jesus said, “Come to me and I will give you…”|Rest;;Homework;;A fright|Jesus says, “Come to me… and I will give you rest.”|Matthew 11:28
+35-sacred-heart|Jesus’ heart is gentle and…|Humble;;Bossy;;Noisy|Jesus says, “I am gentle and humble in heart.”|Matthew 11:29
+36-divine-mercy|What little prayer can we say to Jesus?|“Jesus, I trust in you”;;“Jesus, go away”;;“I don’t need you”|This short prayer tells Jesus we believe in his love.|Psalm 56:3
+36-divine-mercy|When we say sorry to God, what does he do?|Forgives us;;Stops loving us;;Laughs|God is full of mercy and always forgives a sorry heart.|1 John 1:9
+36-divine-mercy|God’s love goes on for…|Ever and ever;;One day;;One minute|“His mercy endures for ever.”|Psalm 136:1
+36-divine-mercy|In the Divine Mercy picture, what comes from Jesus’ heart?|Rays of light;;Bubbles;;Balloons|The red and pale rays remind us of Jesus’ great love and mercy.|John 19:34
+37-rosary-mysteries|What do our fingers move along as we pray the Rosary?|Beads;;A ball;;A spoon|We move along the beads as we pray each prayer.|CCC 971
+37-rosary-mysteries|Which prayer do we say most on the Rosary?|The Hail Mary;;Happy Birthday;;A nursery rhyme|We say the Hail Mary on each small bead.|Luke 1:28
+37-rosary-mysteries|A happy story we think about on the Rosary is…|Baby Jesus being born;;A trip to the shops;;A cartoon|The Joyful Mysteries remember Jesus’ birth.|Luke 2:7
+37-rosary-mysteries|Who prays the Rosary with us like a mother?|Mary;;A dinosaur;;A pirate|Mary helps us know and love her Son Jesus.|CCC 971
+38-mark-gospel|Mark tells how Jesus calmed a storm. What did Jesus say?|“Be still!”;;“Get louder!”;;“Go faster!”|Jesus told the wind and waves, “Peace! Be still!”|Mark 4:39
+38-mark-gospel|What did Jesus do for the children who came to him?|Hugged and blessed them;;Sent them away;;Told them off|Jesus took the children in his arms and blessed them.|Mark 10:16
+38-mark-gospel|Jesus told a man who could not walk to…|Get up and walk;;Stay in bed;;Go to sleep|Jesus healed the man, and he picked up his mat and walked.|Mark 2:11
+38-mark-gospel|Mark’s book about Jesus is called a…|Gospel;;Comic;;Menu|Gospel means “good news” about Jesus.|Mark 1:1
+39-pentecost-color|Who came to the friends of Jesus at Pentecost?|The Holy Spirit;;A storm cloud;;A giant|Jesus sent the Holy Spirit to help his friends.|Acts 2:4
+39-pentecost-color|At Pentecost there was a sound like a big…|Wind;;Drum;;Cow|The Holy Spirit came with a sound like a rushing wind.|Acts 2:2
+39-pentecost-color|After the Holy Spirit came, the friends of Jesus were…|Brave and full of joy;;Sleepy;;Hiding|The Spirit made them brave to tell everyone about Jesus.|Acts 2:4
+39-pentecost-color|Pentecost is sometimes called the Church’s…|Birthday;;Bedtime;;Bath day|At Pentecost the Church began to share the Good News with everyone.|CCC 731
+40-christ-king|Jesus is a king who…|Loves and serves us;;Is bossy;;Wants gold|Jesus came to serve and to give his life for us.|Mark 10:45
+40-christ-king|What does a king often wear on his head?|A crown;;A sock;;A bucket|We picture Jesus with a crown because he is King of all.|Revelation 19:16
+40-christ-king|Jesus rode into Jerusalem on a little…|Donkey;;Car;;Elephant|Jesus, our gentle King, rode on a donkey.|Matthew 21:5
+40-christ-king|Jesus’ kingdom is full of…|Love and peace;;Fighting;;Shouting|Jesus’ kingdom is a kingdom of love, peace and joy.|Romans 14:17
+41-trinity|God the Father, God the Son, God the Holy Spirit: how many Persons is that?|Three;;Ten;;One hundred|God is one God in three Persons: Father, Son and Holy Spirit.|CCC 233
+41-trinity|Who is God the Son?|Jesus;;A star;;A shepherd boy|Jesus is God the Son, who became a man for us.|John 3:16
+41-trinity|When do we say “Father, Son and Holy Spirit”?|When we make the Sign of the Cross;;When we eat cake;;When we sneeze|We bless ourselves in the name of the Holy Trinity.|Matthew 28:19
+41-trinity|How many Gods are there?|One;;Two;;Three|There is only one God, who is Father, Son and Holy Spirit.|CCC 234
+42-incarnation|Who was the mother of baby Jesus?|Mary;;Sarah;;Martha|God chose Mary to be the mother of his Son.|Luke 1:31
+42-incarnation|Where did Mary lay baby Jesus?|In a manger;;In a boat;;In a tree|Mary laid Jesus in a manger because there was no room at the inn.|Luke 2:7
+42-incarnation|Jesus is God who came to be…|With us;;Far away;;Hidden for ever|Jesus is called Emmanuel, which means “God with us”.|Matthew 1:23
+42-incarnation|Who told Mary she would have baby Jesus?|The angel Gabriel;;A shepherd;;A king|God sent the angel Gabriel with the good news.|Luke 1:26-27
+43-paschal|On Easter Sunday, Jesus…|Rose from the dead;;Went to sleep;;Went fishing|Jesus is alive! He rose on Easter Sunday.|Matthew 28:6
+43-paschal|Jesus gave his life on the…|Cross;;Swing;;Boat|Jesus died on the cross because he loves us.|John 19:30
+43-paschal|On Easter morning, what did the women find at Jesus’ tomb?|The stone rolled away and the tomb empty;;A party;;A sleeping lion|The women came early and found that Jesus was not there: he is risen!|Luke 24:2-3
+43-paschal|At Easter we sing a happy word. What is it?|Alleluia;;Goodbye;;Oops|Alleluia means “Praise God!” because Jesus is alive.|Psalm 150:1
+44-church-one|How many Churches did Jesus start?|One;;Five;;None|Jesus built one Church on Peter.|Matthew 16:18
+44-church-one|At Mass, we all pray to the same…|God;;Toy;;Teacher|The whole Church is one family praying to one God.|Ephesians 4:6
+44-church-one|Jesus prayed that his friends would all be…|One;;Cross;;Apart|Jesus prayed, “That they may all be one.”|John 17:21
+44-church-one|The Church is like one body. Who is the head?|Jesus;;The cook;;The cat|Jesus is the head and we are the body.|Colossians 1:18
+45-church-holy|Who is the holiest one of all?|God;;A superhero;;A pop star|God alone is perfectly holy, and he shares his holiness with us.|Leviticus 19:2
+45-church-holy|Holy people in heaven are called…|Saints;;Giants;;Pirates|Saints are holy friends of God in heaven.|CCC 828
+45-church-holy|Who helps us to be holy each day?|The Holy Spirit;;A magic wand;;A lucky coin|The Holy Spirit lives in us and helps us to love.|1 Corinthians 3:16
+45-church-holy|We can be holy by being…|Kind and loving;;Mean;;Greedy|Being holy means loving God and other people.|Mark 12:30-31
+46-church-catholic|Catholic means the Church is for…|Everyone;;Grown-ups only;;Just one town|The Church is for every person in every place.|CCC 831
+46-church-catholic|Jesus told his friends to go and teach…|All the world;;Only their friends;;Nobody|Jesus sent his friends to every nation.|Matthew 28:19
+46-church-catholic|Do people in other countries go to Mass too?|Yes, all over the world;;No, never;;Only on the moon|Catholics pray at Mass in every land and in many languages.|CCC 830
+46-church-catholic|Catholics in other lands speak different…|Languages;;Animals;;Colours|God’s family speaks many languages but shares one faith.|Revelation 7:9
+47-church-apostolic|How many special helpers called apostles did Jesus pick?|Twelve;;Two;;One hundred|Jesus chose twelve apostles.|Mark 3:14
+47-church-apostolic|Which apostle did Jesus make the rock of the Church?|Peter;;Judas;;Herod|Jesus said, “You are Peter, and on this rock I will build my Church.”|Matthew 16:18
+47-church-apostolic|Who leads the whole Church today, after Peter?|The Pope;;A king;;A teacher|The Pope follows after Saint Peter.|CCC 881
+47-church-apostolic|Our bishops are the helpers who come after the…|Apostles;;Shepherds of sheep;;Soldiers|Bishops carry on the work of the apostles.|CCC 862
+48-baptism|What is poured on our head at Baptism?|Water;;Milk;;Juice|The priest or deacon pours water as he says the words of Baptism.|CCC 1213
+48-baptism|At Baptism we become God’s…|Children;;Pets;;Visitors|Baptism makes us children of God.|Galatians 3:26
+48-baptism|What do we get lit at our Baptism?|A candle;;A fire engine;;A bonfire|The candle shows Jesus’ light shining in us.|John 8:12
+48-baptism|At Baptism we become part of the Church…|Family;;Football team;;Shop|Baptism welcomes us into God’s family, the Church.|CCC 1213
+49-confirmation|In Confirmation, the bishop puts holy oil on our…|Forehead;;Feet;;Elbow|The bishop anoints us with holy oil called chrism.|CCC 1285
+49-confirmation|The Holy Spirit gives us gifts to help us be…|Brave and good;;Bored;;Grumpy|The Spirit’s gifts make us strong friends of Jesus.|Isaiah 11:2
+49-confirmation|Who usually gives Confirmation?|The bishop;;A pilot;;A baby|The bishop, who follows the apostles, confirms us.|Acts 8:17
+49-confirmation|Confirmation makes us strong to tell people about…|Jesus;;Monsters;;Sweets|The Holy Spirit helps us share Jesus with others.|Acts 1:8
+50-real-presence|At Mass, the bread becomes…|Jesus;;Toast;;Cake|The bread and wine become Jesus’ Body and Blood.|CCC 1374
+50-real-presence|A little red light near the tabernacle tells us…|Jesus is here;;It is bedtime;;The shop is open|The sanctuary lamp shows that Jesus is present.|CCC 1379
+50-real-presence|Jesus said, “This is my…”|Body;;Hat;;Shoe|At the Last Supper Jesus said, “This is my body.”|Luke 22:19
+50-real-presence|When we pass the tabernacle, we can bow or…|Genuflect;;Jump;;Wave|Bending one knee says hello to Jesus with love.|CCC 1378
+51-penance|When we do something wrong, what do we say to God?|Sorry;;Nothing;;Hooray|God loves to hear us say sorry.|Luke 15:21
+51-penance|In the story of the lost son, what did the father do?|Ran and hugged him;;Shut the door;;Hid|The father ran to hug his son, just as God welcomes us back.|Luke 15:20
+51-penance|Who listens when grown-ups go to Confession?|The priest;;A shopkeeper;;A goat|The priest listens and gives God’s forgiveness.|John 20:23
+51-penance|How does God feel when we come back to him?|Happy;;Cross;;Sleepy|There is joy in heaven when someone says sorry.|Luke 15:7
+52-anointing|When someone is very sick, who can come to pray with them?|The priest;;A painter;;A postman|The priest anoints sick people with holy oil and prays.|James 5:14
+52-anointing|What does the priest put on a sick person?|Holy oil;;Paint;;Sand|The oil is a sign of God’s healing love.|CCC 1514
+52-anointing|Jesus loved to…|Help sick people;;Ignore sick people;;Shout at sick people|Jesus healed many people who were sick.|Mark 1:34
+52-anointing|We can pray for people who are…|Poorly;;Only happy;;Nobody|We can always pray for people who are unwell.|James 5:15
+53-orders|A priest is a man who serves…|God and his people;;Ice cream;;The king|A priest gives his life to serve God and the Church.|Hebrews 5:1
+53-orders|Who gives Holy Communion at Mass?|The priest;;A lion;;A pirate|The priest gives us Jesus in Holy Communion.|CCC 1548
+53-orders|Who chose the first priests, the apostles?|Jesus;;Pharaoh;;A shepherd|Jesus chose his apostles and sent them out.|Mark 3:14
+53-orders|What do we call a priest?|Father;;Uncle;;Sir Knight|We call a priest “Father” because he cares for God’s family.|1 Corinthians 4:15
+54-matrimony|At a wedding, the bride and groom give each other…|Rings;;Shoes;;Spoons|The rings are a sign of their promise.|CCC 1601
+54-matrimony|Jesus went to a wedding at…|Cana;;The seaside;;The zoo|Jesus and Mary went to a wedding at Cana.|John 2:1-2
+54-matrimony|At a wedding, husband and wife promise to love each other…|For ever;;For a day;;For an hour|Married people promise to love each other for life.|Mark 10:9
+54-matrimony|Who helps a husband and wife love each other?|God;;A clown;;A robot|God is with married people and helps them love.|CCC 1601
+55-cmd1|God says, “Love me with all your…”|Heart;;Shoes;;Toys|We love God with our whole heart.|Mark 12:30
+55-cmd1|Who made us and loves us most?|God;;A teddy;;The TV|God made us and loves us more than anyone.|Psalm 139:13
+55-cmd1|We talk to God when we…|Pray;;Sleep;;Sneeze|Praying is talking with God.|Matthew 6:6
+55-cmd1|How many gods should we worship?|Only the one true God;;Lots;;None|There is only one God.|Exodus 20:3
+56-cmd2|God’s holy name is very special. How do we treat it?|With love and respect;;As a silly joke;;As a word to shout crossly|We speak God’s name with love because it is holy.|Exodus 20:7
+56-cmd2|When we say Jesus’ name, we say it…|Kindly, with love;;Crossly;;To be naughty|Jesus’ name is precious, so we say it gently.|Philippians 2:10
+56-cmd2|When can we use God’s name?|When we pray;;When we are angry;;When we tease|We use God’s name to pray and praise him.|CCC 2142
+56-cmd2|In the Our Father we say God’s name is…|Hallowed, which means holy;;Funny;;Forgotten|“Hallowed be thy name” means God’s name is holy.|Matthew 6:9
+57-cmd3|Where do we go on Sunday to praise God?|Mass;;The dentist;;Bed all day|Sunday is the day we go to Mass with our church family.|CCC 2177
+57-cmd3|God rested on the seventh day. Sunday can be a day to…|Rest and be together;;Work all day;;Be grumpy|Sunday is a day of rest and family time.|Genesis 2:2
+57-cmd3|Jesus rose from the dead on which day?|Sunday;;Tuesday;;Friday|Jesus rose on Sunday, so it is the Lord’s Day.|Mark 16:2
+57-cmd3|On Sunday we can thank God for…|Our family;;Nothing;;Only toys|Sunday is a happy day to thank God for all he gives.|CCC 2184
+58-cmd4|God asks us to love our…|Mum and Dad;;Nobody;;Only our toys|God wants us to love and honour our parents.|Exodus 20:12
+58-cmd4|When Mum says, “Time to tidy up,” we…|Help;;Hide;;Shout “No!”|Listening and helping shows love for our parents.|Colossians 3:20
+58-cmd4|Jesus was obedient to Mary and…|Joseph;;Herod;;Pilate|Jesus listened to Mary and Joseph in Nazareth.|Luke 2:51
+58-cmd4|We can show Grandma and Grandpa love by…|Giving them a hug;;Ignoring them;;Pulling faces|Loving our grandparents is part of honouring our family.|Sirach 3:12
+59-cmd5|Every person’s life is a gift from…|God;;The shop;;The rain|God gives life, so we treat every person with care.|CCC 2258
+59-cmd5|If we feel cross, we should…|Use kind words, not hands;;Hit;;Kick|God wants us to keep each other safe.|Matthew 5:9
+59-cmd5|Who does God want us to look after?|Everyone, even tiny babies;;Only big people;;Only us|Every person is precious to God.|Psalm 139:14
+59-cmd5|Jesus said, “Blessed are the…”|Peacemakers;;Fighters;;Bullies|Jesus loves people who make peace.|Matthew 5:9
+60-cmd6|God made families to be full of…|Love;;Fights;;Secrets|God made families to love each other faithfully.|Genesis 2:24
+60-cmd6|Our bodies are a gift from God, so we look after them with…|Care;;Unkindness;;Mess|Our bodies are good gifts from God.|1 Corinthians 6:19
+60-cmd6|Who made us boys and girls?|God;;A factory;;Nobody|God made us male and female, and it is very good.|Genesis 1:27
+60-cmd6|A husband and wife love each other and stay…|Together;;Apart;;Grumpy|God asks husbands and wives to be faithful.|Mark 10:9
+61-cmd7|If we take a friend’s sweet without asking, we should…|Give it back and say sorry;;Eat it quickly;;Hide it|Giving back what is not ours is what God asks.|Luke 19:8
+61-cmd7|Before we borrow something, we…|Ask first;;Just grab it;;Hide it|Asking first shows respect for other people’s things.|Exodus 20:15
+61-cmd7|God wants us to look after things that…|Belong to others;;Are broken;;We don’t like|We take care of other people’s things.|CCC 2409
+61-cmd7|Sharing what we have makes God…|Happy;;Sad;;Cross|God loves a cheerful giver.|2 Corinthians 9:7
+62-cmd8|If we break a cup, we should…|Tell the truth;;Blame the dog;;Hide it|Telling the truth is brave and good.|Ephesians 4:25
+62-cmd8|Jesus said he is the Way, the Truth and the…|Life;;Car;;Road|Jesus is the Truth.|John 14:6
+62-cmd8|Saying something that is not true is called a…|Lie;;Song;;Story book|God wants us to be honest.|CCC 2483
+62-cmd8|We use our words to be…|Kind and true;;Mean;;Tricky|Good words help others and please God.|Ephesians 4:29
+63-cmd9|God wants us to keep our thoughts…|Kind and good;;Mean;;Grumpy|God helps us think good and loving thoughts.|Philippians 4:8
+63-cmd9|Jesus said, “Blessed are the pure in…”|Heart;;Shoes;;Pocket|Jesus says the pure in heart will see God.|Matthew 5:8
+63-cmd9|When we see something unkind on a screen, we…|Look away and tell a grown-up;;Keep watching;;Copy it|Keeping our eyes and heart clean pleases God.|Psalm 51:10
+63-cmd9|We can ask God, “Make my heart…”|Clean;;Cross;;Cold|“Create in me a clean heart, O God.”|Psalm 51:10
+64-cmd10|Instead of wanting what others have, we can say…|“Thank you, God, for what I have”;;“I want it!”;;“That’s not fair!”|Being thankful makes us happy with God’s gifts.|1 Thessalonians 5:18
+64-cmd10|Wanting someone else’s things too much is called…|Envy;;Kindness;;Sharing|God helps us to be glad for others instead.|CCC 2538
+64-cmd10|God gives us what we really…|Need;;Want every minute;;Never use|God loves us and takes care of us.|Matthew 6:32
+64-cmd10|What is the best treasure of all?|God’s love;;A big toy;;A pile of sweets|Jesus says to store up treasure in heaven.|Matthew 6:20
+65-beat-poor|Jesus said the poor in spirit will have the…|Kingdom of heaven;;Biggest house;;Most sweets|Jesus promises heaven to people who trust God.|Matthew 5:3
+65-beat-poor|Being poor in spirit means we know we need…|God;;Nothing;;More toys|We trust God for everything.|CCC 2546
+65-beat-poor|Who gives us all our good things?|God;;Ourselves;;Nobody|Every good gift comes from God.|James 1:17
+65-beat-poor|A little child trusts their mum. We can trust…|God our Father;;A stranger;;Nobody|Jesus wants us to trust God like little children.|Matthew 18:3
+66-beat-mercy|Jesus said the merciful will get…|Mercy;;Toys;;Medals|“Blessed are the merciful, for they shall obtain mercy.”|Matthew 5:7
+66-beat-mercy|Being merciful means being…|Kind and forgiving;;Bossy;;Mean|Mercy is love that forgives and helps.|Luke 6:36
+66-beat-mercy|In Jesus’ story, who helped the hurt man by the road?|The Good Samaritan;;A robber;;A lion|The Samaritan stopped and cared for him.|Luke 10:33-34
+66-beat-mercy|God is merciful. That means he…|Forgives us;;Never listens;;Stays cross|God is rich in mercy.|Ephesians 2:4
+67-feed-hungry|How many loaves of bread did the boy share with Jesus?|Five;;Fifty;;One hundred|A boy shared five loaves and two fish, and Jesus fed everyone.|John 6:9
+67-feed-hungry|After everyone ate, were there leftovers?|Yes, twelve baskets full;;No, nothing;;Just one crumb|Jesus gave so much that twelve baskets were left over.|John 6:13
+67-feed-hungry|Before we eat, we say thank you to…|God;;The fridge;;The spoon|We say grace to thank God for our food.|Mark 6:41
+67-feed-hungry|We can help hungry people by putting food in the…|Food bank box;;Bin;;Toy box|Sharing food with people in need is feeding Jesus.|Matthew 25:35
+68-welcome|When we welcome a stranger, Jesus says we are welcoming…|Him;;Nobody;;A ghost|Jesus said, “I was a stranger and you welcomed me.”|Matthew 25:35
+68-welcome|A child at the park is alone. What can we say?|“Do you want to play?”;;“Go away”;;Nothing|A kind welcome makes someone feel loved.|Romans 15:7
+68-welcome|When visitors come to our home, we can…|Smile and say hello;;Hide all day;;Shut the door|Welcoming guests is a way of loving like Jesus.|Hebrews 13:2
+68-welcome|Who welcomed Jesus into his house after climbing a tree?|Zacchaeus;;Goliath;;Noah|Zacchaeus happily welcomed Jesus home.|Luke 19:6
+69-pray-dead|When someone we love dies, we can say, “Eternal rest…”|Grant them, O Lord;;Is boring;;Go away|We ask God to bring them into his peace.|CCC 958
+69-pray-dead|In November we remember people who have…|Died;;Gone shopping;;Gone to school|November is a special month to pray for those who have died.|2 Maccabees 12:46
+69-pray-dead|Where do we hope people who die will go?|Heaven with God;;The moon;;Nowhere|We pray that they will be happy with God for ever.|John 14:2
+69-pray-dead|We can light a candle and say a prayer for…|Grandparents who have died;;Our shoes;;The weather|Praying for those who have died is a work of love.|CCC 1032
+70-forgive|How many times does Jesus say we should forgive?|Again and again;;Only once;;Never|Jesus told Peter to forgive seventy times seven.|Matthew 18:22
+70-forgive|In the Our Father we ask God to forgive us as we…|Forgive others;;Forget others;;Tease others|We ask God to help us forgive like he forgives us.|Matthew 6:12
+70-forgive|After saying “I forgive you,” we can…|Be friends again;;Stay cross for ever;;Get even|Forgiving helps us be friends again.|Ephesians 4:32
+70-forgive|On the cross, Jesus asked his Father to ___ the people who hurt him.|Forgive;;Punish;;Forget|Jesus said, “Father, forgive them.”|Luke 23:34
+71-lit-year|What colour does the priest wear in Lent and Advent?|Purple;;Green;;Pink spots|Purple is the colour for getting ready.|GIRM 346
+71-lit-year|What colour is ordinary time, like growing grass?|Green;;Black;;Orange|Green reminds us to grow in God’s love.|GIRM 346
+71-lit-year|Which big feast comes after Lent?|Easter;;Halloween;;Bonfire Night|Lent gets us ready for Easter, when Jesus rose.|CCC 1169
+71-lit-year|Which feast is Jesus’ birthday?|Christmas;;Easter;;Pentecost|At Christmas we celebrate Jesus being born.|Luke 2:11
+72-advent|How many candles are on the Advent wreath?|Four;;Ten;;One|We light one more candle each Sunday of Advent.|CCC 524
+72-advent|In Advent we get ready for…|Baby Jesus at Christmas;;Summer holidays;;Easter eggs|Advent is waiting time before Christmas.|CCC 524
+72-advent|Who was waiting for baby Jesus to be born?|Mary and Joseph;;The Easter bunny;;A dragon|Mary and Joseph waited for Jesus with love.|Luke 2:4-5
+72-advent|Who said, “Get ready for the Lord!”?|John the Baptist;;Goliath;;Pharaoh|John told people to get their hearts ready for Jesus.|Mark 1:3
+73-lent|How many days is Lent?|Forty;;Two;;One hundred|Lent is forty days, like Jesus’ forty days in the desert.|Matthew 4:2
+73-lent|On Ash Wednesday, what goes on our forehead?|Ashes in a cross;;Glitter;;A sticker|The ashes remind us to turn back to God.|Joel 2:12
+73-lent|In Lent we can give…|To people who need help;;Nothing;;Only to ourselves|Giving to the poor is part of Lent.|Matthew 6:3
+73-lent|Where did Jesus go for forty days to pray?|The desert;;The seaside;;A castle|Jesus prayed and fasted in the desert.|Matthew 4:1
+74-triduum|On Holy Thursday, what did Jesus wash?|His friends’ feet;;The dishes;;The car|Jesus washed his friends’ feet to show us how to serve.|John 13:5
+74-triduum|On Holy Thursday, Jesus shared a special meal called the…|Last Supper;;Big Breakfast;;Picnic|At the Last Supper Jesus gave us the Eucharist.|Luke 22:19
+74-triduum|On Holy Saturday night we light a big candle called the…|Easter candle;;Birthday candle;;Torch|The Easter candle shows Jesus is our light.|John 8:12
+74-triduum|After Good Friday comes…|Easter, when Jesus rose;;Christmas;;Bedtime|Jesus’ sadness turned to joy on Easter morning.|Luke 24:6
+75-octave|For how many days do we celebrate Easter like one big day?|Eight;;Two;;One|The Easter Octave is eight days of Easter joy.|CCC 1169
+75-octave|What happy word do we sing again and again at Easter?|Alleluia;;Hush;;Uh-oh|We sing Alleluia because Jesus is risen!|Revelation 19:1
+75-octave|Who did not believe until he saw Jesus’ hands?|Thomas;;Peter;;Andrew|Jesus showed Thomas his hands, and Thomas believed.|John 20:27
+75-octave|What did Jesus say when he came to his friends after rising?|“Peace be with you”;;“Go home”;;“Who are you?”|Jesus brought his friends peace and joy.|John 20:19
+76-pentecost|At Pentecost, little flames rested on…|Each friend of Jesus;;The roof;;A cake|Tongues like fire rested on each of them.|Acts 2:3
+76-pentecost|Who did Jesus promise to send to help us?|The Holy Spirit;;A knight;;A unicorn|Jesus promised the Holy Spirit as our Helper.|John 14:26
+76-pentecost|At Pentecost the friends of Jesus could speak in many…|Languages;;Squeaks;;Whispers|Everyone heard the Good News in their own language.|Acts 2:6
+76-pentecost|The Holy Spirit is sometimes shown as a…|Dove;;Cat;;Snake|At Jesus’ baptism the Spirit came like a dove.|Mark 1:10
+77-theotokos|Mary’s Son Jesus is…|God;;Only a baby;;A shepherd|Mary is the Mother of God because Jesus is God.|CCC 495
+77-theotokos|Who said to Mary, “Blessed are you among women”?|Elizabeth;;Martha;;Eve|Mary’s cousin Elizabeth was filled with joy.|Luke 1:42
+77-theotokos|Mary is our mother too. She loves us…|Very much;;A little;;Not at all|Jesus gave us Mary to be our mother.|John 19:27
+77-theotokos|On 1 January we celebrate Mary, Mother of…|God;;The sea;;Winter|New Year’s Day is the feast of Mary, Mother of God.|CCC 495
+78-ic|Mary was born without any…|Sin;;Hair;;Shoes|God kept Mary free from sin from the very start.|CCC 491
+78-ic|The angel said Mary was full of…|Grace;;Sweets;;Sand|Gabriel greeted Mary as “full of grace”.|Luke 1:28
+78-ic|We celebrate Mary’s Immaculate Conception in…|December;;July;;August|It is on 8 December, in Advent.|CCC 491
+78-ic|Why did God make Mary so pure and holy?|To be Jesus’ mother;;To be a queen of toys;;To win a prize|God got Mary ready to be the mother of his Son.|Luke 1:30-31
+79-assumption|God took Mary to heaven, body and…|Soul;;Shoes;;Shadow|Mary was taken up to heaven, body and soul.|CCC 966
+79-assumption|In heaven, Mary is our…|Mother and Queen;;Cook;;Stranger|Mary is Queen of heaven and loves us as a mother.|CCC 966
+79-assumption|We celebrate the Assumption in the summer, on 15…|August;;March;;October|The Assumption is on 15 August.|CCC 966
+79-assumption|Where is Mary now?|In heaven with Jesus;;On the moon;;Asleep|Mary is with Jesus in heaven, praying for us.|CCC 966
+80-joseph|Who spoke to Joseph in his dreams?|An angel;;A fish;;A king|An angel told Joseph to take care of Mary and Jesus.|Matthew 1:20
+80-joseph|Joseph took Mary and Jesus to Egypt to keep them…|Safe;;Busy;;Hidden for ever|Joseph protected his family from danger.|Matthew 2:14
+80-joseph|Joseph was kind, quiet and…|Good;;Grumpy;;Lazy|The Bible calls Joseph a just, good man.|Matthew 1:19
+80-joseph|Joseph and Mary found Jesus in the…|Temple;;Forest;;Market|They found Jesus in the Temple, his Father’s house.|Luke 2:46
+81-g-angels|Who gives us a guardian angel?|God;;Santa;;A shop|God gives each of us an angel to look after us.|CCC 336
+81-g-angels|We can say a little prayer to our…|Guardian angel;;Toothbrush;;Pillow|“Angel of God, my guardian dear…”|CCC 336
+81-g-angels|Jesus said children’s angels always see…|God’s face;;The sea;;The clouds|Our angels are always close to God.|Matthew 18:10
+81-g-angels|Angels are God’s…|Messengers and helpers;;Pets;;Toys|Angels serve God and help us.|CCC 329
+82-cos|Saints in heaven are friends who…|Pray for us;;Forget us;;Tease us|The saints love us and pray for us.|CCC 956
+82-cos|We, the saints in heaven and people who have died are all one big…|Family in God;;Queue;;Football team|The Communion of Saints is God’s whole family.|CCC 954
+82-cos|Which saint loved animals and called them brothers and sisters?|Saint Francis;;Saint Peter;;Saint Paul|Saint Francis praised God for all creatures.|Psalm 148:10
+82-cos|We can ask Mary and the saints to…|Pray for us;;Do our chores;;Buy us toys|Asking the saints to pray for us is like asking a friend.|James 5:16
+83-purgatory|Purgatory is where God gets people ready for…|Heaven;;School;;A party|God makes people clean and ready to see him.|CCC 1030
+83-purgatory|Our prayers can help people who have…|Died;;Gone on holiday;;Gone to bed|We pray for those who have died to reach heaven.|CCC 1032
+83-purgatory|A Mass can be said for someone who has…|Died;;Lost a toy;;Had a birthday|The Church offers Mass for those who have died.|CCC 1032
+83-purgatory|In purgatory, God’s love makes people…|Clean and ready for him;;Grumpy;;Lost|God’s love gets them ready to be happy with him.|CCC 1031
+84-heaven|In heaven, will anyone be sad?|No, God wipes every tear;;Yes, all the time;;Only on Mondays|God will wipe away every tear.|Revelation 21:4
+84-heaven|Jesus said he was going to get a place ready for us in his Father’s…|House;;Garage;;Shed|Jesus is getting a place ready for us.|John 14:2
+84-heaven|Who do we hope to see in heaven?|God, Mary and the saints;;Monsters;;Nobody|Heaven is being with God and all who love him.|CCC 1024
+84-heaven|How long does heaven last?|For ever;;One day;;One week|Heaven is happiness that never ends.|CCC 1024
+85-hell|God made us free to choose to love…|Him;;Nobody;;Only ourselves|God wants us to choose him freely.|Deuteronomy 30:19
+85-hell|God wants everyone to go to…|Heaven;;The shops;;Nowhere|God wants all people to be saved.|1 Timothy 2:4
+85-hell|If we turn away from God, he always wants us to…|Come back;;Stay away;;Hide|God waits for us, like the father of the lost son.|Luke 15:20
+85-hell|Hell is being far away from…|God;;Home;;School|Hell means choosing to be away from God for ever.|CCC 1033
+86-p-judgment|When we die, we will meet…|Jesus;;A stranger;;Nobody|Jesus will meet us and look at our hearts with love.|CCC 1022
+86-p-judgment|Jesus will ask, “Did you love…”|God and other people;;Only sweets;;Your toys|In the end, Jesus looks at our love.|Matthew 25:40
+86-p-judgment|Every day we can get ready for Jesus by…|Loving others;;Being mean;;Forgetting God|Living with love gets us ready to meet Jesus.|1 John 4:16
+86-p-judgment|Does God see the good things we do in secret?|Yes;;No;;Only some|God sees what is done in secret.|Matthew 6:4
+87-faith|We say “I believe” when we pray the…|Creed;;Alphabet;;Weather|In the Creed we say what we believe.|CCC 1814
+87-faith|Abraham trusted God and left his home. He had great…|Faith;;Luggage;;Camels only|Abraham believed God’s promise.|Hebrews 11:8
+87-faith|Faith is a gift from…|God;;A shop;;A friend at school|Faith is a gift God gives us.|Ephesians 2:8
+87-faith|We can ask, “Jesus, help me to…”|Believe;;Forget;;Hide|“I believe; help my unbelief!”|Mark 9:24
+88-hope|Hope means we look forward to…|Heaven with God;;Bedtime;;Nothing|We hope for heaven because God promised it.|CCC 1817
+88-hope|After the big flood, God put in the sky a…|Rainbow;;Rocket;;Kite|The rainbow is a sign of God’s promise.|Genesis 9:13
+88-hope|When we feel sad, we can remember God is…|With us;;Far away;;Asleep|God is always with us, so we can hope.|Matthew 28:20
+88-hope|God always keeps his…|Promises;;Secrets;;Socks|God is faithful and keeps every promise.|Hebrews 10:23
+89-charity|Which is the greatest: faith, hope or love?|Love;;Hope;;Faith|“The greatest of these is love.”|1 Corinthians 13:13
+89-charity|Love is patient and…|Kind;;Rude;;Bossy|“Love is patient and kind.”|1 Corinthians 13:4
+89-charity|God is…|Love;;Cross;;Lonely|Saint John wrote, “God is love.”|1 John 4:8
+89-charity|We show love when we…|Share and help;;Grab and push;;Tease|Love shows in kind actions.|CCC 1822
+90-prudence|Prudence means thinking before we…|Act;;Eat cake;;Sleep|Prudence helps us choose what is good.|CCC 1806
+90-prudence|If we are not sure what to do, we can ask…|A grown-up and God;;Nobody;;A toy|Wise people ask for help.|Proverbs 12:15
+90-prudence|In Jesus’ story, the wise man built his house on…|Rock;;Sand;;Jelly|The wise man built on rock, and his house stood firm.|Matthew 7:24
+90-prudence|Which king asked God for wisdom?|Solomon;;Herod;;Pharaoh|Solomon asked God for a wise heart.|1 Kings 3:9
+91-justice|Justice means being…|Fair;;Greedy;;Sneaky|Justice gives everyone what is right.|CCC 1807
+91-justice|When we play a game, we take…|Turns;;All the goes;;Everything|Taking turns is fair and kind.|Philippians 2:4
+91-justice|God asks us to do what is…|Right and fair;;Easy and mean;;Silly|God loves justice.|Micah 6:8
+91-justice|If we broke a friend’s toy, a fair thing is to…|Say sorry and help fix it;;Run away;;Blame them|Putting things right is part of justice.|CCC 2412
+92-fortitude|Who was a brave boy who faced the giant Goliath?|David;;Jonah;;Noah|David trusted God and was brave.|1 Samuel 17:45
+92-fortitude|God says, “Be strong and…”|Brave;;Cross;;Sleepy|God told Joshua not to be afraid, for God is with him.|Joshua 1:9
+92-fortitude|When we feel scared, we can pray, “God, help me be…”|Brave;;Bossy;;Loud|God gives us courage.|CCC 1808
+92-fortitude|Daniel was safe with the…|Lions;;Bees;;Ducks|Daniel trusted God, and God shut the lions’ mouths.|Daniel 6:22
+93-temperance|Temperance helps us to say “enough” to…|Too many sweets or screens;;Hugs;;Prayers|Temperance helps us use good things well.|CCC 1809
+93-temperance|When it is time to stop playing, we…|Stop nicely;;Scream;;Keep going|Stopping when it is time takes self-control.|Galatians 5:23
+93-temperance|Self-control is a fruit of the…|Holy Spirit;;Garden;;Tree|The Holy Spirit helps us with self-control.|Galatians 5:22-23
+93-temperance|When we are cross, we can take a deep breath and stay…|Calm;;Cross;;Loud|Staying calm is part of temperance.|Proverbs 16:32
+94-fruits|Love, joy and peace are fruits of the…|Holy Spirit;;Apple tree;;Shop|The Holy Spirit grows good fruit in us.|Galatians 5:22
+94-fruits|When we feel happy that God loves us, that is the fruit of…|Joy;;Grumpiness;;Sleepiness|Joy is a fruit of the Spirit.|CCC 1832
+94-fruits|Being gentle with a baby is the fruit of…|Gentleness;;Roughness;;Bossiness|Gentleness is a fruit of the Spirit.|Galatians 5:23
+94-fruits|Jesus is the vine and we are the…|Branches;;Leaves on the floor;;Rocks|If we stay close to Jesus, we bear good fruit.|John 15:5
+95-prayer-forms|“Sorry, God” is a prayer of…|Saying sorry;;Saying hello;;Saying goodbye|We can tell God we are sorry.|Psalm 51:1
+95-prayer-forms|“Please, God, help Grandma” is a prayer of…|Asking;;Thanking;;Singing|We can ask God for what others need.|Philippians 4:6
+95-prayer-forms|“God, you are wonderful!” is a prayer of…|Praise;;Asking;;Sorry|Praise tells God how great he is.|CCC 2639
+95-prayer-forms|We can pray anywhere, even when we are…|In bed or in the car;;Never;;Only at school|God hears us everywhere.|1 Thessalonians 5:17
+96-our-father|Who taught us the Our Father?|Jesus;;Moses;;Noah|Jesus taught his friends the Our Father.|Matthew 6:9
+96-our-father|In the Our Father we ask God to forgive our…|Trespasses, the wrong things we did;;Toys;;Shoes|We ask God to forgive us.|Matthew 6:12
+96-our-father|“Thy kingdom come” means we want God’s…|Love to fill the world;;Castle;;Money|We pray for God’s kingdom of love.|Matthew 6:10
+96-our-father|“Deliver us from evil” asks God to keep us…|Safe from bad things;;Busy;;Hungry|We ask God to protect us.|Matthew 6:13
+97-joyful|Who visited Mary to tell her about baby Jesus?|The angel Gabriel;;A shepherd;;A wise man|This is the first Joyful Mystery.|Luke 1:26
+97-joyful|Mary went to visit her cousin…|Elizabeth;;Ruth;;Esther|Mary visited Elizabeth, who was expecting John.|Luke 1:39-40
+97-joyful|Mary and Joseph took baby Jesus to the…|Temple;;Beach;;Market|They presented Jesus to God in the Temple.|Luke 2:22
+97-joyful|Who was found teaching in the Temple at twelve years old?|Jesus;;Peter;;John|Mary and Joseph found Jesus in the Temple.|Luke 2:46
+98-luminous|Where was Jesus baptised?|In the River Jordan;;In a bath;;In the sea|John baptised Jesus in the River Jordan.|Mark 1:9
+98-luminous|On a mountain, Jesus’ clothes shone bright…|White;;Green;;Black|Jesus was transfigured with shining light.|Mark 9:3
+98-luminous|At the Last Supper, Jesus gave us…|Himself in the Eucharist;;A toy;;A map|Jesus gave us his Body and Blood.|Luke 22:19-20
+98-luminous|Jesus told everyone about God’s…|Kingdom;;Castle;;Car|Jesus preached the Kingdom of God.|Mark 1:15
+99-sorrowful|Where did Jesus pray before he died?|In a garden;;At the beach;;On a boat|Jesus prayed in the Garden of Gethsemane.|Mark 14:32
+99-sorrowful|The soldiers put a crown of…|Thorns on Jesus;;Flowers on Jesus;;Gold on Jesus|Jesus wore a crown of thorns for us.|John 19:2
+99-sorrowful|Who helped Jesus carry his cross?|Simon;;Herod;;Pilate|Simon of Cyrene helped carry the cross.|Mark 15:21
+99-sorrowful|Jesus said the greatest love is to give your life for your…|Friends;;Toys;;Pets|Jesus gave his life out of love for us.|John 15:13
+100-glorious|On Easter Sunday Jesus…|Rose from the dead;;Went on holiday;;Fell asleep|Jesus rose to new life.|Luke 24:6
+100-glorious|At Pentecost God sent the…|Holy Spirit;;Rain;;Snow|The Spirit came on the apostles and Mary.|Acts 2:4
+100-glorious|God took Mary up into…|Heaven;;A tree;;A boat|Mary was taken up into heaven.|CCC 966
+100-glorious|In heaven Mary was crowned as…|Queen;;Cook;;Gardener|Mary is Queen of heaven.|Revelation 12:1
+101-year-b|Jesus said, “Follow me and I will make you fishers of…”|People;;Frogs;;Crabs|Jesus called Simon and Andrew.|Mark 1:17
+101-year-b|Jesus took a little girl’s hand and said, “Little girl…”|Get up;;Go away;;Be quiet|Jesus raised Jairus’ daughter to life.|Mark 5:41
+101-year-b|Jesus helped a blind man named Bartimaeus to…|See;;Run;;Sing|Bartimaeus could see and followed Jesus.|Mark 10:52
+101-year-b|Jesus said the Kingdom of God is like a tiny…|Mustard seed;;Pebble;;Raindrop|The tiny seed grows into a big plant.|Mark 4:31
+102-mass-intro|At the start of Mass, we make the…|Sign of the Cross;;Shape of a star;;Funny face|We begin Mass in the name of the Trinity.|GIRM 46
+102-mass-intro|Who walks in at the start of Mass?|The priest;;A clown;;A dog|The priest and servers process to the altar.|GIRM 46
+102-mass-intro|At the start of Mass we say sorry to…|God;;The chair;;The car|We ask God’s mercy at the start of Mass.|GIRM 46
+102-mass-intro|What happy song of praise do we sing on Sundays outside Lent and Advent?|The Gloria;;Happy Birthday;;A lullaby|The Gloria praises God, like the angels at Christmas.|GIRM 53
+103-mass-word|Who reads the Gospel at Mass?|The priest or deacon;;A baby;;Nobody|The Gospel is read by the deacon or priest.|GIRM 134
+103-mass-word|Before the Gospel, we stand up and sing…|Alleluia;;Hush;;Goodnight|We sing Alleluia to greet Jesus in the Gospel.|GIRM 62
+103-mass-word|When the Bible is read at Mass, God is…|Speaking to us;;Asleep;;Far away|God speaks to us in the readings.|GIRM 55
+103-mass-word|At Mass we listen with our ears and our…|Hearts;;Shoes;;Elbows|We listen to God’s Word with love.|Luke 8:15
+104-mass-euch|The bread and wine are put on the…|Altar;;Floor;;Swing|The gifts are placed on the altar.|GIRM 72
+104-mass-euch|At the special moment the bread becomes…|Jesus’ Body;;Toast;;A biscuit|The bread becomes the Body of Christ.|CCC 1374
+104-mass-euch|When we receive Communion, we say…|Amen;;Yuck;;Hello|Amen means “Yes, I believe it is Jesus.”|CCC 1348
+104-mass-euch|Before Communion, we share a sign of…|Peace;;Anger;;Silliness|We wish peace to those near us.|GIRM 82

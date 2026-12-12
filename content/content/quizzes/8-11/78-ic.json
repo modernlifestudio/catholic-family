@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which Pope defined the Immaculate Conception in 1854?",
+      "choices": [
+        "Pope John Paul II",
+        "Pope Leo XIII",
+        "Pope Pius IX",
+        "Pope Pius XII"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He declared it in Ineffabilis Deus.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary was saved from sin by the merits of…",
+      "choices": [
+        "The angels",
+        "Jesus her Son",
+        "Her own effort",
+        "Her parents"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Even Mary needed and received Christ’s saving grace.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -42,6 +42,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus is called the Lamb of God because…",
+      "choices": [
+        "He was gentle only",
+        "He lived on a farm",
+        "He was sacrificed like the Passover lamb",
+        "He liked sheep"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John the Baptist pointed to Jesus as the Lamb.",
+      "refs": [
+        "John 1:29"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Last Supper Jesus celebrated which Jewish feast?",
+      "choices": [
+        "Purim",
+        "Yom Kippur",
+        "Passover",
+        "Hanukkah"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Passover remembered freedom from Egypt.",
+      "refs": [
+        "Luke 22:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Paschal Mystery, Jesus passed from death to…",
+      "choices": [
+        "Old age",
+        "New life",
+        "Sleep",
+        "Ghostly life"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "By dying and rising Jesus opened new life for us.",
+      "refs": [
+        "CCC 571"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

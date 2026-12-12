@@ -21,6 +21,70 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism says the Church is one because of her source, her founder and her…",
+      "choices": [
+        "Soul, the Holy Spirit",
+        "Language",
+        "Headquarters",
+        "Wealth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit unites the faithful.",
+      "refs": [
+        "CCC 813"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Vatican II describe non-Catholic Christian communities?",
+      "choices": [
+        "They have nothing good",
+        "They are identical",
+        "They are not Christian",
+        "They contain elements of sanctification and truth that impel towards unity"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Baptised Christians are in real though imperfect communion.",
+      "refs": [
+        "John 10:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does “subsists in” mean in Lumen Gentium’s teaching about the Church of Christ?",
+      "choices": [
+        "The Church is invisible",
+        "All churches are equal",
+        "The Church does not exist",
+        "The Church of Christ is found fully in the Catholic Church, though elements exist outside"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "A key ecumenical text.",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why are divisions among Christians a scandal?",
+      "choices": [
+        "They are normal",
+        "They are healthy competition",
+        "They do not matter",
+        "They contradict Christ’s prayer and weaken witness"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed “that the world may believe”.",
+      "refs": [
+        "John 17:21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

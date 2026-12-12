@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is the significance of the priest saying “I absolve you” in the first person?",
+      "choices": [
+        "It is a translation habit",
+        "It is optional wording",
+        "He acts in the person of Christ, who alone forgives sins",
+        "He claims personal power"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ entrusted this ministry to the apostles.",
+      "refs": [
+        "John 20:23",
+        "CCC 1548"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A thorough examination of conscience is best done…",
+      "choices": [
+        "Only by feelings",
+        "By asking friends to list our faults",
+        "In the light of God’s Word, such as the Commandments and Beatitudes",
+        "By comparing ourselves with others"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Scripture forms conscience.",
+      "refs": [
+        "CCC 1454"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is it fitting to confess venial sins even though it is not strictly required?",
+      "choices": [
+        "Priests demand it",
+        "It shortens Mass",
+        "It helps form conscience, fight bad habits and grow in grace",
+        "Venial sins are mortal"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Regular confession of venial sins is strongly recommended.",
+      "refs": [
+        "CCC 1458"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which passage shows confession as a communal practice in the early Church?",
+      "choices": [
+        "“Confess your sins to one another, and pray for one another”",
+        "“Love your enemies”",
+        "“In the beginning was the Word”",
+        "“The Lord is my shepherd”"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "James links confession and healing.",
+      "refs": [
+        "James 5:16"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why is Baptism called the “sacrament of faith”?",
+      "choices": [
+        "It replaces faith",
+        "It is only symbolic",
+        "It is received in the faith of the Church and opens the life of faith",
+        "It requires a theology degree"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Faith grows after Baptism.",
+      "refs": [
+        "Mark 16:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the “indelible character” of Baptism?",
+      "choices": [
+        "A certificate",
+        "A temporary blessing",
+        "A permanent spiritual seal configuring us to Christ",
+        "A visible mark"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It cannot be erased by sin.",
+      "refs": [
+        "CCC 1272"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does Catholic teaching approach infants who die without Baptism?",
+      "choices": [
+        "We entrust them to God’s mercy and hope for their salvation",
+        "They are certainly damned",
+        "They go to purgatory",
+        "They are reincarnated"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus said “Let the children come to me”.",
+      "refs": [
+        "Mark 10:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which baptismal effect do we renew each Easter?",
+      "choices": [
+        "The promises rejecting sin and professing faith",
+        "Our names",
+        "Our godparents",
+        "Our birthdays"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Vigil renews baptismal promises.",
+      "refs": [
+        "CCC 1265",
+        "Romans 6:4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -52,6 +52,38 @@
         "The Carrying of the Cross",
         "The Crucifixion"
       ]
+    },
+    {
+      "prompt": "In Gethsemane, Jesus prayed “Abba”, an Aramaic word meaning…",
+      "choices": [
+        "Master",
+        "Father",
+        "King",
+        "Lord"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It expresses intimate trust.",
+      "refs": [
+        "Mark 14:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who sentenced Jesus to be crucified even though he found no guilt?",
+      "choices": [
+        "Annas",
+        "Pontius Pilate",
+        "Herod Antipas",
+        "Caiaphas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Pilate washed his hands before the crowd.",
+      "refs": [
+        "Matthew 27:24"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

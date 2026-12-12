@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which corporal work of mercy did Joseph of Arimathea do for Jesus?",
+      "choices": [
+        "Visit prisoners",
+        "Give alms",
+        "Bury the dead",
+        "Feed the hungry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He laid Jesus in his own tomb.",
+      "refs": [
+        "Matthew 27:59-60"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint is famous for cutting his cloak in half for a beggar?",
+      "choices": [
+        "Saint Martin of Tours",
+        "Saint Peter",
+        "Saint Benedict",
+        "Saint Augustine"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Martin later dreamt that Christ wore the half-cloak.",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Visiting prisoners is a work of mercy because Jesus said…",
+      "choices": [
+        "“Prisons are bad”",
+        "“Stay away”",
+        "“Prisoners are lost”",
+        "“I was in prison and you came to me”"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ is present in those who are imprisoned.",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

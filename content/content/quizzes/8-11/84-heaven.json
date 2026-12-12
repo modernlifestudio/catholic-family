@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What does Revelation say God will do in the new heaven and new earth?",
+      "choices": [
+        "Dwell with his people",
+        "Leave for ever",
+        "Sleep",
+        "Hide"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Behold, the dwelling of God is with men.”",
+      "refs": [
+        "Revelation 21:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Heaven is the fulfilment of our deepest longing for…",
+      "choices": [
+        "Sleep",
+        "Happiness",
+        "Fame",
+        "Money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We were made for God.",
+      "refs": [
+        "CCC 1024"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

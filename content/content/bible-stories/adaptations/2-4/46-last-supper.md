@@ -12,6 +12,25 @@ review_status: approved_draft
 
 # The Last Supper / Eucharist
 
-At the Last Supper Jesus gave us His Body and Blood. 'Do this in memory of me.'
+Jesus had a special supper with His twelve friends in a room upstairs. It was His last supper before He died.
 
-**Pray:** Thank You, God, for loving us. Amen.
+They sat around the table together. There was bread, and there was wine.
+
+Jesus took the bread. He said thank You to God. He broke it, crack, and gave it to His friends. He said, "This is My body."
+
+Then Jesus took the cup of wine. He said thank You to God, and He gave it to His friends. He said, "This is My blood, given for you."
+
+Jesus was giving His friends a wonderful present: Himself! He wanted to stay with them always.
+
+After supper, they sang a song together, and they went out into the night.
+
+Now, at every Mass, the priest does what Jesus did. The bread and wine become Jesus. This is called Holy Communion. One day, when you are bigger, you can receive Jesus in Holy Communion too.
+
+Jesus stays with us, always.
+
+## Wonder together
+
+- When we go to Mass, can you watch for the priest holding up the bread?
+- I wonder what you will say to Jesus at your First Holy Communion.
+
+**Pray:** Jesus, thank You for staying with us. I love You. Amen.

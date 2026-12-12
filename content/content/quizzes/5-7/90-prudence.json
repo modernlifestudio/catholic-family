@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Prudence helps us choose…",
+      "choices": [
+        "Whatever is easiest",
+        "What is right in each situation",
+        "The biggest cake"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prudence guides the other virtues.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the story of the ten bridesmaids, the wise ones brought extra…",
+      "choices": [
+        "Shoes",
+        "Oil",
+        "Food"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They were ready when the bridegroom came.",
+      "refs": [
+        "Matthew 25:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before choosing, a prudent person can…",
+      "choices": [
+        "Rush",
+        "Guess",
+        "Pray, think and ask for advice"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Good choices need care.",
+      "refs": [
+        "Proverbs 15:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Fear of the Lord is the beginning of…”",
+      "choices": [
+        "Wisdom",
+        "Fear",
+        "Sadness"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Respect for God starts wisdom.",
+      "refs": [
+        "Proverbs 9:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

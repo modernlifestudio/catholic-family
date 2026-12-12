@@ -21,6 +21,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which colour may be worn for funerals as well as violet?",
+      "choices": [
+        "Green",
+        "Red",
+        "Gold",
+        "Black"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "White, violet or black may be used for funerals.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Red is worn for Palm Sunday, Good Friday, Pentecost and…",
+      "choices": [
+        "Christmas",
+        "Weddings only",
+        "Ordinary Time",
+        "Feasts of martyrs and apostles"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Red symbolises blood and the fire of the Spirit.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "White or gold is used on feasts of the Lord, of Mary, and of saints who were not…",
+      "choices": [
+        "Priests",
+        "Young",
+        "Martyrs",
+        "Popes"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Non-martyr saints use white.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Church use different colours across the year?",
+      "choices": [
+        "To match the weather",
+        "For fashion",
+        "To show who paid",
+        "To express the character of the mysteries being celebrated"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Colours help us enter the season.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

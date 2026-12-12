@@ -21,6 +21,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church call certain feasts “holy days of obligation”?",
+      "choices": [
+        "They celebrate central mysteries so importantly that we gather for Mass as on Sunday",
+        "They are bank holidays",
+        "They are fasting days",
+        "They replace Sunday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The precepts ask us to keep these days like the Lord’s Day.",
+      "refs": [
+        "CCC 2042",
+        "CCC 2177"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In England and Wales, which of these is always a holy day of obligation?",
+      "choices": [
+        "Ash Wednesday",
+        "Good Friday",
+        "Palm Sunday",
+        "Christmas Day"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christmas is kept everywhere; some others move to Sunday depending on the bishops’ conference.",
+      "refs": [
+        "CCC 2177"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Besides Mass, the Church asks us on Sundays and holy days to avoid…",
+      "choices": [
+        "Eating meat",
+        "Leaving the house",
+        "Work that hinders worship, joy and rest",
+        "All conversation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Rest frees us for God, family and works of mercy.",
+      "refs": [
+        "CCC 2185"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "All Saints’ Day falls on which date?",
+      "choices": [
+        "31 October",
+        "8 December",
+        "1 November",
+        "2 November"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "All Saints honours every saint in heaven; All Souls follows the next day.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

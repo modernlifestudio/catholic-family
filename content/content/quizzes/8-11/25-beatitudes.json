@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Counting from the poor in spirit to the persecuted, how many Beatitudes does Matthew list?",
+      "choices": [
+        "Eight",
+        "Ten",
+        "Three",
+        "Twelve"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Matthew lists eight Beatitudes (with a ninth blessing for the persecuted).",
+      "refs": [
+        "Matthew 5:3-10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Beatitudes describe the way to true…",
+      "choices": [
+        "Happiness with God",
+        "Wealth",
+        "Fame",
+        "Popularity"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They point us to the joy of God’s kingdom.",
+      "refs": [
+        "CCC 1716"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Blessed are the meek, for they shall inherit the…”",
+      "choices": [
+        "Earth",
+        "Kingdom",
+        "Money",
+        "Throne"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Meekness is gentle strength.",
+      "refs": [
+        "Matthew 5:5"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "At the Easter Vigil, the deacon or cantor sings the great Easter proclamation called the…",
+      "choices": [
+        "Exsultet",
+        "Gloria",
+        "Sanctus",
+        "Magnificat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It praises the light of Christ.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Holy Thursday Jesus gave his new commandment to…",
+      "choices": [
+        "Fast",
+        "Travel",
+        "Build",
+        "Love one another"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "“Love one another as I have loved you.”",
+      "refs": [
+        "John 13:34"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

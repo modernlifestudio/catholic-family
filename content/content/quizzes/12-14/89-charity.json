@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Pope Benedict XVI’s first encyclical, on love, is called…",
+      "choices": [
+        "Veritatis Splendor",
+        "Deus Caritas Est",
+        "Spe Salvi",
+        "Laudato Si’"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Its title means “God is love.”",
+      "refs": [
+        "1 John 4:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Charity requires loving even…",
+      "choices": [
+        "Only family",
+        "Only the deserving",
+        "Our enemies",
+        "Only friends"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus commands love of enemies.",
+      "refs": [
+        "Matthew 5:44",
+        "CCC 1822"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Greek word for love is used for self-giving charity in the New Testament?",
+      "choices": [
+        "Agape",
+        "Eros",
+        "Storge",
+        "Philautia"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Agape is love that seeks the other’s good.",
+      "refs": [
+        "1 Corinthians 13:4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

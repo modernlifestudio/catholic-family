@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many special helpers called apostles did Jesus pick?",
+      "choices": [
+        "Twelve",
+        "Two",
+        "One hundred"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus chose twelve apostles.",
+      "refs": [
+        "Mark 3:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which apostle did Jesus make the rock of the Church?",
+      "choices": [
+        "Peter",
+        "Judas",
+        "Herod"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “You are Peter, and on this rock I will build my Church.”",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who leads the whole Church today, after Peter?",
+      "choices": [
+        "A teacher",
+        "The Pope",
+        "A king"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Pope follows after Saint Peter.",
+      "refs": [
+        "CCC 881"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Our bishops are the helpers who come after the…",
+      "choices": [
+        "Shepherds of sheep",
+        "Soldiers",
+        "Apostles"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Bishops carry on the work of the apostles.",
+      "refs": [
+        "CCC 862"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "In pictures of the Sacred Heart, what is around Jesus’ heart?",
+      "choices": [
+        "A crown of thorns and flames",
+        "A ribbon",
+        "Flowers"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The thorns show his suffering, and the flames his burning love.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint saw Jesus show his Sacred Heart?",
+      "choices": [
+        "Saint Margaret Mary",
+        "Saint Nicholas",
+        "Saint George"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus showed his heart to Saint Margaret Mary Alacoque.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In which month do we especially honour the Sacred Heart?",
+      "choices": [
+        "January",
+        "March",
+        "June"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "June is the month of the Sacred Heart.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said he is “gentle and humble in…”",
+      "choices": [
+        "Heart",
+        "Words only",
+        "Clothes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus invites us to learn from his gentle heart.",
+      "refs": [
+        "Matthew 11:29"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

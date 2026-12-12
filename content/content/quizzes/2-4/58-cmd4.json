@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "God asks us to love our…",
+      "choices": [
+        "Only our toys",
+        "Mum and Dad",
+        "Nobody"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God wants us to love and honour our parents.",
+      "refs": [
+        "Exodus 20:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When Mum says, “Time to tidy up,” we…",
+      "choices": [
+        "Help",
+        "Hide",
+        "Shout “No!”"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Listening and helping shows love for our parents.",
+      "refs": [
+        "Colossians 3:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus was obedient to Mary and…",
+      "choices": [
+        "Joseph",
+        "Herod",
+        "Pilate"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus listened to Mary and Joseph in Nazareth.",
+      "refs": [
+        "Luke 2:51"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can show Grandma and Grandpa love by…",
+      "choices": [
+        "Giving them a hug",
+        "Ignoring them",
+        "Pulling faces"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Loving our grandparents is part of honouring our family.",
+      "refs": [
+        "Sirach 3:12"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

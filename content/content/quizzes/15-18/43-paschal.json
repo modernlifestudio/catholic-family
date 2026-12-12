@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church speak of Christ’s sacrifice as “once for all”?",
+      "choices": [
+        "It was incomplete",
+        "It is a myth",
+        "It is unique and complete; the Mass makes it present, not repeated",
+        "It happens every day anew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Hebrews stresses its finality.",
+      "refs": [
+        "Hebrews 10:10",
+        "CCC 1366"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In 1 Corinthians 15, Paul lists witnesses of the risen Christ including…",
+      "choices": [
+        "Only women",
+        "Nobody",
+        "More than five hundred brethren at one time",
+        "Only Peter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Resurrection is a historical claim.",
+      "refs": [
+        "1 Corinthians 15:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does Romans 6 say Baptism unites us to?",
+      "choices": [
+        "The angels",
+        "Christ’s death and Resurrection",
+        "The Law of Moses",
+        "The prophets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We die and rise with Christ.",
+      "refs": [
+        "Romans 6:4",
+        "CCC 1213"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does the Paschal Mystery transform the meaning of suffering?",
+      "choices": [
+        "Christians should seek pain",
+        "Suffering united to Christ can become redemptive",
+        "Suffering is meaningless",
+        "Suffering is always punishment"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christ entered our suffering.",
+      "refs": [
+        "Colossians 1:24"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

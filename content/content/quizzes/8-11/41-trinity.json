@@ -43,6 +43,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The Trinity is called a mystery because…",
+      "choices": [
+        "It is a riddle game",
+        "It is a secret code",
+        "We could only know it by God revealing it",
+        "Nobody believes it"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We know it only because God revealed himself.",
+      "refs": [
+        "CCC 234"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit” is from…",
+      "choices": [
+        "2 Corinthians",
+        "Genesis",
+        "Psalms",
+        "Jonah"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Paul’s blessing names all three Persons.",
+      "refs": [
+        "2 Corinthians 13:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Are the Father, Son and Holy Spirit three gods?",
+      "choices": [
+        "Only two are God",
+        "They take turns being God",
+        "No, one God in three Persons",
+        "Yes"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The three Persons share one divine nature.",
+      "refs": [
+        "CCC 253"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

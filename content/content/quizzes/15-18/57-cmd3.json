@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What does the Catechism say about Sunday work that is necessary?",
+      "choices": [
+        "Family needs or important social service can excuse, but we should avoid habits that harm worship and rest",
+        "All work is forbidden",
+        "Any work is fine",
+        "Work earns grace"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Balance is required.",
+      "refs": [
+        "CCC 2185"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pope John Paul II’s 1998 letter on keeping Sunday holy is called…",
+      "choices": [
+        "Dies Domini",
+        "Redemptoris Mater",
+        "Salvifici Doloris",
+        "Familiaris Consortio"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It means “the Day of the Lord”.",
+      "refs": [
+        "Revelation 1:10",
+        "CCC 2174"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why did early Christians say, “Without Sunday we cannot live”?",
+      "choices": [
+        "Sunday was a holiday",
+        "They liked markets",
+        "It was Roman law",
+        "The martyrs of Abitinae (AD 304) died rather than give up the Sunday Eucharist"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Sunday Eucharist was central to identity.",
+      "refs": [
+        "Acts 20:7",
+        "CCC 2177"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How can digital habits threaten Sunday rest?",
+      "choices": [
+        "Constant connection can crowd out worship, family and quiet",
+        "They cannot",
+        "Screens are holy",
+        "Rest is lazy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Rest is a gift to receive.",
+      "refs": [
+        "Mark 2:27",
+        "CCC 2184"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

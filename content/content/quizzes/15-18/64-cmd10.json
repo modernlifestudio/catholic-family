@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism says the tenth commandment forbids greed and also…",
+      "choices": [
+        "The desire to amass earthly goods without limit",
+        "All ambition",
+        "Saving money",
+        "Business"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Moderate desire for goods is legitimate.",
+      "refs": [
+        "CCC 2536"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How might social media feed envy?",
+      "choices": [
+        "Constant comparison with curated lives breeds discontent",
+        "It cannot",
+        "It always builds gratitude",
+        "It is neutral always"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Gratitude and humility are antidotes.",
+      "refs": [
+        "CCC 2538",
+        "CCC 2540"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint, born rich, renounced his inheritance publicly before the bishop?",
+      "choices": [
+        "Saint Louis",
+        "Saint Thomas Aquinas",
+        "Saint Augustine",
+        "Saint Francis of Assisi"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He embraced Lady Poverty.",
+      "refs": [
+        "Matthew 19:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "1 Timothy says “the love of money is the root of…”",
+      "choices": [
+        "Wisdom",
+        "All kinds of evil",
+        "All happiness",
+        "Prosperity"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is love of money, not money itself.",
+      "refs": [
+        "1 Timothy 6:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

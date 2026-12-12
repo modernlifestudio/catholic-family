@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The fourth commandment also covers citizens’ duties to…",
+      "choices": [
+        "Celebrities",
+        "Influencers",
+        "Only kings",
+        "Lawful civil authority and the common good"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Citizens should contribute to society.",
+      "refs": [
+        "Romans 13:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Are we obliged to obey authorities who command something gravely immoral?",
+      "choices": [
+        "Only if paid",
+        "No, we must obey God rather than men",
+        "Yes, always",
+        "Only on weekdays"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Peter said this before the Sanhedrin.",
+      "refs": [
+        "Acts 5:29"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Parents are the first educators of their children especially in…",
+      "choices": [
+        "Fashion",
+        "Faith, prayer and virtue",
+        "Sport only",
+        "Finances only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The family is a domestic church.",
+      "refs": [
+        "Deuteronomy 6:6-7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

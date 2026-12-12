@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Where was Jesus baptised?",
+      "choices": [
+        "In the River Jordan",
+        "In a bath",
+        "In the sea"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John baptised Jesus in the River Jordan.",
+      "refs": [
+        "Mark 1:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On a mountain, Jesus’ clothes shone bright…",
+      "choices": [
+        "Green",
+        "Black",
+        "White"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus was transfigured with shining light.",
+      "refs": [
+        "Mark 9:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Last Supper, Jesus gave us…",
+      "choices": [
+        "Himself in the Eucharist",
+        "A toy",
+        "A map"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave us his Body and Blood.",
+      "refs": [
+        "Luke 22:19-20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus told everyone about God’s…",
+      "choices": [
+        "Kingdom",
+        "Castle",
+        "Car"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus preached the Kingdom of God.",
+      "refs": [
+        "Mark 1:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

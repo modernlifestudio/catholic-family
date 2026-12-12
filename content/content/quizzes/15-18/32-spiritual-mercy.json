@@ -22,6 +22,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "“Instruct the ignorant” today might include…",
+      "choices": [
+        "Only formal lectures",
+        "Sharing the faith thoughtfully and teaching truth with patience",
+        "Mocking those who do not know",
+        "Avoiding religious topics"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Peter: always be ready to give a reason for your hope.",
+      "refs": [
+        "1 Peter 3:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is “admonish the sinner” often misunderstood?",
+      "choices": [
+        "It is taken as judging souls, when it means charitable correction of actions",
+        "It means public shaming",
+        "It is only for priests",
+        "It is outdated"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We judge actions, not ultimate culpability.",
+      "refs": [
+        "Matthew 7:3-5",
+        "Galatians 6:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Forgive offences willingly” connects most directly to which petition of the Our Father?",
+      "choices": [
+        "Give us this day our daily bread",
+        "Thy kingdom come",
+        "Hallowed be thy name",
+        "Forgive us our trespasses as we forgive those who trespass against us"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Our openness to mercy depends on our forgiving others.",
+      "refs": [
+        "Matthew 6:12",
+        "CCC 2840"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why are the spiritual works of mercy sometimes considered greater?",
+      "choices": [
+        "They are done by clergy",
+        "They care for the eternal good of the soul",
+        "They are easier",
+        "They cost nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Both kinds matter; the soul’s good is eternal.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

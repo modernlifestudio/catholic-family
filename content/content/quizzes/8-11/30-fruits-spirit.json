@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The opposite of the fruits of the Spirit, Saint Paul says, are the works of the…",
+      "choices": [
+        "Law",
+        "Church",
+        "Angels",
+        "Flesh"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Paul contrasts life in the Spirit with selfish living.",
+      "refs": [
+        "Galatians 5:19-22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which fruit helps you keep a promise to a friend?",
+      "choices": [
+        "Envy",
+        "Pride",
+        "Anger",
+        "Faithfulness"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Faithfulness makes us trustworthy.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The fruits of the Spirit grow in us when we…",
+      "choices": [
+        "Stay close to Jesus",
+        "Work alone",
+        "Avoid prayer",
+        "Win arguments"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Abide in me, and I in you.”",
+      "refs": [
+        "John 15:4"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

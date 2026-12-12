@@ -43,6 +43,38 @@
       "difficulty": 2,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "In John’s Gospel, the risen Jesus breathed on the apostles and said…",
+      "choices": [
+        "“Be quiet”",
+        "“Receive the Holy Spirit”",
+        "“Go to sleep”",
+        "“Wait for me”"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John links Easter with the gift of the Spirit.",
+      "refs": [
+        "John 20:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Pentecost reverses the confusion of languages at the Tower of…",
+      "choices": [
+        "David",
+        "London",
+        "Babel",
+        "Jericho"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "At Babel people were divided; at Pentecost they understood.",
+      "refs": [
+        "Genesis 11:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the Church use a three-year Sunday cycle of readings?",
+      "choices": [
+        "Because of three popes",
+        "To open the treasures of Scripture more richly",
+        "To save paper",
+        "For variety only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Vatican II asked for a richer table of God’s Word.",
+      "refs": [
+        "GIRM 55",
+        "CCC 1346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When Scripture is read in church, the Catechism says who speaks?",
+      "choices": [
+        "Christ himself",
+        "Only the reader",
+        "The parish",
+        "The author alone"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ is present in his Word.",
+      "refs": [
+        "Luke 24:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The Ascension means Christ’s humanity now…",
+      "choices": [
+        "No longer exists",
+        "Is a ghost",
+        "Is on earth hidden",
+        "Shares in God’s glory and intercedes for us"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He is our high priest in heaven.",
+      "refs": [
+        "Hebrews 7:25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Coronation of Mary celebrates her as…",
+      "choices": [
+        "A goddess",
+        "Ruler instead of Christ",
+        "An angel",
+        "Queen of heaven, sharing her Son’s victory"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Her queenship comes from Christ the King.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

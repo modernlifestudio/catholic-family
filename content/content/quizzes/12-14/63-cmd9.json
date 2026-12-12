@@ -33,6 +33,55 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "The ninth commandment targets “concupiscence of the flesh”, meaning…",
+      "choices": [
+        "Disordered desire that inclines us to sin",
+        "Hunger for food",
+        "Tiredness",
+        "Natural love"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We struggle against it with grace.",
+      "refs": [
+        "CCC 2518",
+        "Galatians 5:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Purity of heart lets us see others as…",
+      "choices": [
+        "Rivals",
+        "Strangers",
+        "Tools",
+        "Persons to be loved, not objects to be used"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The pure in heart see God in others.",
+      "refs": [
+        "Matthew 5:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Modesty protects the intimate centre of the person by…",
+      "choices": [
+        "Hiding all emotions",
+        "Never speaking",
+        "Wearing only black",
+        "Refusing to unveil what should stay hidden"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Modesty guards dignity in dress and conduct.",
+      "refs": [
+        "CCC 2521"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What is the sin of presumption against hope?",
+      "choices": [
+        "Trusting God",
+        "Expecting salvation without conversion",
+        "Hoping too much",
+        "Praying daily"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Presumption takes God’s mercy for granted.",
+      "refs": [
+        "CCC 2092"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sin is the deliberate refusal to believe revealed truth?",
+      "choices": [
+        "Gluttony",
+        "Sloth",
+        "Envy",
+        "Incredulity"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Faith can be sinned against by doubt or unbelief.",
+      "refs": [
+        "CCC 2088"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do Catholics venerating statues not break the first commandment?",
+      "choices": [
+        "Statues are gods",
+        "The commandment was cancelled",
+        "It is only art",
+        "Honour passes to the person represented; worship is for God alone"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Incarnation made a new economy of images.",
+      "refs": [
+        "Exodus 25:18"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

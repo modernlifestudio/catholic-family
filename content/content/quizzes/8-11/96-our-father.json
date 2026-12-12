@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The Our Father is found in Matthew and which other Gospel?",
+      "choices": [
+        "John",
+        "Acts",
+        "Luke",
+        "Mark"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Luke gives a shorter version.",
+      "refs": [
+        "Luke 11:2-4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Thy will be done on earth as it is in heaven” asks that we…",
+      "choices": [
+        "Forget heaven",
+        "Unite our will to God’s",
+        "Get our own way",
+        "Stop praying"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We pray to do God’s will.",
+      "refs": [
+        "CCC 2824"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

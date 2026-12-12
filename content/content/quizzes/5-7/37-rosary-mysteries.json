@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Joyful, Luminous, Sorrowful, Glorious: how many sets of mysteries is that?",
+      "choices": [
+        "Two",
+        "Seven",
+        "Four"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joyful, Luminous, Sorrowful and Glorious.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "You pray one decade. How many small beads do your fingers pass?",
+      "choices": [
+        "Three",
+        "Ten",
+        "Five"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A decade has ten Hail Marys.",
+      "refs": [
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which mysteries remember Jesus’ suffering and death?",
+      "choices": [
+        "The Sorrowful Mysteries",
+        "The Joyful Mysteries",
+        "The Glorious Mysteries"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Sorrowful Mysteries remember Jesus’ Passion.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What prayer starts each decade of the Rosary?",
+      "choices": [
+        "Grace before meals",
+        "The Angelus",
+        "The Our Father"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Each decade starts with the Our Father.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -3,10 +3,10 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { View } from 'react-native';
 import { AppText, Banner, Button, Card, EmptyState, Field, PremiumPanel, Screen, Sources } from '../../components/ui';
-import { getQuiz, quizzes } from '../../content/catalog';
+import { getQuiz } from '../../content/catalog';
 import { formatLong } from '../../logic/dates';
 import { quizLocked } from '../../logic/premium';
-import { quizTotal, topUpQuiz } from '../../logic/quiz';
+import { quizTotal } from '../../logic/quiz';
 import { checkMatch, checkOrder, questionKind, refsLine, stableShuffle } from '../../logic/quizTypes';
 import type { QuizQuestion } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
@@ -25,10 +25,7 @@ function backToGames() {
 export default function QuizScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { isPremium, markProgress, progressFor } = useFamily();
-  const quiz = useMemo(() => {
-    const found = id ? getQuiz(id) : null;
-    return found ? topUpQuiz(found, quizzes, (other) => !quizLocked(other.order, isPremium)) : null;
-  }, [id, isPremium]);
+  const quiz = useMemo(() => (id ? getQuiz(id) : null), [id]);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [puzzle, setPuzzle] = useState('');

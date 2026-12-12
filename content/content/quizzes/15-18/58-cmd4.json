@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is the principle of subsidiarity?",
+      "choices": [
+        "Higher communities should not take over what families and smaller groups can do well",
+        "The state controls everything",
+        "Families have no rights",
+        "Only the Church governs"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Catholic social teaching protects family autonomy.",
+      "refs": [
+        "CCC 2218",
+        "Ephesians 6:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Paul tells fathers not to provoke children to anger but to raise them in…",
+      "choices": [
+        "The discipline and instruction of the Lord",
+        "Fear",
+        "Wealth",
+        "Silence"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Authority is for service.",
+      "refs": [
+        "Ephesians 6:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When adult children make different life choices from their parents, the fourth commandment asks…",
+      "choices": [
+        "Continued respect and care, while parents respect their freedom of vocation",
+        "Total obedience",
+        "Cutting off contact",
+        "Ignoring parents"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Honour remains even when obedience ends.",
+      "refs": [
+        "CCC 2218",
+        "Sirach 3:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is political participation a Christian duty?",
+      "choices": [
+        "Citizens share responsibility for the common good",
+        "Politics is evil",
+        "Only priests vote",
+        "It is optional entertainment"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Voting and civic engagement serve others.",
+      "refs": [
+        "Romans 13:7",
+        "Jeremiah 29:7"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

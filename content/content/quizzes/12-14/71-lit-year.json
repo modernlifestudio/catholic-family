@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "In the liturgical year, which two cycles run together?",
+      "choices": [
+        "School and holiday",
+        "Morning and evening",
+        "The temporal cycle of Christ’s mysteries and the sanctoral cycle of saints",
+        "Lunar and solar"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saints’ feasts are woven into the year of the Lord.",
+      "refs": [
+        "CCC 1171"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Easter is a moveable feast. How is its date set?",
+      "choices": [
+        "It moves to weekends only",
+        "It follows the first Sunday after the spring full moon",
+        "The Pope chooses randomly",
+        "It follows the calendar of Rome’s founding"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Nicaea set the principle in 325.",
+      "refs": [
+        "CCC 1170"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Liturgy of the Hours sanctifies…",
+      "choices": [
+        "Only Lent",
+        "Only Mass",
+        "The whole day with psalms and prayer",
+        "Only Sundays"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It is the prayer of the whole Church.",
+      "refs": [
+        "Psalm 119:164"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

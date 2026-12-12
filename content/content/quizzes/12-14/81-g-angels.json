@@ -33,6 +33,56 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which psalm verse did the devil misuse when tempting Jesus?",
+      "choices": [
+        "Psalm 51",
+        "Psalm 91, about angels bearing you up",
+        "Psalm 23",
+        "Psalm 1"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus refused to test God.",
+      "refs": [
+        "Matthew 4:6",
+        "Psalm 91:11-12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Basil taught that beside each believer stands an angel as…",
+      "choices": [
+        "Stranger",
+        "Protector and shepherd",
+        "Judge",
+        "Recorder of sins only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Catechism quotes him.",
+      "refs": [
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Are angels people who have died?",
+      "choices": [
+        "Yes",
+        "Only children",
+        "Only saints",
+        "No, angels are created spirits, distinct from humans"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Humans become saints, not angels.",
+      "refs": [
+        "CCC 328",
+        "CCC 329"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

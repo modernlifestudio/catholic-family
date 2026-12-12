@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which feast day celebrates the Holy Trinity?",
+      "choices": [
+        "Ash Wednesday",
+        "Trinity Sunday",
+        "Palm Sunday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Trinity Sunday is the Sunday after Pentecost.",
+      "refs": [
+        "CCC 234"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Jesus’ baptism, the Father’s voice spoke and the Spirit came like a…",
+      "choices": [
+        "Dove",
+        "Lion",
+        "Eagle"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "All three Persons of the Trinity were there.",
+      "refs": [
+        "Mark 1:10-11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Patrick used which plant to teach about the Trinity?",
+      "choices": [
+        "An oak tree",
+        "A shamrock",
+        "A rose"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Legend says Patrick used the three-leaved shamrock.",
+      "refs": [
+        "CCC 233"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer ends “as it was in the beginning, is now and ever shall be”?",
+      "choices": [
+        "Grace",
+        "The Glory Be",
+        "The Hail Mary"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Glory Be praises the Father, Son and Holy Spirit.",
+      "refs": [
+        "CCC 2639"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

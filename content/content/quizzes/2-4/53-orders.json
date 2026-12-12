@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "A priest is a man who serves…",
+      "choices": [
+        "God and his people",
+        "Ice cream",
+        "The king"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "A priest gives his life to serve God and the Church.",
+      "refs": [
+        "Hebrews 5:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who gives Holy Communion at Mass?",
+      "choices": [
+        "A pirate",
+        "The priest",
+        "A lion"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The priest gives us Jesus in Holy Communion.",
+      "refs": [
+        "CCC 1548"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who chose the first priests, the apostles?",
+      "choices": [
+        "Pharaoh",
+        "A shepherd",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus chose his apostles and sent them out.",
+      "refs": [
+        "Mark 3:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we call a priest?",
+      "choices": [
+        "Father",
+        "Uncle",
+        "Sir Knight"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We call a priest “Father” because he cares for God’s family.",
+      "refs": [
+        "1 Corinthians 4:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

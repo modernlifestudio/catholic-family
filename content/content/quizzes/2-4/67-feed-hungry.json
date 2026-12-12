@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many loaves of bread did the boy share with Jesus?",
+      "choices": [
+        "One hundred",
+        "Five",
+        "Fifty"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A boy shared five loaves and two fish, and Jesus fed everyone.",
+      "refs": [
+        "John 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After everyone ate, were there leftovers?",
+      "choices": [
+        "Just one crumb",
+        "Yes, twelve baskets full",
+        "No, nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave so much that twelve baskets were left over.",
+      "refs": [
+        "John 6:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before we eat, we say thank you to…",
+      "choices": [
+        "The spoon",
+        "God",
+        "The fridge"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We say grace to thank God for our food.",
+      "refs": [
+        "Mark 6:41"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can help hungry people by putting food in the…",
+      "choices": [
+        "Bin",
+        "Toy box",
+        "Food bank box"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sharing food with people in need is feeding Jesus.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -32,6 +32,54 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What does a priest act “in persona Christi” mean?",
+      "choices": [
+        "The priest is perfect",
+        "It is poetic only",
+        "Christ himself acts through the priest in the sacraments",
+        "The priest pretends to be Christ"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Especially at the consecration and absolution.",
+      "refs": [
+        "CCC 1548"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which letter calls Jesus the great high priest?",
+      "choices": [
+        "James",
+        "Jude",
+        "Philemon",
+        "Hebrews"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Hebrews explains Christ’s priesthood.",
+      "refs": [
+        "Hebrews 4:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the “common priesthood of the faithful”?",
+      "choices": [
+        "Everyone can consecrate",
+        "Priests are unnecessary",
+        "A choir",
+        "All the baptised offer spiritual sacrifices"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Ordained priesthood serves the common priesthood.",
+      "refs": [
+        "1 Peter 2:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

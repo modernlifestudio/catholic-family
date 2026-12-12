@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "What did the Holy Spirit sound like at Pentecost?",
+      "choices": [
+        "A whisper",
+        "A mighty rushing wind",
+        "A bell"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The sound filled the whole house.",
+      "refs": [
+        "Acts 2:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who preached a great sermon on Pentecost day?",
+      "choices": [
+        "Paul",
+        "Peter",
+        "Thomas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Peter told the crowd about Jesus.",
+      "refs": [
+        "Acts 2:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the Holy Spirit help us do?",
+      "choices": [
+        "Stay up late",
+        "Love God and be brave",
+        "Win games"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit makes us strong witnesses.",
+      "refs": [
+        "Acts 1:8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Pentecost people from many lands heard the apostles in their own…",
+      "choices": [
+        "Town",
+        "House",
+        "Language"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Everyone understood the Good News.",
+      "refs": [
+        "Acts 2:8"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

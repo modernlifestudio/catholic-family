@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What is distributive justice?",
+      "choices": [
+        "Fair individual trades",
+        "Punishment",
+        "Charity",
+        "Society’s fair sharing of benefits and burdens according to need and contribution"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It concerns the common good.",
+      "refs": [
+        "CCC 1807",
+        "Acts 4:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How does the Old Testament Jubilee year express social justice?",
+      "choices": [
+        "It was a feast only",
+        "Kings got richer",
+        "It ended slavery forever",
+        "Debts were forgiven and land returned so no family was permanently impoverished"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Leviticus 25 envisions periodic restoration.",
+      "refs": [
+        "Leviticus 25:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does Catholic teaching speak of “structures of sin”?",
+      "choices": [
+        "Personal sins can build unjust social systems that harm many",
+        "Only buildings sin",
+        "Sin is only private",
+        "Systems cannot be unjust"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We must change hearts and structures.",
+      "refs": [
+        "CCC 1807",
+        "Amos 2:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Justice in the Lord” fulfils itself in what, according to Saint Paul?",
+      "choices": [
+        "Love, which does no wrong to a neighbour",
+        "Punishment",
+        "Wealth",
+        "Victory"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love is the fulfilling of the law.",
+      "refs": [
+        "Romans 13:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

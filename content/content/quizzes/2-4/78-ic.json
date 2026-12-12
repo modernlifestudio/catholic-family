@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Mary was born without any…",
+      "choices": [
+        "Sin",
+        "Hair",
+        "Shoes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God kept Mary free from sin from the very start.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The angel said Mary was full of…",
+      "choices": [
+        "Sweets",
+        "Sand",
+        "Grace"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gabriel greeted Mary as “full of grace”.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We celebrate Mary’s Immaculate Conception in…",
+      "choices": [
+        "August",
+        "December",
+        "July"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is on 8 December, in Advent.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why did God make Mary so pure and holy?",
+      "choices": [
+        "To win a prize",
+        "To be Jesus’ mother",
+        "To be a queen of toys"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God got Mary ready to be the mother of his Son.",
+      "refs": [
+        "Luke 1:30-31"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

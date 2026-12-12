@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Saint Paul said the Church is one body with many…",
+      "choices": [
+        "Parts",
+        "Kings",
+        "Buildings"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Each of us is a different part of Christ’s body.",
+      "refs": [
+        "1 Corinthians 12:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We all believe the same things that we say in the…",
+      "choices": [
+        "Creed",
+        "Register",
+        "Shopping list"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Catholics share one faith.",
+      "refs": [
+        "CCC 813"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We have one Lord, one faith and one…",
+      "choices": [
+        "Bishop",
+        "Baptism",
+        "Building"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saint Paul lists what makes us one.",
+      "refs": [
+        "Ephesians 4:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who keeps the Church united as one?",
+      "choices": [
+        "Rules alone",
+        "The Holy Spirit",
+        "Money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit joins us together in love.",
+      "refs": [
+        "CCC 813"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

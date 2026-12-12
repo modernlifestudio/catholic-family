@@ -21,6 +21,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Why does the title “Mother of God” not mean Mary is older than God or the source of the divine nature?",
+      "choices": [
+        "She is a goddess",
+        "It is metaphorical only",
+        "She is mother of the one divine Person according to his human nature",
+        "She created God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The title protects Christ’s unity.",
+      "refs": [
+        "CCC 495",
+        "CCC 466"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the significance of the woman in Genesis 3:15 for Marian theology?",
+      "choices": [
+        "The “protoevangelium” foretells the woman whose offspring will crush the serpent",
+        "It is about Eve only",
+        "It refers to Israel only",
+        "It has no link"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Fathers saw Mary and Christ here.",
+      "refs": [
+        "Genesis 3:15",
+        "CCC 494"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary’s perpetual virginity is affirmed despite references to Jesus’ “brothers” because…",
+      "choices": [
+        "It is not taught",
+        "The term could mean cousins or relatives in Semitic usage",
+        "Jesus had siblings",
+        "The Gospels are mistaken"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "James and Joses are elsewhere named as sons of another Mary.",
+      "refs": [
+        "Mark 6:3",
+        "Matthew 27:56"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Marian dogma was the first to be formally defined?",
+      "choices": [
+        "Assumption",
+        "Mediatrix",
+        "Mother of God (Ephesus 431)",
+        "Immaculate Conception"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It concerns Christ’s identity.",
+      "refs": [
+        "CCC 495"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "The Church is catholic because Christ is present in her and she is sent to…",
+      "choices": [
+        "All people",
+        "Only Europe",
+        "Only Christians",
+        "Only the rich"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "She is universal in two senses.",
+      "refs": [
+        "CCC 831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which apostle is the patron of missions to the nations in the Acts story of Cornelius?",
+      "choices": [
+        "Thomas",
+        "Jude",
+        "Matthias",
+        "Peter"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Peter learned the Gospel is for every nation.",
+      "refs": [
+        "Acts 10:34-35"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

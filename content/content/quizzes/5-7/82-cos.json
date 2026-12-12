@@ -21,6 +21,66 @@
       "difficulty": 1,
       "wave4": true,
       "second": true
+    },
+    {
+      "prompt": "The Communion of Saints includes people on earth, in purgatory and in…",
+      "choices": [
+        "Fairyland",
+        "Heaven",
+        "Space"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "All God’s family are joined in Christ.",
+      "refs": [
+        "CCC 954"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which day celebrates all the saints in heaven?",
+      "choices": [
+        "All Saints’ Day, 1 November",
+        "Easter Monday",
+        "Christmas Eve"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We honour every saint, known and unknown.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Creed we say we believe in the communion of…",
+      "choices": [
+        "Saints",
+        "Angels only",
+        "Kings"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It is in the Apostles’ Creed.",
+      "refs": [
+        "CCC 954"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Asking a saint to pray for us is like…",
+      "choices": [
+        "Magic",
+        "Asking a friend to pray for us",
+        "Worshipping them"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We worship God alone and ask the saints’ help.",
+      "refs": [
+        "CCC 956"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which apostle was chosen to replace Judas?",
+      "choices": [
+        "Barnabas",
+        "Stephen",
+        "Matthias",
+        "Paul"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The apostles drew lots and Matthias was chosen.",
+      "refs": [
+        "Acts 1:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church keeps the teaching of the apostles through Scripture and…",
+      "choices": [
+        "Newspapers",
+        "Tradition",
+        "Rumour",
+        "Novels"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Sacred Tradition and Scripture hand on the faith.",
+      "refs": [
+        "CCC 857"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

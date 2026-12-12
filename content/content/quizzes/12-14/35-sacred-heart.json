@@ -22,6 +22,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Devotion to the Sacred Heart honours Jesus’ physical heart as a symbol of…",
+      "choices": [
+        "Courage in battle",
+        "Medicine",
+        "Luck",
+        "His love for the Father and for every person"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "His heart reveals divine and human love.",
+      "refs": [
+        "CCC 478"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which pope wrote the encyclical Haurietis Aquas on the Sacred Heart?",
+      "choices": [
+        "Pope Leo XIII",
+        "Pope Pius XII",
+        "Pope Francis",
+        "Pope Benedict XVI"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It drew from Isaiah’s image of drawing water from the wells of salvation.",
+      "refs": [
+        "Isaiah 12:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In 2024, Pope Francis wrote Dilexit Nos about…",
+      "choices": [
+        "Climate change",
+        "Marriage law",
+        "Liturgical music",
+        "The human and divine love of the Heart of Christ"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It means “He loved us”.",
+      "refs": [
+        "Romans 8:37"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is an act of reparation in Sacred Heart devotion?",
+      "choices": [
+        "Offering prayer and love to console Christ for sins against his love",
+        "Paying a fine",
+        "Repairing a church",
+        "Skipping Mass"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Reparation joins our love to Christ’s.",
+      "refs": [
+        "Colossians 1:24"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

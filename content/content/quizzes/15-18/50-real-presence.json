@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What do Catholics mean by Christ being present “whole and entire” in each part of the Host?",
+      "choices": [
+        "Only the whole Host contains him",
+        "Only the wine contains his Blood",
+        "It is symbolic",
+        "Christ is fully present in every fragment and under each species"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Communion under one kind is complete.",
+      "refs": [
+        "CCC 1377"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Ignatius of Antioch (c. 107) criticised heretics who abstained from the Eucharist because…",
+      "choices": [
+        "They were bishops",
+        "They did not confess it to be the flesh of Christ",
+        "They disliked bread",
+        "They fasted"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Early evidence of belief in the Real Presence.",
+      "refs": [
+        "John 6:53",
+        "CCC 1374"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is Eucharistic adoration outside Mass appropriate?",
+      "choices": [
+        "It began only recently",
+        "Christ remains present after Mass, so adoration extends the Eucharist’s worship",
+        "It replaces Mass",
+        "It is superstition"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church has always reserved the Sacrament.",
+      "refs": [
+        "CCC 1378",
+        "CCC 1379"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does Paul’s phrase “The bread which we break, is it not a participation in the body of Christ?” show?",
+      "choices": [
+        "It is a Jewish ritual",
+        "It is a metaphor for friendship",
+        "Early belief that the Eucharist is real communion in Christ’s Body",
+        "It is a memorial meal only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Communion makes us one body.",
+      "refs": [
+        "1 Corinthians 10:16-17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

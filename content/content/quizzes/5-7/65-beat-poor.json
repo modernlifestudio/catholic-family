@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which Beatitude comes first?",
+      "choices": [
+        "Blessed are the meek",
+        "Blessed are the merciful",
+        "Blessed are the poor in spirit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus begins with the poor in spirit.",
+      "refs": [
+        "Matthew 5:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A widow put two tiny coins in the Temple box. Jesus said she gave…",
+      "choices": [
+        "More than all the others",
+        "Too little",
+        "Nothing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "She gave everything she had, trusting God.",
+      "refs": [
+        "Mark 12:43"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being poor in spirit means we are…",
+      "choices": [
+        "Proud",
+        "Greedy",
+        "Humble and trust God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The humble know they need God.",
+      "refs": [
+        "CCC 2546"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said it is hard for a rich man who loves money to enter…",
+      "choices": [
+        "The kingdom of God",
+        "A castle",
+        "A shop"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Loving God more than things leads to heaven.",
+      "refs": [
+        "Mark 10:25"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

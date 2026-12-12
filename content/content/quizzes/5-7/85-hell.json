@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Hell is the state of choosing to be apart from God…",
+      "choices": [
+        "Until bedtime",
+        "For ever",
+        "For an hour"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God respects our free choice.",
+      "refs": [
+        "CCC 1033"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Does God send anyone to hell who didn’t choose it?",
+      "choices": [
+        "No",
+        "Yes, often",
+        "Only children"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Hell is the result of freely refusing God’s love.",
+      "refs": [
+        "CCC 1037"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does God always offer us when we turn back?",
+      "choices": [
+        "A punishment",
+        "A test",
+        "Forgiveness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God waits to forgive.",
+      "refs": [
+        "Luke 15:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said he came to seek and save the…",
+      "choices": [
+        "Strong",
+        "Lost",
+        "Rich"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants everyone safe with him.",
+      "refs": [
+        "Luke 19:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,
