@@ -93,8 +93,27 @@ test('260 age-tailored family actions resolve for every week and age band and ch
   assert.equal(buildDayPlan(date, '5-7', source).action, buildDayPlan(date, '15-18', source).action, 'shared family action stays the same');
 });
 
-test('older filler saint profiles only ever go down (ratchet: 216 left after the second rewrite pass)', () => {
+test('older filler saint profiles only ever go down (ratchet: 158 left after the third rewrite pass)', () => {
   const filler = /Profile from General Roman|Verify feast observance|consult a reliable Catholic source|is a friend of Jesus in heaven|Learn one fact; imitate one virtue|Go deeper:|Saint\(s\), pray for us|Status note/;
   const left = saints.filter((s) => AGES.some((a) => filler.test(s.profiles[a]?.body ?? '') || (s.profiles[a]?.body ?? '').length < 120));
-  assert.ok(left.length <= 216, 'filler saints went up to ' + left.length);
+  assert.ok(left.length <= 158, 'filler saints went up to ' + left.length);
+});
+
+// Build 17: cycle-tag wiring in the content build (scripts/lib/cycle-tag.mjs, used by build-catalog for prompts, Bible stories, virtue lessons, discussions, printables and quizzes).
+test('content build passes Cycle A/B/C tags through and leaves untagged items shared', async () => {
+  const { cycleTag, withCycle } = await import('../../scripts/lib/cycle-tag.mjs');
+  assert.equal(cycleTag({ year_cycle: 'A' }, 'x.md'), 'A');
+  assert.equal(cycleTag({ cycle: 'Year C' }, 'x.md'), 'C');
+  assert.equal(cycleTag({ sunday_cycle: 'b' }, 'x.md'), 'B');
+  assert.equal(cycleTag({}, 'content/content/discussion-guides/cycle-c/12-14/week-01.md'), 'C');
+  assert.equal(cycleTag({}, 'content/content/prayer-prompts/2-4/_all-365.cycle-a.json'), 'A');
+  assert.equal(cycleTag({}, 'content/content/virtue-lessons/8-11/week-03.md'), null);
+  assert.throws(() => cycleTag({ year_cycle: 'D' }, 'x.md'));
+  assert.deepEqual(withCycle({ id: 'p' }, {}, 'a.md'), { id: 'p' });
+  assert.deepEqual(withCycle({ id: 'p' }, { year_cycle: 'C' }, 'a.md'), { id: 'p', yearCycle: 'C' });
+  // A tagged item beats the shared fallback for its cycle only; Cycle B keeps today's untagged content.
+  const pool = [{ id: 'shared', weekNumber: 1 }, { id: 'c', weekNumber: 1, yearCycle: 'C' as const }];
+  assert.equal(pickForCycle(pool, 'C', (i) => i.weekNumber === 1)?.id, 'c');
+  assert.equal(pickForCycle(pool, 'B', (i) => i.weekNumber === 1)?.id, 'shared');
+  assert.equal(pickForCycle(pool, 'A', (i) => i.weekNumber === 1)?.id, 'shared');
 });

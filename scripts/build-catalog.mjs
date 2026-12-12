@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { load as yamlLoad } from 'js-yaml';
+import { withCycle } from './lib/cycle-tag.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const CONTENT = path.join(ROOT, 'content');
@@ -87,6 +88,7 @@ function parseMarkdown(file) {
   return { data, body: match[2].trim(), file };
 }
 
+
 function walk(dir, pred) {
   if (!fs.existsSync(dir)) return [];
   const out = [];
@@ -142,7 +144,7 @@ function main() {
     const meta = storyMeta.get(storyId) ?? {};
     const ageGroup = data.age_group ?? 'master';
     const testament = data.testament ?? meta.testament ?? null;
-    return {
+    return withCycle({
       id: data.id,
       storyId,
       title: data.title,
@@ -158,7 +160,7 @@ function main() {
       reviewStatus: data.review_status ?? 'approved_draft',
       kind: ageGroup === 'master' ? 'bible-master' : 'bible-story',
       body,
-    };
+    }, data, file);
   });
 
   const saintsRoster = JSON.parse(read(path.join(CONTENT, 'shared', 'saints-roster.json')));
@@ -247,7 +249,7 @@ function main() {
   ).map((file) => {
     const { data, body } = parseMarkdown(file);
     const virtueId = data.virtue_id ?? null;
-    return {
+    return withCycle({
       id: data.id,
       virtueId,
       title: data.title,
@@ -259,7 +261,7 @@ function main() {
       sources: arr(data.sources),
       reviewStatus: data.review_status ?? 'approved_draft',
       body,
-    };
+    }, data, file);
   });
 
   const prayersJson = JSON.parse(read(path.join(CONTENT, 'shared', 'prayers-library.json')));
@@ -280,10 +282,10 @@ function main() {
 
   const prompts = [];
   for (const age of AGES) {
-    const file = path.join(CONTENT, 'content', 'prayer-prompts', age, '_all-365.json');
-    const rows = JSON.parse(read(file));
-    for (const row of rows) {
-      prompts.push({
+    const dir = path.join(CONTENT, 'content', 'prayer-prompts', age);
+    const promptFiles = fs.readdirSync(dir).filter((n) => /^_all-365(?:[.-]cycle-?[abc])?\.json$/i.test(n)).sort().map((n) => path.join(dir, n));
+    for (const file of promptFiles) for (const row of JSON.parse(read(file))) {
+      prompts.push(withCycle({
         id: row.id,
         ageGroup: row.age_group ?? age,
         dayIndex: row.day_index,
@@ -297,7 +299,7 @@ function main() {
         cccRefs: arr(row.ccc_refs),
         sources: arr(row.sources),
         reviewStatus: row.review_status ?? 'approved_draft',
-      });
+      }, row, file));
     }
   }
 
@@ -305,7 +307,7 @@ function main() {
     (file) => {
       const data = JSON.parse(read(file));
       const order = Number((path.basename(file).match(/^(\d+)/) || [])[1] || 0);
-      return {
+      return withCycle({
         id: data.id,
         ageGroup: data.age_group,
         title: data.title,
@@ -337,7 +339,7 @@ function main() {
         sources: arr(data.sources),
         reviewStatus: data.review_status ?? 'approved_draft',
         body: data.body ?? '',
-      };
+      }, data, file);
     },
   );
 
@@ -470,7 +472,7 @@ function main() {
   const discussions = walk(path.join(CONTENT, 'content', 'discussion-guides'), (f, n) => n.endsWith('.md')).map(
     (file) => {
       const { data, body } = parseMarkdown(file);
-      return {
+      return withCycle({
         id: data.id,
         title: data.title,
         theme: data.theme ?? '',
@@ -481,13 +483,13 @@ function main() {
         sources: arr(data.sources),
         reviewStatus: data.review_status ?? 'approved_draft',
         body,
-      };
+      }, data, file);
     },
   );
 
   const printables = walk(path.join(CONTENT, 'content', 'printables'), (f, n) => n.endsWith('.md')).map((file) => {
     const { data, body } = parseMarkdown(file);
-    return {
+    return withCycle({
       id: data.id,
       title: data.title,
       theme: data.theme ?? '',
@@ -501,7 +503,7 @@ function main() {
       reviewStatus: data.review_status ?? 'approved_draft',
       hasPdf: false,
       body,
-    };
+    }, data, file);
   });
 
   const guides = walk(path.join(CONTENT, 'content', 'parent-guidance'), (f, n) => n.endsWith('.md')).map((file) => {

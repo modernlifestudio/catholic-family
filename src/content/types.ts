@@ -2,6 +2,8 @@ export const AGE_BANDS = ['2-4', '5-7', '8-11', '12-14', '15-18'] as const;
 export type AgeBand = (typeof AGE_BANDS)[number];
 
 export type BibleStory = {
+  /** Build 17: Cycle A/B/C tag from the source file; absent = shared fallback. */
+  yearCycle?: 'A' | 'B' | 'C';
   id: string;
   storyId: string;
   title: string;
@@ -80,6 +82,8 @@ export type VirtueDefinition = {
 };
 
 export type VirtueLesson = {
+  /** Build 17: Cycle A/B/C tag from the source file; absent = shared fallback. */
+  yearCycle?: 'A' | 'B' | 'C';
   id: string;
   virtueId: string | null;
   title: string;
@@ -109,6 +113,8 @@ export type Prayer = {
 };
 
 export type PrayerPrompt = {
+  /** Build 17: Cycle A/B/C tag from the source file; absent = shared fallback. */
+  yearCycle?: 'A' | 'B' | 'C';
   id: string;
   ageGroup: string;
   dayIndex: number;
@@ -146,6 +152,8 @@ export type QuizQuestion = {
 };
 
 export type Quiz = {
+  /** Build 17: Cycle A/B/C tag from the source file; absent = shared fallback. */
+  yearCycle?: 'A' | 'B' | 'C';
   id: string;
   ageGroup: string;
   title: string;
@@ -253,6 +261,8 @@ export type MassCompanion = {
 };
 
 export type Discussion = {
+  /** Build 17: Cycle A/B/C tag from the source file; absent = shared fallback. */
+  yearCycle?: 'A' | 'B' | 'C';
   id: string;
   title: string;
   theme: string;
@@ -266,6 +276,8 @@ export type Discussion = {
 };
 
 export type Printable = {
+  /** Build 17: Cycle A/B/C tag from the source file; absent = shared fallback. */
+  yearCycle?: 'A' | 'B' | 'C';
   id: string;
   title: string;
   theme: string;
