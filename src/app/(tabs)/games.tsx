@@ -93,6 +93,8 @@ export default function GamesScreen() {
             <ListGroup title="For teens">
               <ListRow title="Faith sparring" body="A friend texts a tough question. How would you answer?" onPress={() => router.push('/sparring')} />
               <ListRow title="What would a young saint do?" body="Real-life dilemmas, 90 seconds each" onPress={() => router.push('/compass')} />
+              <ListRow title="Big Questions" body="Faith, science, suffering, the Church and more" onPress={() => router.push('/big-questions')} />
+              <ListRow title="Lectio Divina" body="Read, reflect, pray and rest with the Gospel" onPress={() => router.push('/lectio')} />
             </ListGroup>
           ) : null}
           <ListGroup title="Learn">

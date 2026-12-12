@@ -1,3 +1,4 @@
+import { CollectionPicker } from '../../../components/CollectionPicker';
 import { router, useLocalSearchParams } from 'expo-router';
 import { ListenButton } from '../../../components/Listen';
 import { AppText, Card, EmptyState, Screen, TextLink } from '../../../components/ui';
@@ -28,7 +29,9 @@ export default function UkSaintScreen() {
         <AppText variant="small">Read together: {saint.ref}</AppText>
         <AppText>{saint.name}, pray for us.</AppText>
       </Card>
+      {saint.feastNote ? <AppText variant="small">{saint.feastNote}</AppText> : null}
       <AppText variant="small">{saint.era} · Patron of {saint.patronage.join(', ')}</AppText>
+      <CollectionPicker item={{ kind: 'uk-saint', id: saint.id, title: saint.name }} />
       {saint.catalogId ? <TextLink label="More stories and activities" onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.catalogId ?? '' } })} /> : null}
     </Screen>
   );

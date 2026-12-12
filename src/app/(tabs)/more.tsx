@@ -16,7 +16,7 @@ const FAMILY_ROWS: Row[] = [
   { title: 'Whose turn?', body: 'Fair turns to lead family prayer', href: '/turn-taker', icon: 'repeat-outline' },
   { title: 'Gifts of the day', body: 'Small, hidden acts of love', href: '/gifts', icon: 'gift-outline' },
   { title: 'Our sanctuary', body: 'A quiet light for each day we pray', href: '/sanctuary', icon: 'flame-outline' },
-  { title: 'Saved', href: '/favourites', icon: 'bookmark-outline' },
+  { title: 'Favourites', body: 'Saved, Bedtime, Sunday and Favourite Saints', href: '/favourites', icon: 'bookmark-outline' },
   { title: 'Getting ready for Confession', body: 'A gentle, private examination of conscience', href: '/examen', bands: ['8-11', '12-14', '15-18'], icon: 'leaf-outline' },
   { title: 'Quiet Room', body: 'Worry, vocation and hope', href: '/quiet-room', bands: ['12-14', '15-18'], icon: 'moon-outline' },
 ];
@@ -24,6 +24,7 @@ const FAMILY_ROWS: Row[] = [
 const EXPLORE_ROWS: Row[] = [
   { title: 'All resources', body: 'Printables, feasts, stories and seasons', href: '/resources', icon: 'albums-outline' },
   { title: 'Search everything', href: '/discover', icon: 'search-outline' },
+  { title: 'Customs and Holy Days', body: 'Home traditions across the UK and Ireland', href: '/customs', icon: 'flag-outline' },
 ];
 
 const GROWN_UP_ROWS: Row[] = [

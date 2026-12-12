@@ -1,3 +1,4 @@
+import { CollectionPicker } from '../../components/CollectionPicker';
 import * as Haptics from 'expo-haptics';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
@@ -79,6 +80,7 @@ export default function PrayerScreen() {
         tone={isSaved ? 'primary' : 'secondary'}
         onPress={() => toggleSaved({ kind: 'prayer', id: prayer.id })}
       />
+      <CollectionPicker item={{ kind: 'prayer', id: prayer.id, title: prayer.title }} />
       {!locked ? (
         <Button
           testID="prayer-we-prayed"

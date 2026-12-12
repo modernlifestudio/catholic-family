@@ -1,3 +1,4 @@
+import { CollectionPicker } from '../components/CollectionPicker';
 import { ScrollView } from 'react-native';
 import { useMemo, useState } from 'react';
 import { ListScreen } from '../components/ListScreen';
@@ -41,6 +42,7 @@ export default function ParentCoachScreen() {
             <>
               <AppText>{q.answer}</AppText>
               <AppText variant="small">Scripture: {q.scripture.join('; ')} · Catechism {q.ccc.join(', ')}</AppText>
+              <CollectionPicker item={{ kind: 'coach', id: q.id, title: q.question }} />
             </>
           ) : null}
         </Card>

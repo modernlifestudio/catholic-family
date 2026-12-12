@@ -76,6 +76,10 @@ export default function CalendarScreen() {
   return (
     <Screen back title="Liturgical Calendar" kicker={'Sunday cycle ' + cycle}>
       <Banner text={calendarNote(family?.country)} />
+      <Card accessibilityLabel="Customs and Holy Days" onPress={() => router.push('/customs')}>
+        <AppText variant="heading">Customs and Holy Days</AppText>
+        <AppText variant="small">Holy Days of Obligation and home traditions for England & Wales, Scotland and Ireland</AppText>
+      </Card>
       <Segmented
         options={[
           { id: 'day', label: 'Day' },

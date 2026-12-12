@@ -23,7 +23,7 @@ const KIND_LABEL: Record<PdfKind, string> = { colouring: 'Colouring sheet', trac
 /** A colouring page as an SVG string, outlines only, ready for crayons. */
 export function plateSvg(page: ColouringPage): string {
   const paths = page.regions
-    .map((r) => '<path d="' + esc(r.d) + '" fill="#ffffff" fill-rule="' + (r.evenOdd ? 'evenodd' : 'nonzero') + '" stroke="#2E2A3A" stroke-width="' + (r.id === 'background' ? 0 : 1.4) + '" stroke-linejoin="round"/>')
+    .map((r) => '<path d="' + esc(r.d) + '" fill="#ffffff" fill-rule="' + (r.evenOdd ? 'evenodd' : 'nonzero') + '" stroke="#2E2A3A" stroke-width="' + (r.id === 'background' ? 0 : page.big ? 3 : 1.4) + '" stroke-linejoin="round"/>')
     .join('');
   const lines = (page.lines ?? []).map((d) => '<path d="' + esc(d) + '" fill="none" stroke="#2E2A3A" stroke-width="1.4" stroke-linecap="round"/>').join('');
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">' + paths + lines + '</svg>';
@@ -117,4 +117,14 @@ export function printableHtml(input: PdfInput): string {
   return '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' + esc(input.title) + '</title><style>' + STYLE + '</style></head><body><div class="page"><div class="bar"></div>' +
     '<p class="kicker">' + esc(KIND_LABEL[kind]) + ' · Catholic Family</p><h1>' + esc(input.theme || input.title) + '</h1><div class="meta">' + meta + '</div><hr class="rule"/>' + main +
     '<div class="foot"><span>Catholic Family · ' + esc(age) + '</span><span>Scripture is cited, not reprinted. Read it from your family Bible.</span></div></div></body></html>';
+}
+
+/** Several designed sheets in one document, one A4 page each (for the seasonal bundles). */
+export function printableBundleHtml(title: string, inputs: PdfInput[]): string {
+  const pages = inputs.map((input) => {
+    const html = printableHtml(input);
+    return html.slice(html.indexOf('<body>') + 6, html.lastIndexOf('</body>'));
+  });
+  return '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' + esc(title) + '</title><style>' + STYLE + ' .sheet { page-break-after: always; } .sheet:last-child { page-break-after: auto; }</style></head><body>' +
+    pages.map((p) => '<div class="sheet">' + p + '</div>').join('') + '</body></html>';
 }

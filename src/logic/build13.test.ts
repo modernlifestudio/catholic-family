@@ -44,7 +44,7 @@ test('Build 13: colouring opens for 2-4, 5-7 and 8-11, with category filters', (
   for (const band of ['2-4', '5-7', '8-11'] as const) assert.ok(gameLineup(band).some((g) => g.kind === 'colouring'), band);
   const qp = read('src/app/quiet-pages/index.tsx');
   assert.match(qp, /'All', \.\.\.CATEGORIES/);
-  assert.equal(CATEGORIES.length, 6);
+  assert.equal(CATEGORIES.length, 7); // six themes plus Big shapes for ages 2-4
   assert.match(read('src/app/game/[kind].tsx'), /ageBand === '12-14' \|\| ageBand === '15-18'/);
 });
 

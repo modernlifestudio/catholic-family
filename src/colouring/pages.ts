@@ -2,12 +2,13 @@ import type { AgeBand } from '../content/types';
 import { PAGES_WAVE3 } from './pages2';
 import { PAGES_SAINTS, SAINT_PAGE_IDS } from './pages3';
 import { enrichPage } from './enrich';
+import { BIG_PAGE_IDS, PAGES_BIG, PAGES_WAVE4 } from './pages4';
 import { BACKGROUND, circle, cross, ellipse, poly, rect, ring, rrect, star } from './shapes';
 
 /** A colouring region: one tap fills it. Regions are drawn in order, so later ones sit on top. */
 export type Region = { id: string; label: string; d: string; evenOdd?: boolean };
 /** A quiet colouring page. Add new pages to PAGES; ids must stay stable because progress is saved by id. */
-export type ColouringPage = { id: string; title: string; theme: 'mass' | 'sacraments' | 'seasons' | 'saints' | 'creation'; ages?: AgeBand[]; regions: Region[]; lines?: string[] };
+export type ColouringPage = { id: string; title: string; theme: 'mass' | 'sacraments' | 'seasons' | 'saints' | 'creation'; ages?: AgeBand[]; regions: Region[]; lines?: string[]; /** Big shapes for ages 2-4: few large regions, drawn with bold outlines. */ big?: boolean };
 
 const bg = (label = 'Background'): Region => ({ id: 'background', label, d: BACKGROUND });
 
@@ -259,9 +260,10 @@ const PAGES_WAVE2: ColouringPage[] = [
   },
 ];
 
-export const PAGES: ColouringPage[] = [...[...PAGES_WAVE2, ...PAGES_WAVE3].map(enrichPage), ...PAGES_SAINTS];
+export const PAGES: ColouringPage[] = [...PAGES_BIG, ...[...PAGES_WAVE2, ...PAGES_WAVE3].map(enrichPage), ...PAGES_SAINTS, ...PAGES_WAVE4];
 
-export const CATEGORIES = ['At Mass', 'Saints', 'Sacraments', 'Liturgical Seasons', 'Scripture Stories', 'Marian & Symbols'] as const;
+export const BIG_SHAPES = 'Big shapes (ages 2–4)' as const;
+export const CATEGORIES = [BIG_SHAPES, 'At Mass', 'Saints', 'Sacraments', 'Liturgical Seasons', 'Scripture Stories', 'Marian & Symbols'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 const CATEGORY_OF: Record<string, Category> = {
@@ -274,6 +276,12 @@ const CATEGORY_OF: Record<string, Category> = {
 };
 
 for (const id of SAINT_PAGE_IDS) CATEGORY_OF[id] = 'Saints';
+for (const id of BIG_PAGE_IDS) CATEGORY_OF[id] = BIG_SHAPES;
+const WAVE4_CATEGORY: Record<ColouringPage['theme'], Category> = { saints: 'Saints', creation: 'Scripture Stories', seasons: 'Liturgical Seasons', sacraments: 'Sacraments', mass: 'At Mass' };
+for (const p of PAGES_WAVE4) CATEGORY_OF[p.id] = WAVE4_CATEGORY[p.theme];
+CATEGORY_OF['celtic-cross'] = 'Marian & Symbols';
+CATEGORY_OF['paschal-candle'] = 'Marian & Symbols';
+CATEGORY_OF['baptism-shell'] = 'Sacraments';
 
 export function categoryOf(page: ColouringPage | string): Category {
   return CATEGORY_OF[typeof page === 'string' ? page : page.id] ?? 'Marian & Symbols';
@@ -285,6 +293,11 @@ export function pagesByCategory(): { category: Category; pages: ColouringPage[] 
 
 /** Calm, church-safe colours. */
 export const QUIET_PALETTE = ['#C9A45C', '#E9D8A6', '#B23A3A', '#D58AA6', '#6B4C8A', '#3B5B92', '#7FA6C9', '#3E7A52', '#A3C49A', '#8C6A32', '#F4EFE4', '#5A4E66'] as const;
+
+/** Line weight for a page: bold outlines for the Big shapes pages. */
+export function outlineWidth(page: ColouringPage): number {
+  return page.big ? 3.4 : 1.6;
+}
 
 export function pageById(id: string): ColouringPage | null {
   return PAGES.find((p) => p.id === id) ?? null;

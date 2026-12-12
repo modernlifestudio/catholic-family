@@ -97,6 +97,7 @@ export default function PrayScreen() {
             <ListGroup title="Pray together">
               <ListRow icon="ellipse-outline" title="Family Rosary" body="Today’s mysteries, bead by bead" onPress={() => router.push('/rosary')} />
               <ListRow icon="calendar-number-outline" title="Novenas" body="Nine days of prayer, at your pace" onPress={() => router.push('/novenas')} />
+              <ListRow icon="walk-outline" title="Stations of the Cross" body="Fourteen stops with Jesus, for every age" onPress={() => router.push('/stations')} />
               <ListRow icon="sunny-outline" title="Morning, mealtime and bedtime" body="Short routines, step by step" onPress={() => router.push({ pathname: '/routine-player/[id]', params: { id: 'morning' } })} />
             </ListGroup>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>

@@ -1,3 +1,4 @@
+import { CollectionPicker } from '../../components/CollectionPicker';
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
@@ -69,6 +70,7 @@ export default function SaintScreen() {
         tone="secondary"
         onPress={() => toggleSaved({ kind: 'saint', id: saint.id })}
       />
+      <CollectionPicker item={{ kind: 'saint', id: saint.id, title: saint.name }} />
       {!locked ? (
         <Button label="We read this together" tone="ghost" onPress={() => markProgress('saint', saint.id, 'completed')} />
       ) : null}

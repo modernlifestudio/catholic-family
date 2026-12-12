@@ -86,7 +86,7 @@ test('Mass responses carry no Roman Missal (ICEL) translation text', () => {
 test('Quiet Pages has 40+ pages across all six categories', () => {
   assert.ok(PAGES.length >= 40, String(PAGES.length));
   assert.equal(new Set(PAGES.map((p) => p.id)).size, PAGES.length);
-  assert.equal(CATEGORIES.length, 6);
+  assert.equal(CATEGORIES.length, 7); // six themes plus Big shapes for ages 2-4
   for (const page of PAGES) assert.ok(CATEGORIES.includes(categoryOf(page.id)), page.id);
   for (const group of pagesByCategory()) assert.ok(group.pages.length >= 3, group.category);
 });

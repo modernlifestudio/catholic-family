@@ -272,6 +272,11 @@ function PrintableGrid({
   });
   return (
     <View style={{ gap: 12 }}>
+      <Card accessibilityLabel="Printables by season" onPress={() => router.push('/season-printables')}>
+        <AppText variant="label">By season</AppText>
+        <AppText variant="heading">Seasonal bundles</AppText>
+        <AppText variant="small">Advent, Christmas, Lent, Holy Week and Easter, Pentecost, Ordinary Time, Saints of Britain and Ireland</AppText>
+      </Card>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {filtersFor(ageBand).map((label) => (
           <Chip key={label} label={label} selected={activity === label} onPress={() => setActivity(label)} />

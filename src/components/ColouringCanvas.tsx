@@ -1,6 +1,6 @@
 import Svg, { Path } from 'react-native-svg';
 import type { Fills } from '../colouring/engine';
-import type { ColouringPage } from '../colouring/pages';
+import { outlineWidth, type ColouringPage } from '../colouring/pages';
 
 const OUTLINE = '#3A3346';
 
@@ -15,13 +15,13 @@ export function ColouringCanvas({ page, fills, onFill, size }: { page: Colouring
           fill={fills[region.id] ?? '#FFFFFF'}
           fillRule={region.evenOdd ? 'evenodd' : 'nonzero'}
           stroke={OUTLINE}
-          strokeWidth={region.id === 'background' ? 0 : 1.6}
+          strokeWidth={region.id === 'background' ? 0 : outlineWidth(page)}
           strokeLinejoin="round"
           onPress={onFill ? () => onFill(region.id) : undefined}
         />
       ))}
       {(page.lines ?? []).map((d, i) => (
-        <Path key={'line' + i} d={d} fill="none" stroke={OUTLINE} strokeWidth={1.6} strokeLinecap="round" />
+        <Path key={'line' + i} d={d} fill="none" stroke={OUTLINE} strokeWidth={outlineWidth(page)} strokeLinecap="round" />
       ))}
     </Svg>
   );
