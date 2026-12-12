@@ -75,8 +75,9 @@ test('Candle Sanctuary only grows and never pressures', () => {
   assert.deepEqual(s.days, ['2026-12-01']);
   assert.deepEqual(s.reasons?.['2026-12-01'], ['prayer', 'mass']);
   for (let i = 0; i < 500; i += 1) s = recordLight(s, new Date(Date.UTC(2025, 0, 1 + i)).toISOString().slice(0, 10), 'candle');
-  assert.equal(s.days.length, SANCTUARY_KEEP);
-  assert.equal(visibleLights(s), 42);
+  assert.ok(SANCTUARY_KEEP >= 3650);
+  assert.equal(s.days.length, 501);
+  assert.equal(visibleLights(s), 501 - 11 * 42);
   const places = candlePlaces();
   assert.equal(places.length, 42);
   assert.equal(new Set(places.map((p) => p.x.toFixed(1) + ',' + p.y)).size, 42);

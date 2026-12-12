@@ -19,7 +19,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useT } from '../i18n/useT';
 import { reviewLabel } from '../logic/text';
 import { useTheme } from '../theme/ThemeContext';
-import { colors, radius, space } from '../theme/tokens';
+import { colors, elevation, radius, space } from '../theme/tokens';
 
 export type FontSet = {
   display: string | undefined;
@@ -32,6 +32,7 @@ export type FontSet = {
 
 export const fallbackFonts: FontSet = {
   display: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
+  /* Editorial serif for screen titles, card headings and prayer titles. */
   italic: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
   script: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
   body: Platform.select({ android: 'sans-serif', default: undefined }),
@@ -64,16 +65,16 @@ export function AppText({
   const { palette } = useTheme();
   const variantStyle: TextStyle =
     variant === 'display'
-      ? { fontFamily: fonts.display, fontSize: 32, lineHeight: 38, color: palette.ink }
+      ? { fontFamily: fonts.display, fontSize: 34, lineHeight: 40, letterSpacing: -0.4, color: palette.ink }
       : variant === 'title'
-        ? { fontFamily: fonts.display, fontSize: 26, lineHeight: 32, color: palette.ink }
+        ? { fontFamily: fonts.display, fontSize: 29, lineHeight: 35, letterSpacing: -0.3, color: palette.ink }
         : variant === 'heading'
-          ? { fontFamily: fonts.medium, fontSize: 18, lineHeight: 24, color: palette.ink }
+          ? { fontFamily: fonts.display, fontSize: 19, lineHeight: 25, letterSpacing: -0.1, color: palette.ink }
           : variant === 'small'
             ? { fontFamily: fonts.body, fontSize: 14, lineHeight: 20, color: palette.muted }
             : variant === 'label'
-              ? { fontFamily: fonts.medium, fontSize: 13, lineHeight: 18, letterSpacing: 0.4, color: palette.gold }
-              : { fontFamily: fonts.body, fontSize: 16, lineHeight: 24, color: palette.inkSoft };
+              ? { fontFamily: fonts.medium, fontSize: 11.5, lineHeight: 16, letterSpacing: 1.2, textTransform: 'uppercase', fontWeight: '600', color: palette.gold }
+              : { fontFamily: fonts.body, fontSize: 16, lineHeight: 25, color: palette.inkSoft };
   return (
     <Text numberOfLines={numberOfLines} style={[variantStyle, color ? { color } : null, style]}>
       {children}
@@ -167,7 +168,7 @@ function useOnline(): boolean {
 
 export function Card({ children, style, onPress }: { children: ReactNode; style?: StyleProp<ViewStyle>; onPress?: () => void }) {
   const { palette } = useTheme();
-  const surface = { backgroundColor: palette.surface, borderColor: palette.line };
+  const surface = { backgroundColor: palette.surface, borderColor: palette.line, shadowColor: palette.shadow };
   if (onPress) {
     return (
       <Pressable accessibilityRole="button" onPress={onPress} style={({ pressed }) => [styles.card, surface, style, pressed && { opacity: 0.92 }]}>
@@ -215,11 +216,37 @@ export function Button({
       ]}
     >
       {icon ? <Ionicons name={icon} size={18} color={palette.fg} /> : null}
-      <AppText variant="heading" color={palette.fg} style={{ fontSize: 16 }}>
+      <AppText color={palette.fg} style={{ fontSize: 16, lineHeight: 21, fontWeight: '600', letterSpacing: 0.2 }}>
         {label}
       </AppText>
     </Pressable>
   );
+}
+
+/** A small rounded pill, e.g. the liturgical season with its colour dot. */
+export function Pill({ label, dot, onPress }: { label: string; dot?: string; onPress?: () => void }) {
+  const { palette } = useTheme();
+  const body = (
+    <View style={[styles.pill, { backgroundColor: palette.surface, borderColor: palette.line }]}>
+      {dot ? <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: dot, borderWidth: dot.toUpperCase() === '#E9E2CF' ? 1 : 0, borderColor: palette.accent }} /> : null}
+      <AppText variant="small" color={palette.ink} style={{ fontSize: 13, fontWeight: '500' }}>
+        {label}
+      </AppText>
+    </View>
+  );
+  return onPress ? (
+    <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress}>
+      {body}
+    </Pressable>
+  ) : (
+    body
+  );
+}
+
+/** Thin gold rule used to separate editorial sections. */
+export function Rule() {
+  const { palette } = useTheme();
+  return <View style={{ height: 1, width: 28, backgroundColor: palette.accent, marginVertical: 2 }} />;
 }
 
 export function Chip({
@@ -424,7 +451,7 @@ export function Sources({
 export function SectionHeader({ title, action, onAction }: { title: string; action?: string; onAction?: () => void }) {
   return (
     <View style={styles.section}>
-      <AppText variant="heading">{title}</AppText>
+      <AppText variant="heading" style={{ fontSize: 21, lineHeight: 27 }}>{title}</AppText>
       {action && onAction ? (
         <Pressable accessibilityRole="button" onPress={onAction} hitSlop={8}>
           <AppText variant="small" color={colors.gold}>
@@ -490,7 +517,7 @@ export function LockDot() {
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.bg },
   scroll: { flexGrow: 1 },
-  column: { width: '100%', maxWidth: 760, alignSelf: 'center', paddingHorizontal: space.lg, gap: 14 },
+  column: { width: '100%', maxWidth: 760, alignSelf: 'center', paddingHorizontal: space.lg, paddingTop: 8, gap: 16 },
   header: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 4 },
   back: {
     width: 44,
@@ -505,13 +532,14 @@ const styles = StyleSheet.create({
   card: {
     backgroundColor: colors.surface,
     borderRadius: radius.md,
-    padding: space.md,
-    borderWidth: 1,
+    padding: 18,
+    borderWidth: StyleSheet.hairlineWidth * 2,
     borderColor: colors.line,
-    gap: 4,
+    gap: 6,
+    ...elevation.card,
   },
   button: {
-    minHeight: 48,
+    minHeight: 50,
     borderRadius: radius.pill,
     paddingHorizontal: 18,
     alignItems: 'center',
@@ -554,6 +582,7 @@ const styles = StyleSheet.create({
     color: colors.ink,
   },
   banner: { borderRadius: radius.sm, padding: 12 },
+  pill: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 12, minHeight: 30, borderRadius: 999, borderWidth: 1, alignSelf: 'flex-start' },
   section: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 6 },
   iconBtn: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
 });

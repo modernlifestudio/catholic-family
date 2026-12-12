@@ -1,7 +1,7 @@
 import * as Haptics from 'expo-haptics';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
-import { Image, View } from 'react-native';
+import { View } from 'react-native';
 import { PrayerText } from '../../components/PrayerText';
 import { AppText, Banner, Button, Card, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getPrayer, prayerLibraryNote, prompts } from '../../content/catalog';
@@ -13,7 +13,6 @@ import { completedOn, tasksFor } from '../../logic/family';
 import { prayerLocked } from '../../logic/premium';
 import { previewText } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
-import { art } from '../../theme/art';
 
 export default function PrayerScreen() {
   const { id, prompt } = useLocalSearchParams<{ id: string; prompt?: string }>();
@@ -45,9 +44,6 @@ export default function PrayerScreen() {
   };
   return (
     <Screen back>
-      <View style={{ borderRadius: 26, overflow: 'hidden' }}>
-        <Image source={art.prayer} accessibilityLabel="Morning light" style={{ width: '100%', height: 190 }} resizeMode="cover" />
-      </View>
       <AppText variant="label">{prayer.shelf}</AppText>
       <AppText variant="title">{prayer.title}</AppText>
       {/rosary|fatima/.test(prayer.id) ? (

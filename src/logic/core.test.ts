@@ -245,7 +245,7 @@ test('age packs, games, and saint marks are not the same activity', () => {
   assert.equal(sheetKind('15-18'), 'journal');
   assert.ok(gameLineup('2-4').some((game) => game.kind === 'colouring'));
   assert.ok(gameLineup('5-7').some((game) => game.kind === 'colouring'));
-  assert.ok(gameLineup('8-11').every((game) => game.kind !== 'colouring'));
+  assert.ok(gameLineup('8-11').some((game) => game.kind === 'colouring'));
   assert.ok(gameLineup('12-14').every((game) => game.kind !== 'colouring'));
   assert.ok(gameLineup('15-18').every((game) => game.kind !== 'colouring'));
   assert.match(gamesBlurb('15-18', 104), /No colouring/);

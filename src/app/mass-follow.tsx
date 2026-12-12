@@ -8,6 +8,7 @@ import { localIso } from '../logic/dates';
 import { SANCTUARY_COPY } from '../logic/sanctuary';
 import { massSteps } from '../mass/outline';
 import { nextStepIndex, previousStepIndex } from '../mass/quiet';
+import { listenFor } from '../mass/listen';
 import { massForDate } from '../mass/today';
 import { afterMassQuestions, headerLine, modeFor, quietActivityFor, REFLECTION_PROMPTS, SEASON_MEANING, stepView } from '../mass/view';
 import { loadMassPrefs } from '../state/massPrefs';
@@ -28,6 +29,7 @@ export default function MassFollowScreen() {
   const [reflect, setReflect] = useState(false);
   const mode = modeFor(ageBand);
   const step = stepView(mass.day, ageBand, index);
+  const listen = useMemo(() => listenFor(mass.date, mass.day.season), [mass]);
 
   useEffect(() => {
     let on = false;
@@ -87,6 +89,24 @@ export default function MassFollowScreen() {
         ) : null}
         {mode === 'order' && index === 0 ? <AppText variant="small">{SEASON_MEANING[mass.day.season]}</AppText> : null}
       </Card>
+      {step.part === 'Liturgy of the Word' && step.id !== 'creed' && step.id !== 'faithful' ? (
+        <Card>
+          <AppText variant="label">Listen for these words</AppText>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
+            {listen.words.map((w) => (
+              <View key={w} style={{ paddingHorizontal: 14, paddingVertical: 6, borderRadius: 999, backgroundColor: '#F1E7D3' }}>
+                <AppText style={mode === 'tracker' ? { fontSize: 20, lineHeight: 26 } : undefined}>{w}</AppText>
+              </View>
+            ))}
+          </View>
+          <AppText variant="small" style={{ marginTop: 6 }}>{listen.fromGospel ? 'Today’s Gospel: ' + listen.theme : listen.theme}</AppText>
+          {mode !== 'tracker' && listen.readings ? (
+            <AppText variant="small">
+              {[listen.readings.first, listen.readings.second, listen.readings.gospel].filter(Boolean).join(' · ')}
+            </AppText>
+          ) : null}
+        </Card>
+      ) : null}
       {decoder.length > 0 ? (
         <Card>
           <AppText variant="label">Why do we do that?</AppText>

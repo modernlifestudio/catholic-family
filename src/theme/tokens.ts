@@ -15,25 +15,30 @@ export type Palette = {
   line: string;
   white: string;
   locked: string;
+  /** Antique liturgical gold, for accents and active states (not small text). */
+  accent: string;
+  shadow: string;
 };
 
 export const lightColors: Palette = {
-  bg: '#F7F2EA',
-  bgDeep: '#E9E0D0',
-  surface: '#FFFBF5',
-  surfaceAlt: '#F7F1E6',
+  bg: '#FAF7F2',
+  bgDeep: '#F1EBE0',
+  surface: '#FFFFFF',
+  surfaceAlt: '#F6F1E8',
   ink: '#1B2A4A',
-  inkSoft: '#3E4C68',
-  muted: '#6E6256',
-  gold: '#8C6A32',
-  goldSoft: '#E7D7B8',
-  sage: '#5E7360',
-  sageSoft: '#E3EBE3',
+  inkSoft: '#36435C',
+  muted: '#5C6470',
+  gold: '#8A6A3B',
+  goldSoft: '#F1E7D3',
+  sage: '#56705A',
+  sageSoft: '#E8EFE7',
   danger: '#8C3A3A',
   dangerSoft: '#F6E6E4',
-  line: '#E3D8C6',
-  white: '#FFFcf7',
+  line: '#EAE3D5',
+  white: '#FFFFFF',
   locked: '#A48A62',
+  accent: '#B08D57',
+  shadow: '#1B2A4A',
 };
 
 export const darkColors: Palette = {
@@ -53,6 +58,8 @@ export const darkColors: Palette = {
   line: '#334055',
   white: '#F6F1E8',
   locked: '#E4C78A',
+  accent: '#C9A66B',
+  shadow: '#000000',
 };
 
 /** Mutable palette. ThemeProvider copies light or dark into this object before children render. */
@@ -62,14 +69,20 @@ export function applyColors(next: Palette): void {
   Object.assign(colors, next);
 }
 
+/** Muted editorial accents (formerly bright tile colours). */
 export const tiles = {
-  games: '#3B82F6',
-  prayers: '#2FAE6A',
-  printables: '#7C5CDB',
-  saint: '#F0A04B',
-  calendar: '#14A3A3',
-  parent: '#E85A8C',
+  games: '#3F5A86',
+  prayers: '#56705A',
+  printables: '#6A5A86',
+  saint: '#B08D57',
+  calendar: '#3E6E73',
+  parent: '#8A4F5E',
 };
+
+export const elevation = {
+  card: { shadowColor: '#1B2A4A', shadowOpacity: 0.06, shadowRadius: 14, shadowOffset: { width: 0, height: 4 }, elevation: 2 },
+  raised: { shadowColor: '#1B2A4A', shadowOpacity: 0.1, shadowRadius: 20, shadowOffset: { width: 0, height: 8 }, elevation: 4 },
+} as const;
 
 export const space = {
   xs: 6,
@@ -81,7 +94,7 @@ export const space = {
 
 export const radius = {
   sm: 12,
-  md: 18,
-  lg: 26,
+  md: 20,
+  lg: 28,
   pill: 999,
 };

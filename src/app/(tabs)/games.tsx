@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Image, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { ChildSwitcher } from '../../components/ChildSwitcher';
 import { useParentGate } from '../../features/ParentGate';
 import { previewNeedsParent } from '../../logic/ageScope';
@@ -14,11 +14,11 @@ import { activeChild } from '../../logic/family';
 import { quizLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
 import { gameLineup, gamesBlurb } from '../../logic/lineup';
-import { art } from '../../theme/art';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useTheme } from '../../theme/ThemeContext';
 import { colors } from '../../theme/tokens';
 
-const ART = { saints: art.saints, bible: art.bible, puzzle: art.puzzle, colour: art.colour } as const;
+const ICON = { saints: 'account-group-outline', bible: 'book-open-page-variant-outline', puzzle: 'puzzle-outline', colour: 'palette-outline' } as const;
 
 export default function GamesScreen() {
   const { ageBand, family, isPremium, progressFor } = useFamily();
@@ -77,20 +77,28 @@ export default function GamesScreen() {
               key={feature.kind}
               accessibilityRole="button"
               accessibilityLabel={`${feature.title}. ${feature.subtitle}`}
-              onPress={() => router.push({ pathname: '/game/[kind]', params: { kind: feature.kind } })}
+              onPress={() => (feature.kind === 'colouring' ? router.push('/quiet-pages') : router.push({ pathname: '/game/[kind]', params: { kind: feature.kind } }))}
               style={({ pressed }) => ({
                 width: '48%',
                 flexGrow: 1,
                 flexBasis: '46%',
                 backgroundColor: colors.surface,
-                borderRadius: 22,
+                borderRadius: 20,
                 overflow: 'hidden',
+                shadowColor: '#1B2A4A',
+                shadowOpacity: 0.06,
+                shadowRadius: 14,
+                shadowOffset: { width: 0, height: 4 },
                 borderWidth: 1,
                 borderColor: colors.line,
                 opacity: pressed ? 0.94 : 1,
               })}
             >
-              <Image source={ART[feature.art]} style={{ width: '100%', height: 120 }} resizeMode="cover" />
+              <View style={{ paddingHorizontal: 14, paddingTop: 14 }}>
+                <View style={{ width: 42, height: 42, borderRadius: 21, backgroundColor: colors.goldSoft, alignItems: 'center', justifyContent: 'center' }}>
+                  <MaterialCommunityIcons name={ICON[feature.art]} size={22} color={colors.gold} />
+                </View>
+              </View>
               <View style={{ padding: 12, gap: 4, minHeight: 84 }}>
                 <AppText variant="heading" style={{ fontSize: 16 }}>
                   {feature.title}

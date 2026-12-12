@@ -4,6 +4,7 @@ import { Switch, View } from 'react-native';
 import { AppText, Button, Card, Screen } from '../../components/ui';
 import { AGE_LABELS } from '../../logic/age';
 import { formatLong, localIso } from '../../logic/dates';
+import { listenFor } from '../../mass/listen';
 import { massForDate } from '../../mass/today';
 import { COLOUR_HEX, modeFor, rubricNotes, SEASON_MEANING, SEASON_NAMES } from '../../mass/view';
 import { loadMassPrefs, saveMassPrefs } from '../../state/massPrefs';
@@ -19,6 +20,7 @@ export default function MassTab() {
     void loadMassPrefs().then((p) => setKeepAwake(p.keepAwake));
   }, []);
   const mode = modeFor(ageBand);
+  const listen = useMemo(() => listenFor(mass.date, mass.day.season), [mass]);
   const colour = mass.main?.colour ?? 'green';
   return (
     <Screen title="Mass Follower" kicker="Follow the Mass, quietly">
@@ -44,6 +46,22 @@ export default function MassTab() {
             </AppText>
           ))}
         </View>
+      </Card>
+      <Card>
+        <AppText variant="label">Listen for at Mass</AppText>
+        <AppText variant="heading">{listen.theme}</AppText>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
+          {listen.words.map((w) => (
+            <View key={w} style={{ paddingHorizontal: 12, paddingVertical: 4, borderRadius: 999, backgroundColor: '#F1E7D3' }}>
+              <AppText variant="small" color="#1B2A4A">{w}</AppText>
+            </View>
+          ))}
+        </View>
+        {listen.readings ? (
+          <AppText variant="small" style={{ marginTop: 6 }}>
+            First reading {listen.readings.first}{listen.readings.second ? ' · Second reading ' + listen.readings.second : ''} · Gospel {listen.readings.gospel}
+          </AppText>
+        ) : null}
       </Card>
       <Button label="Start Mass mode" icon="book-outline" onPress={() => router.push('/mass-follow')} />
       <AppText variant="small">

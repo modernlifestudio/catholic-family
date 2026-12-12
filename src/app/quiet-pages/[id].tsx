@@ -48,11 +48,13 @@ export default function QuietPageScreen() {
             accessibilityLabel={'Choose colour ' + colour}
             accessibilityState={{ selected: ink === colour }}
             onPress={() => setInk(colour)}
-            style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: colour, borderWidth: ink === colour ? 3 : 1, borderColor: '#3A3346' }}
+            style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: colour, borderWidth: ink === colour ? 3 : 1, borderColor: ink === colour ? '#1B2A4A' : '#EAE3D5', transform: [{ scale: ink === colour ? 1.08 : 1 }] }}
           />
         ))}
       </View>
-      <ColouringCanvas page={page} fills={state.fills} onFill={(regionId) => setState((s) => fillRegion(s, regionId, ink))} />
+      <View style={{ backgroundColor: '#FFFFFF', borderRadius: 20, borderWidth: 1, borderColor: '#EAE3D5', padding: 8, shadowColor: '#1B2A4A', shadowOpacity: 0.06, shadowRadius: 14, shadowOffset: { width: 0, height: 4 }, elevation: 2 }}>
+        <ColouringCanvas page={page} fills={state.fills} onFill={(regionId) => setState((s) => fillRegion(s, regionId, ink))} />
+      </View>
       <View style={{ flexDirection: 'row', gap: 10 }}>
         <View style={{ flex: 1 }}>
           <Button label="Undo" tone="secondary" disabled={state.history.length === 0} onPress={() => setState(undo)} />

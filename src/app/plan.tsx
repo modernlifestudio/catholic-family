@@ -1,8 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, type ReactNode } from 'react';
-import { Image, View } from 'react-native';
+import { View } from 'react-native';
 import { AppText, Banner, Button, Card, Screen } from '../components/ui';
-import { art } from '../theme/art';
 import { getBibleStory, getSaint, planSource, resolveCycle } from '../content/catalog';
 import { formatLong, isIsoDate, localIso } from '../logic/dates';
 import { familyYear, tasksFor, type PlanTask } from '../logic/family';
@@ -26,7 +25,6 @@ export default function PlanScreen() {
   };
   return (
     <Screen back title={formatLong(plan.date)} kicker={plan.season ? `${plan.season.season} · Sunday cycle ${cycle}` : 'Outside the included year'}>
-      <Image source={art.prayer} accessibilityLabel="A quiet place to pray" style={{ width: '100%', height: 180, borderRadius: 26 }} resizeMode="cover" />
       {plan.notice ? <Banner text={plan.notice} /> : null}
       {plan.virtue ? (
         <AppText style={{ fontSize: 18, lineHeight: 28 }}>

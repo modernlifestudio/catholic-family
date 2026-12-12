@@ -1,6 +1,6 @@
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
-import { Image, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { AppText, Button, Card, Chip, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
 import { GAME_LEVELS, GAME_PACKS, LEVEL_LABELS, PACK_LABELS, matchCount, memoryPairs, orderCount, packSaints, type GameLevel, type GamePack } from '../../logic/gameDecks';
 import { bumpRotation, loadRotation } from '../../state/gameRotation';
@@ -29,7 +29,6 @@ import { gameLocked } from '../../logic/premium';
 import { localIso } from '../../logic/dates';
 import type { AgeBand } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
-import { art } from '../../theme/art';
 import { colors, tiles } from '../../theme/tokens';
 
 export default function GameScreen() {
@@ -72,7 +71,7 @@ export default function GameScreen() {
     if (ageBand === '12-14' || ageBand === '15-18') {
       return (
         <Screen back title="Colouring">
-          <EmptyState title="Not this age’s game" body="Colouring is for ages 2–4 and 5–7. Open citation practice, Mass prep, or a virtue scenario." />
+          <EmptyState title="Not this age’s game" body="Quiet Pages colouring is for ages 2–4, 5–7 and 8–11. Open citation practice, Mass prep, or a virtue scenario." />
         </Screen>
       );
     }
@@ -281,7 +280,6 @@ function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options
   };
   return (
     <Screen back title="Saints Match" kicker="Names and patronage">
-      <Image source={art.saints} accessibilityLabel="Saints matching cards" style={{ width: '100%', height: 150, borderRadius: 22 }} resizeMode="cover" />
       <AppText>Tap a saint, then the care they are known for.</AppText>
       <DeckBar options={options} packs />
       <View style={{ flexDirection: 'row', gap: 10 }}>
@@ -356,7 +354,6 @@ function FaithPuzzle({ rng, onNext }: { rng: () => number; onNext: () => void })
   const solved = note === 'Yes. That is the name.';
   return (
     <Screen back title="Faith puzzle" kicker="A name from the calendar">
-      <Image source={art.puzzle} accessibilityLabel="Puzzle pieces" style={{ width: '100%', height: 160, borderRadius: 22 }} resizeMode="cover" />
       <AppText variant="heading">{puzzle.prompt.replace(/^Unscramble this saint’s name:\s*/i, '')}</AppText>
       <AppText variant="small">Unscramble the letters. The name is one word from the calendar of the saints.</AppText>
       <Field label="Your letters" value={value} onChangeText={setValue} placeholder="Type the name" />
