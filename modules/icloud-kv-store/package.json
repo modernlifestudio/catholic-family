@@ -1,0 +1,9 @@
+{
+  "name": "icloud-kv-store",
+  "version": "1.0.0",
+  "description": "iCloud Key-Value Storage for Catholic Family",
+  "license": "UNLICENSED",
+  "author": "Modern Life Studio",
+  "homepage": "https://modernlife.studio",
+  "private": true
+}

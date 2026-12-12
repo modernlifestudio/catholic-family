@@ -6,6 +6,8 @@ import type { OwnerLedger } from '../logic/entitlements';
 import type { FamilyData } from '../logic/family';
 import { passwordMaterial } from '../logic/family';
 import { accountBackupKey, isSecureStoreKey, legacyPasswordStorageKey, OWNER_LEDGER_KEY, passwordStorageKey } from '../logic/storageKey';
+import { requestSync } from './syncSignal';
+import { SYNCED_KEYS } from '../logic/icloudSync';
 
 const DATA_KEY = 'catholic-family-data-v1';
 
@@ -134,6 +136,7 @@ export async function loadStore(): Promise<StoreShape> {
 
 export async function saveStore(store: StoreShape): Promise<void> {
   await withTimeout(AsyncStorage.setItem(DATA_KEY, JSON.stringify(store)), 4000, 'Saving');
+  requestSync();
 }
 
 /* ---------- Keychain copies that survive an app reinstall (BUG_CF_012 / BUG_CF_013) ---------- */
@@ -245,4 +248,7 @@ export async function deleteEverything(): Promise<void> {
   );
   await deleteChunked(OWNER_LEDGER_KEY);
   await AsyncStorage.removeItem(DATA_KEY);
+  // The journal, favourites and other family notes go too; the next iCloud round removes them from iCloud.
+  await AsyncStorage.multiRemove(SYNCED_KEYS.map((entry) => entry.storageKey)).catch(() => undefined);
+  requestSync();
 }

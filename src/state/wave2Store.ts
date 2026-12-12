@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useCallback, useEffect, useState } from 'react';
+import { onRemoteApplied, syncedStorage } from './syncSignal';
 import { toggleNovenaDay, toggleSpy, type NovenaProgress, type SpyState } from '../logic/uxWave2';
 
 export const NOVENA_KEY = 'catholic-family-novenas-v1';
@@ -18,13 +19,16 @@ function useStored<T>(key: string, fallback: T) {
   const [value, setValue] = useState<T>(fallback);
   useEffect(() => {
     void loadJson(key, fallback).then(setValue);
+    return onRemoteApplied((keys) => {
+      if (keys.includes(key)) void loadJson(key, fallback).then(setValue);
+    });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
   const commit = useCallback(
     (recipe: (current: T) => T) =>
       setValue((current) => {
         const next = recipe(current);
-        void AsyncStorage.setItem(key, JSON.stringify(next)).catch(() => undefined);
+        void syncedStorage.setItem(key, JSON.stringify(next)).catch(() => undefined);
         return next;
       }),
     [key],
@@ -32,7 +36,7 @@ function useStored<T>(key: string, fallback: T) {
   return [value, commit] as const;
 }
 
-/** Which novena days the family has prayed, on this device only. */
+/** Which novena days the family has prayed, kept in step across the family's devices through iCloud. */
 export function useNovenaProgress() {
   const [progress, commit] = useStored<NovenaProgress>(NOVENA_KEY, {});
   return {

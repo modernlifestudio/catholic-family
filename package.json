@@ -44,12 +44,12 @@
   },
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
     "content:build": "node scripts/build-catalog.mjs",
-    "test": "node --import tsx --test src/logic/core.test.ts src/logic/qaFixes.test.ts src/features/features.test.ts src/logic/ageScope.test.ts src/logic/wave1.test.ts src/logic/wave2.test.ts src/logic/wave3.test.ts src/logic/wave4.test.ts src/logic/sanctuary.test.ts src/logic/build13.test.ts src/logic/phaseA.test.ts src/logic/uxWave1.test.ts src/logic/uxWave2.test.ts src/logic/uxWave3.test.ts && node --import tsx scripts/smoke-library.mjs",
+    "test": "node --import tsx --test src/logic/core.test.ts src/logic/qaFixes.test.ts src/features/features.test.ts src/logic/ageScope.test.ts src/logic/wave1.test.ts src/logic/wave2.test.ts src/logic/wave3.test.ts src/logic/wave4.test.ts src/logic/sanctuary.test.ts src/logic/build13.test.ts src/logic/phaseA.test.ts src/logic/uxWave1.test.ts src/logic/uxWave2.test.ts src/logic/uxWave3.test.ts src/logic/icloudSync.test.ts && node --import tsx scripts/smoke-library.mjs",
     "content:prayer-life": "node scripts/build-prayer-life-merge.mjs"
   },
   "private": true

@@ -4,6 +4,7 @@ import { View } from 'react-native';
 import { AppText, Button, Card, Chip, EmptyState, Field, Screen } from '../components/ui';
 import { PERSONAL_DATE_KINDS, upcoming, validDate, type PersonalDate, type PersonalDateKind } from '../calendar/personalDates';
 import { formatLong, localIso } from '../logic/dates';
+import { syncedStorage } from '../state/syncSignal';
 
 const KEY = 'catholic-family-personal-dates-v1';
 
@@ -20,7 +21,7 @@ export default function PersonalDatesScreen() {
   }, []);
   const save = (next: PersonalDate[]) => {
     setItems(next);
-    void AsyncStorage.setItem(KEY, JSON.stringify(next)).catch(() => undefined);
+    void syncedStorage.setItem(KEY, JSON.stringify(next)).catch(() => undefined);
   };
   const ok = title.trim().length > 0 && validDate(Number(month), Number(day));
   const add = () => {

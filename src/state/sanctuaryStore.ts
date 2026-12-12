@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { localIso } from '../logic/dates';
+import { syncedStorage } from './syncSignal';
 import { EMPTY_SANCTUARY, recordLight, type SanctuaryReason, type SanctuaryState } from '../logic/sanctuary';
 
 export const SANCTUARY_KEY = 'catholic-family-sanctuary-v1';
@@ -19,7 +20,7 @@ export async function loadSanctuary(): Promise<SanctuaryState> {
 /** Lights today's candle. Safe to call from anywhere a family prays; it never removes anything. */
 export async function lightCandle(reason: SanctuaryReason, date: string = localIso()): Promise<SanctuaryState> {
   const next = recordLight(await loadSanctuary(), date, reason);
-  await AsyncStorage.setItem(SANCTUARY_KEY, JSON.stringify(next)).catch(() => undefined);
+  await syncedStorage.setItem(SANCTUARY_KEY, JSON.stringify(next)).catch(() => undefined);
   return next;
 }
 

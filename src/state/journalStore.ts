@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useCallback, useEffect, useState } from 'react';
+import { onRemoteApplied, syncedStorage } from './syncSignal';
 import { addJournalEntry, deleteJournalEntry, editJournalEntry, type JournalEntry } from '../logic/uxWave1';
 
 export const JOURNAL_KEY = 'catholic-family-journal-v1';
@@ -14,14 +15,17 @@ export async function loadJournal(): Promise<JournalEntry[]> {
 }
 
 export async function storeJournal(list: JournalEntry[]): Promise<void> {
-  await AsyncStorage.setItem(JOURNAL_KEY, JSON.stringify(list)).catch(() => undefined);
+  await syncedStorage.setItem(JOURNAL_KEY, JSON.stringify(list)).catch(() => undefined);
 }
 
-/** The prayer journal, saved on this device only. Nothing is sent anywhere. */
+/** The prayer journal, saved on this device and in the family's own iCloud. */
 export function useJournal() {
   const [entries, setEntries] = useState<JournalEntry[]>([]);
   useEffect(() => {
     void loadJournal().then(setEntries);
+    return onRemoteApplied((keys) => {
+      if (keys.includes(JOURNAL_KEY)) void loadJournal().then(setEntries);
+    });
   }, []);
   const commit = useCallback((recipe: (list: JournalEntry[]) => JournalEntry[]) => {
     setEntries((current) => {

@@ -15,7 +15,7 @@
 	<key>provisioningProfiles</key>
 	<dict>
 		<key>com.catholicfamily.app</key>
-		<string>GHA Catholic Family AppStore</string>
+		<string>GHA Catholic Family AppStore iCloud</string>
 	</dict>
 	<key>uploadSymbols</key>
 	<true/>

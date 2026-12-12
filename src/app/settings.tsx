@@ -63,7 +63,7 @@ export default function SettingsScreen() {
       {isLocal ? (
         <Card>
           <AppText variant="heading">Family account (optional)</AppText>
-          <AppText variant="small">Your family is saved on this device. Add your name and an email if you want to sign in again after reinstalling. Nothing is sent anywhere.</AppText>
+          <AppText variant="small">Your family is saved on this device and, when iCloud is on, in your own iCloud so it appears on your other iPhone and iPad. Add your name and an email if you want to sign in again after reinstalling. Nothing is sent to us.</AppText>
           <Field label="Your name" value={acctName} onChangeText={setAcctName} placeholder={family.parentName} />
           <Field label="Email" value={acctEmail} onChangeText={setAcctEmail} keyboard="email-address" placeholder="you@example.com" />
           <Field label="Password" value={acctPassword} onChangeText={setAcctPassword} secure placeholder="At least 8 characters" />

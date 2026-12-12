@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { syncedStorage } from './syncSignal';
 import type { SavedColouring } from '../colouring/engine';
 
 export const COLOURING_KEY = 'catholic-family-colouring-v1';
@@ -13,5 +14,5 @@ export async function loadColouring(): Promise<SavedColouring> {
 }
 
 export async function storeColouring(saved: SavedColouring): Promise<void> {
-  await AsyncStorage.setItem(COLOURING_KEY, JSON.stringify(saved)).catch(() => undefined);
+  await syncedStorage.setItem(COLOURING_KEY, JSON.stringify(saved)).catch(() => undefined);
 }

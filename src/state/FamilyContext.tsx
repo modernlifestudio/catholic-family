@@ -59,6 +59,9 @@ import {
   saveStore,
   setPasswordHash,
 } from './storage';
+import { startICloudSync, syncICloudNow } from './icloudSync';
+import { onRemoteApplied } from './syncSignal';
+import { DATA_KEY } from '../logic/icloudSync';
 
 export const ACCOUNT_EXISTS_MESSAGE = 'An account with that email is already on this iPhone. Sign in instead.';
 
@@ -138,17 +141,46 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let cancelled = false;
-    loadStore()
+    const stopSync = startICloudSync();
+    const load = async () => {
+      let store = await loadStore();
+      if (!store.sessionEmail && Platform.OS === 'ios') {
+        // A new iPhone or iPad: give iCloud a moment to bring the family over before showing Welcome.
+        const hadAccounts = Object.keys(store.accounts).length > 0;
+        await Promise.race([syncICloudNow(), new Promise((resolve) => setTimeout(resolve, 2500))]);
+        store = await loadStore();
+        const keys = Object.keys(store.accounts);
+        if (!hadAccounts && !store.sessionEmail && keys.length === 1 && isLocalProfile(keys[0])) {
+          // The family started without an email on another device: open the same profile here.
+          store = { ...store, sessionEmail: keys[0] };
+          await saveStore(store).catch(() => undefined);
+        }
+      }
+      return store;
+    };
+    load()
       .then((store) => {
         if (cancelled) return;
         setAccounts(store.accounts);
         setEmail(store.sessionEmail);
       })
+      .catch(() => undefined)
       .finally(() => {
         if (!cancelled) setReady(true);
       });
+    // Changes from another device were merged into storage: refresh the household in memory.
+    const offRemote = onRemoteApplied((keys) => {
+      if (!keys.includes(DATA_KEY)) return;
+      void loadStore().then((store) => {
+        if (cancelled) return;
+        setAccounts(store.accounts);
+        setEmail(store.sessionEmail);
+      });
+    });
     return () => {
       cancelled = true;
+      offRemote();
+      stopSync();
     };
   }, []);
 
@@ -260,7 +292,8 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         }
       },
       startLocal: async (input) => {
-        const nextFamily = defaultLocalFamily(input ?? {});
+        // A family already brought over from iCloud is opened rather than replaced.
+        const nextFamily = accounts[LOCAL_PROFILE_KEY] ?? defaultLocalFamily(input ?? {});
         const nextAccounts = { ...accounts, [LOCAL_PROFILE_KEY]: nextFamily };
         await saveStore({ sessionEmail: LOCAL_PROFILE_KEY, accounts: nextAccounts }).catch(() => undefined);
         setEmail(LOCAL_PROFILE_KEY);

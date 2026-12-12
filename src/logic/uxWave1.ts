@@ -14,7 +14,7 @@ export function addTaskOnce(family: FamilyData, childId: string, date: string, t
   return { ...family, tasks: { ...family.tasks, [key]: [...current, task] } };
 }
 
-/** Prayer journal entries, kept on this device only. */
+/** Prayer journal entries, kept on this device and mirrored to the family's own iCloud. */
 export type JournalEntry = { id: string; childId: string; date: string; prompt: string; text: string; updatedAt: string };
 
 export function addJournalEntry(list: JournalEntry[], entry: Omit<JournalEntry, 'updatedAt'>, now: string): JournalEntry[] {
