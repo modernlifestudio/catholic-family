@@ -80,7 +80,7 @@ const STYLE = '@page { size: A4; margin: 14mm; } * { box-sizing: border-box; } '
   '.plate.small { width: 72mm; height: 72mm; margin: 6px auto; padding: 4mm; } ' +
   '.task { border: 1px solid #E3D6BC; border-radius: 8px; padding: 10px 12px; margin: 10px 0; page-break-inside: avoid; background: #fff; } ' +
   '.task h2 { font-size: 15px; font-weight: normal; margin: 0 0 6px; } .task h2 b { color: #8C6A32; font-weight: normal; margin-right: 6px; } ' +
-  '.wl { border-bottom: 1px solid #9AA3B5; height: 30px; } ' +
+  '.wl { border-bottom: 1px solid #9AA3B5; height: 30px; } .compact .wl { height: 25px; } .compact .task { margin: 7px 0; padding: 8px 12px; } ' +
   '.box { border: 1.5px dashed #9AA3B5; border-radius: 8px; height: 32mm; margin-top: 6px; } ' +
   '.check { display: flex; align-items: center; gap: 10px; margin: 6px 0; font-size: 14px; } .check i { width: 14px; height: 14px; border: 1.5px solid #1B2A4A; border-radius: 3px; display: inline-block; } ' +
   '.trace { font-size: 40px; letter-spacing: .08em; color: transparent; -webkit-text-stroke: 1.2px #9AA3B5; text-align: center; margin: 2px 0; } ' +
@@ -106,12 +106,13 @@ export function printableHtml(input: PdfInput): string {
     const art = input.plate ? plateSvg(input.plate) : colouringSvg(model.symbol, input.theme).replace(/^<\?xml[^>]*>\s*/, '');
     const plate = kind === 'colouring' || kind === 'trace' ? '<div class="plate' + (kind === 'trace' ? ' small' : '') + '">' + art + '</div>' : '';
     const trace = kind === 'trace' ? '<div class="trace">' + esc(input.theme) + '</div>' : '';
-    const linesPer = kind === 'colouring' ? 1 : kind === 'trace' ? 1 : kind === 'puzzle' ? 3 : 4;
+    // Writing space shrinks as prompts grow so every sheet stays on one A4 page.
+    const linesPer = kind === 'colouring' ? 1 : kind === 'trace' ? 1 : kind === 'puzzle' ? 3 : model.prompts.length >= 5 ? 3 : 4;
     const tasks = model.prompts
       .map((p, i) => '<div class="task"><h2><b>' + (i + 1) + '</b>' + esc(p) + '</h2>' + (kind === 'trace' && i === 1 ? '<div class="box"></div>' : writingLines(linesPer)) + '</div>')
       .join('');
     const checks = '<div class="task"><h2><b>✓</b>This week</h2>' + ['We read the citation together', 'We prayed together', 'We chose one act of love'].map((c) => '<div class="check"><i></i>' + esc(c) + '</div>').join('') + '</div>';
-    main = plate + trace + tasks + checks + '<div class="note">' + esc(model.parentNote) + '</div>';
+    main = '<div class="' + (model.prompts.length >= 5 ? 'compact' : 'roomy') + '">' + plate + trace + tasks + checks + '<div class="note">' + esc(model.parentNote) + '</div></div>';
   }
   return '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' + esc(input.title) + '</title><style>' + STYLE + '</style></head><body><div class="page"><div class="bar"></div>' +
     '<p class="kicker">' + esc(KIND_LABEL[kind]) + ' · Catholic Family</p><h1>' + esc(input.theme || input.title) + '</h1><div class="meta">' + meta + '</div><hr class="rule"/>' + main +
