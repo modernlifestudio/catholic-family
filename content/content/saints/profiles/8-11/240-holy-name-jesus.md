@@ -4,20 +4,20 @@ saint_id: holy-name-jesus
 age_group: "8-11"
 title: "The Most Holy Name of Jesus"
 feast_date: "01-03"
-one_liner: "The Most Holy Name of Jesus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "On the eighth day after His birth, the baby was named Jesus, as the angel had told Mary and Joseph."
+scripture_refs: ["Phil 2:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Most Holy Name of Jesus
+**Feast:** 3 January  
+**Lived:** —
 
-**Feast:** 01-03  
-**Role:** Optional Memorial
+On the eighth day after His birth, the baby was named Jesus, as the angel had told Mary and Joseph. The name means "God saves." Saint Paul wrote that at the name of Jesus every knee should bow. Saint Bernardine of Siena spread devotion to the monogram IHS.
 
-The Church honors The Most Holy Name of Jesus. Traditional patronage: Jesus.
+**Try this:** Read Philippians 2:5-11 together.
 
-**Try:** Learn one fact; imitate one virtue.
-
-**Pray:** The Most Holy Name of Jesus, pray for us.
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

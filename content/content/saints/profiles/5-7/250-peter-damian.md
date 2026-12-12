@@ -4,19 +4,21 @@ saint_id: peter-damian
 age_group: "5-7"
 title: "Saint Peter Damian"
 feast_date: "02-21"
-one_liner: "Saint Peter Damian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter was a poor orphan who became a monk and a cardinal."
+scripture_refs: ["Mt 5:8"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Damian
+**Feast:** 21 February  
+**Lived:** 1007–1072  
+**Place:** Ravenna, Italy
 
-**Feast:** 02-21
+Peter was a poor orphan who became a monk and a cardinal. He asked priests to live holy lives.
 
-Saint Peter Damian is a friend of Jesus in heaven.
-
-**Patron ideas:** reform
+**Try this:** Pray for priests.
 
 **Pray:** Saint Peter Damian, pray for us.

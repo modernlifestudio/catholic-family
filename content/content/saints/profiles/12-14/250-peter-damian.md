@@ -4,20 +4,21 @@ saint_id: peter-damian
 age_group: "12-14"
 title: "Saint Peter Damian"
 feast_date: "02-21"
-one_liner: "Saint Peter Damian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter spoke strongly against corruption, even among Church leaders."
+scripture_refs: ["Mt 5:8"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Damian
+**Feast:** 21 February  
+**Lived:** 1007–1072  
+**Place:** Ravenna, Italy
 
-**Feast:** 02-21  
-**Role:** Bishop and Doctor
+Peter spoke strongly against corruption, even among Church leaders. He wanted reform rooted in prayer.
 
-Profile from General Roman / US calendar tradition. Patronage: reform.
+**Try this:** Discuss why it matters that leaders live what they teach.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Peter Damian, pray for us.

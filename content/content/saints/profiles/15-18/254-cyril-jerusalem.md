@@ -4,20 +4,21 @@ saint_id: cyril-jerusalem
 age_group: "15-18"
 title: "Saint Cyril of Jerusalem"
 feast_date: "03-18"
-one_liner: "Saint Cyril of Jerusalem"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "A Doctor of the Church, Cyril's lectures are a key source for early liturgy."
+scripture_refs: ["1 Cor 11:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Cyril of Jerusalem
+**Feast:** 18 March  
+**Lived:** c. 313–386  
+**Place:** Jerusalem
 
-**Feast:** 03-18  
-**Role:** Bishop and Doctor
+A Doctor of the Church, Cyril's lectures are a key source for early liturgy.
 
-Saint Cyril of Jerusalem. Patronage: catechesis.
+**Try this:** Read a Mystagogical Catechesis of Cyril and journal on the Eucharist.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Cyril of Jerusalem, pray for us.

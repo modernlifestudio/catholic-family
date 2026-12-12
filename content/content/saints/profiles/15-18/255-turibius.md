@@ -4,20 +4,21 @@ saint_id: turibius
 age_group: "15-18"
 title: "Saint Turibius of Mogrovejo"
 feast_date: "03-23"
-one_liner: "Saint Turibius of Mogrovejo"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Canonised in 1726, Turibius is patron of Latin American bishops."
+scripture_refs: ["Mt 9:36"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Turibius of Mogrovejo
+**Feast:** 23 March  
+**Lived:** 1538–1606  
+**Place:** Lima, Peru
 
-**Feast:** 03-23  
-**Role:** Bishop
+Canonised in 1726, Turibius is patron of Latin American bishops.
 
-Saint Turibius of Mogrovejo. Patronage: Latin America, bishops.
+**Try this:** Read Matthew 9:35-38 and pray for bishops.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Turibius of Mogrovejo, pray for us.

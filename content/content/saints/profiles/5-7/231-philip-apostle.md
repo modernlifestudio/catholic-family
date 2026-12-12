@@ -4,19 +4,21 @@ saint_id: philip-apostle
 age_group: "5-7"
 title: "Saint Philip the Apostle"
 feast_date: "05-03"
-one_liner: "Saint Philip the Apostle"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Philip was one of the twelve apostles."
+scripture_refs: ["Jn 1:46"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Philip the Apostle
+**Feast:** 3 May  
+**Lived:** first century  
+**Place:** Bethsaida, Galilee
 
-**Feast:** 05-03
+Philip was one of the twelve apostles. He brought his friend Nathanael to Jesus.
 
-Saint Philip the Apostle is a friend of Jesus in heaven.
-
-**Patron ideas:** pastry chefs
+**Try this:** Tell a friend about something you love about Jesus.
 
 **Pray:** Saint Philip the Apostle, pray for us.

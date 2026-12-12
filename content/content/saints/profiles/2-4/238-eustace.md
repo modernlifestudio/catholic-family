@@ -4,15 +4,19 @@ saint_id: eustace
 age_group: "2-4"
 title: "Saint Eustace"
 feast_date: "09-20"
-one_liner: "Saint Eustace"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Eustace saw a deer with a cross and loved Jesus."
+scripture_refs: ["Ps 34:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Eustace
+**Feast:** 20 September
 
-Saint Eustace loved God.
+Eustace saw a deer with a cross and loved Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Draw a deer with a cross.
+
+**Pray:** Dear Jesus, help me love You like Eustace. Amen.

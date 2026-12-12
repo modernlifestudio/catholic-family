@@ -4,20 +4,21 @@ saint_id: athanasius
 age_group: "12-14"
 title: "Saint Athanasius"
 feast_date: "05-02"
-one_liner: "Saint Athanasius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "\"Athanasius against the world\" became a saying, because he stood firm when many gave in."
+scripture_refs: ["Jn 1:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Athanasius
+**Feast:** 2 May  
+**Lived:** c. 296–373  
+**Place:** Alexandria, Egypt
 
-**Feast:** 05-02  
-**Role:** Bishop and Doctor
+"Athanasius against the world" became a saying, because he stood firm when many gave in.
 
-Profile from General Roman / US calendar tradition. Patronage: orthodoxy.
+**Try this:** Discuss why one person standing for truth matters.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Athanasius, pray for us.

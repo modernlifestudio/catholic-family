@@ -4,20 +4,21 @@ saint_id: peter-chanel
 age_group: "8-11"
 title: "Saint Peter Chanel"
 feast_date: "04-28"
-one_liner: "Saint Peter Chanel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter Chanel was a French Marist priest sent to the island of Futuna in the South Pacific."
+scripture_refs: ["Is 52:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Chanel
+**Feast:** 28 April  
+**Lived:** 1803–1841  
+**Place:** Futuna, Oceania
 
-**Feast:** 04-28  
-**Role:** Priest and Martyr
+Peter Chanel was a French Marist priest sent to the island of Futuna in the South Pacific. He learned the language and cared for the sick, but the king became hostile when his son wanted baptism. Peter was killed in 1841. Within a few years the whole island became Catholic.
 
-The Church honors Saint Peter Chanel. Traditional patronage: Oceania.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Futuna in the Pacific on a map.
 
 **Pray:** Saint Peter Chanel, pray for us.

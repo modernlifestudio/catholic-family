@@ -4,20 +4,21 @@ saint_id: jerome-emiliani
 age_group: "12-14"
 title: "Saint Jerome Emiliani"
 feast_date: "02-08"
-one_liner: "Saint Jerome Emiliani"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jerome changed from a proud soldier to a servant of the poorest children."
+scripture_refs: ["Ps 68:5"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Jerome Emiliani
+**Feast:** 8 February  
+**Lived:** 1486–1537  
+**Place:** Venice, Italy
 
-**Feast:** 02-08  
-**Role:** Priest
+Jerome changed from a proud soldier to a servant of the poorest children.
 
-Profile from General Roman / US calendar tradition. Patronage: orphans.
+**Try this:** Discuss how to help children in care or in need.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Jerome Emiliani, pray for us.

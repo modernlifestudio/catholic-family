@@ -4,20 +4,21 @@ saint_id: basil-gregory
 age_group: "15-18"
 title: "Saints Basil the Great and Gregory Nazianzen"
 feast_date: "01-02"
-one_liner: "Saints Basil the Great and Gregory Nazianzen"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gregory is called \"the Theologian\" for his sermons on the Trinity."
+scripture_refs: ["Prov 17:17"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Basil the Great and Gregory Nazianzen
+**Feast:** 2 January  
+**Lived:** 4th century  
+**Place:** Cappadocia
 
-**Feast:** 01-02  
-**Role:** Bishops and Doctors
+Gregory is called "the Theologian" for his sermons on the Trinity. Together with Gregory of Nyssa they are the Cappadocian Fathers.
 
-Saints Basil the Great and Gregory Nazianzen. Patronage: theologians.
+**Try this:** Read a passage from Gregory's Oration on Basil and journal on friendship.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saints Basil the Great and Gregory Nazianzen, pray for us.

@@ -4,20 +4,21 @@ saint_id: fabian
 age_group: "12-14"
 title: "Saint Fabian"
 feast_date: "01-20"
-one_liner: "Saint Fabian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Fabian was an unexpected choice, a layman nobody had thought of, yet he served faithfully for fourteen years and organised care for the poor."
+scripture_refs: ["Acts 1:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Fabian
+**Feast:** 20 January  
+**Lived:** died 250  
+**Place:** Rome
 
-**Feast:** 01-20  
-**Role:** Pope and Martyr
+Fabian was an unexpected choice, a layman nobody had thought of, yet he served faithfully for fourteen years and organised care for the poor. When persecution came, he did not hide.
 
-Profile from General Roman / US calendar tradition. Patronage: popes.
+**Try this:** Discuss how God can choose unexpected people for important tasks.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Fabian, pray for us.

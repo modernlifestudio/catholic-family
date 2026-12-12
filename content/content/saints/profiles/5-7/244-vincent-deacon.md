@@ -4,19 +4,21 @@ saint_id: vincent-deacon
 age_group: "5-7"
 title: "Saint Vincent, Deacon and Martyr"
 feast_date: "01-22"
-one_liner: "Saint Vincent, Deacon and Martyr"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Vincent was a deacon in Spain."
+scripture_refs: ["Acts 6:3"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Vincent, Deacon and Martyr
+**Feast:** 22 January  
+**Lived:** died 304  
+**Place:** Saragossa and Valencia, Spain
 
-**Feast:** 01-22
+Vincent was a deacon in Spain. He preached for his bishop, who found speaking hard, and he was very brave for Jesus.
 
-Saint Vincent, Deacon and Martyr is a friend of Jesus in heaven.
-
-**Patron ideas:** deacons
+**Try this:** Pray for deacons in your parish.
 
 **Pray:** Saint Vincent, pray for us.

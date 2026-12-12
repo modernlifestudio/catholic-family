@@ -4,20 +4,21 @@ saint_id: francis-paola
 age_group: "12-14"
 title: "Saint Francis of Paola"
 feast_date: "04-02"
-one_liner: "Saint Francis of Paola"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Francis chose to be called the least, yet kings sought his advice."
+scripture_refs: ["Mt 17:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis of Paola
+**Feast:** 2 April  
+**Lived:** 1416–1507  
+**Place:** Calabria, Italy
 
-**Feast:** 04-02  
-**Role:** Hermit
+Francis chose to be called the least, yet kings sought his advice.
 
-Profile from General Roman / US calendar tradition. Patronage: sailors.
+**Try this:** Discuss what humility looks like.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Francis of Paola, pray for us.

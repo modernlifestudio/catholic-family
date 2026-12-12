@@ -4,19 +4,21 @@ saint_id: gregory-narek
 age_group: "5-7"
 title: "Saint Gregory of Narek"
 feast_date: "02-27"
-one_liner: "Saint Gregory of Narek"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gregory was a monk in Armenia who wrote a book of prayers called \"Lamentations\"."
+scripture_refs: ["Ps 51:17"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Gregory of Narek
+**Feast:** 27 February  
+**Lived:** c. 950–1003  
+**Place:** Armenia
 
-**Feast:** 02-27
+Gregory was a monk in Armenia who wrote a book of prayers called "Lamentations".
 
-Saint Gregory of Narek is a friend of Jesus in heaven.
-
-**Patron ideas:** Armenia, poetry
+**Try this:** Write a short prayer to God.
 
 **Pray:** Saint Gregory of Narek, pray for us.

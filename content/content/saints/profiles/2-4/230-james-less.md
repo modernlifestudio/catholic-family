@@ -4,15 +4,19 @@ saint_id: james-less
 age_group: "2-4"
 title: "Saint James the Less"
 feast_date: "05-03"
-one_liner: "Saint James the Less"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "James was one of Jesus' twelve apostles."
+scripture_refs: ["Jas 2:17"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint James the Less
+**Feast:** 3 May
 
-Saint James the Less loved God.
+James was one of Jesus' twelve apostles.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Do something kind to show your faith.
+
+**Pray:** Dear Jesus, help me love You like James the Less. Amen.

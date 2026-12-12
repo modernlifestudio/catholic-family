@@ -4,20 +4,21 @@ saint_id: madeleine-sophie
 age_group: "15-18"
 title: "Saint Madeleine Sophie Barat"
 feast_date: "05-25"
-one_liner: "Saint Madeleine Sophie Barat"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Canonised in 1925, Madeleine Sophie believed educated Christian women could renew society after revolution."
+scripture_refs: ["Prov 31:30"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Madeleine Sophie Barat
+**Feast:** 25 May  
+**Lived:** 1779–1865  
+**Place:** France
 
-**Feast:** 05-25  
-**Role:** Virgin
+Canonised in 1925, Madeleine Sophie believed educated Christian women could renew society after revolution. Her schools joined academic rigour with prayer.
 
-Saint Madeleine Sophie Barat. Patronage: educators.
+**Try this:** Read Proverbs 31:25-31 and journal on what education is for.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Madeleine Sophie Barat, pray for us.

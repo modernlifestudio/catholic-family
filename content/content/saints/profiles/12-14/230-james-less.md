@@ -4,20 +4,21 @@ saint_id: james-less
 age_group: "12-14"
 title: "Saint James the Less"
 feast_date: "05-03"
-one_liner: "Saint James the Less"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "James wrote that faith without works is dead."
+scripture_refs: ["Jas 2:17"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint James the Less
+**Feast:** 3 May  
+**Lived:** died c. 62  
+**Place:** Jerusalem
 
-**Feast:** 05-03  
-**Role:** Apostle
+James wrote that faith without works is dead. He was known for his prayer, and tradition says his knees were hard as a camel's from kneeling.
 
-Profile from General Roman / US calendar tradition. Patronage: hatters, pharmacists.
+**Try this:** Discuss one way to show faith by your actions.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint James the Less, pray for us.

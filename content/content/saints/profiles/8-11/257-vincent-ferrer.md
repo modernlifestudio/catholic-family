@@ -4,20 +4,21 @@ saint_id: vincent-ferrer
 age_group: "8-11"
 title: "Saint Vincent Ferrer"
 feast_date: "04-05"
-one_liner: "Saint Vincent Ferrer"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Vincent Ferrer was a Dominican preacher who travelled across Spain, France, Italy and Switzerland, calling people to repentance and preaching about the Last Judgement."
+scripture_refs: ["Rev 14:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Vincent Ferrer
+**Feast:** 5 April  
+**Lived:** 1350–1419  
+**Place:** Valencia, Spain
 
-**Feast:** 04-05  
-**Role:** Priest
+Vincent Ferrer was a Dominican preacher who travelled across Spain, France, Italy and Switzerland, calling people to repentance and preaching about the Last Judgement. He helped end the Great Western Schism, when rival Popes claimed authority. He died in Brittany.
 
-The Church honors Saint Vincent Ferrer. Traditional patronage: builders.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Valencia and Brittany on a map.
 
 **Pray:** Saint Vincent Ferrer, pray for us.

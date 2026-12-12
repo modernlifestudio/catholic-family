@@ -4,20 +4,21 @@ saint_id: raymond-penyafort
 age_group: "15-18"
 title: "Saint Raymond of Penyafort"
 feast_date: "01-07"
-one_liner: "Saint Raymond of Penyafort"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Patron of canon lawyers, Raymond lived to nearly 100."
+scripture_refs: ["Ps 119:105"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Raymond of Penyafort
+**Feast:** 7 January  
+**Lived:** 1175–1275  
+**Place:** Barcelona, Spain
 
-**Feast:** 01-07  
-**Role:** Priest
+Patron of canon lawyers, Raymond lived to nearly 100. His Summa on penance helped confessors apply the moral law with mercy, and he encouraged Saint Thomas Aquinas to write the Summa contra Gentiles.
 
-Saint Raymond of Penyafort. Patronage: canon lawyers.
+**Try this:** Read CCC 1950-1953 on law and journal on how law serves freedom.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Raymond of Penyafort, pray for us.

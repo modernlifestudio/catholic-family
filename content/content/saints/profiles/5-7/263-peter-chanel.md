@@ -4,19 +4,21 @@ saint_id: peter-chanel
 age_group: "5-7"
 title: "Saint Peter Chanel"
 feast_date: "04-28"
-one_liner: "Saint Peter Chanel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter was a missionary who went to an island in the Pacific to share Jesus."
+scripture_refs: ["Is 52:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Chanel
+**Feast:** 28 April  
+**Lived:** 1803–1841  
+**Place:** Futuna, Oceania
 
-**Feast:** 04-28
+Peter was a missionary who went to an island in the Pacific to share Jesus. He died for his faith.
 
-Saint Peter Chanel is a friend of Jesus in heaven.
-
-**Patron ideas:** Oceania
+**Try this:** Find the Pacific Ocean on a map.
 
 **Pray:** Saint Peter Chanel, pray for us.

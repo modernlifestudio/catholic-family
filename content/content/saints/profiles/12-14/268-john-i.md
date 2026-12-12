@@ -4,20 +4,21 @@ saint_id: john-i
 age_group: "12-14"
 title: "Saint John I"
 feast_date: "05-18"
-one_liner: "Saint John I"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John suffered unjustly for the Church after carrying out a mission he had not asked for."
+scripture_refs: ["Mt 5:11"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John I
+**Feast:** 18 May  
+**Lived:** died 526  
+**Place:** Rome and Ravenna
 
-**Feast:** 05-18  
-**Role:** Pope and Martyr
+John suffered unjustly for the Church after carrying out a mission he had not asked for. He was treated as a traitor for doing his best.
 
-Profile from General Roman / US calendar tradition. Patronage: —.
+**Try this:** Discuss how to respond to unfair treatment with faith.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint John I, pray for us.

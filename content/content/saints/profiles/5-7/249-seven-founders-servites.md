@@ -4,19 +4,21 @@ saint_id: seven-founders-servites
 age_group: "5-7"
 title: "Seven Holy Founders of the Servite Order"
 feast_date: "02-17"
-one_liner: "Seven Holy Founders of the Servite Order"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Seven men from Florence gave up their businesses and became the Servants of Mary, praying and helping others."
+scripture_refs: ["Acts 4:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Seven Holy Founders of the Servite Order
+**Feast:** 17 February  
+**Lived:** 13th century  
+**Place:** Florence, Italy
 
-**Feast:** 02-17
+Seven men from Florence gave up their businesses and became the Servants of Mary, praying and helping others.
 
-Seven Holy Founders of the Servite Order is a friend of Jesus in heaven.
+**Try this:** Pray with a friend today.
 
-**Patron ideas:** Servites
-
-**Pray:** Seven Holy Founders of the Servite Order, pray for us.
+**Pray:** Seven Holy Founders, pray for us.

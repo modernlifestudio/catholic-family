@@ -4,15 +4,19 @@ saint_id: seven-founders-servites
 age_group: "2-4"
 title: "Seven Holy Founders of the Servite Order"
 feast_date: "02-17"
-one_liner: "Seven Holy Founders of the Servite Order"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Seven friends left their jobs to pray and serve Mary."
+scripture_refs: ["Acts 4:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Seven Holy Founders of the Servite Order
+**Feast:** 17 February
 
-Seven Holy Founders of the Servite Order loved God.
+Seven friends left their jobs to pray and serve Mary.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Pray a Hail Mary with your friends.
+
+**Pray:** Dear Jesus, help me love You like Seven Holy Founders. Amen.

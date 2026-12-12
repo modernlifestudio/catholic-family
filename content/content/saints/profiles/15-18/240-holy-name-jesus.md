@@ -4,20 +4,20 @@ saint_id: holy-name-jesus
 age_group: "15-18"
 title: "The Most Holy Name of Jesus"
 feast_date: "01-03"
-one_liner: "The Most Holy Name of Jesus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The name of Jesus is at the heart of Christian prayer (CCC 2666-2668)."
+scripture_refs: ["Phil 2:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Most Holy Name of Jesus
+**Feast:** 3 January  
+**Lived:** —
 
-**Feast:** 01-03  
-**Role:** Optional Memorial
+The name of Jesus is at the heart of Christian prayer (CCC 2666-2668).
 
-The Most Holy Name of Jesus. Patronage: Jesus.
+**Try this:** Pray the Jesus Prayer slowly for five minutes.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

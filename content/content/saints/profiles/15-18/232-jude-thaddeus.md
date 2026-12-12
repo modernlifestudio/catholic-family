@@ -4,20 +4,21 @@ saint_id: jude-thaddeus
 age_group: "15-18"
 title: "Saint Jude Thaddeus"
 feast_date: "10-28"
-one_liner: "Saint Jude Thaddeus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jude is honoured as patron of hopeless causes; shrines to him are often busy with people in great need."
+scripture_refs: ["Jude 1:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Jude Thaddeus
+**Feast:** 28 October  
+**Lived:** first century  
+**Place:** Galilee and Persia
 
-**Feast:** 10-28  
-**Role:** Apostle
+Jude is honoured as patron of hopeless causes; shrines to him are often busy with people in great need. His letter urges believers to keep themselves in God's love.
 
-Saint Jude Thaddeus. Patronage: desperate causes.
+**Try this:** Read Jude 1:20-25 and journal on Christian hope (CCC 1817-1821).
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Jude Thaddeus, pray for us.

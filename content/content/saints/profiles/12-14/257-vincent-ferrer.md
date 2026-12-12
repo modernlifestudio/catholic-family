@@ -4,20 +4,21 @@ saint_id: vincent-ferrer
 age_group: "12-14"
 title: "Saint Vincent Ferrer"
 feast_date: "04-05"
-one_liner: "Saint Vincent Ferrer"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Vincent's preaching moved crowds to conversion."
+scripture_refs: ["Rev 14:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Vincent Ferrer
+**Feast:** 5 April  
+**Lived:** 1350–1419  
+**Place:** Valencia, Spain
 
-**Feast:** 04-05  
-**Role:** Priest
+Vincent's preaching moved crowds to conversion. He also worked hard for unity in the Church.
 
-Profile from General Roman / US calendar tradition. Patronage: builders.
+**Try this:** Discuss why unity in the Church matters.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Vincent Ferrer, pray for us.

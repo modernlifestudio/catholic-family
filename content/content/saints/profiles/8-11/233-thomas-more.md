@@ -4,20 +4,21 @@ saint_id: thomas-more
 age_group: "8-11"
 title: "Saint Thomas More"
 feast_date: "06-22"
-one_liner: "Saint Thomas More"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Thomas More was a lawyer, writer of Utopia, devoted father and Lord Chancellor of England."
+scripture_refs: ["Mt 16:26"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Thomas More
+**Feast:** 22 June  
+**Lived:** 1478–1535  
+**Place:** London, England
 
-**Feast:** 06-22  
-**Role:** Martyr
+Thomas More was a lawyer, writer of Utopia, devoted father and Lord Chancellor of England. He refused to accept Henry VIII as head of the Church in England or approve his new marriage. Imprisoned in the Tower of London, he was beheaded in 1535, saying, "I die the King's good servant, but God's first."
 
-The Church honors Saint Thomas More. Traditional patronage: lawyers, politicians.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find the Tower of London on a map.
 
 **Pray:** Saint Thomas More, pray for us.

@@ -4,20 +4,21 @@ saint_id: jude-thaddeus
 age_group: "12-14"
 title: "Saint Jude Thaddeus"
 feast_date: "10-28"
-one_liner: "Saint Jude Thaddeus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jude reminds us that no situation is beyond God's power."
+scripture_refs: ["Jude 1:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Jude Thaddeus
+**Feast:** 28 October  
+**Lived:** first century  
+**Place:** Galilee and Persia
 
-**Feast:** 10-28  
-**Role:** Apostle
+Jude reminds us that no situation is beyond God's power. Hope is not wishful thinking; it is trust that God is faithful.
 
-Profile from General Roman / US calendar tradition. Patronage: desperate causes.
+**Try this:** Discuss a situation that seems hopeless and pray about it together.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Jude Thaddeus, pray for us.

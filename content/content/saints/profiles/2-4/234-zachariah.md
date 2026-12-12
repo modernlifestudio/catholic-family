@@ -4,15 +4,19 @@ saint_id: zachariah
 age_group: "2-4"
 title: "Saint Zechariah"
 feast_date: "11-05"
-one_liner: "Saint Zechariah"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Zechariah was John the Baptist's daddy."
+scripture_refs: ["Lk 1:68"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Zechariah
+**Feast:** 5 November
 
-Saint Zechariah loved God.
+Zechariah was John the Baptist's daddy.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Sing a song of praise to God.
+
+**Pray:** Dear Jesus, help me love You like Zechariah. Amen.

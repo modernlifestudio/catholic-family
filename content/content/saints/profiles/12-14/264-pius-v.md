@@ -4,20 +4,21 @@ saint_id: pius-v
 age_group: "12-14"
 title: "Saint Pius V"
 feast_date: "04-30"
-one_liner: "Saint Pius V"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pius V lived simply, still wearing his white Dominican habit, which is why Popes wear white."
+scripture_refs: ["Lk 1:28"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Pius V
+**Feast:** 30 April  
+**Lived:** 1504–1572  
+**Place:** Italy
 
-**Feast:** 04-30  
-**Role:** Pope
+Pius V lived simply, still wearing his white Dominican habit, which is why Popes wear white.
 
-Profile from General Roman / US calendar tradition. Patronage: Rosary.
+**Try this:** Discuss how simple living helps prayer.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Pius V, pray for us.

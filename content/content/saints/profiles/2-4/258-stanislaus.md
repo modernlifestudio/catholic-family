@@ -4,15 +4,19 @@ saint_id: stanislaus
 age_group: "2-4"
 title: "Saint Stanislaus"
 feast_date: "04-11"
-one_liner: "Saint Stanislaus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Stanislaus was a brave bishop in Poland."
+scripture_refs: ["Mk 6:18"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Stanislaus
+**Feast:** 11 April
 
-Saint Stanislaus loved God.
+Stanislaus was a brave bishop in Poland.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Pray for Poland.
+
+**Pray:** Dear Jesus, help me love You like Stanislaus. Amen.

@@ -4,20 +4,21 @@ saint_id: hilary-poitiers
 age_group: "15-18"
 title: "Saint Hilary of Poitiers"
 feast_date: "01-13"
-one_liner: "Saint Hilary of Poitiers"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "A Doctor of the Church, Hilary is called \"the Athanasius of the West\"."
+scripture_refs: ["Jn 10:30"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Hilary of Poitiers
+**Feast:** 13 January  
+**Lived:** c. 315–367  
+**Place:** Poitiers, France
 
-**Feast:** 01-13  
-**Role:** Bishop and Doctor
+A Doctor of the Church, Hilary is called "the Athanasius of the West". Oxford and Cambridge terms named Hilary begin near his feast.
 
-Saint Hilary of Poitiers. Patronage: doctors.
+**Try this:** Read John 10:22-30 and journal on the divinity of Christ.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Hilary of Poitiers, pray for us.

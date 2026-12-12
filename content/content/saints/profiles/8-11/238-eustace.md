@@ -4,20 +4,21 @@ saint_id: eustace
 age_group: "8-11"
 title: "Saint Eustace"
 feast_date: "09-20"
-one_liner: "Saint Eustace"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "According to legend, Eustace, a Roman general called Placidus, saw a stag with a crucifix between its antlers while hunting and heard Christ's voice."
+scripture_refs: ["Ps 34:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Eustace
+**Feast:** 20 September  
+**Lived:** died c. 118  
+**Place:** Rome
 
-**Feast:** 09-20  
-**Role:** Martyr
+According to legend, Eustace, a Roman general called Placidus, saw a stag with a crucifix between its antlers while hunting and heard Christ's voice. He was baptised with his family. After many trials, including losing his wife and sons and finding them again, the family was martyred.
 
-The Church honors Saint Eustace. Traditional patronage: hunters, difficult situations.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read about Hubert, who has a similar story.
 
 **Pray:** Saint Eustace, pray for us.

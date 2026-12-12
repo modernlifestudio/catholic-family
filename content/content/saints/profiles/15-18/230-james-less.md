@@ -4,20 +4,21 @@ saint_id: james-less
 age_group: "15-18"
 title: "Saint James the Less"
 feast_date: "05-03"
-one_liner: "Saint James the Less"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Letter of James is a practical guide to Christian living: controlling the tongue, caring for the poor and praying for the sick."
+scripture_refs: ["Jas 2:17"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint James the Less
+**Feast:** 3 May  
+**Lived:** died c. 62  
+**Place:** Jerusalem
 
-**Feast:** 05-03  
-**Role:** Apostle
+The Letter of James is a practical guide to Christian living: controlling the tongue, caring for the poor and praying for the sick.
 
-Saint James the Less. Patronage: hatters, pharmacists.
+**Try this:** Read James 3:1-12 and journal on how you use your words.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint James the Less, pray for us.

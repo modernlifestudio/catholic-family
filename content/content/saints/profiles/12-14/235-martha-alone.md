@@ -4,20 +4,21 @@ saint_id: martha-alone
 age_group: "12-14"
 title: "Saint Martha"
 feast_date: "07-29"
-one_liner: "Saint Martha"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Martha's faith was strong and practical."
+scripture_refs: ["Jn 11:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Martha
+**Feast:** 29 July  
+**Lived:** first century  
+**Place:** Bethany, Judaea
 
-**Feast:** 07-29  
-**Role:** 
+Martha's faith was strong and practical. Jesus did not tell her service was bad; He invited her to put Him first.
 
-Profile from General Roman / US calendar tradition. Patronage: cooks, servants, hospitality.
+**Try this:** Discuss how to balance doing things and listening to God.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Martha, pray for us.

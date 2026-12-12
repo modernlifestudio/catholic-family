@@ -4,20 +4,21 @@ saint_id: ansgar
 age_group: "15-18"
 title: "Saint Ansgar"
 feast_date: "02-03"
-one_liner: "Saint Ansgar"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ansgar laid foundations for later Scandinavian conversion."
+scripture_refs: ["Gal 6:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ansgar
+**Feast:** 3 February  
+**Lived:** 801–865  
+**Place:** Denmark and Sweden
 
-**Feast:** 02-03  
-**Role:** Bishop
+Ansgar laid foundations for later Scandinavian conversion. His feast invites prayer for the Church in the Nordic countries today.
 
-Saint Ansgar. Patronage: Scandinavia.
+**Try this:** Read Galatians 6:9 and pray for Catholics in Scandinavia.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Ansgar, pray for us.

@@ -4,20 +4,21 @@ saint_id: zachariah
 age_group: "8-11"
 title: "Saint Zechariah"
 feast_date: "11-05"
-one_liner: "Saint Zechariah"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Zechariah was a priest serving in the Temple when the angel Gabriel told him that his wife Elizabeth, though old, would have a son."
+scripture_refs: ["Lk 1:68"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Zechariah
+**Feast:** 5 November  
+**Lived:** first century BC  
+**Place:** Judaea
 
-**Feast:** 11-05  
-**Role:** Father of John the Baptist
+Zechariah was a priest serving in the Temple when the angel Gabriel told him that his wife Elizabeth, though old, would have a son. Because he doubted, he could not speak until the baby was born. When he wrote "His name is John", his voice returned and he sang the Benedictus.
 
-The Church honors Saint Zechariah. Traditional patronage: fathers.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read Luke 1:57-79 together.
 
 **Pray:** Saint Zechariah, pray for us.

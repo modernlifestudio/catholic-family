@@ -4,20 +4,21 @@ saint_id: seven-founders-servites
 age_group: "15-18"
 title: "Seven Holy Founders of the Servite Order"
 feast_date: "02-17"
-one_liner: "Seven Holy Founders of the Servite Order"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Servites spread devotion to the Seven Sorrows of Mary."
+scripture_refs: ["Acts 4:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Seven Holy Founders of the Servite Order
+**Feast:** 17 February  
+**Lived:** 13th century  
+**Place:** Florence, Italy
 
-**Feast:** 02-17  
-**Role:** Religious
+The Servites spread devotion to the Seven Sorrows of Mary. Their communal founding shows holiness lived in fellowship.
 
-Seven Holy Founders of the Servite Order. Patronage: Servites.
+**Try this:** Read Acts 4:32-35 and journal on Christian community.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Seven Holy Founders, pray for us.

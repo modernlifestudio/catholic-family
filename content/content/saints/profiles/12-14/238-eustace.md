@@ -4,20 +4,21 @@ saint_id: eustace
 age_group: "12-14"
 title: "Saint Eustace"
 feast_date: "09-20"
-one_liner: "Saint Eustace"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Eustace's story is about faith that survives loss after loss."
+scripture_refs: ["Ps 34:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Eustace
+**Feast:** 20 September  
+**Lived:** died c. 118  
+**Place:** Rome
 
-**Feast:** 09-20  
-**Role:** Martyr
+Eustace's story is about faith that survives loss after loss.
 
-Profile from General Roman / US calendar tradition. Patronage: hunters, difficult situations.
+**Try this:** Discuss how to trust God when everything goes wrong.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Eustace, pray for us.

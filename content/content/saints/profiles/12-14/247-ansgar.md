@@ -4,20 +4,21 @@ saint_id: ansgar
 age_group: "12-14"
 title: "Saint Ansgar"
 feast_date: "02-03"
-one_liner: "Saint Ansgar"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ansgar saw few results in his lifetime."
+scripture_refs: ["Gal 6:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ansgar
+**Feast:** 3 February  
+**Lived:** 801–865  
+**Place:** Denmark and Sweden
 
-**Feast:** 02-03  
-**Role:** Bishop
+Ansgar saw few results in his lifetime. He shows that faithfulness matters more than visible success.
 
-Profile from General Roman / US calendar tradition. Patronage: Scandinavia.
+**Try this:** Discuss how to keep going when you cannot see results.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Ansgar, pray for us.

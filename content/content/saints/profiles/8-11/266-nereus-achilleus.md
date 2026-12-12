@@ -4,20 +4,21 @@ saint_id: nereus-achilleus
 age_group: "8-11"
 title: "Saints Nereus and Achilleus"
 feast_date: "05-12"
-one_liner: "Saints Nereus and Achilleus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pope Damasus wrote an inscription saying Nereus and Achilleus were soldiers in the Roman army who converted, threw down their weapons and were martyred."
+scripture_refs: ["Rom 12:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Nereus and Achilleus
+**Feast:** 12 May  
+**Lived:** died c. 100  
+**Place:** Rome
 
-**Feast:** 05-12  
-**Role:** Martyrs
+Pope Damasus wrote an inscription saying Nereus and Achilleus were soldiers in the Roman army who converted, threw down their weapons and were martyred. They were buried in the catacomb of Domitilla.
 
-The Church honors Saints Nereus and Achilleus. Traditional patronage: —.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Learn about the Roman catacombs.
 
 **Pray:** Saints Nereus and Achilleus, pray for us.

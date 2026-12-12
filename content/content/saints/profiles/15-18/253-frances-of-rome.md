@@ -4,20 +4,21 @@ saint_id: frances-of-rome
 age_group: "15-18"
 title: "Saint Frances of Rome"
 feast_date: "03-09"
-one_liner: "Saint Frances of Rome"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Frances is patron of drivers because of her guardian angel, who lit her way at night."
+scripture_refs: ["Prov 31:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Frances of Rome
+**Feast:** 9 March  
+**Lived:** 1384–1440  
+**Place:** Rome
 
-**Feast:** 03-09  
-**Role:** Religious
+Frances is patron of drivers because of her guardian angel, who lit her way at night.
 
-Saint Frances of Rome. Patronage: motorists, widows.
+**Try this:** Read Proverbs 31:10-31 and pray for mothers.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Frances of Rome, pray for us.

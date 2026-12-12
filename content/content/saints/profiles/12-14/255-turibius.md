@@ -4,20 +4,21 @@ saint_id: turibius
 age_group: "12-14"
 title: "Saint Turibius of Mogrovejo"
 feast_date: "03-23"
-one_liner: "Saint Turibius of Mogrovejo"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Turibius knew his people by visiting them, not by staying in an office."
+scripture_refs: ["Mt 9:36"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Turibius of Mogrovejo
+**Feast:** 23 March  
+**Lived:** 1538–1606  
+**Place:** Lima, Peru
 
-**Feast:** 03-23  
-**Role:** Bishop
+Turibius knew his people by visiting them, not by staying in an office.
 
-Profile from General Roman / US calendar tradition. Patronage: Latin America, bishops.
+**Try this:** Discuss how leaders can listen to the people they serve.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Turibius of Mogrovejo, pray for us.

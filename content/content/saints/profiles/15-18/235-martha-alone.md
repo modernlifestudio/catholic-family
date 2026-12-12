@@ -4,20 +4,21 @@ saint_id: martha-alone
 age_group: "15-18"
 title: "Saint Martha"
 feast_date: "07-29"
-one_liner: "Saint Martha"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Martha's confession of faith is one of the clearest in the Gospels."
+scripture_refs: ["Jn 11:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Martha
+**Feast:** 29 July  
+**Lived:** first century  
+**Place:** Bethany, Judaea
 
-**Feast:** 07-29  
-**Role:** 
+Martha's confession of faith is one of the clearest in the Gospels. She is patron of cooks and homemakers.
 
-Saint Martha. Patronage: cooks, servants, hospitality.
+**Try this:** Journal on how your work could flow from prayer.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Martha, pray for us.

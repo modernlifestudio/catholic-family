@@ -4,20 +4,21 @@ saint_id: angela-merici
 age_group: "12-14"
 title: "Saint Angela Merici"
 feast_date: "01-27"
-one_liner: "Saint Angela Merici"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Angela trusted ordinary women to do great work."
+scripture_refs: ["Prov 22:6"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Angela Merici
+**Feast:** 27 January  
+**Lived:** 1474–1540  
+**Place:** Brescia, Italy
 
-**Feast:** 01-27  
-**Role:** Virgin
+Angela trusted ordinary women to do great work. She told them to lead with gentleness and to adapt to changing times.
 
-Profile from General Roman / US calendar tradition. Patronage: educators.
+**Try this:** Discuss what good leadership by gentleness looks like.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Angela Merici, pray for us.

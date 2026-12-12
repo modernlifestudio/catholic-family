@@ -4,20 +4,21 @@ saint_id: john-baptist
 age_group: "12-14"
 title: "Saint John the Baptist"
 feast_date: "06-24"
-one_liner: "Saint John the Baptist"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John said, \"He must increase, but I must decrease.\" Real greatness is pointing others to Jesus, not ourselves."
+scripture_refs: ["Jn 3:30"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John the Baptist
+**Feast:** 24 June  
+**Lived:** first century  
+**Place:** Judaea
 
-**Feast:** 06-24  
-**Role:** 
+John said, "He must increase, but I must decrease." Real greatness is pointing others to Jesus, not ourselves.
 
-Profile from General Roman / US calendar tradition. Patronage: baptism.
+**Try this:** Discuss how you could point friends towards Jesus.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint John the Baptist, pray for us.

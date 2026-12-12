@@ -4,15 +4,19 @@ saint_id: peter-chanel
 age_group: "2-4"
 title: "Saint Peter Chanel"
 feast_date: "04-28"
-one_liner: "Saint Peter Chanel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter told people on an island about Jesus."
+scripture_refs: ["Is 52:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Chanel
+**Feast:** 28 April
 
-Saint Peter Chanel loved God.
+Peter told people on an island about Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Pray for people on islands.
+
+**Pray:** Dear Jesus, help me love You like Peter Chanel. Amen.

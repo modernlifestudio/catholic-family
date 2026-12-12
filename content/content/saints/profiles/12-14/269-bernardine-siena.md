@@ -4,20 +4,21 @@ saint_id: bernardine-siena
 age_group: "12-14"
 title: "Saint Bernardine of Siena"
 feast_date: "05-20"
-one_liner: "Saint Bernardine of Siena"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Bernardine used a visual sign to communicate."
+scripture_refs: ["Phil 2:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bernardine of Siena
+**Feast:** 20 May  
+**Lived:** 1380–1444  
+**Place:** Siena, Italy
 
-**Feast:** 05-20  
-**Role:** Priest
+Bernardine used a visual sign to communicate. He was a skilled communicator.
 
-Profile from General Roman / US calendar tradition. Patronage: advertising.
+**Try this:** Discuss how to share faith creatively.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Bernardine of Siena, pray for us.

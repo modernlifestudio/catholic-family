@@ -4,19 +4,21 @@ saint_id: fidelis-sigmaringen
 age_group: "5-7"
 title: "Saint Fidelis of Sigmaringen"
 feast_date: "04-24"
-one_liner: "Saint Fidelis of Sigmaringen"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Fidelis was a lawyer who became a Capuchin friar."
+scripture_refs: ["Rev 2:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Fidelis of Sigmaringen
+**Feast:** 24 April  
+**Lived:** 1577–1622  
+**Place:** Switzerland
 
-**Feast:** 04-24
+Fidelis was a lawyer who became a Capuchin friar. His name means "faithful".
 
-Saint Fidelis of Sigmaringen is a friend of Jesus in heaven.
-
-**Patron ideas:** Capuchins
+**Try this:** Be faithful in a small task.
 
 **Pray:** Saint Fidelis of Sigmaringen, pray for us.

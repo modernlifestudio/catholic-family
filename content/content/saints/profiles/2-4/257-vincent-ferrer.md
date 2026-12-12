@@ -4,15 +4,19 @@ saint_id: vincent-ferrer
 age_group: "2-4"
 title: "Saint Vincent Ferrer"
 feast_date: "04-05"
-one_liner: "Saint Vincent Ferrer"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Vincent told people to get ready for Jesus."
+scripture_refs: ["Rev 14:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Vincent Ferrer
+**Feast:** 5 April
 
-Saint Vincent Ferrer loved God.
+Vincent told people to get ready for Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say: Jesus, I am ready.
+
+**Pray:** Dear Jesus, help me love You like Vincent Ferrer. Amen.

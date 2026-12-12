@@ -4,15 +4,19 @@ saint_id: turibius
 age_group: "2-4"
 title: "Saint Turibius of Mogrovejo"
 feast_date: "03-23"
-one_liner: "Saint Turibius of Mogrovejo"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Turibius walked a long way to visit his people."
+scripture_refs: ["Mt 9:36"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Turibius of Mogrovejo
+**Feast:** 23 March
 
-Saint Turibius of Mogrovejo loved God.
+Turibius walked a long way to visit his people.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Go for a walk and pray for your bishop.
+
+**Pray:** Dear Jesus, help me love You like Turibius of Mogrovejo. Amen.

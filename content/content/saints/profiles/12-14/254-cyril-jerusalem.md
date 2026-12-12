@@ -4,20 +4,21 @@ saint_id: cyril-jerusalem
 age_group: "12-14"
 title: "Saint Cyril of Jerusalem"
 feast_date: "03-18"
-one_liner: "Saint Cyril of Jerusalem"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Cyril's lectures show what the early Church believed about Baptism, Confirmation and the Eucharist."
+scripture_refs: ["1 Cor 11:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Cyril of Jerusalem
+**Feast:** 18 March  
+**Lived:** c. 313–386  
+**Place:** Jerusalem
 
-**Feast:** 03-18  
-**Role:** Bishop and Doctor
+Cyril's lectures show what the early Church believed about Baptism, Confirmation and the Eucharist.
 
-Profile from General Roman / US calendar tradition. Patronage: catechesis.
+**Try this:** Discuss what you remember from preparing for the sacraments.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Cyril of Jerusalem, pray for us.

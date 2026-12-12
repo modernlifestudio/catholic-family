@@ -4,20 +4,21 @@ saint_id: vincent-deacon
 age_group: "12-14"
 title: "Saint Vincent, Deacon and Martyr"
 feast_date: "01-22"
-one_liner: "Saint Vincent, Deacon and Martyr"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Vincent used his voice for someone who could not speak easily."
+scripture_refs: ["Acts 6:3"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Vincent, Deacon and Martyr
+**Feast:** 22 January  
+**Lived:** died 304  
+**Place:** Saragossa and Valencia, Spain
 
-**Feast:** 01-22  
-**Role:** Deacon and Martyr
+Vincent used his voice for someone who could not speak easily. Serving others' gifts and covering their weaknesses is part of Christian love.
 
-Profile from General Roman / US calendar tradition. Patronage: deacons.
+**Try this:** Discuss how to support someone who finds something hard.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Vincent, pray for us.

@@ -4,20 +4,21 @@ saint_id: bernardine-siena
 age_group: "15-18"
 title: "Saint Bernardine of Siena"
 feast_date: "05-20"
-one_liner: "Saint Bernardine of Siena"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Patron of advertisers, Bernardine's IHS appears on many churches."
+scripture_refs: ["Phil 2:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bernardine of Siena
+**Feast:** 20 May  
+**Lived:** 1380–1444  
+**Place:** Siena, Italy
 
-**Feast:** 05-20  
-**Role:** Priest
+Patron of advertisers, Bernardine's IHS appears on many churches.
 
-Saint Bernardine of Siena. Patronage: advertising.
+**Try this:** Read Philippians 2:9-11 and pray the Litany of the Holy Name.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Bernardine of Siena, pray for us.

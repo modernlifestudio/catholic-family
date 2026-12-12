@@ -4,19 +4,21 @@ saint_id: athanasius
 age_group: "5-7"
 title: "Saint Athanasius"
 feast_date: "05-02"
-one_liner: "Saint Athanasius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Athanasius was a bishop who taught that Jesus is truly God."
+scripture_refs: ["Jn 1:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Athanasius
+**Feast:** 2 May  
+**Lived:** c. 296–373  
+**Place:** Alexandria, Egypt
 
-**Feast:** 05-02
+Athanasius was a bishop who taught that Jesus is truly God. He was sent away five times, but he never gave up.
 
-Saint Athanasius is a friend of Jesus in heaven.
-
-**Patron ideas:** orthodoxy
+**Try this:** Pray for people who teach the faith.
 
 **Pray:** Saint Athanasius, pray for us.

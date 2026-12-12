@@ -4,20 +4,21 @@ saint_id: gregory-narek
 age_group: "12-14"
 title: "Saint Gregory of Narek"
 feast_date: "02-27"
-one_liner: "Saint Gregory of Narek"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gregory's prayers are brutally honest about sin, yet full of trust in mercy."
+scripture_refs: ["Ps 51:17"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Gregory of Narek
+**Feast:** 27 February  
+**Lived:** c. 950–1003  
+**Place:** Armenia
 
-**Feast:** 02-27  
-**Role:** Abbot and Doctor
+Gregory's prayers are brutally honest about sin, yet full of trust in mercy.
 
-Profile from General Roman / US calendar tradition. Patronage: Armenia, poetry.
+**Try this:** Discuss why honesty with God matters in prayer.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Gregory of Narek, pray for us.

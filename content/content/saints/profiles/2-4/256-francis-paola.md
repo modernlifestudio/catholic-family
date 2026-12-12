@@ -4,15 +4,19 @@ saint_id: francis-paola
 age_group: "2-4"
 title: "Saint Francis of Paola"
 feast_date: "04-02"
-one_liner: "Saint Francis of Paola"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Francis was a humble hermit who loved God."
+scripture_refs: ["Mt 17:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis of Paola
+**Feast:** 2 April
 
-Saint Francis of Paola loved God.
+Francis was a humble hermit who loved God.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Do something humble today.
+
+**Pray:** Dear Jesus, help me love You like Francis of Paola. Amen.

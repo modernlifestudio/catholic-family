@@ -4,20 +4,21 @@ saint_id: stanislaus
 age_group: "8-11"
 title: "Saint Stanislaus"
 feast_date: "04-11"
-one_liner: "Saint Stanislaus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Stanislaus was Bishop of Kraków."
+scripture_refs: ["Mk 6:18"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Stanislaus
+**Feast:** 11 April  
+**Lived:** 1030–1079  
+**Place:** Kraków, Poland
 
-**Feast:** 04-11  
-**Role:** Bishop and Martyr
+Stanislaus was Bishop of Kraków. He rebuked King Bolesław II for injustice and cruelty and excommunicated him. The king killed Stanislaus while he was celebrating Mass in 1079. He became Poland's patron saint.
 
-The Church honors Saint Stanislaus. Traditional patronage: Poland.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Kraków on a map and pray for Poland.
 
 **Pray:** Saint Stanislaus, pray for us.

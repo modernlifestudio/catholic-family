@@ -4,19 +4,21 @@ saint_id: eustace
 age_group: "5-7"
 title: "Saint Eustace"
 feast_date: "09-20"
-one_liner: "Saint Eustace"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Eustace was a Roman general who saw a deer with a cross between its antlers and became a Christian."
+scripture_refs: ["Ps 34:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Eustace
+**Feast:** 20 September  
+**Lived:** died c. 118  
+**Place:** Rome
 
-**Feast:** 09-20
+Eustace was a Roman general who saw a deer with a cross between its antlers and became a Christian.
 
-Saint Eustace is a friend of Jesus in heaven.
-
-**Patron ideas:** hunters, difficult situations
+**Try this:** Pray for soldiers.
 
 **Pray:** Saint Eustace, pray for us.
