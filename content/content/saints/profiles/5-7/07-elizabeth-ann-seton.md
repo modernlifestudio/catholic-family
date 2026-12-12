@@ -4,18 +4,21 @@ saint_id: elizabeth-ann-seton
 age_group: "5-7"
 title: "Saint Elizabeth Ann Seton"
 feast_date: "01-04"
-one_liner: "Saint Elizabeth Ann Seton shows us how to love Jesus."
-scripture_refs: ["Mt 19:14"]
-ccc_refs: ["2221-2229"]
-sources: ["US Proper Calendar Jan 4"]
+one_liner: "Elizabeth was a mother of five children."
+scripture_refs: ["Ps 46:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Elizabeth Ann Seton
-**Feast:** 01-04
+**Feast:** 4 January  
+**Lived:** 1774–1821  
+**Place:** New York and Maryland, USA
 
-Saint Elizabeth Ann Seton shows us how to love Jesus.
+Elizabeth was a mother of five children. After her husband died she became a Catholic and opened a school for girls.
 
-**Try this:** Virtue: trust / education. Do one kind act today.
+**Try this:** Pray for your teachers and your school.
 
 **Pray:** Saint Elizabeth Ann Seton, pray for us.

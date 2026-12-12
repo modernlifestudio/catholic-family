@@ -4,18 +4,19 @@ saint_id: stephen
 age_group: "2-4"
 title: "Saint Stephen"
 feast_date: "12-26"
-one_liner: "Saint Stephen loved Jesus."
-scripture_refs: ["Acts 6:8\u20147:60"]
-ccc_refs: ["2473"]
-sources: ["Acts 6-7", "General Roman Calendar Dec 26"]
+one_liner: "Stephen loved Jesus and forgave."
+scripture_refs: ["Acts 7:59-60"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Stephen
-**Feast:** 12-26
+**Feast:** 26 December
 
-Saint Stephen loved Jesus.
+Stephen loved Jesus and forgave.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Say: I forgive you.
 
-**Pray:** Saint Stephen, pray for us.
+**Pray:** Dear Jesus, help me love You like Stephen. Amen.

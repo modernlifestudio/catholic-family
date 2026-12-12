@@ -4,18 +4,21 @@ saint_id: anthony-abbot
 age_group: "15-18"
 title: "Saint Anthony, Abbot"
 feast_date: "01-17"
-one_liner: "Father of monasticism; withdrew to the desert to seek God in prayer and combat temptation."
+one_liner: "Athanasius's Life of Antony shaped Christian monasticism across East and West."
 scripture_refs: ["Mt 19:21"]
-ccc_refs: ["920-921"]
-sources: ["General Roman Calendar Jan 17", "Life of Antony (Athanasius)"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Anthony, Abbot
-**Feast:** 01-17
+**Feast:** 17 January  
+**Lived:** c. 251–356  
+**Place:** Egypt
 
-Father of monasticism; withdrew to the desert to seek God in prayer and combat temptation.
+Athanasius's Life of Antony shaped Christian monasticism across East and West. Antony's single-hearted response to the Gospel models radical discipleship. He is traditionally invoked for the blessing of animals.
 
-**Try this:** Go deeper: General Roman Calendar Jan 17, Life of Antony (Athanasius). Discuss patronage and vocation themes.
+**Try this:** Read Mt 19:16-22 and journal on what Christ might ask you to leave behind.
 
-**Pray:** Saint Anthony, Abbot, pray for us.
+**Pray:** Saint Anthony the Abbot, pray for us.

@@ -4,20 +4,21 @@ saint_id: andrew-apostle
 age_group: "15-18"
 title: "Saint Andrew"
 feast_date: "11-30"
-one_liner: "Saint Andrew"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Andrew is patron of Scotland, Greece and Russia; Constantinople claimed him as founder, so he is a bridge between Rome and Orthodoxy."
+scripture_refs: ["Jn 1:41"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Andrew
+**Feast:** 30 November  
+**Lived:** 1st century  
+**Place:** Galilee and Greece
 
-**Feast:** 11-30  
-**Role:** Apostle
+Andrew is patron of Scotland, Greece and Russia; Constantinople claimed him as founder, so he is a bridge between Rome and Orthodoxy. His feast often falls near the First Sunday of Advent, when the Church begins its year.
 
-Saint Andrew. Patronage: Scotland, Russia, fishermen.
+**Try this:** Reflect on Jn 1:35-42 and pray for unity between Catholics and Orthodox.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Andrew, pray for us.

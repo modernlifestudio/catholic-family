@@ -4,18 +4,21 @@ saint_id: maximilian-kolbe
 age_group: "5-7"
 title: "Saint Maximilian Kolbe"
 feast_date: "08-14"
-one_liner: "Saint Maximilian Kolbe shows us how to love Jesus."
+one_liner: "In a terrible prison camp, Maximilian offered to take the place of a man who had a family."
 scripture_refs: ["Jn 15:13"]
-ccc_refs: ["2473"]
-sources: ["General Roman Calendar Aug 14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Maximilian Kolbe
-**Feast:** 08-14
+**Feast:** 14 August  
+**Lived:** 1894–1941  
+**Place:** Poland and Auschwitz
 
-Saint Maximilian Kolbe shows us how to love Jesus.
+In a terrible prison camp, Maximilian offered to take the place of a man who had a family.
 
-**Try this:** Virtue: self-gift / love. Do one kind act today.
+**Try this:** Pray for people in prison.
 
 **Pray:** Saint Maximilian Kolbe, pray for us.

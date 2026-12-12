@@ -4,18 +4,20 @@ saint_id: immaculate-conception
 age_group: "8-11"
 title: "The Immaculate Conception of the BVM"
 feast_date: "12-08"
-one_liner: "From the first moment of her life, Mary was full of God's grace, prepared to be the Mother of Jesus."
+one_liner: "The Immaculate Conception means Mary was conceived without original sin by God's grace, to prepare her to be the Mother of Jesus."
 scripture_refs: ["Lk 1:28"]
-ccc_refs: ["490-493"]
-sources: ["CCC 490-493", "Ineffabilis Deus", "USCCB Dec 8 readings"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Immaculate Conception of the BVM
-**Feast:** 12-08
+**Feast:** 8 December  
+**Lived:** —
 
-From the first moment of her life, Mary was full of God's grace, prepared to be the Mother of Jesus.
+The Immaculate Conception means Mary was conceived without original sin by God's grace, to prepare her to be the Mother of Jesus. It was declared a dogma in 1854.
 
-**Try this:** Read: Lk 1:28. Virtue: purity / grace.
+**Try this:** Learn the medal prayer: O Mary, conceived without sin.
 
 **Pray:** The Immaculate Conception of the BVM, pray for us.

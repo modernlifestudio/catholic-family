@@ -4,18 +4,19 @@ saint_id: joseph
 age_group: "2-4"
 title: "Saint Joseph"
 feast_date: "03-19"
-one_liner: "Saint Joseph loved Jesus."
-scripture_refs: ["Mt 1:18-25"]
-ccc_refs: ["437"]
-sources: ["General Roman Calendar Mar 19", "CCC 437"]
+one_liner: "Joseph looked after Mary and baby Jesus."
+scripture_refs: ["Mt 1:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph
-**Feast:** 03-19
+**Feast:** 19 March
 
-Saint Joseph loved Jesus.
+Joseph looked after Mary and baby Jesus.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Help Daddy or a grown-up with a job.
 
-**Pray:** Saint Joseph, pray for us.
+**Pray:** Dear Jesus, help me love You like Joseph. Amen.

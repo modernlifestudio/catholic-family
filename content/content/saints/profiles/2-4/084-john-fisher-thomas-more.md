@@ -4,15 +4,19 @@ saint_id: john-fisher-thomas-more
 age_group: "2-4"
 title: "Saints John Fisher and Thomas More"
 feast_date: "06-22"
-one_liner: "Saints John Fisher and Thomas More"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John and Thomas were brave friends of Jesus."
+scripture_refs: ["Mt 22:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints John Fisher and Thomas More
+**Feast:** 22 June
 
-Saints John Fisher and Thomas More loved God.
+John and Thomas were brave friends of Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Pray for people who lead our country.
+
+**Pray:** Dear Jesus, help me love You like John Fisher and Thomas More. Amen.

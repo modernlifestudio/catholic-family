@@ -4,18 +4,21 @@ saint_id: monica
 age_group: "5-7"
 title: "Saint Monica"
 feast_date: "08-27"
-one_liner: "Saint Monica shows us how to love Jesus."
-scripture_refs: ["Lk 18:1-8"]
-ccc_refs: ["2634"]
-sources: ["General Roman Calendar Aug 27"]
+one_liner: "Monica prayed for years for her son Augustine to love God."
+scripture_refs: ["Lk 18:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Monica
-**Feast:** 08-27
+**Feast:** 27 August  
+**Lived:** c. 331–387  
+**Place:** Tagaste (North Africa)
 
-Saint Monica shows us how to love Jesus.
+Monica prayed for years for her son Augustine to love God. He became a great saint!
 
-**Try this:** Virtue: persevering prayer. Do one kind act today.
+**Try this:** Never stop praying for someone.
 
 **Pray:** Saint Monica, pray for us.

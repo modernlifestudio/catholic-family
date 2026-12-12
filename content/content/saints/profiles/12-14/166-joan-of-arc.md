@@ -4,20 +4,21 @@ saint_id: joan-of-arc
 age_group: "12-14"
 title: "Saint Joan of Arc"
 feast_date: "05-30"
-one_liner: "Saint Joan of Arc"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "At her trial, clever judges tried to trap Joan."
+scripture_refs: ["1 Cor 1:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joan of Arc
+**Feast:** 30 May  
+**Lived:** 1412–1431  
+**Place:** France
 
-**Feast:** 05-30  
-**Role:** Virgin
+At her trial, clever judges tried to trap Joan. Asked if she was in God's grace, she replied: "If I am not, may God put me there; if I am, may God keep me there." Faith can give wisdom beyond our years.
 
-Profile from General Roman / US calendar tradition. Patronage: France, soldiers, captives.
+**Try this:** Discuss how to answer honestly and wisely when someone tries to trip you up.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Joan of Arc, pray for us.

@@ -4,20 +4,21 @@ saint_id: holy-innocents
 age_group: "12-14"
 title: "The Holy Innocents"
 feast_date: "12-28"
-one_liner: "The Holy Innocents"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Holy Innocents remind us that the powerful sometimes harm the weak, and that every child's life matters to God."
+scripture_refs: ["Mt 2:16-18"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Holy Innocents
+**Feast:** 28 December  
+**Lived:** 1st century  
+**Place:** Bethlehem
 
-**Feast:** 12-28  
-**Role:** Martyrs
+The Holy Innocents remind us that the powerful sometimes harm the weak, and that every child's life matters to God.
 
-Profile from General Roman / US calendar tradition. Patronage: babies, foundlings.
+**Try this:** Discuss how we can protect vulnerable children today.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** The Holy Innocents, pray for us.

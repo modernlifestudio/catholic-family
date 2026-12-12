@@ -4,19 +4,21 @@ saint_id: conversion-paul
 age_group: "5-7"
 title: "Conversion of Saint Paul"
 feast_date: "01-25"
-one_liner: "Conversion of Saint Paul"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Saul was hurting Christians, but on the road to Damascus Jesus spoke to him."
+scripture_refs: ["Acts 9:3-6"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Conversion of Saint Paul
+**Feast:** 25 January  
+**Lived:** 1st century  
+**Place:** Damascus
 
-**Feast:** 01-25
+Saul was hurting Christians, but on the road to Damascus Jesus spoke to him. Saul became Paul, a great friend of Jesus.
 
-Conversion of Saint Paul is a friend of Jesus in heaven.
-
-**Patron ideas:** converts, missions
+**Try this:** Read the story of Paul on the road to Damascus.
 
 **Pray:** Conversion of Saint Paul, pray for us.

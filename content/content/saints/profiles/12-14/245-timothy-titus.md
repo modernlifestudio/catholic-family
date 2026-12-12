@@ -4,20 +4,21 @@ saint_id: timothy-titus
 age_group: "12-14"
 title: "Saints Timothy and Titus"
 feast_date: "01-26"
-one_liner: "Saints Timothy and Titus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Paul told Timothy: \"Let no one despise you because you are young.\" Young people can lead in faith."
+scripture_refs: ["1 Tim 4:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Timothy and Titus
+**Feast:** 26 January  
+**Lived:** 1st century  
+**Place:** Ephesus and Crete
 
-**Feast:** 01-26  
-**Role:** Bishops
+Paul told Timothy: "Let no one despise you because you are young." Young people can lead in faith.
 
-Profile from General Roman / US calendar tradition. Patronage: pastors.
+**Try this:** Discuss how young people can set an example.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saints Timothy and Titus, pray for us.

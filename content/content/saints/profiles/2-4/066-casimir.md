@@ -4,15 +4,19 @@ saint_id: casimir
 age_group: "2-4"
 title: "Saint Casimir"
 feast_date: "03-04"
-one_liner: "Saint Casimir"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Casimir was a prince who loved Jesus and Mary."
+scripture_refs: ["Ps 119:105"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Casimir
+**Feast:** 4 March
 
-Saint Casimir loved God.
+Casimir was a prince who loved Jesus and Mary.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Sing a song to Mary.
+
+**Pray:** Dear Jesus, help me love You like Casimir. Amen.

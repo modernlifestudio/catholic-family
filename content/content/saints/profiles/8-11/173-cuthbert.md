@@ -4,20 +4,21 @@ saint_id: cuthbert
 age_group: "8-11"
 title: "Saint Cuthbert"
 feast_date: "03-20"
-one_liner: "Saint Cuthbert"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Cuthbert was a shepherd who saw a vision of angels and became a monk at Melrose and then Lindisfarne."
+scripture_refs: ["Ps 104:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Cuthbert
+**Feast:** 20 March  
+**Lived:** c. 634–687  
+**Place:** Lindisfarne, England
 
-**Feast:** 03-20  
-**Role:** Bishop
+Cuthbert was a shepherd who saw a vision of angels and became a monk at Melrose and then Lindisfarne. He walked long distances to visit villages, and loved solitude on the Farne Islands, where he protected the eider ducks, still called "Cuddy ducks".
 
-The Church honors Saint Cuthbert. Traditional patronage: Northumbria, sailors.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Lindisfarne and the Farne Islands on a map.
 
 **Pray:** Saint Cuthbert, pray for us.

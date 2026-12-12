@@ -4,20 +4,21 @@ saint_id: timothy-titus
 age_group: "15-18"
 title: "Saints Timothy and Titus"
 feast_date: "01-26"
-one_liner: "Saints Timothy and Titus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Pastoral Letters address Church order and sound teaching; tradition holds both men were bishops."
+scripture_refs: ["1 Tim 4:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Timothy and Titus
+**Feast:** 26 January  
+**Lived:** 1st century  
+**Place:** Ephesus and Crete
 
-**Feast:** 01-26  
-**Role:** Bishops
+The Pastoral Letters address Church order and sound teaching; tradition holds both men were bishops.
 
-Saints Timothy and Titus. Patronage: pastors.
+**Try this:** Reflect on 2 Tim 1:5 and faith handed on in families.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saints Timothy and Titus, pray for us.

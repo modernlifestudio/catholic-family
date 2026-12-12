@@ -4,20 +4,21 @@ saint_id: margaret-clitherow
 age_group: "8-11"
 title: "Saint Margaret Clitherow"
 feast_date: "08-30"
-one_liner: "Saint Margaret Clitherow"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret was a young wife and mother in York who became Catholic when it was against the law."
+scripture_refs: ["Mt 10:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret Clitherow
+**Feast:** 30 August  
+**Lived:** c. 1556–1586  
+**Place:** York, England
 
-**Feast:** 30 August (England and Wales); martyred 25 March 1586  
-**Role:** Martyr
+Margaret was a young wife and mother in York who became Catholic when it was against the law. She hid priests and held secret Masses in her home on the Shambles. Arrested, she refused to plead so her children would not be made to testify, and she was crushed to death.
 
-The Church honors Saint Margaret Clitherow. Traditional patronage: businesswomen, England martyrs.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find the Shambles in York on a map.
 
 **Pray:** Saint Margaret Clitherow, pray for us.

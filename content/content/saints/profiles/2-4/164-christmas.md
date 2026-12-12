@@ -4,15 +4,19 @@ saint_id: christmas
 age_group: "2-4"
 title: "Nativity of the Lord"
 feast_date: "12-25"
-one_liner: "Nativity of the Lord"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Happy birthday, baby Jesus! God came to be with us."
+scripture_refs: ["Lk 2:1-14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Nativity of the Lord
+**Feast:** 25 December
 
-Nativity of the Lord loved God.
+Happy birthday, baby Jesus! God came to be with us.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Kiss baby Jesus in the crib and sing Away in a Manger.
+
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

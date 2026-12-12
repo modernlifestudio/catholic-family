@@ -4,15 +4,19 @@ saint_id: cyril-methodius
 age_group: "2-4"
 title: "Saints Cyril and Methodius"
 feast_date: "02-14"
-one_liner: "Saints Cyril and Methodius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Cyril and Methodius were brothers who taught people about Jesus."
+scripture_refs: ["Rom 10:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Cyril and Methodius
+**Feast:** 14 February
 
-Saints Cyril and Methodius loved God.
+Cyril and Methodius were brothers who taught people about Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say a prayer in a whisper and a big voice.
+
+**Pray:** Dear Jesus, help me love You like Cyril and Methodius. Amen.

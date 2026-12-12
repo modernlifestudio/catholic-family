@@ -4,20 +4,21 @@ saint_id: john-fisher-thomas-more
 age_group: "8-11"
 title: "Saints John Fisher and Thomas More"
 feast_date: "06-22"
-one_liner: "Saints John Fisher and Thomas More"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John Fisher, bishop of Rochester, and Thomas More, Lord Chancellor, refused to accept Henry VIII as head of the Church in England."
+scripture_refs: ["Mt 22:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints John Fisher and Thomas More
+**Feast:** 22 June  
+**Lived:** d. 1535  
+**Place:** London, England
 
-**Feast:** 06-22  
-**Role:** Martyrs
+John Fisher, bishop of Rochester, and Thomas More, Lord Chancellor, refused to accept Henry VIII as head of the Church in England. Both were imprisoned in the Tower of London and executed in 1535. More said he died "the King's good servant, but God's first".
 
-The Church honors Saints John Fisher and Thomas More. Traditional patronage: lawyers, politicians, religious freedom.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find the Tower of London on a map.
 
 **Pray:** Saints John Fisher and Thomas More, pray for us.

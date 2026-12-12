@@ -4,18 +4,19 @@ saint_id: maximilian-kolbe
 age_group: "2-4"
 title: "Saint Maximilian Kolbe"
 feast_date: "08-14"
-one_liner: "Saint Maximilian Kolbe loved Jesus."
+one_liner: "Maximilian gave his life to save a dad."
 scripture_refs: ["Jn 15:13"]
-ccc_refs: ["2473"]
-sources: ["General Roman Calendar Aug 14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Maximilian Kolbe
-**Feast:** 08-14
+**Feast:** 14 August
 
-Saint Maximilian Kolbe loved Jesus.
+Maximilian gave his life to save a dad.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Give a family member a big hug.
 
-**Pray:** Saint Maximilian Kolbe, pray for us.
+**Pray:** Dear Jesus, help me love You like Maximilian Kolbe. Amen.

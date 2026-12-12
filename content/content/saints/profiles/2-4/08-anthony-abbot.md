@@ -4,18 +4,19 @@ saint_id: anthony-abbot
 age_group: "2-4"
 title: "Saint Anthony, Abbot"
 feast_date: "01-17"
-one_liner: "Saint Anthony, Abbot loved Jesus."
+one_liner: "Anthony lived in the desert and prayed to God."
 scripture_refs: ["Mt 19:21"]
-ccc_refs: ["920-921"]
-sources: ["General Roman Calendar Jan 17", "Life of Antony (Athanasius)"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Anthony, Abbot
-**Feast:** 01-17
+**Feast:** 17 January
 
-Saint Anthony, Abbot loved Jesus.
+Anthony lived in the desert and prayed to God.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Sit very quietly and listen for God.
 
-**Pray:** Saint Anthony, Abbot, pray for us.
+**Pray:** Dear Jesus, help me love You like Anthony the Abbot. Amen.

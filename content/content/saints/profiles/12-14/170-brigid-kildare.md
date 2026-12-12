@@ -4,20 +4,21 @@ saint_id: brigid-kildare
 age_group: "12-14"
 title: "Saint Brigid of Kildare"
 feast_date: "02-01"
-one_liner: "Saint Brigid of Kildare"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Brigid is one of Ireland's three patrons with Patrick and Columba."
+scripture_refs: ["Prov 31:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Brigid of Kildare
+**Feast:** 1 February  
+**Lived:** c. 451–525  
+**Place:** Kildare, Ireland
 
-**Feast:** 02-01  
-**Role:** Abbess
+Brigid is one of Ireland's three patrons with Patrick and Columba. Since 2023 her feast has been a public holiday in Ireland. Her generosity was fierce and practical.
 
-Profile from General Roman / US calendar tradition. Patronage: Ireland, dairymaids, scholars.
+**Try this:** Discuss how to be generous even when it is inconvenient.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Brigid of Kildare, pray for us.

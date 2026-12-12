@@ -4,18 +4,21 @@ saint_id: francis-assisi
 age_group: "12-14"
 title: "Saint Francis of Assisi"
 feast_date: "10-04"
-one_liner: "Founder of the Friars Minor; embraced poverty, peace, and love of creation. Received the stigmata; wrote the Canticle of the Creatures."
-scripture_refs: ["Mt 5:3"]
-ccc_refs: ["2544-2547"]
-sources: ["General Roman Calendar Oct 4"]
+one_liner: "Francis heard Jesus say \"Rebuild my church\" and began by repairing a ruined chapel stone by stone."
+scripture_refs: ["Mt 10:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis of Assisi
-**Feast:** 10-04
+**Feast:** 4 October  
+**Lived:** 1181–1226  
+**Place:** Assisi, Italy
 
-Founder of the Friars Minor; embraced poverty, peace, and love of creation. Received the stigmata; wrote the Canticle of the Creatures.
+Francis heard Jesus say "Rebuild my church" and began by repairing a ruined chapel stone by stone. Later he understood God meant renewing the whole Church.
 
-**Try this:** Journal: How does poverty of spirit / peace look in my life? CCC 2544-2547.
+**Try this:** Discuss what "rebuilding" might mean in your life.
 
 **Pray:** Saint Francis of Assisi, pray for us.

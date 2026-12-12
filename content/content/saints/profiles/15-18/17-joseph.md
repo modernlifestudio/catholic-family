@@ -4,18 +4,21 @@ saint_id: joseph
 age_group: "15-18"
 title: "Saint Joseph"
 feast_date: "03-19"
-one_liner: "Spouse of the Blessed Virgin Mary, foster-father of Jesus, patron of the universal Church and of workers."
-scripture_refs: ["Mt 1:18-25"]
-ccc_refs: ["437"]
-sources: ["General Roman Calendar Mar 19", "CCC 437"]
+one_liner: "Pius IX proclaimed Joseph Patron of the Universal Church (1870)."
+scripture_refs: ["Mt 1:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph
-**Feast:** 03-19
+**Feast:** 19 March  
+**Lived:** 1st century BC–1st century AD  
+**Place:** Nazareth
 
-Spouse of the Blessed Virgin Mary, foster-father of Jesus, patron of the universal Church and of workers.
+Pius IX proclaimed Joseph Patron of the Universal Church (1870). Pope Francis's Patris Corde (2020) describes him as tender, obedient, creative and courageous.
 
-**Try this:** Go deeper: General Roman Calendar Mar 19, CCC 437. Discuss patronage and vocation themes.
+**Try this:** Read part of Patris Corde.
 
 **Pray:** Saint Joseph, pray for us.

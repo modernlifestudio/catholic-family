@@ -4,18 +4,21 @@ saint_id: our-lady-guadalupe
 age_group: "5-7"
 title: "Our Lady of Guadalupe"
 feast_date: "12-12"
-one_liner: "Our Lady of Guadalupe shows us how to love Jesus."
-scripture_refs: ["Lk 1:46-55"]
-ccc_refs: ["67"]
-sources: ["US Proper Calendar Dec 12", "Nican Mopohua tradition"]
+one_liner: "Mary appeared to Juan Diego and left her picture on his cloak."
+scripture_refs: ["Rev 12:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Our Lady of Guadalupe
-**Feast:** 12-12
+**Feast:** 12 December  
+**Lived:** 1531  
+**Place:** Mexico
 
-Our Lady of Guadalupe shows us how to love Jesus.
+Mary appeared to Juan Diego and left her picture on his cloak.
 
-**Try this:** Virtue: maternal care. Do one kind act today.
+**Try this:** Look at the image of Guadalupe.
 
 **Pray:** Our Lady of Guadalupe, pray for us.

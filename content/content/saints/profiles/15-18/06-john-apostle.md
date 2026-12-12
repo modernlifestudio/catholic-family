@@ -4,18 +4,21 @@ saint_id: john-apostle
 age_group: "15-18"
 title: "Saint John"
 feast_date: "12-27"
-one_liner: "Apostle and Evangelist, Beloved Disciple; author of the Fourth Gospel, letters, and (traditionally) Revelation."
-scripture_refs: ["Jn 19:25-27"]
-ccc_refs: ["878"]
-sources: ["General Roman Calendar Dec 27", "Gospel of John"]
+one_liner: "John's Gospel is the most theological of the four, opening with \"In the beginning was the Word\"; his symbol is the eagle."
+scripture_refs: ["Jn 13:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John
-**Feast:** 12-27
+**Feast:** 27 December  
+**Lived:** 1st century  
+**Place:** Galilee and Ephesus
 
-Apostle and Evangelist, Beloved Disciple; author of the Fourth Gospel, letters, and (traditionally) Revelation.
+John's Gospel is the most theological of the four, opening with "In the beginning was the Word"; his symbol is the eagle. Tradition holds he died of old age at Ephesus, the only apostle not martyred.
 
-**Try this:** Go deeper: General Roman Calendar Dec 27, Gospel of John. Discuss patronage and vocation themes.
+**Try this:** Read 1 Jn 4:7-21 and journal on what "God is love" asks of you.
 
 **Pray:** Saint John, pray for us.

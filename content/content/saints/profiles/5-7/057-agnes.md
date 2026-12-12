@@ -4,19 +4,21 @@ saint_id: agnes
 age_group: "5-7"
 title: "Saint Agnes"
 feast_date: "01-21"
-one_liner: "Saint Agnes"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Agnes was a young girl in Rome who said, \"I belong to Jesus.\" She was very brave."
+scripture_refs: ["Rev 14:4"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Agnes
+**Feast:** 21 January  
+**Lived:** d. c. 304  
+**Place:** Rome
 
-**Feast:** 01-21
+Agnes was a young girl in Rome who said, "I belong to Jesus." She was very brave.
 
-Saint Agnes is a friend of Jesus in heaven.
-
-**Patron ideas:** young girls, chastity
+**Try this:** Say: I belong to Jesus.
 
 **Pray:** Saint Agnes, pray for us.

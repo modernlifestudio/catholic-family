@@ -4,18 +4,19 @@ saint_id: mary-magdalene
 age_group: "2-4"
 title: "Saint Mary Magdalene"
 feast_date: "07-22"
-one_liner: "Saint Mary Magdalene loved Jesus."
-scripture_refs: ["Jn 20:1-18"]
-ccc_refs: ["641"]
-sources: ["General Roman Calendar Jul 22"]
+one_liner: "Mary Magdalene was the first to see Jesus alive at Easter."
+scripture_refs: ["Jn 20:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Mary Magdalene
-**Feast:** 07-22
+**Feast:** 22 July
 
-Saint Mary Magdalene loved Jesus.
+Mary Magdalene was the first to see Jesus alive at Easter.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Shout: Jesus is alive!
 
-**Pray:** Saint Mary Magdalene, pray for us.
+**Pray:** Dear Jesus, help me love You like Mary Magdalene. Amen.

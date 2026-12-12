@@ -4,18 +4,19 @@ saint_id: immaculate-conception
 age_group: "2-4"
 title: "The Immaculate Conception of the BVM"
 feast_date: "12-08"
-one_liner: "The Immaculate Conception of the BVM loved Jesus."
+one_liner: "God made Mary very special and pure."
 scripture_refs: ["Lk 1:28"]
-ccc_refs: ["490-493"]
-sources: ["CCC 490-493", "Ineffabilis Deus", "USCCB Dec 8 readings"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Immaculate Conception of the BVM
-**Feast:** 12-08
+**Feast:** 8 December
 
-The Immaculate Conception of the BVM loved Jesus.
+God made Mary very special and pure.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Say: Hail Mary, full of grace.
 
 **Pray:** The Immaculate Conception of the BVM, pray for us.

@@ -4,18 +4,19 @@ saint_id: therese-lisieux
 age_group: "2-4"
 title: "Saint Therese of the Child Jesus"
 feast_date: "10-01"
-one_liner: "Saint Therese of the Child Jesus loved Jesus."
+one_liner: "Thérèse did little things with great love for Jesus."
 scripture_refs: ["Mt 18:3"]
-ccc_refs: ["2011"]
-sources: ["General Roman Calendar Oct 1", "Story of a Soul"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Therese of the Child Jesus
-**Feast:** 10-01
+**Feast:** 1 October
 
-Saint Therese of the Child Jesus loved Jesus.
+Thérèse did little things with great love for Jesus.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Do one little kind thing for Jesus.
 
-**Pray:** Saint Therese of the Child Jesus, pray for us.
+**Pray:** Dear Jesus, help me love You like Thérèse of the Child Jesus. Amen.

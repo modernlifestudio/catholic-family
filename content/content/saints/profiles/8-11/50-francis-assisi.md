@@ -4,18 +4,21 @@ saint_id: francis-assisi
 age_group: "8-11"
 title: "Saint Francis of Assisi"
 feast_date: "10-04"
-one_liner: "Francis gave up riches to follow Jesus who was poor, and he called all creatures brother and sister."
-scripture_refs: ["Mt 5:3"]
-ccc_refs: ["2544-2547"]
-sources: ["General Roman Calendar Oct 4"]
+one_liner: "Francis was the son of a rich merchant."
+scripture_refs: ["Mt 10:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis of Assisi
-**Feast:** 10-04
+**Feast:** 4 October  
+**Lived:** 1181–1226  
+**Place:** Assisi, Italy
 
-Francis gave up riches to follow Jesus who was poor, and he called all creatures brother and sister.
+Francis was the son of a rich merchant. After meeting Christ in prayer and in a leper, he gave up everything to live simply and serve the poor. He founded the Franciscans and wrote the Canticle of the Creatures.
 
-**Try this:** Read: Mt 5:3. Virtue: poverty of spirit / peace.
+**Try this:** Read part of the Canticle of the Creatures.
 
 **Pray:** Saint Francis of Assisi, pray for us.

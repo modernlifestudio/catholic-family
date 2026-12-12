@@ -4,18 +4,21 @@ saint_id: john-bosco
 age_group: "5-7"
 title: "Saint John Bosco"
 feast_date: "01-31"
-one_liner: "Saint John Bosco shows us how to love Jesus."
+one_liner: "Don Bosco did tricks and juggling to make children smile, then taught them about God."
 scripture_refs: ["Mk 10:14"]
-ccc_refs: ["2221"]
-sources: ["General Roman Calendar Jan 31"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Bosco
-**Feast:** 01-31
+**Feast:** 31 January  
+**Lived:** 1815–1888  
+**Place:** Turin, Italy
 
-Saint John Bosco shows us how to love Jesus.
+Don Bosco did tricks and juggling to make children smile, then taught them about God.
 
-**Try this:** Virtue: joy / care for youth. Do one kind act today.
+**Try this:** Make someone laugh today.
 
 **Pray:** Saint John Bosco, pray for us.

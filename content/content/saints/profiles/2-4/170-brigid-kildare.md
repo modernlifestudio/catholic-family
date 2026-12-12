@@ -4,15 +4,19 @@ saint_id: brigid-kildare
 age_group: "2-4"
 title: "Saint Brigid of Kildare"
 feast_date: "02-01"
-one_liner: "Saint Brigid of Kildare"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Brigid shared her milk and butter with hungry people."
+scripture_refs: ["Prov 31:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Brigid of Kildare
+**Feast:** 1 February
 
-Saint Brigid of Kildare loved God.
+Brigid shared her milk and butter with hungry people.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Make a little cross from paper straws for Brigid.
+
+**Pray:** Dear Jesus, help me love You like Brigid of Kildare. Amen.

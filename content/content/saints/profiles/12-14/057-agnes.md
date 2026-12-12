@@ -4,20 +4,21 @@ saint_id: agnes
 age_group: "12-14"
 title: "Saint Agnes"
 feast_date: "01-21"
-one_liner: "Saint Agnes"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Agnes was young, but she knew her own mind."
+scripture_refs: ["Rev 14:4"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Agnes
+**Feast:** 21 January  
+**Lived:** d. c. 304  
+**Place:** Rome
 
-**Feast:** 01-21  
-**Role:** Virgin and Martyr
+Agnes was young, but she knew her own mind. Her courage has inspired young Christians for 1,700 years. On her feast, lambs are blessed in Rome, and their wool is used for the pallium worn by archbishops.
 
-Profile from General Roman / US calendar tradition. Patronage: young girls, chastity.
+**Try this:** Discuss how to stay true to yourself under pressure.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Agnes, pray for us.

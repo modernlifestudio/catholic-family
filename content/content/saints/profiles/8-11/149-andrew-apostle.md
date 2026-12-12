@@ -4,20 +4,21 @@ saint_id: andrew-apostle
 age_group: "8-11"
 title: "Saint Andrew"
 feast_date: "11-30"
-one_liner: "Saint Andrew"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Andrew was a fisherman and the first apostle Jesus called, according to John."
+scripture_refs: ["Jn 1:41"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Andrew
+**Feast:** 30 November  
+**Lived:** 1st century  
+**Place:** Galilee and Greece
 
-**Feast:** 11-30  
-**Role:** Apostle
+Andrew was a fisherman and the first apostle Jesus called, according to John. He brought his brother Simon Peter to Jesus. Tradition says he was crucified on an X-shaped cross, which is on the Scottish flag.
 
-The Church honors Saint Andrew. Traditional patronage: Scotland, Russia, fishermen.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Draw the St Andrew's Cross.
 
 **Pray:** Saint Andrew, pray for us.

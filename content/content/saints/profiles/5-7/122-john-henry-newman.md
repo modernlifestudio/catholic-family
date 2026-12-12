@@ -4,19 +4,21 @@ saint_id: john-henry-newman
 age_group: "5-7"
 title: "Saint John Henry Newman"
 feast_date: "10-09"
-one_liner: "Saint John Henry Newman"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John Henry was a clever teacher at Oxford who became a Catholic."
+scripture_refs: ["Jn 8:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Henry Newman
+**Feast:** 9 October  
+**Lived:** 1801–1890  
+**Place:** Oxford and Birmingham, England
 
-**Feast:** 10-09
+John Henry was a clever teacher at Oxford who became a Catholic. He wrote the hymn "Lead, Kindly Light".
 
-Saint John Henry Newman is a friend of Jesus in heaven.
-
-**Patron ideas:** converts, educators
+**Try this:** Listen to "Lead, Kindly Light".
 
 **Pray:** Saint John Henry Newman, pray for us.

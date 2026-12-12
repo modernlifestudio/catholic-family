@@ -4,18 +4,21 @@ saint_id: elizabeth-ann-seton
 age_group: "15-18"
 title: "Saint Elizabeth Ann Seton"
 feast_date: "01-04"
-one_liner: "First native-born US citizen canonized. Convert, widow, foundress of the Sisters of Charity; pioneer of Catholic education in America. Feast Jan 4 (US)."
-scripture_refs: ["Mt 19:14"]
-ccc_refs: ["2221-2229"]
-sources: ["US Proper Calendar Jan 4"]
+one_liner: "Canonised in 1975, Seton founded the Sisters of Charity of St Joseph (1809), shaping the American parochial school system."
+scripture_refs: ["Ps 46:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Elizabeth Ann Seton
-**Feast:** 01-04
+**Feast:** 4 January  
+**Lived:** 1774–1821  
+**Place:** New York and Maryland, USA
 
-First native-born US citizen canonized. Convert, widow, foundress of the Sisters of Charity; pioneer of Catholic education in America. Feast Jan 4 (US).
+Canonised in 1975, Seton founded the Sisters of Charity of St Joseph (1809), shaping the American parochial school system. Her journals show a deep Eucharistic faith that drew her to the Church.
 
-**Try this:** Go deeper: US Proper Calendar Jan 4. Discuss patronage and vocation themes.
+**Try this:** Reflect on how the Eucharist drew her home, and what draws you.
 
 **Pray:** Saint Elizabeth Ann Seton, pray for us.

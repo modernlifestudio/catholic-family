@@ -4,20 +4,21 @@ saint_id: margaret-clitherow
 age_group: "12-14"
 title: "Saint Margaret Clitherow"
 feast_date: "08-30"
-one_liner: "Saint Margaret Clitherow"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret protected her family and the priests at enormous cost."
+scripture_refs: ["Mt 10:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret Clitherow
+**Feast:** 30 August  
+**Lived:** c. 1556–1586  
+**Place:** York, England
 
-**Feast:** 30 August (England and Wales); martyred 25 March 1586  
-**Role:** Martyr
+Margaret protected her family and the priests at enormous cost. She is the "Pearl of York".
 
-Profile from General Roman / US calendar tradition. Patronage: businesswomen, England martyrs.
+**Try this:** Discuss protecting others at your own expense.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Margaret Clitherow, pray for us.

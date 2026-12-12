@@ -4,18 +4,19 @@ saint_id: francis-assisi
 age_group: "2-4"
 title: "Saint Francis of Assisi"
 feast_date: "10-04"
-one_liner: "Saint Francis of Assisi loved Jesus."
-scripture_refs: ["Mt 5:3"]
-ccc_refs: ["2544-2547"]
-sources: ["General Roman Calendar Oct 4"]
+one_liner: "Francis loved animals and all God's creation."
+scripture_refs: ["Mt 10:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis of Assisi
-**Feast:** 10-04
+**Feast:** 4 October
 
-Saint Francis of Assisi loved Jesus.
+Francis loved animals and all God's creation.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Say thank you to God for your favourite animal.
 
-**Pray:** Saint Francis of Assisi, pray for us.
+**Pray:** Dear Jesus, help me love You like Francis of Assisi. Amen.

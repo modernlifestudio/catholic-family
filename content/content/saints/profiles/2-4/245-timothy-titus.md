@@ -4,15 +4,19 @@ saint_id: timothy-titus
 age_group: "2-4"
 title: "Saints Timothy and Titus"
 feast_date: "01-26"
-one_liner: "Saints Timothy and Titus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Timothy and Titus helped St Paul tell people about Jesus."
+scripture_refs: ["1 Tim 4:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Timothy and Titus
+**Feast:** 26 January
 
-Saints Timothy and Titus loved God.
+Timothy and Titus helped St Paul tell people about Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Help a grown-up with a job today.
+
+**Pray:** Dear Jesus, help me love You like Timothy and Titus. Amen.

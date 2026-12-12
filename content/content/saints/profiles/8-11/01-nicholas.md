@@ -4,18 +4,21 @@ saint_id: nicholas
 age_group: "8-11"
 title: "Saint Nicholas"
 feast_date: "12-06"
-one_liner: "He helped a poor family by giving gifts in secret so they would not be ashamed."
+one_liner: "Nicholas was bishop of Myra in what is now Turkey."
 scripture_refs: ["Mt 6:3-4"]
-ccc_refs: ["2443-2449"]
-sources: ["General Roman Calendar Dec 6", "Traditional hagiography of St. Nicholas of Myra"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Nicholas
-**Feast:** 12-06
+**Feast:** 6 December  
+**Lived:** c. 270–343  
+**Place:** Myra (Asia Minor)
 
-He helped a poor family by giving gifts in secret so they would not be ashamed.
+Nicholas was bishop of Myra in what is now Turkey. The story says he threw bags of gold through a poor family's window at night. His kindness to children inspired the tradition of Father Christmas.
 
-**Try this:** Read: Mt 6:3-4. Virtue: generosity.
+**Try this:** Put out your shoes for St Nicholas.
 
 **Pray:** Saint Nicholas, pray for us.

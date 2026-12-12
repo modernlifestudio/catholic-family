@@ -4,20 +4,21 @@ saint_id: columba
 age_group: "12-14"
 title: "Saint Columba of Iona"
 feast_date: "06-09"
-one_liner: "Saint Columba of Iona"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Columba turned a terrible mistake into a lifetime of mission."
+scripture_refs: ["Mt 28:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Columba of Iona
+**Feast:** 9 June  
+**Lived:** 521–597  
+**Place:** Iona, Scotland
 
-**Feast:** 06-09  
-**Role:** Abbot
+Columba turned a terrible mistake into a lifetime of mission. Repentance can redirect a life.
 
-Profile from General Roman / US calendar tradition. Patronage: Ireland, Scotland.
+**Try this:** Discuss how God can bring good out of our mistakes.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Columba of Iona, pray for us.

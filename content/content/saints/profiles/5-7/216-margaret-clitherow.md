@@ -4,19 +4,21 @@ saint_id: margaret-clitherow
 age_group: "5-7"
 title: "Saint Margaret Clitherow"
 feast_date: "08-30"
-one_liner: "Saint Margaret Clitherow"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret was a butcher's wife in York who hid priests in her house."
+scripture_refs: ["Mt 10:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret Clitherow
+**Feast:** 30 August  
+**Lived:** c. 1556–1586  
+**Place:** York, England
 
-**Feast:** 30 August (England and Wales); martyred 25 March 1586
+Margaret was a butcher's wife in York who hid priests in her house.
 
-Saint Margaret Clitherow is a friend of Jesus in heaven.
-
-**Patron ideas:** businesswomen, England martyrs
+**Try this:** Pray for priests.
 
 **Pray:** Saint Margaret Clitherow, pray for us.

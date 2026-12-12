@@ -4,20 +4,21 @@ saint_id: john-of-god
 age_group: "12-14"
 title: "Saint John of God"
 feast_date: "03-08"
-one_liner: "Saint John of God"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John was once locked in a mental hospital and saw how badly patients were treated."
+scripture_refs: ["Mt 25:36"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John of God
+**Feast:** 8 March  
+**Lived:** 1495–1550  
+**Place:** Granada, Spain
 
-**Feast:** 03-08  
-**Role:** Religious
+John was once locked in a mental hospital and saw how badly patients were treated. He resolved to treat every patient as Christ.
 
-Profile from General Roman / US calendar tradition. Patronage: hospitals, nurses, sick.
+**Try this:** Discuss care for people with mental illness.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint John of God, pray for us.

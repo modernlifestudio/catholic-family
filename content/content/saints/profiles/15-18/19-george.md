@@ -4,20 +4,21 @@ saint_id: george
 age_group: "15-18"
 title: "Saint George"
 feast_date: "04-23"
-one_liner: "An early Christian martyr whose cult spread widely in East and West."
-scripture_refs: ["Mt 10:32", "Rev 12:7-11"]
-ccc_refs: ["2473-2474", "1808"]
-sources: ["content/saints/masters", "General Roman Calendar", "CCC"]
+one_liner: "George's cult is ancient in East and West; Edward III made him patron of the Order of the Garter, and his cross became England's flag."
+scripture_refs: ["Eph 6:11"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint George
-**Feast:** 04-23 · **Role:** Martyr
+**Feast:** 23 April  
+**Lived:** d. c. 303  
+**Place:** Lydda (Palestine)
 
-An early Christian martyr whose cult spread widely in East and West. Medieval legend depicts him slaying a dragon as a symbol of Christ's victory over evil. The Church honors his steadfast witness rather than every legendary detail.
+George's cult is ancient in East and West; Edward III made him patron of the Order of the Garter, and his cross became England's flag. The dragon legend dramatises Christ's victory over evil (CCC 2852).
 
-**Virtue:** fortitude — George's memory calls Christians to brave fidelity when faith is costly.
+**Try this:** Reflect on spiritual combat and Eph 6:10-17.
 
-**Patronage:** England; soldiers; scouts
-
-**Pray:** Saint George, pray for us. Amen.
+**Pray:** Saint George, pray for us.

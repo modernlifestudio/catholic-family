@@ -4,15 +4,19 @@ saint_id: sebastian
 age_group: "2-4"
 title: "Saint Sebastian"
 feast_date: "01-20"
-one_liner: "Saint Sebastian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Sebastian was a soldier who was brave for Jesus."
+scripture_refs: ["2 Tim 2:3"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Sebastian
+**Feast:** 20 January
 
-Saint Sebastian loved God.
+Sebastian was a soldier who was brave for Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** March like a soldier and say: I am brave for Jesus.
+
+**Pray:** Dear Jesus, help me love You like Sebastian. Amen.

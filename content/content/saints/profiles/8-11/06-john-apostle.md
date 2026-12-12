@@ -4,18 +4,21 @@ saint_id: john-apostle
 age_group: "8-11"
 title: "Saint John"
 feast_date: "12-27"
-one_liner: "John stayed close to Jesus at the Cross and took Mary into his home."
-scripture_refs: ["Jn 19:25-27"]
-ccc_refs: ["878"]
-sources: ["General Roman Calendar Dec 27", "Gospel of John"]
+one_liner: "John was a fisherman, the brother of James."
+scripture_refs: ["Jn 13:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John
-**Feast:** 12-27
+**Feast:** 27 December  
+**Lived:** 1st century  
+**Place:** Galilee and Ephesus
 
-John stayed close to Jesus at the Cross and took Mary into his home.
+John was a fisherman, the brother of James. Jesus called them "sons of thunder". He was at the Last Supper, stood at the foot of the Cross with Mary, and ran to the empty tomb. He wrote a Gospel, three letters and, by tradition, the Book of Revelation.
 
-**Try this:** Read: Jn 19:25-27. Virtue: friendship / love.
+**Try this:** Read John 19:25-27 about Jesus giving Mary to John.
 
 **Pray:** Saint John, pray for us.

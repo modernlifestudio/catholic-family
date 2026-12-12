@@ -4,20 +4,21 @@ saint_id: margaret-scotland
 age_group: "15-18"
 title: "Saint Margaret of Scotland"
 feast_date: "11-16"
-one_liner: "Saint Margaret of Scotland"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret is patron of Scotland; Turgot's Life describes her devotion and charity."
+scripture_refs: ["Prov 31:30"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret of Scotland
+**Feast:** 16 November  
+**Lived:** c. 1045–1093  
+**Place:** Scotland
 
-**Feast:** 11-16  
-**Role:** 
+Margaret is patron of Scotland; Turgot's Life describes her devotion and charity. Canonised 1250.
 
-Saint Margaret of Scotland. Patronage: Scotland, large families.
+**Try this:** Reflect on the domestic church.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Margaret of Scotland, pray for us.

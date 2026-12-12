@@ -4,20 +4,21 @@ saint_id: casimir
 age_group: "12-14"
 title: "Saint Casimir"
 feast_date: "03-04"
-one_liner: "Saint Casimir"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Casimir chose conscience over royal ambition, refusing a war he believed was wrong even though his father wanted it."
+scripture_refs: ["Ps 119:105"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Casimir
+**Feast:** 4 March  
+**Lived:** 1458–1484  
+**Place:** Poland and Lithuania
 
-**Feast:** 03-04  
-**Role:** 
+Casimir chose conscience over royal ambition, refusing a war he believed was wrong even though his father wanted it. Being true to God sometimes means disappointing people we love.
 
-Profile from General Roman / US calendar tradition. Patronage: youth, Lithuania, Poland.
+**Try this:** Discuss doing what is right even when others expect otherwise.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Casimir, pray for us.

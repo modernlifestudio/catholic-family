@@ -4,18 +4,21 @@ saint_id: thomas-aquinas
 age_group: "5-7"
 title: "Saint Thomas Aquinas"
 feast_date: "01-28"
-one_liner: "Saint Thomas Aquinas shows us how to love Jesus."
-scripture_refs: ["Wis 7:7-11"]
-ccc_refs: ["159"]
-sources: ["General Roman Calendar Jan 28"]
+one_liner: "Thomas was a very clever friar who wrote lots of books about God."
+scripture_refs: ["Wis 7:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Thomas Aquinas
-**Feast:** 01-28
+**Feast:** 28 January  
+**Lived:** 1225–1274  
+**Place:** Italy and Paris
 
-Saint Thomas Aquinas shows us how to love Jesus.
+Thomas was a very clever friar who wrote lots of books about God. He prayed before he studied.
 
-**Try this:** Virtue: wisdom. Do one kind act today.
+**Try this:** Say a prayer before homework.
 
 **Pray:** Saint Thomas Aquinas, pray for us.

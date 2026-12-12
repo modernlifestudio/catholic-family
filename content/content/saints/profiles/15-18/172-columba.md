@@ -4,20 +4,21 @@ saint_id: columba
 age_group: "15-18"
 title: "Saint Columba of Iona"
 feast_date: "06-09"
-one_liner: "Saint Columba of Iona"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Adomnán's Life of Columba portrays a prophet and peacemaker; Iona became the mother house of Lindisfarne."
+scripture_refs: ["Mt 28:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Columba of Iona
+**Feast:** 9 June  
+**Lived:** 521–597  
+**Place:** Iona, Scotland
 
-**Feast:** 06-09  
-**Role:** Abbot
+Adomnán's Life of Columba portrays a prophet and peacemaker; Iona became the mother house of Lindisfarne.
 
-Saint Columba of Iona. Patronage: Ireland, Scotland.
+**Try this:** Reflect on penance and mission.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Columba of Iona, pray for us.

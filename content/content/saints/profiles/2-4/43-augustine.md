@@ -4,18 +4,19 @@ saint_id: augustine
 age_group: "2-4"
 title: "Saint Augustine"
 feast_date: "08-28"
-one_liner: "Saint Augustine loved Jesus."
+one_liner: "Augustine found that only God makes us truly happy."
 scripture_refs: ["Rom 13:13-14"]
-ccc_refs: ["30"]
-sources: ["General Roman Calendar Aug 28", "Confessions"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Augustine
-**Feast:** 08-28
+**Feast:** 28 August
 
-Saint Augustine loved Jesus.
+Augustine found that only God makes us truly happy.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Put your hand on your heart and say: God, I love You.
 
-**Pray:** Saint Augustine, pray for us.
+**Pray:** Dear Jesus, help me love You like Augustine. Amen.

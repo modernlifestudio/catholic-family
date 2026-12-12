@@ -4,18 +4,21 @@ saint_id: francis-de-sales
 age_group: "8-11"
 title: "Saint Francis de Sales"
 feast_date: "01-24"
-one_liner: "Francis taught that everyone \u2014 not only monks \u2014 is called to love God in daily life."
+one_liner: "Francis was a bishop who tried to bring people back to the Catholic faith."
 scripture_refs: ["Mt 11:29"]
-ccc_refs: ["2013"]
-sources: ["General Roman Calendar Jan 24", "Introduction to the Devout Life"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis de Sales
-**Feast:** 01-24
+**Feast:** 24 January  
+**Lived:** 1567–1622  
+**Place:** Geneva and Annecy
 
-Francis taught that everyone — not only monks — is called to love God in daily life.
+Francis was a bishop who tried to bring people back to the Catholic faith. When people would not listen to him, he slipped leaflets under their doors! He wrote a famous book about how ordinary people can be holy.
 
-**Try this:** Read: Mt 11:29. Virtue: gentleness.
+**Try this:** Write a kind note and give it to someone.
 
 **Pray:** Saint Francis de Sales, pray for us.

@@ -4,20 +4,21 @@ saint_id: george
 age_group: "12-14"
 title: "Saint George"
 feast_date: "04-23"
-one_liner: "An early Christian martyr whose cult spread widely in East and West."
-scripture_refs: ["Mt 10:32", "Rev 12:7-11"]
-ccc_refs: ["2473-2474", "1808"]
-sources: ["content/saints/masters", "General Roman Calendar", "CCC"]
+one_liner: "The dragon story is a legend, but George's courage was real."
+scripture_refs: ["Eph 6:11"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint George
-**Feast:** 04-23 · **Role:** Martyr
+**Feast:** 23 April  
+**Lived:** d. c. 303  
+**Place:** Lydda (Palestine)
 
-An early Christian martyr whose cult spread widely in East and West. Medieval legend depicts him slaying a dragon as a symbol of Christ's victory over evil. The Church honors his steadfast witness rather than every legendary detail.
+The dragon story is a legend, but George's courage was real.
 
-**Virtue:** fortitude — George's memory calls Christians to brave fidelity when faith is costly.
+**Try this:** Discuss what "dragons" we face today.
 
-**Patronage:** England; soldiers; scouts
-
-**Pray:** Saint George, pray for us. Amen.
+**Pray:** Saint George, pray for us.

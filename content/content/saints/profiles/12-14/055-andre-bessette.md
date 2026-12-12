@@ -4,20 +4,21 @@ saint_id: andre-bessette
 age_group: "12-14"
 title: "Saint André Bessette"
 feast_date: "01-06"
-one_liner: "Saint André Bessette"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "André said, \"When I joined, they showed me the door, and I stayed there for forty years.\" Humble work done with love can change many lives."
+scripture_refs: ["Mt 7:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint André Bessette
+**Feast:** 6 January  
+**Lived:** 1845–1937  
+**Place:** Montreal, Canada
 
-**Feast:** 01-06  
-**Role:** Religious (US)
+André said, "When I joined, they showed me the door, and I stayed there for forty years." Humble work done with love can change many lives.
 
-Profile from General Roman / US calendar tradition. Patronage: sick, Montreal.
+**Try this:** Talk about an ordinary job that could become a way to serve God.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint André Bessette, pray for us.

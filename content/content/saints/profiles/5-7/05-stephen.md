@@ -4,18 +4,21 @@ saint_id: stephen
 age_group: "5-7"
 title: "Saint Stephen"
 feast_date: "12-26"
-one_liner: "Saint Stephen shows us how to love Jesus."
-scripture_refs: ["Acts 6:8\u20147:60"]
-ccc_refs: ["2473"]
-sources: ["Acts 6-7", "General Roman Calendar Dec 26"]
+one_liner: "Stephen was a deacon who forgave the people who hurt him."
+scripture_refs: ["Acts 7:59-60"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Stephen
-**Feast:** 12-26
+**Feast:** 26 December  
+**Lived:** d. c. 35  
+**Place:** Jerusalem
 
-Saint Stephen shows us how to love Jesus.
+Stephen was a deacon who forgave the people who hurt him.
 
-**Try this:** Virtue: forgiveness. Do one kind act today.
+**Try this:** Forgive someone.
 
 **Pray:** Saint Stephen, pray for us.

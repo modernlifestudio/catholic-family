@@ -4,19 +4,21 @@ saint_id: andrew-apostle
 age_group: "5-7"
 title: "Saint Andrew"
 feast_date: "11-30"
-one_liner: "Saint Andrew"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Andrew was a fisherman."
+scripture_refs: ["Jn 1:41"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Andrew
+**Feast:** 30 November  
+**Lived:** 1st century  
+**Place:** Galilee and Greece
 
-**Feast:** 11-30
+Andrew was a fisherman. When he met Jesus, he ran to bring his brother Peter.
 
-Saint Andrew is a friend of Jesus in heaven.
-
-**Patron ideas:** Scotland, Russia, fishermen
+**Try this:** Pray for Scotland.
 
 **Pray:** Saint Andrew, pray for us.

@@ -4,20 +4,21 @@ saint_id: nativity-john-baptist
 age_group: "12-14"
 title: "Nativity of Saint John the Baptist"
 feast_date: "06-24"
-one_liner: "Nativity of Saint John the Baptist"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John's birth is celebrated about six months before Christmas, as he said: \"He must increase; I must decrease.\" From midsummer the days shorten until Christmas."
+scripture_refs: ["Lk 1:57-66"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Nativity of Saint John the Baptist
+**Feast:** 24 June  
+**Lived:** 1st century BC  
+**Place:** Judaea
 
-**Feast:** 06-24  
-**Role:** Solemnity
+John's birth is celebrated about six months before Christmas, as he said: "He must increase; I must decrease." From midsummer the days shorten until Christmas.
 
-Profile from General Roman / US calendar tradition. Patronage: baptism, conversion.
+**Try this:** Discuss what it means to make room for Jesus.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Nativity of Saint John the Baptist, pray for us.

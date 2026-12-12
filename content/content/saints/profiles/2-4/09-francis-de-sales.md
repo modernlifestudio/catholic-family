@@ -4,18 +4,19 @@ saint_id: francis-de-sales
 age_group: "2-4"
 title: "Saint Francis de Sales"
 feast_date: "01-24"
-one_liner: "Saint Francis de Sales loved Jesus."
+one_liner: "Francis was a very gentle bishop."
 scripture_refs: ["Mt 11:29"]
-ccc_refs: ["2013"]
-sources: ["General Roman Calendar Jan 24", "Introduction to the Devout Life"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis de Sales
-**Feast:** 01-24
+**Feast:** 24 January
 
-Saint Francis de Sales loved Jesus.
+Francis was a very gentle bishop.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Use a soft, kind voice today.
 
-**Pray:** Saint Francis de Sales, pray for us.
+**Pray:** Dear Jesus, help me love You like Francis de Sales. Amen.

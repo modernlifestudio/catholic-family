@@ -4,20 +4,21 @@ saint_id: perpetua-felicity
 age_group: "12-14"
 title: "Saints Perpetua and Felicity"
 feast_date: "03-07"
-one_liner: "Saints Perpetua and Felicity"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Perpetua's diary is one of the earliest writings by a Christian woman."
+scripture_refs: ["Rom 8:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Perpetua and Felicity
+**Feast:** 7 March  
+**Lived:** d. 203  
+**Place:** Carthage (North Africa)
 
-**Feast:** 03-07  
-**Role:** Martyrs
+Perpetua's diary is one of the earliest writings by a Christian woman. In Christ, a noblewoman and a slave became equal sisters.
 
-Profile from General Roman / US calendar tradition. Patronage: mothers, expectant mothers.
+**Try this:** Discuss Gal 3:28 and equality in Christ.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saints Perpetua and Felicity, pray for us.

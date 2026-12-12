@@ -54,7 +54,7 @@ test('pickForCycle prefers the item tagged for the cycle and falls back to share
 });
 
 
-test('all 615 Build 17 saint profiles meet the length bar and contain no stubs', () => {
+test('all new and rewritten Build 17 saint profiles meet the length bar and contain no stubs', () => {
   const stub = /^(pray|discuss|reflect|share|listen|be kind|smile)\.?$/i;
   const added = saints.filter((s) => (s.profiles['8-11']?.body ?? '').includes('**Lived:**') && /\*\*Feast:\*\* \d{1,2} [A-Z]/.test(s.profiles['8-11']?.body ?? ''));
   let profiles = 0;
@@ -70,7 +70,8 @@ test('all 615 Build 17 saint profiles meet the length bar and contain no stubs',
       profiles++;
     });
   }
-  assert.equal(profiles, 615);
+  // 123 new Build 17 saints plus 52 older saints rewritten so far (5 profiles each).
+  assert.ok(profiles >= 875, 'expected at least 875 checked profiles, got ' + profiles);
 });
 
 test('260 age-tailored family actions resolve for every week and age band and change with the active child', () => {
@@ -90,4 +91,10 @@ test('260 age-tailored family actions resolve for every week and age band and ch
   assert.ok(texts.every(Boolean));
   assert.equal(new Set(texts).size, 5);
   assert.equal(buildDayPlan(date, '5-7', source).action, buildDayPlan(date, '15-18', source).action, 'shared family action stays the same');
+});
+
+test('older filler saint profiles only ever go down (ratchet: 224 left after the first rewrite pass)', () => {
+  const filler = /Profile from General Roman|Verify feast observance|consult a reliable Catholic source|is a friend of Jesus in heaven|Learn one fact; imitate one virtue|Go deeper:|Saint\(s\), pray for us|Status note/;
+  const left = saints.filter((s) => AGES.some((a) => filler.test(s.profiles[a]?.body ?? '') || (s.profiles[a]?.body ?? '').length < 120));
+  assert.ok(left.length <= 224, 'filler saints went up to ' + left.length);
 });

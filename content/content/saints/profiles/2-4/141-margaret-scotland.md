@@ -4,15 +4,19 @@ saint_id: margaret-scotland
 age_group: "2-4"
 title: "Saint Margaret of Scotland"
 feast_date: "11-16"
-one_liner: "Saint Margaret of Scotland"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret was a queen who fed hungry people."
+scripture_refs: ["Prov 31:30"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret of Scotland
+**Feast:** 16 November
 
-Saint Margaret of Scotland loved God.
+Margaret was a queen who fed hungry people.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Help get food ready for your family.
+
+**Pray:** Dear Jesus, help me love You like Margaret of Scotland. Amen.

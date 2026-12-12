@@ -4,20 +4,21 @@ saint_id: margaret-scotland
 age_group: "8-11"
 title: "Saint Margaret of Scotland"
 feast_date: "11-16"
-one_liner: "Saint Margaret of Scotland"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret was an English princess who married King Malcolm III of Scotland."
+scripture_refs: ["Prov 31:30"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret of Scotland
+**Feast:** 16 November  
+**Lived:** c. 1045–1093  
+**Place:** Scotland
 
-**Feast:** 11-16  
-**Role:** 
+Margaret was an English princess who married King Malcolm III of Scotland. She raised eight children, founded churches and a ferry for pilgrims (Queensferry), and fed the poor every day. She helped reform the Church in Scotland.
 
-The Church honors Saint Margaret of Scotland. Traditional patronage: Scotland, large families.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Queensferry on a map.
 
 **Pray:** Saint Margaret of Scotland, pray for us.

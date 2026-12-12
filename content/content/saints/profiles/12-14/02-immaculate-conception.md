@@ -4,18 +4,20 @@ saint_id: immaculate-conception
 age_group: "12-14"
 title: "The Immaculate Conception of the BVM"
 feast_date: "12-08"
-one_liner: "The Church celebrates that the Blessed Virgin Mary was conceived without original sin by a singular grace of God in view of the merits of Jesus Christ (CCC 491). Patronal feast of \u2026"
+one_liner: "Mary was \"full of grace\" from the first moment of her life because of what Jesus would do on the Cross."
 scripture_refs: ["Lk 1:28"]
-ccc_refs: ["490-493"]
-sources: ["CCC 490-493", "Ineffabilis Deus", "USCCB Dec 8 readings"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Immaculate Conception of the BVM
-**Feast:** 12-08
+**Feast:** 8 December  
+**Lived:** —
 
-The Church celebrates that the Blessed Virgin Mary was conceived without original sin by a singular grace of God in view of the merits of Jesus Christ (CCC 491). Patronal feast of …
+Mary was "full of grace" from the first moment of her life because of what Jesus would do on the Cross. God saved her in advance. This feast is about Mary's conception in St Anne's womb, not Jesus' conception.
 
-**Try this:** Journal: How does purity / grace look in my life? CCC 490-493.
+**Try this:** Discuss why God prepared Mary so carefully to be Jesus' mother.
 
 **Pray:** The Immaculate Conception of the BVM, pray for us.

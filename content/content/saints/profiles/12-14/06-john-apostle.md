@@ -4,18 +4,21 @@ saint_id: john-apostle
 age_group: "12-14"
 title: "Saint John"
 feast_date: "12-27"
-one_liner: "Apostle and Evangelist, Beloved Disciple; author of the Fourth Gospel, letters, and (traditionally) Revelation."
-scripture_refs: ["Jn 19:25-27"]
-ccc_refs: ["878"]
-sources: ["General Roman Calendar Dec 27", "Gospel of John"]
+one_liner: "John began fiery but grew into the apostle of love: \"God is love.\" Tradition says that as an old man he simply repeated, \"Little children, love one another.\""
+scripture_refs: ["Jn 13:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John
-**Feast:** 12-27
+**Feast:** 27 December  
+**Lived:** 1st century  
+**Place:** Galilee and Ephesus
 
-Apostle and Evangelist, Beloved Disciple; author of the Fourth Gospel, letters, and (traditionally) Revelation.
+John began fiery but grew into the apostle of love: "God is love." Tradition says that as an old man he simply repeated, "Little children, love one another."
 
-**Try this:** Journal: How does friendship / love look in my life? CCC 878.
+**Try this:** Discuss how love can change a temper.
 
 **Pray:** Saint John, pray for us.

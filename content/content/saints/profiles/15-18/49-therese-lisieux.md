@@ -4,18 +4,21 @@ saint_id: therese-lisieux
 age_group: "15-18"
 title: "Saint Therese of the Child Jesus"
 feast_date: "10-01"
-one_liner: "Carmelite nun and Doctor of the Church; taught the Little Way of spiritual childhood and trust. Patroness of missions."
+one_liner: "A Doctor of the Church (1997), Thérèse's Little Way teaches spiritual childhood: total trust in God's merciful love."
 scripture_refs: ["Mt 18:3"]
-ccc_refs: ["2011"]
-sources: ["General Roman Calendar Oct 1", "Story of a Soul"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Therese of the Child Jesus
-**Feast:** 10-01
+**Feast:** 1 October  
+**Lived:** 1873–1897  
+**Place:** Lisieux, France
 
-Carmelite nun and Doctor of the Church; taught the Little Way of spiritual childhood and trust. Patroness of missions.
+A Doctor of the Church (1997), Thérèse's Little Way teaches spiritual childhood: total trust in God's merciful love.
 
-**Try this:** Go deeper: General Roman Calendar Oct 1, Story of a Soul. Discuss patronage and vocation themes.
+**Try this:** Read a chapter of The Story of a Soul.
 
-**Pray:** Saint Therese of the Child Jesus, pray for us.
+**Pray:** Saint Thérèse of the Child Jesus, pray for us.

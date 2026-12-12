@@ -4,15 +4,19 @@ saint_id: john-neumann
 age_group: "2-4"
 title: "Saint John Neumann"
 feast_date: "01-05"
-one_liner: "Saint John Neumann"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John was a bishop who visited lots of children."
+scripture_refs: ["Mt 9:37"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Neumann
+**Feast:** 5 January
 
-Saint John Neumann loved God.
+John was a bishop who visited lots of children.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Wave hello to someone new.
+
+**Pray:** Dear Jesus, help me love You like John Neumann. Amen.

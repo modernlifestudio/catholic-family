@@ -4,18 +4,19 @@ saint_id: elizabeth-ann-seton
 age_group: "2-4"
 title: "Saint Elizabeth Ann Seton"
 feast_date: "01-04"
-one_liner: "Saint Elizabeth Ann Seton loved Jesus."
-scripture_refs: ["Mt 19:14"]
-ccc_refs: ["2221-2229"]
-sources: ["US Proper Calendar Jan 4"]
+one_liner: "Elizabeth was a mummy who started schools for children."
+scripture_refs: ["Ps 46:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Elizabeth Ann Seton
-**Feast:** 01-04
+**Feast:** 4 January
 
-Saint Elizabeth Ann Seton loved Jesus.
+Elizabeth was a mummy who started schools for children.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Pretend to be at school and say a prayer before the lesson.
 
-**Pray:** Saint Elizabeth Ann Seton, pray for us.
+**Pray:** Dear Jesus, help me love You like Elizabeth Ann Seton. Amen.

@@ -4,15 +4,19 @@ saint_id: oswald
 age_group: "2-4"
 title: "Saint Oswald"
 feast_date: "08-05"
-one_liner: "Saint Oswald"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Oswald was a king who loved Jesus."
+scripture_refs: ["Ps 20:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Oswald
+**Feast:** 5 August
 
-Saint Oswald loved God.
+Oswald was a king who loved Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Make a cross with two sticks.
+
+**Pray:** Dear Jesus, help me love You like Oswald of Northumbria. Amen.

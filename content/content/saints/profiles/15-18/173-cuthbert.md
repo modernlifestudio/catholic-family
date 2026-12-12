@@ -4,20 +4,21 @@ saint_id: cuthbert
 age_group: "15-18"
 title: "Saint Cuthbert"
 feast_date: "03-20"
-one_liner: "Saint Cuthbert"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Bede wrote two Lives of Cuthbert; his incorrupt body and the Lindisfarne Gospels made Durham a great shrine."
+scripture_refs: ["Ps 104:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Cuthbert
+**Feast:** 20 March  
+**Lived:** c. 634–687  
+**Place:** Lindisfarne, England
 
-**Feast:** 03-20  
-**Role:** Bishop
+Bede wrote two Lives of Cuthbert; his incorrupt body and the Lindisfarne Gospels made Durham a great shrine.
 
-Saint Cuthbert. Patronage: Northumbria, sailors.
+**Try this:** Reflect on contemplation and action.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Cuthbert, pray for us.
