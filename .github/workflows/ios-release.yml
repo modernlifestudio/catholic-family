@@ -1,3 +1,4 @@
+# Free GitHub-hosted macOS build: signs with the existing Apple Distribution certificate and uploads to App Store Connect (TestFlight).
 name: iOS release (App Store Connect, Internal TestFlight)
 
 on:
