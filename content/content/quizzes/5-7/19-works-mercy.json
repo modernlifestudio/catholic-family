@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said, “I was a stranger and you…”",
+      "choices": [
+        "Laughed at me",
+        "Welcomed me",
+        "Ignored me"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Welcoming strangers is a work of mercy.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which is a way to “visit the sick”?",
+      "choices": [
+        "Stay away and forget them",
+        "Make a card or phone a poorly friend",
+        "Take their toys"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We can show care to sick people.",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Praying for someone is one of the works of mercy for the…",
+      "choices": [
+        "Soul",
+        "Car",
+        "Garden"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Praying for the living and dead is a work of mercy.",
+      "refs": [
+        "2 Maccabees 12:46",
+        "CCC 2447"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Forgiving someone who hurt us is a work of…",
+      "choices": [
+        "Magic",
+        "Sport",
+        "Mercy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Bearing wrongs patiently and forgiving are mercy.",
+      "refs": [
+        "Colossians 3:13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

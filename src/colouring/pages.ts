@@ -1,5 +1,6 @@
 import type { AgeBand } from '../content/types';
 import { PAGES_WAVE3 } from './pages2';
+import { PAGES_SAINTS, SAINT_PAGE_IDS } from './pages3';
 import { BACKGROUND, circle, cross, ellipse, poly, rect, ring, rrect, star } from './shapes';
 
 /** A colouring region: one tap fills it. Regions are drawn in order, so later ones sit on top. */
@@ -257,7 +258,7 @@ const PAGES_WAVE2: ColouringPage[] = [
   },
 ];
 
-export const PAGES: ColouringPage[] = [...PAGES_WAVE2, ...PAGES_WAVE3];
+export const PAGES: ColouringPage[] = [...PAGES_WAVE2, ...PAGES_WAVE3, ...PAGES_SAINTS];
 
 export const CATEGORIES = ['At Mass', 'Saints', 'Sacraments', 'Liturgical Seasons', 'Scripture Stories', 'Marian & Symbols'] as const;
 export type Category = (typeof CATEGORIES)[number];
@@ -271,8 +272,10 @@ const CATEGORY_OF: Record<string, Category> = {
   'star-of-the-sea': 'Marian & Symbols', 'crown-of-stars': 'Marian & Symbols', 'rose-for-mary': 'Marian & Symbols', 'anchor-of-hope': 'Marian & Symbols', 'chi-rho': 'Marian & Symbols', ichthys: 'Marian & Symbols', 'lamb-of-god': 'Marian & Symbols',
 };
 
-export function categoryOf(page: ColouringPage): Category {
-  return CATEGORY_OF[page.id] ?? 'Marian & Symbols';
+for (const id of SAINT_PAGE_IDS) CATEGORY_OF[id] = 'Saints';
+
+export function categoryOf(page: ColouringPage | string): Category {
+  return CATEGORY_OF[typeof page === 'string' ? page : page.id] ?? 'Marian & Symbols';
 }
 
 export function pagesByCategory(): { category: Category; pages: ColouringPage[] }[] {

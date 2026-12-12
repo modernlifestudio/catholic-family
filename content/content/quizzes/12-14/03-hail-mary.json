@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What does “blessed is the fruit of thy womb” honour?",
+      "choices": [
+        "Mary’s garden",
+        "Elizabeth’s child",
+        "The harvest",
+        "Jesus, Mary’s Son"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Elizabeth praises the child Mary carries.",
+      "refs": [
+        "Luke 1:42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where did the Visitation take place?",
+      "choices": [
+        "In Egypt",
+        "In the hill country of Judah",
+        "In Bethlehem’s stable",
+        "In the Temple"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary travelled to Elizabeth and Zechariah’s home.",
+      "refs": [
+        "Luke 1:39-40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Elizabeth calls Mary “the mother of my Lord”. Why is that important?",
+      "choices": [
+        "It recognises the child as Lord, the Son of God",
+        "It means Mary was a queen",
+        "It shows Elizabeth was confused",
+        "It is a greeting with no meaning"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This is the root of the title Mother of God.",
+      "refs": [
+        "Luke 1:43",
+        "CCC 495"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer said at morning, noon and evening repeats the Hail Mary three times?",
+      "choices": [
+        "The Confiteor",
+        "The Gloria",
+        "The Memorare",
+        "The Angelus"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Angelus recalls the Incarnation.",
+      "refs": [
+        "Luke 1:38"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

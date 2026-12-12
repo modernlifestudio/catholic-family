@@ -20,6 +20,69 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which sacrament makes us strong with the Holy Spirit, usually when we are older?",
+      "choices": [
+        "Baptism",
+        "Matrimony",
+        "Confirmation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Confirmation seals us with the Holy Spirit.",
+      "refs": [
+        "Acts 8:17",
+        "CCC 1285"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sacrament is for people who are very ill?",
+      "choices": [
+        "Anointing of the Sick",
+        "Holy Orders",
+        "Matrimony"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The priest anoints and prays for the sick.",
+      "refs": [
+        "James 5:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In which sacrament do a man and woman marry?",
+      "choices": [
+        "Matrimony",
+        "Confirmation",
+        "Penance"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Matrimony is the sacrament of marriage.",
+      "refs": [
+        "Mark 10:9",
+        "CCC 1601"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A sacrament is an outward sign that gives us…",
+      "choices": [
+        "God’s grace",
+        "Pocket money",
+        "A medal"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Sacraments give us God’s life and love.",
+      "refs": [
+        "CCC 1131",
+        "John 1:16"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who listens when we say sorry in Confession?",
+      "choices": [
+        "A teacher",
+        "A shopkeeper",
+        "The priest, for Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus forgives us through the priest.",
+      "refs": [
+        "John 20:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After Confession our hearts feel…",
+      "choices": [
+        "Clean and happy",
+        "Dirty",
+        "Grumpy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God washes our hearts clean.",
+      "refs": [
+        "Psalm 51:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before saying sorry, we think about…",
+      "choices": [
+        "Lunch",
+        "What we did wrong",
+        "Our toys"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We look at our hearts honestly.",
+      "refs": [
+        "Psalm 139:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After saying sorry, we try to…",
+      "choices": [
+        "Hide",
+        "Do better",
+        "Do it again"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God helps us to change.",
+      "refs": [
+        "John 8:11"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

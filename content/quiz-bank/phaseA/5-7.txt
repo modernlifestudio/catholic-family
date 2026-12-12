@@ -1,0 +1,120 @@
+01-sign-cross|Which three names do we say in the Sign of the Cross?|Father, Son and Holy Spirit;;Peter, Paul and Mary;;Morning, noon and night|We name the Holy Trinity: one God in three Persons.|Matthew 28:19
+01-sign-cross|When we come into church, what do we dip our fingers in before the Sign of the Cross?|Holy water;;Paint;;Orange juice|Holy water reminds us of our Baptism.|CCC 1668; John 3:5
+01-sign-cross|After touching our forehead, where do we touch next?|Our chest;;Our ear;;Our knee|Forehead, chest, then left and right shoulder.|Matthew 28:19
+01-sign-cross|At what times can we make the Sign of the Cross?|Before and after we pray;;Only on Christmas Day;;Never at home|We can begin and end every prayer with it.|Colossians 3:17
+02-our-father|What does “hallowed be thy name” ask?|That God’s name is kept holy;;That we go on holiday;;That God changes his name|We ask that everyone treats God’s name as holy.|Matthew 6:9
+02-our-father|In the Our Father we pray “thy kingdom…”|Come;;Go;;Stop|We ask for God’s loving kingdom to grow.|Matthew 6:10
+02-our-father|In the Our Father, who do we promise to forgive?|People who hurt us;;Only our pets;;Nobody|We ask God to forgive us as we forgive others.|Matthew 6:12
+02-our-father|Why do we say “Our” Father and not “My” Father?|God is Father of all of us together;;It is shorter;;It rhymes|We pray as one family of God’s children.|Matthew 6:9; CCC 2803
+03-hail-mary|Elizabeth’s baby jumped for joy when Mary visited. Who was he?|John the Baptist;;Moses;;David|John leapt in Elizabeth’s womb.|Luke 1:41
+03-hail-mary|“Hail” is an old word that means…|Hello, with great joy;;Ice falling from the sky only;;Goodbye|Gabriel greeted Mary with joy.|Luke 1:28
+03-hail-mary|At the end of the Hail Mary, we ask Mary to pray for us now and at…|The hour of our death;;Teatime;;The weekend|We ask Mary to be with us always, even at the end of life.|CCC 2677
+03-hail-mary|Which town was Mary living in when the angel came?|Nazareth;;London;;Rome|Gabriel was sent to Nazareth in Galilee.|Luke 1:26
+04-sacraments-7|Which sacrament makes us strong with the Holy Spirit, usually when we are older?|Confirmation;;Baptism;;Matrimony|Confirmation seals us with the Holy Spirit.|Acts 8:17; CCC 1285
+04-sacraments-7|Which sacrament is for people who are very ill?|Anointing of the Sick;;Holy Orders;;Matrimony|The priest anoints and prays for the sick.|James 5:14
+04-sacraments-7|In which sacrament do a man and woman marry?|Matrimony;;Confirmation;;Penance|Matrimony is the sacrament of marriage.|Mark 10:9; CCC 1601
+04-sacraments-7|A sacrament is an outward sign that gives us…|God’s grace;;Pocket money;;A medal|Sacraments give us God’s life and love.|CCC 1131; John 1:16
+05-eucharist|What do we do before Holy Communion to get ready?|Fast for one hour;;Eat a big snack;;Run around|We fast for an hour to make our hearts ready.|CCC 1387
+05-eucharist|Where did Jesus give us the Eucharist first?|At the Last Supper;;At the seaside;;In the desert|Jesus took bread and said, “This is my body.”|Luke 22:19
+05-eucharist|After Holy Communion, what is a good thing to do?|Talk quietly to Jesus;;Chat to friends;;Look at a phone|Jesus is with us, so we pray and say thank you.|John 15:4
+05-eucharist|The word “Eucharist” means…|Thanksgiving;;Bread roll;;Church bell|At Mass we give thanks to God.|CCC 1328
+06-advent|Advent is the start of the Church’s…|New year;;Summer;;School holidays|The Church year begins on the First Sunday of Advent.|CCC 524
+06-advent|Which prophet said a virgin would have a son called Emmanuel?|Isaiah;;Jonah;;Noah|Isaiah spoke of Emmanuel, “God is with us”.|Isaiah 7:14
+06-advent|“Emmanuel” means…|God is with us;;King of the sea;;Little lamb|Jesus is God with us.|Matthew 1:23
+06-advent|Who told people to “prepare the way of the Lord”?|John the Baptist;;Pontius Pilate;;King Herod|John got people ready for Jesus.|Mark 1:3
+07-lent|Where did Jesus go for forty days before he began teaching?|The desert;;The city;;A boat|Jesus prayed and fasted in the desert.|Matthew 4:1-2
+07-lent|On which day of Lent do we receive ashes?|Ash Wednesday;;Palm Sunday;;Easter Sunday|Ash Wednesday begins Lent.|Joel 2:12
+07-lent|What do we wave on Palm Sunday?|Palm branches;;Flags;;Ribbons|People waved palms when Jesus came into Jerusalem.|John 12:13
+07-lent|A good Lent promise could be…|Praying each night and sharing;;Teasing more;;Skipping Mass|Lent is about loving God and others more.|Matthew 6:16-18
+08-easter|What did the angel say to the women at the tomb?|He is not here; he has risen;;Go home and sleep;;Come back tomorrow|The angel told them Jesus had risen.|Matthew 28:6
+08-easter|Who did Jesus meet on the road to Emmaus?|Two disciples;;Three kings;;A shepherd|They knew him when he broke the bread.|Luke 24:30-31
+08-easter|How long is the Easter season?|Fifty days;;One day;;Four days|Easter is celebrated for fifty days until Pentecost.|CCC 1169
+08-easter|What tall candle is lit at the Easter Vigil?|The Paschal candle;;A birthday candle;;A torch|The Paschal candle stands for the risen Jesus.|John 8:12
+09-commandments|Jesus said the greatest commandment is to love…|God with all your heart;;Your toys most;;Only yourself|Jesus taught the great commandment of love.|Matthew 22:37
+09-commandments|Jesus said the second great commandment is to love…|Your neighbour as yourself;;Only your friends;;Nobody|We love others as we love ourselves.|Matthew 22:39
+09-commandments|The commandments are written in which part of the Bible?|The Old Testament;;A comic;;A cookery book|The Ten Commandments are in the books of Exodus and Deuteronomy.|Exodus 20:1-17
+09-commandments|Why did God give us commandments?|Because he loves us and wants us to be free and happy;;To make us sad;;For no reason|God’s laws show us how to love.|John 14:15
+10-rosary|How many Hail Marys are in one decade?|Ten;;Five;;Twenty|A decade has ten Hail Marys.|Luke 1:28
+10-rosary|Which prayer starts each decade of the Rosary?|The Our Father;;Grace before meals;;The Creed|Each decade begins with the Our Father.|Matthew 6:9
+10-rosary|Which prayer ends each decade?|The Glory Be;;Happy Birthday;;The Angelus|We praise the Trinity with the Glory Be.|Matthew 28:19
+10-rosary|In which month do Catholics especially pray the Rosary?|October;;June only;;Never in winter|October is called the month of the Rosary.|Luke 1:28; CCC 971
+11-baptism|What words does the priest say as he pours the water?|I baptise you in the name of the Father, and of the Son, and of the Holy Spirit;;Good morning;;Happy birthday|Baptism is given in the name of the Trinity.|Matthew 28:19
+11-baptism|Who promises to help a child grow in faith at Baptism?|Parents and godparents;;The postman;;A neighbour’s dog|Godparents help parents raise the child in faith.|CCC 1255
+11-baptism|At Baptism, the priest anoints the child with holy…|Oil;;Glue;;Paint|The child is anointed with sacred chrism.|CCC 1241
+11-baptism|Where is the font often found in church?|Near the entrance;;On the roof;;In the car park|We enter God’s family through Baptism.|CCC 1213
+12-reconciliation|What do we tell the priest in Confession?|Our sins;;Our favourite food;;Jokes|We tell our sins and God forgives us.|1 John 1:9
+12-reconciliation|What does the priest say that takes away our sins?|The words of absolution;;Goodnight;;Well done|Through the priest, God forgives us.|John 20:23; CCC 1451
+12-reconciliation|Before Confession we think about what we did wrong. This is called…|An examination of conscience;;A spelling test;;A race|We look honestly at our heart with God.|Psalm 139:23
+12-reconciliation|Is what we say in Confession kept secret?|Yes, always;;No;;Only sometimes|The priest may never tell anyone.|CCC 1467
+13-mary|Who did Mary visit after the angel came to her?|Her cousin Elizabeth;;King Herod;;Noah|Mary hurried to help Elizabeth.|Luke 1:39-40
+13-mary|What song did Mary sing to praise God?|The Magnificat;;Twinkle Twinkle;;Jingle Bells|“My soul proclaims the greatness of the Lord.”|Luke 1:46-55
+13-mary|At the wedding at Cana, what did Mary tell the servants?|Do whatever he tells you;;Go home;;Eat the cake|Mary always points us to Jesus.|John 2:5
+13-mary|Who stood near the cross when Jesus died?|Mary his mother;;King David;;Moses|Mary stayed with Jesus to the end.|John 19:25
+14-joseph|Which town did Joseph take Mary to before Jesus was born?|Bethlehem;;Jericho;;Nineveh|Joseph was from the family of David.|Luke 2:4
+14-joseph|Why did Joseph take Mary and Jesus to Egypt?|To keep Jesus safe from King Herod;;For a holiday;;To buy wood|Joseph protected the Holy Family.|Matthew 2:13-14
+14-joseph|What kind of man does the Bible say Joseph was?|A just man;;A grumpy man;;A lazy man|Joseph was good and faithful.|Matthew 1:19
+14-joseph|Saint Joseph is patron of workers and of…|The whole Church;;Only kings;;Only soldiers|The Church asks Joseph to protect her.|Matthew 1:24
+15-saints|What is a patron saint?|A saint who prays for a place, job or person;;A saint who owns a shop;;A pretend saint|Many saints pray for special people and places.|Hebrews 12:1
+15-saints|Who is the patron saint of England?|Saint George;;Saint Patrick;;Saint Andrew|Saint George is England’s patron.|Hebrews 12:1
+15-saints|Saint Patrick taught about the Trinity using a…|Shamrock;;Football;;Ladder|Three leaves, one plant: three Persons, one God.|Matthew 28:19
+15-saints|How do people become saints?|By loving God and others with God’s help;;By being famous;;By winning races|Holiness is loving God and neighbour.|Matthew 22:37-39
+16-mass-parts|What do we call the reading from Jesus’ life at Mass?|The Gospel;;The weather;;The register|The Gospel tells us what Jesus said and did.|Mark 1:1
+16-mass-parts|What does the priest give a talk about after the Gospel?|The readings;;Football;;Holidays|The homily helps us understand God’s word.|Luke 4:21
+16-mass-parts|Which prayer do we all say together on Sundays after the homily?|The Creed;;Grace before meals;;The alphabet|In the Creed we say what we believe.|CCC 194
+16-mass-parts|What is the last thing the priest says at Mass?|Go in peace;;Hurry up;;See you never|We are sent out to love and serve the Lord.|John 20:21
+17-holy-spirit|Jesus promised to send the Holy Spirit to be our…|Helper;;Pet;;Teacher of maths|Jesus said the Spirit would help us.|John 14:16
+17-holy-spirit|What did the Apostles see over their heads at Pentecost?|Tongues of fire;;Hats;;Rainbows|Flames rested on each of them.|Acts 2:3
+17-holy-spirit|How many gifts of the Holy Spirit are there?|Seven;;Three;;Twelve|Wisdom, understanding, counsel, fortitude, knowledge, piety and fear of the Lord.|Isaiah 11:2; CCC 1831
+17-holy-spirit|After the Holy Spirit came, Peter bravely…|Told the crowd about Jesus;;Ran away;;Went fishing|The Spirit made Peter bold.|Acts 2:14
+18-year-b|What colour is used at Christmas?|White or gold;;Purple;;Green|White and gold are for great joy.|GIRM 346
+18-year-b|What colour is used on Palm Sunday and Good Friday?|Red;;Green;;Blue|Red reminds us of Jesus’ Passion.|GIRM 346
+18-year-b|The long season of green between the big feasts is called…|Ordinary Time;;Snack Time;;Break Time|Ordinary Time is a time to grow.|CCC 1168
+18-year-b|What is the most important feast of the year?|Easter;;Christmas Eve only;;New Year|Easter is the feast of feasts.|CCC 1169
+19-works-mercy|Jesus said, “I was a stranger and you…”|Welcomed me;;Ignored me;;Laughed at me|Welcoming strangers is a work of mercy.|Matthew 25:35
+19-works-mercy|Which is a way to “visit the sick”?|Make a card or phone a poorly friend;;Take their toys;;Stay away and forget them|We can show care to sick people.|Matthew 25:36
+19-works-mercy|Praying for someone is one of the works of mercy for the…|Soul;;Car;;Garden|Praying for the living and dead is a work of mercy.|2 Maccabees 12:46; CCC 2447
+19-works-mercy|Forgiving someone who hurt us is a work of…|Mercy;;Magic;;Sport|Bearing wrongs patiently and forgiving are mercy.|Colossians 3:13
+20-creation|What did God make on the first day?|Light;;Cars;;Houses|God said, “Let there be light.”|Genesis 1:3
+20-creation|Who did God make on the sixth day?|People and animals;;Only fish;;Only stars|On the sixth day God made animals and people.|Genesis 1:24-27
+20-creation|What job did God give Adam in the garden?|To look after it;;To dig holes for fun;;To sleep|God asked people to care for creation.|Genesis 2:15
+20-creation|Saint Francis wrote a song praising God for Brother Sun and Sister…|Moon;;Spoon;;Balloon|Francis praised God for all creation.|Psalm 148:3
+21-creed|The Creed says Jesus suffered under which Roman governor?|Pontius Pilate;;King Herod;;Caesar Augustus|Pilate handed Jesus over to be crucified.|John 19:16
+21-creed|Where does the Creed say Jesus is now seated?|At the right hand of the Father;;On a throne in Rome;;In a boat|Jesus ascended and reigns in heaven.|Mark 16:19
+21-creed|The Creed says Jesus will come again to judge the living and the…|Dead;;Animals;;Angels only|Jesus will come again in glory.|Acts 10:42
+21-creed|The word “Creed” comes from the Latin “credo”, which means…|I believe;;I sing;;I eat|The Creed is our statement of faith.|CCC 194
+22-guardian|Which angel helped young Tobias on his journey in the Bible?|Raphael;;Michael;;Gabriel|Raphael guided and protected Tobias.|Tobit 5:4
+22-guardian|Jesus said children’s angels always see the face of…|The Father in heaven;;The king;;The moon|Angels watch over children and see God.|Matthew 18:10
+22-guardian|Which archangel is shown with a sword, defending God’s people?|Michael;;Raphael;;Gabriel|Michael’s name means “Who is like God?”|Revelation 12:7
+22-guardian|Are angels people who died?|No, angels are spirits God created;;Yes, always;;Only grandparents|Angels are created spirits, not people.|CCC 336
+23-pope|What do we call the place in Rome where the Pope lives?|Vatican City;;Buckingham Palace;;Bethlehem|Vatican City is the smallest country in the world.|Matthew 16:18
+23-pope|Jesus gave Peter the keys of the…|Kingdom of heaven;;Temple car park;;Fishing hut|The keys stand for leading the Church.|Matthew 16:19
+23-pope|Bishops all around the world are united with the…|Pope;;Prime Minister;;Queen|The Pope is the visible sign of the Church’s unity.|CCC 882
+23-pope|When a new Pope is chosen, what colour smoke rises?|White;;Black;;Green|White smoke means a new Pope is chosen.|Matthew 16:18
+24-bible-books|What is the first book of the Bible?|Genesis;;Revelation;;Matthew|Genesis means “beginning”.|Genesis 1:1
+24-bible-books|What is the last book of the Bible?|Revelation;;Psalms;;Exodus|Revelation tells of Jesus’ victory.|Revelation 22:20
+24-bible-books|The book of songs and prayers in the Bible is called…|The Psalms;;The Proverbs only;;The Acts|We sing a Psalm at every Mass.|Psalm 23:1
+24-bible-books|How many Gospels are there?|Four;;Two;;Ten|Matthew, Mark, Luke and John.|CCC 120
+25-beatitudes|Jesus said peacemakers will be called…|Children of God;;Kings and queens;;Lucky|“Blessed are the peacemakers, for they shall be called children of God.”|Matthew 5:9
+25-beatitudes|“Blessed” in the Beatitudes means…|Truly happy with God;;Very rich;;Very strong|The Beatitudes show the way to real happiness.|CCC 1716
+25-beatitudes|Jesus said those who mourn will be…|Comforted;;Forgotten;;Laughed at|God comforts sad hearts.|Matthew 5:4
+25-beatitudes|How many Beatitudes are there in Matthew’s Gospel?|Eight;;Three;;Twelve|Matthew lists eight Beatitudes.|Matthew 5:3-10
+26-holy-days|Which holy day remembers Jesus going up to heaven?|The Ascension;;All Souls;;Epiphany|Forty days after Easter Jesus ascended.|Acts 1:9
+26-holy-days|On 8 December we celebrate Mary’s…|Immaculate Conception;;Birthday;;Wedding|God kept Mary free from sin.|CCC 491
+26-holy-days|The Epiphany remembers which visitors to Jesus?|The Wise Men;;The shepherds;;The fishermen|The Magi followed the star.|Matthew 2:1-11
+26-holy-days|Why do Catholics go to Mass on holy days of obligation?|To worship God on great feasts together;;To get a prize;;Because school is closed|The Church asks us to celebrate the great feasts.|CCC 2042
+27-confession-parts|What do we call the prayer we say to tell God we are sorry in Confession?|The Act of Contrition;;The Gloria;;The Angelus|We say it before the priest gives absolution.|CCC 1451
+27-confession-parts|What do we do first when we go into Confession?|Make the Sign of the Cross;;Sing a song;;Clap|We begin in the name of the Trinity.|Matthew 28:19
+27-confession-parts|After absolution, what do we do?|Our penance;;Go home and forget;;Argue|The penance helps us grow.|CCC 1459
+27-confession-parts|Which story did Jesus tell about a son who came home to his loving father?|The Prodigal Son;;The Good Samaritan;;The Sower|The father ran to welcome his son.|Luke 15:11-24
+28-altar|What is the stand where the readings are read called?|The ambo or lectern;;The pulpit for singing;;The font|God’s word is proclaimed from the ambo.|Nehemiah 8:4
+28-altar|What is the cup used at Mass called?|The chalice;;The mug;;The jug|Wine becomes Christ’s Blood in the chalice.|Luke 22:20
+28-altar|What is the little bell rung at Mass for?|To show a very holy moment;;To call lunch;;To end the game|It helps us pay attention at the Consecration.|CCC 1376
+28-altar|Why do we have candles on the altar?|They remind us Jesus is the Light of the World;;To keep warm;;For a birthday|Jesus said, “I am the light of the world.”|John 8:12
+29-liturgical-colors|What colour do we see at funerals or on All Souls’ Day?|Violet, black or white;;Green;;Pink|These colours help us pray for those who have died.|GIRM 346
+29-liturgical-colors|Which colour is used on feasts of Mary?|White;;Red;;Green|White is used for Our Lady’s feasts.|GIRM 346
+29-liturgical-colors|Red is the colour for Pentecost because the Spirit came as…|Fire;;Water;;Snow|Tongues of fire rested on the apostles.|Acts 2:3
+29-liturgical-colors|Which colour is used on Good Friday?|Red;;White;;Green|Red recalls Jesus’ Passion.|GIRM 346
+30-fruits-spirit|How many fruits of the Spirit does the Church list?|Twelve;;Seven;;Three|The Church lists twelve fruits.|CCC 1832
+30-fruits-spirit|In which letter does Saint Paul name love, joy and peace as fruits of the Spirit?|Galatians;;Genesis;;Jonah|Paul lists them in Galatians 5.|Galatians 5:22-23
+30-fruits-spirit|Self-control helps us when we feel like…|Grabbing or shouting;;Sharing;;Smiling|Self-control is a fruit of the Spirit.|Galatians 5:23
+30-fruits-spirit|Being faithful means we…|Keep our promises;;Forget our friends;;Give up quickly|Faithfulness is a fruit of the Spirit.|Galatians 5:22

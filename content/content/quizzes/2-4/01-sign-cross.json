@@ -38,6 +38,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "At the end of the Sign of the Cross, what word do we say?",
+      "choices": [
+        "Amen",
+        "Hello",
+        "Bye-bye"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Amen means “Yes, I believe it!”",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where do we touch first when we make the Sign of the Cross?",
+      "choices": [
+        "Our toes",
+        "Our knees",
+        "Our forehead"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We start at our forehead and say “In the name of the Father”.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Sign of the Cross is a little prayer to…",
+      "choices": [
+        "God",
+        "The moon",
+        "Our shoes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "When we make the Sign of the Cross we are talking to God.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Whose shape do we draw on ourselves in the Sign of the Cross?",
+      "choices": [
+        "Jesus’ cross",
+        "A circle",
+        "A star"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We draw the cross because Jesus loves us so much.",
+      "refs": [
+        "Galatians 6:14"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

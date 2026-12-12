@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What do we call the day the Church remembers a saint?",
+      "choices": [
+        "Their feast day",
+        "Their party day",
+        "Their holiday",
+        "Their test day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Each saint has a feast in the calendar.",
+      "refs": [
+        "Hebrews 12:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Communion of Saints joins the Church on earth, in purgatory and in…",
+      "choices": [
+        "Rome only",
+        "History books",
+        "Heaven",
+        "Space"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "All members of Christ are united.",
+      "refs": [
+        "CCC 954"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

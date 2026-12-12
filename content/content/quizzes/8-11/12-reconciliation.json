@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What must we have to make a good Confession?",
+      "choices": [
+        "A perfect record",
+        "A note from home",
+        "Nothing at all",
+        "Sorrow for sin and a firm decision to do better"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Contrition and purpose of amendment are needed.",
+      "refs": [
+        "CCC 1451"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is another name for the sacrament of Reconciliation?",
+      "choices": [
+        "Penance or Confession",
+        "Matrimony",
+        "Benediction",
+        "Vespers"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church uses several names for it.",
+      "refs": [
+        "CCC 1423"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

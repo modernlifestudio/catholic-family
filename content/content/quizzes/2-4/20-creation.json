@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "On which day did God rest?",
+      "choices": [
+        "The seventh day",
+        "The first day",
+        "Every day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God rested after making everything.",
+      "refs": [
+        "Genesis 2:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After making the world, God said it was…",
+      "choices": [
+        "Boring",
+        "Messy",
+        "Good"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“God saw that it was good.”",
+      "refs": [
+        "Genesis 1:31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How can we look after God’s world?",
+      "choices": [
+        "Pick all the flowers",
+        "Leave the tap on",
+        "Put rubbish in the bin"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We care for God’s gifts.",
+      "refs": [
+        "Genesis 2:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who did God make to look like him?",
+      "choices": [
+        "Rocks",
+        "Cars",
+        "People"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We are made in God’s image.",
+      "refs": [
+        "Genesis 1:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

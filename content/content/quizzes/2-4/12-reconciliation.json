@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is the word we say when we are sad for doing wrong?",
+      "choices": [
+        "Wow",
+        "Yum",
+        "Sorry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sorry is a brave word.",
+      "refs": [
+        "Luke 15:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus told a story about a shepherd who found his lost…",
+      "choices": [
+        "Sheep",
+        "Shoe",
+        "Ball"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God looks for us like the shepherd.",
+      "refs": [
+        "Luke 15:4-6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After we say sorry, God gives us a big…",
+      "choices": [
+        "Frown",
+        "Telling off",
+        "Hug of forgiveness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God forgives us and loves us.",
+      "refs": [
+        "Luke 15:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "If I hurt my brother or sister, I can…",
+      "choices": [
+        "Shout",
+        "Say sorry and hug",
+        "Hide"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saying sorry helps us make peace.",
+      "refs": [
+        "Ephesians 4:32"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

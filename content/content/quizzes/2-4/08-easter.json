@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What happy word do we sing at Easter?",
+      "choices": [
+        "Alleluia",
+        "Achoo",
+        "Goodnight"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Alleluia means “Praise God!”",
+      "refs": [
+        "Psalm 150:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who found Jesus’ tomb empty?",
+      "choices": [
+        "Some cows",
+        "A king",
+        "Women who loved Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary Magdalene and other women came first.",
+      "refs": [
+        "Luke 24:1-3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is a good Easter sign of new life?",
+      "choices": [
+        "An egg or a spring flower",
+        "A rain cloud",
+        "A broken toy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "New life reminds us Jesus is alive.",
+      "refs": [
+        "John 11:25"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Is Jesus alive today?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only on Sundays"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus rose and is alive for ever.",
+      "refs": [
+        "Revelation 1:18"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "In the Creed, who do we say made heaven and earth?",
+      "choices": [
+        "God the Father",
+        "A giant",
+        "The sun"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“I believe in God, the Father almighty, Creator of heaven and earth.”",
+      "refs": [
+        "CCC 283"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Creed we say Jesus is God’s only…",
+      "choices": [
+        "Pet",
+        "Friend from school",
+        "Son"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the Son of God.",
+      "refs": [
+        "John 3:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Creed, who was Jesus’ mother?",
+      "choices": [
+        "Sarah",
+        "The Virgin Mary",
+        "Queen Esther"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus was born of the Virgin Mary.",
+      "refs": [
+        "Luke 1:31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Creed tells us Jesus rose again on the…",
+      "choices": [
+        "Third day",
+        "Tenth day",
+        "Hundredth day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus rose on the third day.",
+      "refs": [
+        "1 Corinthians 15:4"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

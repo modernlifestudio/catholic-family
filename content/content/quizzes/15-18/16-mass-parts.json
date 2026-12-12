@@ -22,6 +22,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which part of the Mass includes the Eucharistic Prayer and the Consecration?",
+      "choices": [
+        "The Liturgy of the Word",
+        "The Liturgy of the Eucharist",
+        "The Introductory Rites",
+        "The Concluding Rites"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Eucharistic Prayer is the centre and summit of the celebration.",
+      "refs": [
+        "GIRM 78",
+        "CCC 1346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Justin Martyr (c. 155) describes Sunday worship to the emperor. What structure does he describe?",
+      "choices": [
+        "A sermon alone",
+        "Readings, homily, prayers, bread and wine brought, thanksgiving, Communion",
+        "Only singing",
+        "A meal without readings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The basic shape of the Mass is already visible in the second century.",
+      "refs": [
+        "CCC 1345",
+        "CCC 1346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the purpose of the Penitential Act near the start of Mass?",
+      "choices": [
+        "To welcome visitors",
+        "To announce notices",
+        "To acknowledge our sins and prepare to celebrate worthily",
+        "To replace Confession for mortal sin"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It disposes us to hear the Word and offer the sacrifice.",
+      "refs": [
+        "GIRM 46",
+        "1 John 1:8-9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Emmaus story follows which pattern that mirrors the Mass?",
+      "choices": [
+        "Prayer, then fasting",
+        "Scripture explained, then bread broken",
+        "Bread first, then silence",
+        "A procession, then a feast"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Their hearts burned as he opened the Scriptures; they knew him in the breaking of bread.",
+      "refs": [
+        "Luke 24:27-31"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

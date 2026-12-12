@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What colour does the priest wear on most ordinary Sundays?",
+      "choices": [
+        "Brown",
+        "Green",
+        "Blue with spots"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Green is the colour of growing.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which joyful colour fills the church at Easter?",
+      "choices": [
+        "Grey",
+        "Orange",
+        "White"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "White is a joyful Easter colour.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which season comes before Christmas?",
+      "choices": [
+        "Advent",
+        "Summer holidays",
+        "Lent"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Advent gets us ready for Christmas.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church year has special times called…",
+      "choices": [
+        "Bedtimes",
+        "Snack times",
+        "Seasons"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Advent, Christmas, Lent and Easter are seasons.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

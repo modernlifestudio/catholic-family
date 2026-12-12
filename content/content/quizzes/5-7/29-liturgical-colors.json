@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What colour do we see at funerals or on All Souls’ Day?",
+      "choices": [
+        "Green",
+        "Pink",
+        "Violet, black or white"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "These colours help us pray for those who have died.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which colour is used on feasts of Mary?",
+      "choices": [
+        "White",
+        "Red",
+        "Green"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "White is used for Our Lady’s feasts.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Red is the colour for Pentecost because the Spirit came as…",
+      "choices": [
+        "Snow",
+        "Fire",
+        "Water"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Tongues of fire rested on the apostles.",
+      "refs": [
+        "Acts 2:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which colour is used on Good Friday?",
+      "choices": [
+        "Red",
+        "White",
+        "Green"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Red recalls Jesus’ Passion.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

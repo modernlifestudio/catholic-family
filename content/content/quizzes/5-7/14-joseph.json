@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which town did Joseph take Mary to before Jesus was born?",
+      "choices": [
+        "Nineveh",
+        "Bethlehem",
+        "Jericho"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph was from the family of David.",
+      "refs": [
+        "Luke 2:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why did Joseph take Mary and Jesus to Egypt?",
+      "choices": [
+        "To buy wood",
+        "To keep Jesus safe from King Herod",
+        "For a holiday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph protected the Holy Family.",
+      "refs": [
+        "Matthew 2:13-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What kind of man does the Bible say Joseph was?",
+      "choices": [
+        "A lazy man",
+        "A just man",
+        "A grumpy man"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph was good and faithful.",
+      "refs": [
+        "Matthew 1:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Joseph is patron of workers and of…",
+      "choices": [
+        "The whole Church",
+        "Only kings",
+        "Only soldiers"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church asks Joseph to protect her.",
+      "refs": [
+        "Matthew 1:24"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

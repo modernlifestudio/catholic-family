@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is the stand where the readings are read called?",
+      "choices": [
+        "The ambo or lectern",
+        "The pulpit for singing",
+        "The font"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God’s word is proclaimed from the ambo.",
+      "refs": [
+        "Nehemiah 8:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the cup used at Mass called?",
+      "choices": [
+        "The mug",
+        "The jug",
+        "The chalice"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Wine becomes Christ’s Blood in the chalice.",
+      "refs": [
+        "Luke 22:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the little bell rung at Mass for?",
+      "choices": [
+        "To show a very holy moment",
+        "To call lunch",
+        "To end the game"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It helps us pay attention at the Consecration.",
+      "refs": [
+        "CCC 1376"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do we have candles on the altar?",
+      "choices": [
+        "For a birthday",
+        "They remind us Jesus is the Light of the World",
+        "To keep warm"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “I am the light of the world.”",
+      "refs": [
+        "John 8:12"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

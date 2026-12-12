@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "When the priest blesses us at the end of Mass, what do we do?",
+      "choices": [
+        "Clap",
+        "Stand on one leg",
+        "Wave",
+        "Make the Sign of the Cross"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We receive the blessing of the Trinity with the sign.",
+      "refs": [
+        "Numbers 6:24-26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do the words of the Sign of the Cross remind us we received at Baptism?",
+      "choices": [
+        "A school place",
+        "The name of the Trinity",
+        "Our birthday",
+        "A new house"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We were baptised in the name of Father, Son and Holy Spirit.",
+      "refs": [
+        "Matthew 28:19",
+        "CCC 1265"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

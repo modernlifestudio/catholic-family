@@ -22,6 +22,72 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "In Matthew 25, the king separates people like a shepherd separates…",
+      "choices": [
+        "Wheat from weeds",
+        "Fish from nets",
+        "Gold from silver",
+        "Sheep from goats"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Judgement is on our love for the least.",
+      "refs": [
+        "Matthew 25:32"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Tobit risked danger to do which corporal work of mercy?",
+      "choices": [
+        "Counsel the doubtful",
+        "Comfort the sorrowful",
+        "Bury the dead",
+        "Instruct the ignorant"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Corporal works meet bodily needs.",
+      "refs": [
+        "CCC 2447",
+        "Tobit 1:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which is a spiritual work of mercy that we can do quietly at home?",
+      "choices": [
+        "Pray for the living and the dead",
+        "Visit prisoners",
+        "Shelter the homeless",
+        "Give drink to the thirsty"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Prayer is a gift we can always give.",
+      "refs": [
+        "CCC 2447",
+        "2 Maccabees 12:46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Bearing wrongs patiently is a spiritual work of mercy. It means…",
+      "choices": [
+        "Never telling an adult",
+        "Getting even later",
+        "Not repaying hurt with hurt",
+        "Pretending abuse is fine"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Patience is not the same as hiding harm; we can still seek help.",
+      "refs": [
+        "Romans 12:17-21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

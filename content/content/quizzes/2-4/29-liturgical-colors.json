@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What colour do we see on the altar on most Sundays of the year?",
+      "choices": [
+        "Green",
+        "Purple",
+        "Black"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Green is the growing colour of Ordinary Time.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What colour is used for martyrs and Pentecost?",
+      "choices": [
+        "Brown",
+        "Pink",
+        "Red"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Red is the colour of fire and of love.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "White and gold are colours for…",
+      "choices": [
+        "Winter",
+        "Happy feasts like Easter",
+        "Sad days only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "White is for joy.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On one Sunday in Advent the priest may wear…",
+      "choices": [
+        "Rainbow",
+        "Silver",
+        "Rose pink"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Rose is for joy on Gaudete Sunday.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

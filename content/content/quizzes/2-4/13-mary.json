@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Where was baby Jesus laid after he was born?",
+      "choices": [
+        "A manger",
+        "A car seat",
+        "A bathtub"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary laid Jesus in a manger.",
+      "refs": [
+        "Luke 2:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary said yes to…",
+      "choices": [
+        "A crocodile",
+        "God",
+        "A storm"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary said yes to God’s plan.",
+      "refs": [
+        "Luke 1:38"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary is our mother in…",
+      "choices": [
+        "A shop",
+        "The garden shed",
+        "Heaven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave Mary to us as our mother.",
+      "refs": [
+        "John 19:27",
+        "CCC 963"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What lovely flower do we often bring to Mary?",
+      "choices": [
+        "A weed",
+        "A rose",
+        "A cactus"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Roses are a sign of love for Mary.",
+      "refs": [
+        "Luke 1:48"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

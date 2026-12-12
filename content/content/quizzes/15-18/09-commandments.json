@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Jesus said he came not to abolish the Law but to…",
+      "choices": [
+        "Fulfil it",
+        "Replace it with nothing",
+        "Make it stricter only",
+        "End all commandments"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The New Law perfects the Old.",
+      "refs": [
+        "Matthew 5:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The first tablet concerns love of God; the second concerns…",
+      "choices": [
+        "Kingship",
+        "Love of neighbour",
+        "Temple sacrifices",
+        "Food laws"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Decalogue is structured by the two great commandments.",
+      "refs": [
+        "CCC 2067"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Church say the commandments are written on the human heart?",
+      "choices": [
+        "They only bind Jews",
+        "They express natural law knowable by reason",
+        "Everyone memorises them",
+        "They were tattooed on Israel"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Decalogue reveals what conscience can know.",
+      "refs": [
+        "Romans 2:15",
+        "CCC 2070"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The rich young man had kept the commandments. What did Jesus still ask?",
+      "choices": [
+        "Keep the Sabbath more strictly",
+        "Go to the Temple",
+        "Fast for forty days",
+        "Sell what you have, give to the poor, and follow me"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Following Christ completes the commandments.",
+      "refs": [
+        "Matthew 19:21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

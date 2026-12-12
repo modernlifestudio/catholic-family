@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Where did Jesus go for forty days before he began teaching?",
+      "choices": [
+        "The city",
+        "A boat",
+        "The desert"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed and fasted in the desert.",
+      "refs": [
+        "Matthew 4:1-2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On which day of Lent do we receive ashes?",
+      "choices": [
+        "Palm Sunday",
+        "Easter Sunday",
+        "Ash Wednesday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Ash Wednesday begins Lent.",
+      "refs": [
+        "Joel 2:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we wave on Palm Sunday?",
+      "choices": [
+        "Palm branches",
+        "Flags",
+        "Ribbons"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "People waved palms when Jesus came into Jerusalem.",
+      "refs": [
+        "John 12:13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "A good Lent promise could be…",
+      "choices": [
+        "Skipping Mass",
+        "Praying each night and sharing",
+        "Teasing more"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Lent is about loving God and others more.",
+      "refs": [
+        "Matthew 6:16-18"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

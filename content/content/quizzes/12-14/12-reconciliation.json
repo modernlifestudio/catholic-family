@@ -21,6 +21,72 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What do we call the prayer we say telling God we are sorry and will try to change?",
+      "choices": [
+        "The Angelus",
+        "An Act of Contrition",
+        "The Gloria",
+        "The Magnificat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It expresses sorrow and a firm purpose of amendment.",
+      "refs": [
+        "CCC 1451"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the “penance” a priest gives?",
+      "choices": [
+        "An act that helps repair harm and heal us",
+        "A punishment to humiliate",
+        "A fine",
+        "A test"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Satisfaction helps us grow and make amends.",
+      "refs": [
+        "CCC 1459",
+        "CCC 1460"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How often must Catholics confess serious sins at least?",
+      "choices": [
+        "Never",
+        "Once a year",
+        "Once in a lifetime",
+        "Every day"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This is a precept of the Church.",
+      "refs": [
+        "CCC 1457",
+        "CCC 2042"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the parable of the Prodigal Son, what did the father do when he saw his son far off?",
+      "choices": [
+        "Sent a servant to scold him",
+        "Waited for an apology first",
+        "Ran, embraced and kissed him",
+        "Locked the door"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The father’s mercy runs ahead of the son.",
+      "refs": [
+        "Luke 15:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

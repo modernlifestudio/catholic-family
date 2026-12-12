@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which part of the Bible tells about Jesus?",
+      "choices": [
+        "The Gospels",
+        "The shopping list",
+        "The phone book"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Gospels tell Jesus’ story.",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who built a big boat in the Bible?",
+      "choices": [
+        "Noah",
+        "Peter Rabbit",
+        "Moses"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Noah built the ark for his family and the animals.",
+      "refs": [
+        "Genesis 6:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How should we hold the Bible?",
+      "choices": [
+        "Throw it",
+        "Sit on it",
+        "Gently, because it is God’s word"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Bible is a holy book.",
+      "refs": [
+        "Psalm 119:105"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who knocked down a giant with a stone?",
+      "choices": [
+        "Joseph",
+        "David",
+        "Jonah"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Little David trusted God.",
+      "refs": [
+        "1 Samuel 17:49"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

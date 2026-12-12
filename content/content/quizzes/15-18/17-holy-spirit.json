@@ -22,6 +22,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Nicene Creed calls the Holy Spirit “the Lord, the giver of…”",
+      "choices": [
+        "Life",
+        "Law",
+        "Light only",
+        "Wisdom only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit is Lord and gives life.",
+      "refs": [
+        "CCC 692",
+        "John 6:63"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Romans 8, the Spirit helps us when we do not know how to pray by…",
+      "choices": [
+        "Answering every wish",
+        "Interceding with sighs too deep for words",
+        "Writing prayers for us",
+        "Removing the need to pray"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit prays within us.",
+      "refs": [
+        "Romans 8:26"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Old Testament event is reversed at Pentecost, when every nation hears in its own language?",
+      "choices": [
+        "The Flood",
+        "The Exodus",
+        "The fall of Jericho",
+        "Babel"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "At Babel languages scattered; at Pentecost they unite in praise.",
+      "refs": [
+        "Genesis 11:9",
+        "Acts 2:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the Holy Spirit called “Paraclete”?",
+      "choices": [
+        "He judges sinners",
+        "He is the Advocate called alongside to help",
+        "He is a bird",
+        "He is the Father’s messenger only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus promised another Advocate.",
+      "refs": [
+        "John 14:16",
+        "CCC 692"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

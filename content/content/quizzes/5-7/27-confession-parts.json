@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What do we call the prayer we say to tell God we are sorry in Confession?",
+      "choices": [
+        "The Angelus",
+        "The Act of Contrition",
+        "The Gloria"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We say it before the priest gives absolution.",
+      "refs": [
+        "CCC 1451"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we do first when we go into Confession?",
+      "choices": [
+        "Clap",
+        "Make the Sign of the Cross",
+        "Sing a song"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We begin in the name of the Trinity.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After absolution, what do we do?",
+      "choices": [
+        "Go home and forget",
+        "Argue",
+        "Our penance"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The penance helps us grow.",
+      "refs": [
+        "CCC 1459"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which story did Jesus tell about a son who came home to his loving father?",
+      "choices": [
+        "The Sower",
+        "The Prodigal Son",
+        "The Good Samaritan"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The father ran to welcome his son.",
+      "refs": [
+        "Luke 15:11-24"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

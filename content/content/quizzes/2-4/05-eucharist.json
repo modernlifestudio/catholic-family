@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What do we say before we receive Holy Communion?",
+      "choices": [
+        "Amen",
+        "Thank you, waiter",
+        "Yum"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We say “Amen” because we believe it is Jesus.",
+      "refs": [
+        "John 6:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said, “I am the bread of…”",
+      "choices": [
+        "Breakfast",
+        "The farm",
+        "Life"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives us his life in Holy Communion.",
+      "refs": [
+        "John 6:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the Last Supper, Jesus shared bread with his…",
+      "choices": [
+        "Friends",
+        "Pets",
+        "Neighbours’ cats"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave his friends the first Holy Communion.",
+      "refs": [
+        "Luke 22:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How do we walk up for Holy Communion?",
+      "choices": [
+        "Hopping",
+        "Quietly and gently",
+        "Running fast"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We go quietly because Jesus is coming to us.",
+      "refs": [
+        "Psalm 46:10"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -22,6 +22,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which early creed does Paul hand on in 1 Corinthians 15:3-8?",
+      "choices": [
+        "The Our Father",
+        "The Ten Commandments",
+        "Christ died, was buried, rose and appeared to many witnesses",
+        "The Nicene Creed"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Paul passes on what he received.",
+      "refs": [
+        "1 Corinthians 15:3-8"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Catechism calls the Resurrection a real event with historical evidence and also…",
+      "choices": [
+        "A mystery that transcends history",
+        "A metaphor for hope",
+        "A legend from later centuries",
+        "A purely private vision"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It was attested yet surpasses history.",
+      "refs": [
+        "CCC 639",
+        "CCC 647"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why did the first Christians move their main day of worship to Sunday?",
+      "choices": [
+        "Saturday was too busy",
+        "To follow the sun cult",
+        "Christ rose on the first day of the week",
+        "Roman law required it"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sunday is the day of the Resurrection.",
+      "refs": [
+        "CCC 2174",
+        "Mark 16:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the Easter Vigil’s Exsultet proclaim about Adam’s sin?",
+      "choices": [
+        "It was unforgivable",
+        "It was Eve’s alone",
+        "O happy fault, that earned so great a Redeemer",
+        "It never happened"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The hymn praises God who brings greater good.",
+      "refs": [
+        "Romans 5:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

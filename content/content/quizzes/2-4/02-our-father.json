@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said God is our…",
+      "choices": [
+        "Teacher at school",
+        "Father who loves us",
+        "Neighbour"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus taught us to call God “Father”.",
+      "refs": [
+        "Luke 11:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where does God our Father live, in the prayer?",
+      "choices": [
+        "Under the bed",
+        "In heaven",
+        "In a tent"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We pray “Our Father, who art in heaven”.",
+      "refs": [
+        "Matthew 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Give us this day our daily…” What comes next?",
+      "choices": [
+        "Bikes",
+        "Bread",
+        "Balloons"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God gives us the food we need each day.",
+      "refs": [
+        "Matthew 6:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who taught the Our Father to his friends?",
+      "choices": [
+        "A baker",
+        "A king",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ friends asked him how to pray.",
+      "refs": [
+        "Luke 11:1-2"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

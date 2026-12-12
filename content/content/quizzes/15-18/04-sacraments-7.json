@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Catechism groups the sacraments into initiation, healing and…",
+      "choices": [
+        "Service of communion",
+        "Penance and rest",
+        "Memorial",
+        "Discipleship"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Holy Orders and Matrimony serve the communion of the Church.",
+      "refs": [
+        "CCC 1210",
+        "CCC 1534"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does “ex opere operato” mean about the sacraments?",
+      "choices": [
+        "They act by Christ’s power, not the minister’s holiness",
+        "They work only if we feel something",
+        "They need a bishop present",
+        "They are only symbols"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The sacrament is effective by the work of Christ performed.",
+      "refs": [
+        "CCC 1128"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which three sacraments imprint an indelible “character” and are never repeated?",
+      "choices": [
+        "Eucharist, Penance and Anointing",
+        "Matrimony, Baptism and Eucharist",
+        "Penance, Orders and Matrimony",
+        "Baptism, Confirmation and Holy Orders"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "These configure the person permanently to Christ.",
+      "refs": [
+        "CCC 1272"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why are sacraments said to be “for the Church” as well as “by the Church”?",
+      "choices": [
+        "They fund parishes",
+        "They replace personal faith",
+        "They build up the Church as Christ’s Body",
+        "Only clergy benefit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church celebrates them and is made by them.",
+      "refs": [
+        "CCC 1118"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

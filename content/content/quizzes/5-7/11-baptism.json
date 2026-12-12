@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What words does the priest say as he pours the water?",
+      "choices": [
+        "Good morning",
+        "Happy birthday",
+        "I baptise you in the name of the Father, and of the Son, and of the Holy Spirit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Baptism is given in the name of the Trinity.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who promises to help a child grow in faith at Baptism?",
+      "choices": [
+        "A neighbour’s dog",
+        "Parents and godparents",
+        "The postman"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Godparents help parents raise the child in faith.",
+      "refs": [
+        "CCC 1255"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Baptism, the priest anoints the child with holy…",
+      "choices": [
+        "Oil",
+        "Glue",
+        "Paint"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The child is anointed with sacred chrism.",
+      "refs": [
+        "CCC 1241"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where is the font often found in church?",
+      "choices": [
+        "Near the entrance",
+        "On the roof",
+        "In the car park"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We enter God’s family through Baptism.",
+      "refs": [
+        "CCC 1213"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

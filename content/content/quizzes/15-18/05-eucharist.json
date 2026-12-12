@@ -22,6 +22,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "In John 6, many disciples leave after Jesus speaks of eating his flesh. How does Jesus respond?",
+      "choices": [
+        "He calls them back with a parable",
+        "He changes the subject to bread",
+        "He lets them go rather than softening his words",
+        "He explains it was a metaphor"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus asks the Twelve, “Will you also go away?”",
+      "refs": [
+        "John 6:66-67"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Mass makes present the one sacrifice of Calvary. It is therefore…",
+      "choices": [
+        "Only a meal",
+        "A reminder with no sacrificial meaning",
+        "The same sacrifice offered in an unbloody manner",
+        "A new sacrifice each time"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Eucharist re-presents Christ’s single sacrifice.",
+      "refs": [
+        "CCC 1366",
+        "CCC 1367"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Christ is present whole and entire under each species. So someone receiving only the Host receives…",
+      "choices": [
+        "The whole Christ, Body, Blood, soul and divinity",
+        "Only his Body",
+        "Half the grace",
+        "A symbol of his Body"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ is present whole in each part.",
+      "refs": [
+        "CCC 1374",
+        "CCC 1377"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which early martyr, writing about AD 107, called the Eucharist “the flesh of our Saviour Jesus Christ”?",
+      "choices": [
+        "St Ignatius of Antioch",
+        "St Augustine",
+        "St Thomas Aquinas",
+        "St Francis de Sales"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Ignatius’ letters show early belief in the Real Presence.",
+      "refs": [
+        "CCC 1374",
+        "John 6:55"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

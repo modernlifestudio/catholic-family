@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said peacemakers will be called…",
+      "choices": [
+        "Kings and queens",
+        "Lucky",
+        "Children of God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“Blessed are the peacemakers, for they shall be called children of God.”",
+      "refs": [
+        "Matthew 5:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Blessed” in the Beatitudes means…",
+      "choices": [
+        "Truly happy with God",
+        "Very rich",
+        "Very strong"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Beatitudes show the way to real happiness.",
+      "refs": [
+        "CCC 1716"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said those who mourn will be…",
+      "choices": [
+        "Forgotten",
+        "Laughed at",
+        "Comforted"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God comforts sad hearts.",
+      "refs": [
+        "Matthew 5:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many Beatitudes are there in Matthew’s Gospel?",
+      "choices": [
+        "Three",
+        "Twelve",
+        "Eight"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Matthew lists eight Beatitudes.",
+      "refs": [
+        "Matthew 5:3-10"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

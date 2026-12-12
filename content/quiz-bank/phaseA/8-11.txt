@@ -1,0 +1,31 @@
+01-sign-cross|When the priest blesses us at the end of Mass, what do we do?|Make the Sign of the Cross;;Clap;;Stand on one leg;;Wave|We receive the blessing of the Trinity with the sign.|Numbers 6:24-26
+01-sign-cross|What do the words of the Sign of the Cross remind us we received at Baptism?|The name of the Trinity;;Our birthday;;A new house;;A school place|We were baptised in the name of Father, Son and Holy Spirit.|Matthew 28:19; CCC 1265
+02-our-father|What is a “trespass” in the Our Father?|A wrong or sin against someone;;Walking on grass;;A kind of bread;;A prayer word for heaven|We ask forgiveness for our sins as we forgive others.|Matthew 6:12
+02-our-father|In Luke’s Gospel, what did the disciples see Jesus doing before they asked him to teach them to pray?|Praying;;Fishing;;Sleeping;;Eating|Jesus’ own prayer made them want to pray.|Luke 11:1
+03-hail-mary|Which feast on 25 March celebrates the angel’s visit to Mary?|The Annunciation;;The Assumption;;The Epiphany;;All Saints|Nine months later we celebrate Christmas.|Luke 1:26-38
+03-hail-mary|What did Mary answer the angel?|Let it be done to me according to your word;;I am too young;;Ask Joseph first;;Come back later|Mary’s yes is a model of faith.|Luke 1:38
+04-sacraments-7|Which two sacraments are called sacraments of healing?|Reconciliation and Anointing of the Sick;;Baptism and Matrimony;;Orders and Confirmation;;Eucharist and Baptism|They bring Christ’s healing to soul and body.|CCC 1421
+04-sacraments-7|Which sacraments are at the service of communion?|Holy Orders and Matrimony;;Baptism and Eucharist;;Penance and Anointing;;Confirmation and Baptism|They are directed to the salvation of others.|CCC 1534
+05-eucharist|What do we call the moment the priest says Jesus’ words over the bread and wine?|The Consecration;;The Collect;;The Dismissal;;The Penitential Act|Through Christ’s words and the Holy Spirit, bread and wine become his Body and Blood.|CCC 1376; Luke 22:19-20
+05-eucharist|What is the golden box where the Blessed Sacrament is kept called?|The tabernacle;;The font;;The ambo;;The credence|Christ is reserved there for the sick and for prayer.|CCC 1379
+06-advent|Which candle on the Advent wreath is often pink or rose?|The third;;The first;;The second;;The fourth|It is lit on Gaudete Sunday, the Sunday of joy.|GIRM 346; Philippians 4:4
+06-advent|What did the angel tell Joseph to name Mary’s son?|Jesus;;John;;Emmanuel only;;David|Jesus means “God saves”.|Matthew 1:21
+07-lent|Which day of Holy Week remembers the Last Supper?|Holy Thursday;;Palm Sunday;;Good Friday;;Holy Saturday|The Mass of the Lord’s Supper begins the Triduum.|Luke 22:14-20
+07-lent|How many days of fasting did Jesus spend in the desert?|Forty;;Seven;;Twelve;;Three|Lent’s forty days follow Jesus’ example.|Matthew 4:2
+08-easter|Who was first to see the risen Jesus in John’s Gospel?|Mary Magdalene;;Peter;;Pilate;;Nicodemus|She thought he was the gardener until he said her name.|John 20:14-16
+08-easter|How many days after Easter is the Ascension?|Forty;;Seven;;Fifty;;Three|Jesus appeared for forty days before ascending.|Acts 1:3
+09-commandments|Which commandment says “Keep holy the Sabbath day”?|The third;;The first;;The fifth;;The eighth|For Christians, Sunday is the Lord’s Day.|Exodus 20:8; CCC 2174
+09-commandments|Which commandment forbids stealing?|The seventh;;The sixth;;The second;;The tenth|We respect what belongs to others.|Exodus 20:15
+10-rosary|How many sets of mysteries does the Rosary have?|Four;;Two;;Seven;;Ten|Joyful, Luminous, Sorrowful and Glorious.|CCC 2708
+10-rosary|Which Luminous Mystery remembers Jesus’ first miracle?|The Wedding at Cana;;The Transfiguration;;The Baptism;;The Proclamation of the Kingdom|Jesus changed water into wine.|John 2:1-11
+11-baptism|What is the name for the sin all humans inherit, which Baptism washes away?|Original sin;;Venial sin;;Mortal sin;;Old sin|Baptism frees us from original sin.|CCC 1263; Romans 5:12
+11-baptism|What does Jesus tell Nicodemus is needed to enter God’s kingdom?|To be born of water and the Spirit;;To be rich;;To be a Pharisee;;To live in Jerusalem|This points to Baptism.|John 3:5
+12-reconciliation|What must we have to make a good Confession?|Sorrow for sin and a firm decision to do better;;A perfect record;;A note from home;;Nothing at all|Contrition and purpose of amendment are needed.|CCC 1451
+12-reconciliation|What is another name for the sacrament of Reconciliation?|Penance or Confession;;Matrimony;;Benediction;;Vespers|The Church uses several names for it.|CCC 1423
+13-mary|Which feast on 8 December celebrates Mary’s conception without original sin?|The Immaculate Conception;;The Annunciation;;The Visitation;;The Assumption|God preserved Mary from sin from the first moment.|CCC 491
+13-mary|In 1858 Mary appeared to Bernadette at which place?|Lourdes;;Fatima;;Knock;;Walsingham|At Lourdes she said, “I am the Immaculate Conception.”|CCC 491
+14-joseph|Which date is the Solemnity of Saint Joseph?|19 March;;1 May;;8 December;;15 August|Saint Joseph’s great feast falls in Lent.|Matthew 1:16
+14-joseph|What did Joseph do after the angel’s message in his first dream?|Took Mary as his wife;;Left Nazareth alone;;Went fishing;;Asked the king|He did as the angel commanded.|Matthew 1:24
+15-saints|What do we call the day the Church remembers a saint?|Their feast day;;Their party day;;Their holiday;;Their test day|Each saint has a feast in the calendar.|Hebrews 12:1
+15-saints|The Communion of Saints joins the Church on earth, in purgatory and in…|Heaven;;Space;;Rome only;;History books|All members of Christ are united.|CCC 954
+16-mass-parts|What is the reading from the Psalms sung between the readings called?|The Responsorial Psalm;;The Creed;;The Gloria;;The Collect|The people answer with a repeated response.|GIRM 62; Psalm 95:1

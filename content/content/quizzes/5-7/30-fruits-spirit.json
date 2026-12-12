@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many fruits of the Spirit does the Church list?",
+      "choices": [
+        "Seven",
+        "Three",
+        "Twelve"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church lists twelve fruits.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In which letter does Saint Paul name love, joy and peace as fruits of the Spirit?",
+      "choices": [
+        "Genesis",
+        "Jonah",
+        "Galatians"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Paul lists them in Galatians 5.",
+      "refs": [
+        "Galatians 5:22-23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Self-control helps us when we feel like…",
+      "choices": [
+        "Grabbing or shouting",
+        "Sharing",
+        "Smiling"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Self-control is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being faithful means we…",
+      "choices": [
+        "Forget our friends",
+        "Give up quickly",
+        "Keep our promises"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Faithfulness is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

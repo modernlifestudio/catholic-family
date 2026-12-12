@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Whose prayer do we say most on the Rosary?",
+      "choices": [
+        "A song about cars",
+        "Happy birthday",
+        "The Hail Mary"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray many Hail Marys on the beads.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is at the end of a Rosary?",
+      "choices": [
+        "A bell",
+        "A cross",
+        "A spoon"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Rosary begins with the cross.",
+      "refs": [
+        "Galatians 6:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we pray the Rosary, who do we pray with?",
+      "choices": [
+        "A clown",
+        "Mary",
+        "A dinosaur"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary helps us think about Jesus.",
+      "refs": [
+        "Luke 1:28",
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We can pray the Rosary with our…",
+      "choices": [
+        "Family",
+        "Toy box",
+        "Shoes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Families can pray the Rosary together.",
+      "refs": [
+        "Matthew 18:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

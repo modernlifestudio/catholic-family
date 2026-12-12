@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which candle on the Advent wreath is often pink or rose?",
+      "choices": [
+        "The fourth",
+        "The third",
+        "The first",
+        "The second"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is lit on Gaudete Sunday, the Sunday of joy.",
+      "refs": [
+        "GIRM 346",
+        "Philippians 4:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did the angel tell Joseph to name Mary’s son?",
+      "choices": [
+        "Emmanuel only",
+        "David",
+        "Jesus",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus means “God saves”.",
+      "refs": [
+        "Matthew 1:21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

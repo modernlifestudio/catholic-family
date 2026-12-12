@@ -22,6 +22,72 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "In Genesis 1, what does God do on each day after creating?",
+      "choices": [
+        "He destroys it",
+        "He sees that it is good",
+        "He rests",
+        "He sleeps"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Creation reflects the goodness of God.",
+      "refs": [
+        "Genesis 1:31",
+        "CCC 283"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which saint is patron of ecology?",
+      "choices": [
+        "Thomas More",
+        "Patrick",
+        "Joan of Arc",
+        "Francis of Assisi"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Francis praised God through all creatures.",
+      "refs": [
+        "Psalm 148:7-10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Psalm 19 says “The heavens are telling the…”",
+      "choices": [
+        "Glory of God",
+        "Weather forecast",
+        "Time of day",
+        "Names of stars"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Creation points to the Creator.",
+      "refs": [
+        "Psalm 19:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is wasting food a moral issue?",
+      "choices": [
+        "Only because of cost",
+        "Because it is untidy",
+        "Creation’s goods are meant for all, especially the hungry",
+        "It is never a moral issue"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The goods of creation have a universal destination.",
+      "refs": [
+        "CCC 2415",
+        "Matthew 25:35"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

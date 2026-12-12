@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "At Pentecost, the Holy Spirit came like a strong…",
+      "choices": [
+        "Lorry",
+        "Elephant",
+        "Wind"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "There was a sound like a strong wind.",
+      "refs": [
+        "Acts 2:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Holy Spirit helps us to…",
+      "choices": [
+        "Tell fibs",
+        "Love and be good",
+        "Be grumpy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit fills us with God’s love.",
+      "refs": [
+        "Romans 5:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Holy Spirit is God. Yes or no?",
+      "choices": [
+        "Yes",
+        "No",
+        "Sometimes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Father, Son and Holy Spirit: one God.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Can we ask the Holy Spirit to help us?",
+      "choices": [
+        "Yes, any time",
+        "No, never",
+        "Only on birthdays"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We can say, “Come, Holy Spirit.”",
+      "refs": [
+        "Luke 11:13"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

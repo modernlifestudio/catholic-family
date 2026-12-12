@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What is the name for the sin all humans inherit, which Baptism washes away?",
+      "choices": [
+        "Mortal sin",
+        "Old sin",
+        "Original sin",
+        "Venial sin"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Baptism frees us from original sin.",
+      "refs": [
+        "CCC 1263",
+        "Romans 5:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does Jesus tell Nicodemus is needed to enter God’s kingdom?",
+      "choices": [
+        "To be a Pharisee",
+        "To live in Jerusalem",
+        "To be born of water and the Spirit",
+        "To be rich"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This points to Baptism.",
+      "refs": [
+        "John 3:5"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

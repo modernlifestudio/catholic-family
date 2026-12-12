@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is the big table in church called?",
+      "choices": [
+        "The altar",
+        "The sofa",
+        "The desk"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Mass is offered on the altar.",
+      "refs": [
+        "Hebrews 13:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What burns near the tabernacle to show Jesus is there?",
+      "choices": [
+        "A bonfire",
+        "A red lamp",
+        "A torch"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The sanctuary lamp is a sign that Jesus is present.",
+      "refs": [
+        "CCC 1379"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where does the priest read the Gospel from?",
+      "choices": [
+        "The car",
+        "A special stand called the ambo",
+        "The roof"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God’s word is read from the ambo.",
+      "refs": [
+        "Nehemiah 8:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we do when we pass the tabernacle?",
+      "choices": [
+        "Shout",
+        "Bow or genuflect",
+        "Run"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We show love and respect to Jesus.",
+      "refs": [
+        "Philippians 2:10"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

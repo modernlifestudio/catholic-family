@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Saint Joseph was married to…",
+      "choices": [
+        "Martha",
+        "Esther",
+        "Mary"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph was Mary’s husband.",
+      "refs": [
+        "Matthew 1:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who told Joseph in a dream to look after Mary?",
+      "choices": [
+        "An angel",
+        "A lion",
+        "A fish"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "An angel spoke to Joseph in a dream.",
+      "refs": [
+        "Matthew 1:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph kept baby Jesus…",
+      "choices": [
+        "Cold",
+        "Lost",
+        "Safe"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph took good care of Jesus.",
+      "refs": [
+        "Matthew 2:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did Joseph use to make things?",
+      "choices": [
+        "Jelly",
+        "Clouds",
+        "Wood and tools"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph was a carpenter.",
+      "refs": [
+        "Matthew 13:55"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

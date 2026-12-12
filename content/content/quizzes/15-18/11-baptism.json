@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Romans 6 says that in Baptism we are…",
+      "choices": [
+        "Freed from all suffering",
+        "Buried with Christ and raised to new life",
+        "Promoted to adulthood",
+        "Simply named"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Baptism unites us to Christ’s death and resurrection.",
+      "refs": [
+        "Romans 6:3-4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the Church baptise infants?",
+      "choices": [
+        "It is a cultural custom only",
+        "To register them civilly",
+        "Grace is a free gift not earned by understanding",
+        "Babies can already profess faith"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Infant Baptism shows the gratuity of grace.",
+      "refs": [
+        "CCC 1250"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In an emergency, who may validly baptise?",
+      "choices": [
+        "Only a bishop",
+        "Only a priest",
+        "Nobody",
+        "Anyone with the intention to do what the Church does, using water and the Trinitarian formula"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Church allows anyone in necessity.",
+      "refs": [
+        "Acts 8:36-38"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is “baptism of desire”?",
+      "choices": [
+        "A second Baptism",
+        "A rite for adults only",
+        "Salvation for those who die wanting Baptism but unable to receive it",
+        "Baptising yourself"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God is not bound by the sacraments though we are.",
+      "refs": [
+        "CCC 1258",
+        "CCC 1260"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

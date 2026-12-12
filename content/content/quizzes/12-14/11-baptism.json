@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What three things does Baptism do, according to the Church?",
+      "choices": [
+        "Frees from sin, makes us children of God, and joins us to the Church",
+        "Makes us adults, rich and famous",
+        "Gives us a name only",
+        "Nothing permanent"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Baptism is the basis of the whole Christian life.",
+      "refs": [
+        "CCC 1213",
+        "CCC 1265"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the oil used after the water in infant Baptism called?",
+      "choices": [
+        "Oil of catechumens only",
+        "Lamp oil",
+        "Sacred chrism",
+        "Olive oil from the kitchen"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Chrism signifies the gift of the Spirit.",
+      "refs": [
+        "CCC 1241"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which name does Paul give to Baptism in Titus 3:5?",
+      "choices": [
+        "The cleaning ceremony",
+        "The family party",
+        "The naming rite",
+        "The washing of regeneration and renewal by the Holy Spirit"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Baptism gives new birth.",
+      "refs": [
+        "Titus 3:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is a white garment given at Baptism?",
+      "choices": [
+        "The baptised have “put on Christ”",
+        "To keep warm",
+        "It is a fashion",
+        "It is a sign of royalty"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "White signifies new life in Christ.",
+      "refs": [
+        "Galatians 3:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

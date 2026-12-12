@@ -21,6 +21,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "In John 6 Jesus says, “Whoever eats my flesh and drinks my blood has…”",
+      "choices": [
+        "A full stomach",
+        "Eternal life",
+        "Good luck",
+        "Strong muscles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Bread of Life discourse points to the Eucharist.",
+      "refs": [
+        "John 6:54"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which miracle in John 6 comes just before the Bread of Life discourse?",
+      "choices": [
+        "The healing of the blind man",
+        "The feeding of the five thousand",
+        "The wedding at Cana",
+        "The raising of Lazarus"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The sign prepares for the teaching.",
+      "refs": [
+        "John 6:1-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the sanctuary lamp kept burning by the tabernacle?",
+      "choices": [
+        "To light the church at night",
+        "For decoration",
+        "To mark the exit",
+        "To show Christ is present in the reserved Sacrament"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The lamp honours the Real Presence.",
+      "refs": [
+        "CCC 1379",
+        "CCC 1378"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How long before Communion do Latin Catholics fast from food (not water or medicine)?",
+      "choices": [
+        "Twelve hours",
+        "All day",
+        "No time at all",
+        "One hour"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Eucharistic fast prepares the body and heart.",
+      "refs": [
+        "CCC 1387"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

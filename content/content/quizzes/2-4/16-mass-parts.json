@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "At Mass, where do we sit or kneel?",
+      "choices": [
+        "In the car park",
+        "In the pews",
+        "On the roof"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We join God’s family in the pews.",
+      "refs": [
+        "Psalm 95:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Mass we sing to…",
+      "choices": [
+        "The fridge",
+        "God",
+        "The traffic"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We sing praise to God at Mass.",
+      "refs": [
+        "Psalm 100:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the end of Mass the priest gives us a…",
+      "choices": [
+        "Lollipop",
+        "Blessing",
+        "Sticker chart"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The priest blesses us before we go home.",
+      "refs": [
+        "Numbers 6:24"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we give each other at Mass?",
+      "choices": [
+        "A tickle",
+        "A sign of peace",
+        "A push"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We wish each other God’s peace.",
+      "refs": [
+        "John 14:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

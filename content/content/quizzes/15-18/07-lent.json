@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "What three practices does Jesus name in Matthew 6 that shape Lent?",
+      "choices": [
+        "Almsgiving, prayer and fasting",
+        "Pilgrimage, study and silence",
+        "Singing, feasting and travel",
+        "Confession, Mass and Rosary only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The pillars come from the Sermon on the Mount.",
+      "refs": [
+        "Matthew 6:2-18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Fasting in Catholic tradition aims chiefly at…",
+      "choices": [
+        "Freedom for God and love of neighbour",
+        "Weight loss",
+        "Earning salvation by effort",
+        "Showing others our discipline"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Penance turns the heart and frees it for charity.",
+      "refs": [
+        "CCC 1434",
+        "Isaiah 58:6-7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which days are days of both fasting and abstinence for Latin Catholics?",
+      "choices": [
+        "Christmas Eve and New Year",
+        "Ash Wednesday and Good Friday",
+        "Every Sunday in Lent",
+        "Holy Thursday and Easter Sunday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "These two days carry the stricter discipline.",
+      "refs": [
+        "CCC 1438"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the early Church, Lent was the final preparation for whom?",
+      "choices": [
+        "Catechumens preparing for Baptism at Easter",
+        "Priests before ordination",
+        "Kings before coronation",
+        "Monks before vows"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Lent grew around the preparation of the elect.",
+      "refs": [
+        "CCC 1438",
+        "Romans 6:3-4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

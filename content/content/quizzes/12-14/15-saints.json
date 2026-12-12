@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What does the word “saint” mean?",
+      "choices": [
+        "Angel",
+        "Holy one",
+        "Famous person",
+        "Old person"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Paul calls all believers “saints”, called to holiness.",
+      "refs": [
+        "Romans 1:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who are the first saints the Church honoured publicly?",
+      "choices": [
+        "The monks",
+        "The martyrs",
+        "The popes",
+        "The kings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The early Church gathered at martyrs’ tombs.",
+      "refs": [
+        "Revelation 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is a relic?",
+      "choices": [
+        "An old Bible",
+        "A church bell",
+        "A physical remain of a saint or an object linked to them",
+        "A broken statue"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Relics are venerated, not worshipped.",
+      "refs": [
+        "Acts 19:11-12",
+        "CCC 1674"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which teenage saint, beatified in 2020, loved computers and the Eucharist?",
+      "choices": [
+        "St Aloysius Gonzaga",
+        "St Dominic Savio",
+        "St Joan of Arc",
+        "Blessed Carlo Acutis"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Carlo built a website on Eucharistic miracles.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

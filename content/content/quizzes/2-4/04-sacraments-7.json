@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which sacrament uses water?",
+      "choices": [
+        "Holy Orders",
+        "Baptism",
+        "Matrimony"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At Baptism water is poured and we join God’s family.",
+      "refs": [
+        "John 3:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In which sacrament do we receive Jesus at Mass?",
+      "choices": [
+        "Baptism",
+        "Holy Communion",
+        "Confirmation"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "In Holy Communion Jesus comes to us.",
+      "refs": [
+        "John 6:51"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Sacraments are gifts from…",
+      "choices": [
+        "Jesus",
+        "The shops",
+        "Birthday parties"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave the Church the sacraments.",
+      "refs": [
+        "CCC 1210"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In which sacrament do we say sorry to God?",
+      "choices": [
+        "Confirmation",
+        "Confession",
+        "Marriage"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "In Confession God forgives us.",
+      "refs": [
+        "1 John 1:9"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

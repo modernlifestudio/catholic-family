@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The Creed says Jesus suffered under which Roman governor?",
+      "choices": [
+        "Pontius Pilate",
+        "King Herod",
+        "Caesar Augustus"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Pilate handed Jesus over to be crucified.",
+      "refs": [
+        "John 19:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where does the Creed say Jesus is now seated?",
+      "choices": [
+        "On a throne in Rome",
+        "In a boat",
+        "At the right hand of the Father"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus ascended and reigns in heaven.",
+      "refs": [
+        "Mark 16:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Creed says Jesus will come again to judge the living and the…",
+      "choices": [
+        "Angels only",
+        "Dead",
+        "Animals"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus will come again in glory.",
+      "refs": [
+        "Acts 10:42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The word “Creed” comes from the Latin “credo”, which means…",
+      "choices": [
+        "I eat",
+        "I believe",
+        "I sing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Creed is our statement of faith.",
+      "refs": [
+        "CCC 194"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

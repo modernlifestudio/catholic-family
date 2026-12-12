@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "The Holy Spirit helps us to share our…",
+      "choices": [
+        "Fibs",
+        "Joy",
+        "Bad temper"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joy is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Waiting nicely without fussing is called…",
+      "choices": [
+        "Patience",
+        "Pushing",
+        "Pouting"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Patience is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being calm and making friends again is…",
+      "choices": [
+        "Fighting",
+        "Shouting",
+        "Peace"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Peace is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Being gentle with a baby or a pet shows…",
+      "choices": [
+        "Roughness",
+        "Rudeness",
+        "Gentleness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gentleness is a fruit of the Spirit.",
+      "refs": [
+        "Galatians 5:23"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "How many sets of mysteries does the Rosary have?",
+      "choices": [
+        "Four",
+        "Two",
+        "Seven",
+        "Ten"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Joyful, Luminous, Sorrowful and Glorious.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Luminous Mystery remembers Jesus’ first miracle?",
+      "choices": [
+        "The Wedding at Cana",
+        "The Transfiguration",
+        "The Baptism",
+        "The Proclamation of the Kingdom"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus changed water into wine.",
+      "refs": [
+        "John 2:1-11"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

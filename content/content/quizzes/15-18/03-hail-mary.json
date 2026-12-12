@@ -22,6 +22,74 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which two Gospel greetings form the first half of the Hail Mary?",
+      "choices": [
+        "Gabriel’s greeting and Elizabeth’s blessing",
+        "Simeon’s and Anna’s words",
+        "Peter’s and John’s sermons",
+        "The Magnificat and Benedictus"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The prayer is built from Luke 1:28 and 1:42.",
+      "refs": [
+        "Luke 1:28",
+        "Luke 1:42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which council’s teaching on Mary as Theotokos stands behind “Holy Mary, Mother of God”?",
+      "choices": [
+        "Trent (1545)",
+        "Vatican I (1870)",
+        "Ephesus (431)",
+        "Nicaea (325)"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Ephesus affirmed Mary is truly Mother of God because Jesus is one divine Person.",
+      "refs": [
+        "CCC 466",
+        "CCC 495"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is calling Mary “Mother of God” really a statement about Christ?",
+      "choices": [
+        "It is a poetic title only",
+        "Her Son is one divine Person, truly God and man",
+        "It means Mary existed before God",
+        "It makes Mary divine"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Marian doctrine protects the truth about Jesus.",
+      "refs": [
+        "CCC 495",
+        "Luke 1:43"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Asking Mary to “pray for us sinners” fits which wider Catholic truth?",
+      "choices": [
+        "Private revelation being binding",
+        "The communion of saints",
+        "Reincarnation",
+        "Purgatory replacing prayer"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Members of Christ’s Body pray for one another.",
+      "refs": [
+        "CCC 956",
+        "James 5:16"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

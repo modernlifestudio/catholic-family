@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Someone is cold. What can we give?",
+      "choices": [
+        "A warm coat",
+        "An ice lolly",
+        "A splash"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus asks us to clothe people.",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Someone is thirsty. What can we do?",
+      "choices": [
+        "Give them a drink",
+        "Hide the cups",
+        "Laugh"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Giving a drink is loving Jesus.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we help others, who are we helping too?",
+      "choices": [
+        "Nobody",
+        "Jesus",
+        "A robot"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “You did it for me.”",
+      "refs": [
+        "Matthew 25:40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Granny is poorly. What can we make for her?",
+      "choices": [
+        "A get-well card",
+        "A mess",
+        "A loud noise"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Visiting and caring for sick people pleases God.",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

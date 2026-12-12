@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which holy day remembers Jesus going up to heaven?",
+      "choices": [
+        "The Ascension",
+        "All Souls",
+        "Epiphany"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Forty days after Easter Jesus ascended.",
+      "refs": [
+        "Acts 1:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On 8 December we celebrate Mary’s…",
+      "choices": [
+        "Birthday",
+        "Wedding",
+        "Immaculate Conception"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God kept Mary free from sin.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Epiphany remembers which visitors to Jesus?",
+      "choices": [
+        "The fishermen",
+        "The Wise Men",
+        "The shepherds"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Magi followed the star.",
+      "refs": [
+        "Matthew 2:1-11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do Catholics go to Mass on holy days of obligation?",
+      "choices": [
+        "Because school is closed",
+        "To worship God on great feasts together",
+        "To get a prize"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church asks us to celebrate the great feasts.",
+      "refs": [
+        "CCC 2042"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

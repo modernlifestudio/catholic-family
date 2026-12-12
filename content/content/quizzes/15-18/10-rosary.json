@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "In 2002 St John Paul II added which set of mysteries?",
+      "choices": [
+        "The Luminous Mysteries",
+        "The Glorious Mysteries",
+        "The Joyful Mysteries",
+        "The Sorrowful Mysteries"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Rosarium Virginis Mariae proposed the Mysteries of Light.",
+      "refs": [
+        "CCC 2708"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the Rosary’s main focus, despite its many Hail Marys?",
+      "choices": [
+        "Private revelations",
+        "Contemplating Christ with Mary",
+        "Counting prayers",
+        "Earning indulgences only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is a Christ-centred meditation.",
+      "refs": [
+        "CCC 2708",
+        "CCC 971"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Repetition in the Rosary is compared to…",
+      "choices": [
+        "The repeated words of love between people who love each other",
+        "Mindless chanting",
+        "A punishment",
+        "A magic formula"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Repetition can deepen attention and love.",
+      "refs": [
+        "Matthew 6:7",
+        "CCC 2708"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Luminous Mystery shows Jesus’ public revelation of his glory before three apostles?",
+      "choices": [
+        "The Wedding at Cana",
+        "The Baptism",
+        "The Institution of the Eucharist",
+        "The Transfiguration"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "On the mountain Peter, James and John saw his glory.",
+      "refs": [
+        "Mark 9:2"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

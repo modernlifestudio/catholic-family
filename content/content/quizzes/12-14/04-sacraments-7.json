@@ -50,6 +50,71 @@
           "Service of communion"
         ]
       ]
+    },
+    {
+      "prompt": "Which three sacraments are the sacraments of Christian initiation?",
+      "choices": [
+        "Baptism, Confirmation and Eucharist",
+        "Penance, Anointing and Orders",
+        "Matrimony, Baptism and Penance",
+        "Orders, Eucharist and Anointing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They lay the foundations of Christian life.",
+      "refs": [
+        "CCC 1212"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who acts in every sacrament through the minister?",
+      "choices": [
+        "The congregation",
+        "The Pope personally",
+        "Christ himself",
+        "Only the priest’s own power"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "It is Christ who baptises, forgives, consecrates.",
+      "refs": [
+        "CCC 1128"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sacrament can a person receive many times for healing?",
+      "choices": [
+        "Reconciliation",
+        "Baptism",
+        "Confirmation",
+        "Holy Orders"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Confession can be received often.",
+      "refs": [
+        "CCC 1421",
+        "CCC 1458"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we call the visible part of a sacrament, like water or oil?",
+      "choices": [
+        "Costume",
+        "Furniture",
+        "Matter",
+        "Decoration"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sacraments have matter and form (words).",
+      "refs": [
+        "CCC 1084"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

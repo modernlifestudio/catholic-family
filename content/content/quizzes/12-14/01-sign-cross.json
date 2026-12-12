@@ -22,6 +22,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Jesus gave the command to baptise “in the name of the Father and of the Son and of the Holy Spirit” just before which event?",
+      "choices": [
+        "His Baptism",
+        "The Last Supper",
+        "The Transfiguration",
+        "His Ascension"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Great Commission closes Matthew’s Gospel.",
+      "refs": [
+        "Matthew 28:16-20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which hand is traditionally used to make the Sign of the Cross in the Latin Church?",
+      "choices": [
+        "Either hand, right to left",
+        "The right hand, from forehead to chest, then left to right shoulder",
+        "The left hand only",
+        "Both hands together"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Western Catholics cross from the left shoulder to the right.",
+      "refs": [
+        "CCC 2157"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does blessing ourselves at the start of the day express?",
+      "choices": [
+        "Dedicating the day to God’s glory",
+        "Luck for exams",
+        "A habit with no meaning",
+        "Asking to skip work"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Christian begins the day in the name of the Trinity.",
+      "refs": [
+        "CCC 2157"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do Catholics make a small cross on forehead, lips and heart before the Gospel?",
+      "choices": [
+        "To wake up",
+        "Because the priest forgot",
+        "It replaces the Creed",
+        "Asking that God’s word be in our mind, on our lips and in our heart"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It is a prayer to receive and proclaim the Gospel.",
+      "refs": [
+        "Luke 8:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

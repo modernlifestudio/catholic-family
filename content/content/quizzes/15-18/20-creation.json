@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Genesis says humanity is made in God’s image. What does that ground?",
+      "choices": [
+        "That animals are worthless",
+        "The dignity of every human person",
+        "A right to dominate others",
+        "That God has a body"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Every person has dignity from God.",
+      "refs": [
+        "Genesis 1:27",
+        "CCC 1700"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Laudato Si’ (2015) was written by which pope on care for our common home?",
+      "choices": [
+        "Benedict XVI",
+        "John Paul II",
+        "Paul VI",
+        "Francis"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It applies Catholic teaching to ecology.",
+      "refs": [
+        "Genesis 2:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church teaches that faith and science…",
+      "choices": [
+        "Must be kept unaware of each other",
+        "Are the same thing",
+        "Cannot truly contradict each other, since the same God is the source of both",
+        "Are enemies"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Truth cannot contradict truth.",
+      "refs": [
+        "CCC 159"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does “creation ex nihilo” mean?",
+      "choices": [
+        "The world created itself",
+        "Creation is eternal",
+        "God created from nothing",
+        "God shaped existing matter only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God needs nothing pre-existing to create.",
+      "refs": [
+        "2 Maccabees 7:28"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

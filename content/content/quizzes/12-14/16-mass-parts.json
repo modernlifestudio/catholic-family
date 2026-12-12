@@ -22,6 +22,73 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What do we call the opening prayer the priest says, gathering everyone’s prayers into one?",
+      "choices": [
+        "The Creed",
+        "The Doxology",
+        "The Dismissal",
+        "The Collect"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Collect “collects” the prayers of the people.",
+      "refs": [
+        "GIRM 53",
+        "GIRM 55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do we stand for the Gospel?",
+      "choices": [
+        "For the collection",
+        "To show special honour to Christ speaking to us",
+        "To stretch",
+        "Because the homily is next"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Gospel is the high point of the Liturgy of the Word.",
+      "refs": [
+        "GIRM 134",
+        "Luke 4:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The word “Mass” comes from the Latin words at the dismissal. What does that tell us?",
+      "choices": [
+        "Only clergy are sent",
+        "We are sent out on mission",
+        "Mass is a crowd",
+        "The service is long"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Ite, missa est” sends the faithful to live what they celebrated.",
+      "refs": [
+        "GIRM 90"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "During the Prayer of the Faithful, who do we pray for?",
+      "choices": [
+        "Only the priest",
+        "Sports teams",
+        "The Church, the world, those in need and the local community",
+        "Only ourselves"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The people exercise their baptismal priesthood in these intercessions.",
+      "refs": [
+        "GIRM 69",
+        "1 Timothy 2:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

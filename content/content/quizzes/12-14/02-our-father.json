@@ -22,6 +22,73 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "In which Gospel does the Our Father appear within the Sermon on the Mount?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "John",
+        "Acts"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Luke has a shorter form after a disciple asks Jesus to teach them.",
+      "refs": [
+        "Matthew 6:9-13",
+        "Luke 11:1-4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus called God “Abba”. What does that word show?",
+      "choices": [
+        "A name for angels",
+        "Close, trusting love of a child for a father",
+        "Fear of a distant ruler",
+        "A formal legal title"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus invites us into his own relationship with the Father.",
+      "refs": [
+        "Mark 14:36",
+        "Romans 8:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The first three petitions of the Our Father focus on…",
+      "choices": [
+        "Our enemies",
+        "The weather",
+        "God: his name, his kingdom, his will",
+        "Our food and debts"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The prayer first turns us toward God.",
+      "refs": [
+        "CCC 2803"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Forgive us our trespasses as we forgive those who trespass against us” links God’s mercy with…",
+      "choices": [
+        "Our good marks",
+        "How often we go to church",
+        "Nothing we do",
+        "Our willingness to forgive others"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus warns that an unforgiving heart closes itself to mercy.",
+      "refs": [
+        "Matthew 6:14-15",
+        "CCC 2840"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

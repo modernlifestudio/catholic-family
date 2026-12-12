@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus taught the Beatitudes on a…",
+      "choices": [
+        "Mountain",
+        "Boat at night",
+        "Bus"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus sat on a mountain and taught.",
+      "refs": [
+        "Matthew 5:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said happy are the people who are…",
+      "choices": [
+        "Bossy",
+        "Sulky",
+        "Gentle"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“Blessed are the meek.”",
+      "refs": [
+        "Matthew 5:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said happy are people who are kind and forgive. They are…",
+      "choices": [
+        "Sleepy",
+        "Merciful",
+        "Muddy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Blessed are the merciful.”",
+      "refs": [
+        "Matthew 5:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said the pure in heart will see…",
+      "choices": [
+        "A rainbow only",
+        "A circus",
+        "God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Clean, loving hearts will see God.",
+      "refs": [
+        "Matthew 5:8"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

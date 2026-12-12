@@ -22,6 +22,73 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "The Our Father has an address and how many petitions?",
+      "choices": [
+        "Three",
+        "Ten",
+        "Twelve",
+        "Seven"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Three petitions concern God’s glory, four our needs.",
+      "refs": [
+        "CCC 2803",
+        "Matthew 6:9-13"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does praying “thy will be done” ask of the one praying?",
+      "choices": [
+        "Nothing personal",
+        "Uniting our will to the Father’s, as Jesus did in Gethsemane",
+        "Passive resignation to fate",
+        "That God follows our plans"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ own “not my will” is the pattern.",
+      "refs": [
+        "Luke 22:42",
+        "CCC 2824"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The doxology “For the kingdom, the power and the glory” is added at Mass. Where does it come from?",
+      "choices": [
+        "The Gospel of Luke",
+        "An early Church text (the Didache) and liturgical use",
+        "Martin Luther invented it",
+        "The Council of Trent"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "It is an ancient liturgical addition, used by the Church after the embolism.",
+      "refs": [
+        "CCC 2760"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Lead us not into temptation” asks God to…",
+      "choices": [
+        "Remove all difficulty from life",
+        "Not let us yield to temptation and give us strength",
+        "Stop testing our patience",
+        "Tempt us less than others"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God tempts no one; we ask not to enter into temptation.",
+      "refs": [
+        "James 1:13",
+        "CCC 2846"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

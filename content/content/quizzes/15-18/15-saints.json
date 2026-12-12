@@ -21,6 +21,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Hebrews 12 pictures the saints as…",
+      "choices": [
+        "Distant statues",
+        "Spirits to be feared",
+        "A great cloud of witnesses",
+        "A closed club"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They cheer us on in the race of faith.",
+      "refs": [
+        "Hebrews 12:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the difference between veneration (dulia) and worship (latria)?",
+      "choices": [
+        "Saints receive worship",
+        "Only Mary is worshipped",
+        "Worship belongs to God alone; saints are honoured",
+        "There is none"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church never worships saints.",
+      "refs": [
+        "CCC 971",
+        "CCC 2111"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Canonisation means the Church…",
+      "choices": [
+        "Rewards fame",
+        "Declares a person is in heaven and proposes them as a model",
+        "Makes someone holy",
+        "Grants a person power"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church recognises holiness; God gives it.",
+      "refs": [
+        "CCC 828"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why are martyrs given special honour?",
+      "choices": [
+        "They wrote theology",
+        "They bear the supreme witness of faith to death",
+        "They were famous",
+        "They were all clergy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Martyrdom is the highest witness.",
+      "refs": [
+        "CCC 2473",
+        "Revelation 7:14"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

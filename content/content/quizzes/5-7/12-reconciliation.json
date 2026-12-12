@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What do we tell the priest in Confession?",
+      "choices": [
+        "Our sins",
+        "Our favourite food",
+        "Jokes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We tell our sins and God forgives us.",
+      "refs": [
+        "1 John 1:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the priest say that takes away our sins?",
+      "choices": [
+        "Well done",
+        "The words of absolution",
+        "Goodnight"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Through the priest, God forgives us.",
+      "refs": [
+        "John 20:23",
+        "CCC 1451"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Before Confession we think about what we did wrong. This is called…",
+      "choices": [
+        "An examination of conscience",
+        "A spelling test",
+        "A race"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We look honestly at our heart with God.",
+      "refs": [
+        "Psalm 139:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Is what we say in Confession kept secret?",
+      "choices": [
+        "Yes, always",
+        "No",
+        "Only sometimes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The priest may never tell anyone.",
+      "refs": [
+        "CCC 1467"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

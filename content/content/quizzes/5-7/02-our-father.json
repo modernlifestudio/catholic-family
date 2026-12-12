@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What does “hallowed be thy name” ask?",
+      "choices": [
+        "That God’s name is kept holy",
+        "That we go on holiday",
+        "That God changes his name"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We ask that everyone treats God’s name as holy.",
+      "refs": [
+        "Matthew 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Our Father we pray “thy kingdom…”",
+      "choices": [
+        "Stop",
+        "Come",
+        "Go"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We ask for God’s loving kingdom to grow.",
+      "refs": [
+        "Matthew 6:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Our Father, who do we promise to forgive?",
+      "choices": [
+        "People who hurt us",
+        "Only our pets",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We ask God to forgive us as we forgive others.",
+      "refs": [
+        "Matthew 6:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why do we say “Our” Father and not “My” Father?",
+      "choices": [
+        "God is Father of all of us together",
+        "It is shorter",
+        "It rhymes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We pray as one family of God’s children.",
+      "refs": [
+        "Matthew 6:9",
+        "CCC 2803"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

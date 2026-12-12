@@ -322,7 +322,7 @@ function main() {
           ...(question.refs ? { refs: question.refs } : {}),
           ...(question.pairs ? { pairs: question.pairs } : {}),
           ...(question.order ? { order: question.order } : {}),
-          ...(question.wave3 ? { wave3: true } : {}), ...(question.wave4 ? { wave4: true } : {}),
+          ...(question.wave3 ? { wave3: true } : {}), ...(question.wave4 ? { wave4: true } : {}), ...(question.phaseA ? { phaseA: true } : {}),
         })),
         schemaVersion: data.schema_version ?? 1,
         puzzle: data.puzzle

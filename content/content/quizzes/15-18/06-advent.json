@@ -22,6 +22,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Which two comings of Christ does Advent hold together?",
+      "choices": [
+        "Pentecost and Ascension",
+        "His birth at Bethlehem and his return in glory",
+        "His Baptism and Transfiguration",
+        "Palm Sunday and Easter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Advent looks back and forward.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Gaudete Sunday takes its name from Paul’s words “Rejoice in the Lord always”. Which letter?",
+      "choices": [
+        "Hebrews",
+        "Galatians",
+        "Philippians",
+        "Romans"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The entrance antiphon draws on Philippians 4:4.",
+      "refs": [
+        "Philippians 4:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The “O Antiphons” of 17–23 December address Christ with which kind of titles?",
+      "choices": [
+        "Titles of the apostles",
+        "Names of the popes",
+        "The beatitudes",
+        "Old Testament titles such as Wisdom, Key of David and Emmanuel"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Each antiphon uses a messianic title from the prophets.",
+      "refs": [
+        "Isaiah 11:1",
+        "Isaiah 22:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does Advent call for watchfulness rather than only nostalgia?",
+      "choices": [
+        "It is a season of fasting only",
+        "Because Easter is near",
+        "Christ will come again and we must be ready",
+        "Christmas shopping is hard"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus tells us to stay awake.",
+      "refs": [
+        "Mark 13:33-37"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

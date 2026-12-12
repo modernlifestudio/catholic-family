@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus said the greatest commandment is to love…",
+      "choices": [
+        "God with all your heart",
+        "Your toys most",
+        "Only yourself"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus taught the great commandment of love.",
+      "refs": [
+        "Matthew 22:37"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said the second great commandment is to love…",
+      "choices": [
+        "Your neighbour as yourself",
+        "Only your friends",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We love others as we love ourselves.",
+      "refs": [
+        "Matthew 22:39"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The commandments are written in which part of the Bible?",
+      "choices": [
+        "The Old Testament",
+        "A comic",
+        "A cookery book"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Ten Commandments are in the books of Exodus and Deuteronomy.",
+      "refs": [
+        "Exodus 20:1-17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why did God give us commandments?",
+      "choices": [
+        "To make us sad",
+        "For no reason",
+        "Because he loves us and wants us to be free and happy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s laws show us how to love.",
+      "refs": [
+        "John 14:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What is a “trespass” in the Our Father?",
+      "choices": [
+        "Walking on grass",
+        "A kind of bread",
+        "A prayer word for heaven",
+        "A wrong or sin against someone"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We ask forgiveness for our sins as we forgive others.",
+      "refs": [
+        "Matthew 6:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Luke’s Gospel, what did the disciples see Jesus doing before they asked him to teach them to pray?",
+      "choices": [
+        "Sleeping",
+        "Eating",
+        "Praying",
+        "Fishing"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ own prayer made them want to pray.",
+      "refs": [
+        "Luke 11:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

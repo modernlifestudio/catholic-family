@@ -21,6 +21,71 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "In Year B, which Gospel is read on most Sundays in Ordinary Time, with a long section from John 6 in summer?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "Acts",
+        "Mark"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mark is short, so John 6 fills several Sundays.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the Church mean by calling the liturgical year a “year of grace”?",
+      "choices": [
+        "It is a school timetable",
+        "Christ’s mysteries are made present so we can share in them",
+        "It is a calendar of holidays",
+        "It counts the Pope’s years"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church unfolds the whole mystery of Christ through the year.",
+      "refs": [
+        "CCC 1163",
+        "CCC 1168"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the date of Easter change each year?",
+      "choices": [
+        "The Pope picks it",
+        "It depends on Christmas",
+        "It is always 1 April",
+        "It follows the first Sunday after the first full moon after the spring equinox"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Nicaea’s rule ties Easter to the Passover season.",
+      "refs": [
+        "CCC 1170"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the last Sunday of the liturgical year?",
+      "choices": [
+        "Christ the King",
+        "Pentecost",
+        "Trinity Sunday",
+        "The Epiphany"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The year ends by confessing Christ as King of all.",
+      "refs": [
+        "Revelation 1:5"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

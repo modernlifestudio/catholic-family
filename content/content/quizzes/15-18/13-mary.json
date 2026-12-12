@@ -22,6 +22,72 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Lumen Gentium chapter 8 treats Mary within which mystery?",
+      "choices": [
+        "Christ and the Church",
+        "Creation",
+        "The end of the world",
+        "The Old Covenant only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary is understood in relation to Christ and the Church.",
+      "refs": [
+        "CCC 963",
+        "CCC 967"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the dogma of the Immaculate Conception state?",
+      "choices": [
+        "Jesus was conceived without a father",
+        "Mary never died",
+        "Mary was conceived by the Holy Spirit",
+        "Mary was preserved from original sin from her conception"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "It concerns Mary’s own conception, by Christ’s merits.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which pope defined the Assumption in 1950?",
+      "choices": [
+        "Pius XII",
+        "Pius IX",
+        "John XXIII",
+        "Leo XIII"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Munificentissimus Deus defined it.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church speaks of Mary as the “New Eve”. Why?",
+      "choices": [
+        "She wrote Genesis",
+        "Her obedience reverses Eve’s disobedience",
+        "She was created from Adam",
+        "She lived in Eden"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Early Fathers compared Eve’s “no” with Mary’s “yes”.",
+      "refs": [
+        "CCC 494",
+        "Luke 1:38"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

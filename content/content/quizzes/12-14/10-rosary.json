@@ -32,6 +32,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which set of mysteries is traditionally prayed on Fridays?",
+      "choices": [
+        "Luminous",
+        "Sorrowful",
+        "Joyful",
+        "Glorious"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Friday recalls Christ’s Passion.",
+      "refs": [
+        "Luke 22:39-46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the first Glorious Mystery?",
+      "choices": [
+        "The Resurrection",
+        "The Ascension",
+        "Pentecost",
+        "The Assumption"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Glorious Mysteries begin at the empty tomb.",
+      "refs": [
+        "Matthew 28:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Joyful Mystery recalls Jesus being found among the teachers?",
+      "choices": [
+        "The Nativity",
+        "The Visitation",
+        "The Finding in the Temple",
+        "The Presentation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary and Joseph found him after three days.",
+      "refs": [
+        "Luke 2:46"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Sorrowful Mystery happens in the garden of Gethsemane?",
+      "choices": [
+        "The Scourging at the Pillar",
+        "The Crowning with Thorns",
+        "The Crucifixion",
+        "The Agony in the Garden"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed, “Not my will but yours.”",
+      "refs": [
+        "Luke 22:41-44"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which feast on 8 December celebrates Mary’s conception without original sin?",
+      "choices": [
+        "The Immaculate Conception",
+        "The Annunciation",
+        "The Visitation",
+        "The Assumption"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God preserved Mary from sin from the first moment.",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In 1858 Mary appeared to Bernadette at which place?",
+      "choices": [
+        "Knock",
+        "Walsingham",
+        "Lourdes",
+        "Fatima"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "At Lourdes she said, “I am the Immaculate Conception.”",
+      "refs": [
+        "CCC 491"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -1,0 +1,120 @@
+01-sign-cross|At the end of the Sign of the Cross, what word do we say?|Amen;;Hello;;Bye-bye|Amen means “Yes, I believe it!”|Matthew 28:19
+01-sign-cross|Where do we touch first when we make the Sign of the Cross?|Our forehead;;Our toes;;Our knees|We start at our forehead and say “In the name of the Father”.|Matthew 28:19
+01-sign-cross|The Sign of the Cross is a little prayer to…|God;;The moon;;Our shoes|When we make the Sign of the Cross we are talking to God.|Matthew 28:19
+01-sign-cross|Whose shape do we draw on ourselves in the Sign of the Cross?|Jesus’ cross;;A circle;;A star|We draw the cross because Jesus loves us so much.|Galatians 6:14
+02-our-father|Jesus said God is our…|Father who loves us;;Neighbour;;Teacher at school|Jesus taught us to call God “Father”.|Luke 11:2
+02-our-father|Where does God our Father live, in the prayer?|In heaven;;In a tent;;Under the bed|We pray “Our Father, who art in heaven”.|Matthew 6:9
+02-our-father|“Give us this day our daily…” What comes next?|Bread;;Balloons;;Bikes|God gives us the food we need each day.|Matthew 6:11
+02-our-father|Who taught the Our Father to his friends?|Jesus;;A baker;;A king|Jesus’ friends asked him how to pray.|Luke 11:1-2
+03-hail-mary|In the Hail Mary, who is “blessed among women”?|Mary;;A queen in a story;;A teacher|The angel told Mary that God was with her.|Luke 1:42
+03-hail-mary|Mary is full of…|Grace;;Sweets;;Sand|“Full of grace” means full of God’s love.|Luke 1:28
+03-hail-mary|Who is the baby Mary carried, in the Hail Mary?|Jesus;;John;;Peter|“Blessed is the fruit of your womb, Jesus.”|Luke 1:42
+03-hail-mary|In the Hail Mary we ask Mary to…|Pray for us;;Bake for us;;Sing loudly|Mary prays to God for us, like a loving mum.|Luke 1:43; CCC 2677
+04-sacraments-7|Which sacrament uses water?|Baptism;;Matrimony;;Holy Orders|At Baptism water is poured and we join God’s family.|John 3:5
+04-sacraments-7|In which sacrament do we receive Jesus at Mass?|Holy Communion;;Confirmation;;Baptism|In Holy Communion Jesus comes to us.|John 6:51
+04-sacraments-7|Sacraments are gifts from…|Jesus;;The shops;;Birthday parties|Jesus gave the Church the sacraments.|CCC 1210
+04-sacraments-7|In which sacrament do we say sorry to God?|Confession;;Marriage;;Confirmation|In Confession God forgives us.|1 John 1:9
+05-eucharist|What do we say before we receive Holy Communion?|Amen;;Thank you, waiter;;Yum|We say “Amen” because we believe it is Jesus.|John 6:35
+05-eucharist|Jesus said, “I am the bread of…”|Life;;Breakfast;;The farm|Jesus gives us his life in Holy Communion.|John 6:35
+05-eucharist|At the Last Supper, Jesus shared bread with his…|Friends;;Pets;;Neighbours’ cats|Jesus gave his friends the first Holy Communion.|Luke 22:19
+05-eucharist|How do we walk up for Holy Communion?|Quietly and gently;;Running fast;;Hopping|We go quietly because Jesus is coming to us.|Psalm 46:10
+06-advent|What colour does the priest wear in Advent?|Purple;;Green with dots;;Black|Purple is a waiting and getting-ready colour.|GIRM 346
+06-advent|Who carried baby Jesus inside her before Christmas?|Mary;;Ruth;;Sarah|Mary waited for Jesus to be born.|Luke 1:31
+06-advent|How many weeks do we wait in Advent?|About four;;One day;;A whole year|Advent has four Sundays to get ready.|CCC 524
+06-advent|In Advent we make our hearts ready for…|Jesus;;Snowmen;;Holidays|Advent is getting our hearts ready for Jesus.|Isaiah 40:3
+07-lent|Which colour do we see on the altar all through Lent?|Purple;;Yellow;;Pink with stars|Purple helps us remember Lent is a time to say sorry.|GIRM 346
+07-lent|On Ash Wednesday, what shape is drawn on our forehead?|A cross;;A smiley face;;A heart|The ashes are a cross to remind us to turn to God.|Joel 2:12
+07-lent|In Lent we can give some of our things to…|People who need them;;The bin;;Nobody|Giving to others is one of the Lent gifts.|Matthew 6:3
+07-lent|Lent gets us ready for which happy day?|Easter;;Bonfire night;;Bin day|After Lent comes Easter joy.|Matthew 28:6
+08-easter|What happy word do we sing at Easter?|Alleluia;;Achoo;;Goodnight|Alleluia means “Praise God!”|Psalm 150:1
+08-easter|Who found Jesus’ tomb empty?|Women who loved Jesus;;Some cows;;A king|Mary Magdalene and other women came first.|Luke 24:1-3
+08-easter|What is a good Easter sign of new life?|An egg or a spring flower;;A rain cloud;;A broken toy|New life reminds us Jesus is alive.|John 11:25
+08-easter|Is Jesus alive today?|Yes;;No;;Only on Sundays|Jesus rose and is alive for ever.|Revelation 1:18
+09-commandments|How many commandments did God give?|Ten;;Two;;Three|We can count them on our ten fingers.|Exodus 34:28
+09-commandments|God’s commandments help us to…|Love God and others;;Be grumpy;;Stay in bed|God’s rules are for loving.|Matthew 22:37-39
+09-commandments|God wrote his commandments on…|Stone;;Paper bags;;Leaves|Moses carried two stone tablets.|Exodus 31:18
+09-commandments|Who climbed a mountain to hear God’s commandments?|Moses;;Noah;;Jonah|Moses went up Mount Sinai.|Exodus 19:20
+10-rosary|Whose prayer do we say most on the Rosary?|The Hail Mary;;A song about cars;;Happy birthday|We pray many Hail Marys on the beads.|Luke 1:28
+10-rosary|What is at the end of a Rosary?|A cross;;A spoon;;A bell|The Rosary begins with the cross.|Galatians 6:14
+10-rosary|When we pray the Rosary, who do we pray with?|Mary;;A dinosaur;;A clown|Mary helps us think about Jesus.|Luke 1:28; CCC 971
+10-rosary|We can pray the Rosary with our…|Family;;Toy box;;Shoes|Families can pray the Rosary together.|Matthew 18:20
+11-baptism|Who is baptised?|Babies, children and grown-ups;;Only dogs;;Only kings|Anyone can become God’s child in Baptism.|Acts 2:38
+11-baptism|At Baptism, what is lit?|A candle;;A bonfire;;A torch|The candle shows Jesus is our light.|John 8:12
+11-baptism|At Baptism we become part of…|God’s family;;A football team;;A zoo|Baptism makes us God’s children.|CCC 1213; 1 John 3:1
+11-baptism|What white thing can a baby wear at Baptism?|A white garment;;A rain hat;;A crown|White shows new life with Jesus.|Galatians 3:27
+12-reconciliation|What is the word we say when we are sad for doing wrong?|Sorry;;Wow;;Yum|Sorry is a brave word.|Luke 15:21
+12-reconciliation|Jesus told a story about a shepherd who found his lost…|Sheep;;Shoe;;Ball|God looks for us like the shepherd.|Luke 15:4-6
+12-reconciliation|After we say sorry, God gives us a big…|Hug of forgiveness;;Frown;;Telling off|God forgives us and loves us.|Luke 15:20
+12-reconciliation|If I hurt my brother or sister, I can…|Say sorry and hug;;Hide;;Shout|Saying sorry helps us make peace.|Ephesians 4:32
+13-mary|Where was baby Jesus laid after he was born?|A manger;;A car seat;;A bathtub|Mary laid Jesus in a manger.|Luke 2:7
+13-mary|Mary said yes to…|God;;A storm;;A crocodile|Mary said yes to God’s plan.|Luke 1:38
+13-mary|Mary is our mother in…|Heaven;;A shop;;The garden shed|Jesus gave Mary to us as our mother.|John 19:27; CCC 963
+13-mary|What lovely flower do we often bring to Mary?|A rose;;A cactus;;A weed|Roses are a sign of love for Mary.|Luke 1:48
+14-joseph|Saint Joseph was married to…|Mary;;Martha;;Esther|Joseph was Mary’s husband.|Matthew 1:24
+14-joseph|Who told Joseph in a dream to look after Mary?|An angel;;A lion;;A fish|An angel spoke to Joseph in a dream.|Matthew 1:20
+14-joseph|Joseph kept baby Jesus…|Safe;;Cold;;Lost|Joseph took good care of Jesus.|Matthew 2:14
+14-joseph|What did Joseph use to make things?|Wood and tools;;Jelly;;Clouds|Joseph was a carpenter.|Matthew 13:55
+15-saints|Where do the saints live now?|In heaven with God;;At the beach;;In a castle|Saints are with God in heaven.|Revelation 7:9
+15-saints|Saint Francis loved God and…|Animals;;Being mean;;Shouting|Saint Francis cared for all God made.|Psalm 145:9
+15-saints|Can we become saints too?|Yes, with God’s help;;Never;;Only robots|God calls everyone to be holy.|1 Thessalonians 4:3
+15-saints|What day do we remember all the saints?|All Saints’ Day;;Pancake Day;;Bin day|On 1 November we remember all the saints.|Hebrews 12:1
+16-mass-parts|At Mass, where do we sit or kneel?|In the pews;;On the roof;;In the car park|We join God’s family in the pews.|Psalm 95:6
+16-mass-parts|At Mass we sing to…|God;;The traffic;;The fridge|We sing praise to God at Mass.|Psalm 100:2
+16-mass-parts|At the end of Mass the priest gives us a…|Blessing;;Sticker chart;;Lollipop|The priest blesses us before we go home.|Numbers 6:24
+16-mass-parts|What do we give each other at Mass?|A sign of peace;;A push;;A tickle|We wish each other God’s peace.|John 14:27
+17-holy-spirit|At Pentecost, the Holy Spirit came like a strong…|Wind;;Lorry;;Elephant|There was a sound like a strong wind.|Acts 2:2
+17-holy-spirit|The Holy Spirit helps us to…|Love and be good;;Be grumpy;;Tell fibs|The Holy Spirit fills us with God’s love.|Romans 5:5
+17-holy-spirit|The Holy Spirit is God. Yes or no?|Yes;;No;;Sometimes|Father, Son and Holy Spirit: one God.|Matthew 28:19
+17-holy-spirit|Can we ask the Holy Spirit to help us?|Yes, any time;;No, never;;Only on birthdays|We can say, “Come, Holy Spirit.”|Luke 11:13
+18-year-b|What colour does the priest wear on most ordinary Sundays?|Green;;Blue with spots;;Brown|Green is the colour of growing.|GIRM 346
+18-year-b|Which joyful colour fills the church at Easter?|White;;Grey;;Orange|White is a joyful Easter colour.|GIRM 346
+18-year-b|Which season comes before Christmas?|Advent;;Summer holidays;;Lent|Advent gets us ready for Christmas.|CCC 524
+18-year-b|The Church year has special times called…|Seasons;;Bedtimes;;Snack times|Advent, Christmas, Lent and Easter are seasons.|CCC 1168
+19-works-mercy|Someone is cold. What can we give?|A warm coat;;An ice lolly;;A splash|Jesus asks us to clothe people.|Matthew 25:36
+19-works-mercy|Someone is thirsty. What can we do?|Give them a drink;;Hide the cups;;Laugh|Giving a drink is loving Jesus.|Matthew 25:35
+19-works-mercy|When we help others, who are we helping too?|Jesus;;A robot;;Nobody|Jesus said, “You did it for me.”|Matthew 25:40
+19-works-mercy|Granny is poorly. What can we make for her?|A get-well card;;A mess;;A loud noise|Visiting and caring for sick people pleases God.|Matthew 25:36
+20-creation|On which day did God rest?|The seventh day;;The first day;;Every day|God rested after making everything.|Genesis 2:2
+20-creation|After making the world, God said it was…|Good;;Boring;;Messy|“God saw that it was good.”|Genesis 1:31
+20-creation|How can we look after God’s world?|Put rubbish in the bin;;Pick all the flowers;;Leave the tap on|We care for God’s gifts.|Genesis 2:15
+20-creation|Who did God make to look like him?|People;;Rocks;;Cars|We are made in God’s image.|Genesis 1:27
+21-creed|In the Creed, who do we say made heaven and earth?|God the Father;;A giant;;The sun|“I believe in God, the Father almighty, Creator of heaven and earth.”|CCC 283
+21-creed|In the Creed we say Jesus is God’s only…|Son;;Pet;;Friend from school|Jesus is the Son of God.|John 3:16
+21-creed|In the Creed, who was Jesus’ mother?|The Virgin Mary;;Queen Esther;;Sarah|Jesus was born of the Virgin Mary.|Luke 1:31
+21-creed|The Creed tells us Jesus rose again on the…|Third day;;Tenth day;;Hundredth day|Jesus rose on the third day.|1 Corinthians 15:4
+22-guardian|When can we talk to our guardian angel?|Any time, day or night;;Only at school;;Never|Our angel is always near to help us.|Psalm 91:11
+22-guardian|What does our guardian angel do for us?|Keeps us close to God;;Eats our dinner;;Hides our shoes|Angels help us follow God’s way.|CCC 336
+22-guardian|Who sent angels to the shepherds on Christmas night?|God;;The king;;A farmer|Angels sang “Glory to God!”|Luke 2:13-14
+22-guardian|Which prayer do children often say to their angel at bedtime?|Angel of God;;Twinkle Twinkle;;Ring a Ring o’ Roses|“Angel of God, my guardian dear…”|Matthew 18:10
+23-pope|Where does the Pope live?|In Rome, at the Vatican;;In a lighthouse;;On a boat|The Pope lives in Vatican City in Rome.|Matthew 16:18
+23-pope|Who was the very first Pope?|Saint Peter;;Saint George;;Noah|Jesus chose Peter to lead his friends.|Matthew 16:18
+23-pope|What colour does the Pope usually wear?|White;;Green;;Orange|The Pope wears a white cassock.|John 21:17
+23-pope|We pray for the Pope because he is like a…|Shepherd for God’s family;;Football coach;;Shopkeeper|Jesus asked Peter, “Feed my sheep.”|John 21:17
+24-bible-books|Which part of the Bible tells about Jesus?|The Gospels;;The shopping list;;The phone book|The Gospels tell Jesus’ story.|Mark 1:1
+24-bible-books|Who built a big boat in the Bible?|Noah;;Peter Rabbit;;Moses|Noah built the ark for his family and the animals.|Genesis 6:14
+24-bible-books|How should we hold the Bible?|Gently, because it is God’s word;;Throw it;;Sit on it|The Bible is a holy book.|Psalm 119:105
+24-bible-books|Who knocked down a giant with a stone?|David;;Jonah;;Joseph|Little David trusted God.|1 Samuel 17:49
+25-beatitudes|Jesus taught the Beatitudes on a…|Mountain;;Boat at night;;Bus|Jesus sat on a mountain and taught.|Matthew 5:1
+25-beatitudes|Jesus said happy are the people who are…|Gentle;;Bossy;;Sulky|“Blessed are the meek.”|Matthew 5:5
+25-beatitudes|Jesus said happy are people who are kind and forgive. They are…|Merciful;;Muddy;;Sleepy|“Blessed are the merciful.”|Matthew 5:7
+25-beatitudes|Jesus said the pure in heart will see…|God;;A rainbow only;;A circus|Clean, loving hearts will see God.|Matthew 5:8
+26-holy-days|On Christmas Day, whose birthday do we celebrate?|Jesus’;;Santa’s;;The Pope’s|Christmas is Jesus’ birthday.|Luke 2:11
+26-holy-days|On which holy day do we remember all God’s friends in heaven?|All Saints’ Day;;Bonfire Night;;Pancake Day|All Saints’ Day is 1 November.|Revelation 7:9
+26-holy-days|On a holy day, God’s family goes to…|Mass;;The dentist;;Bed early|Holy days are special days for Mass.|CCC 2042
+26-holy-days|What do we say to God on a happy holy day?|Thank you;;Go away;;Hurry up|We thank God for his gifts.|Psalm 118:24
+27-confession-parts|Who listens when we say sorry in Confession?|The priest, for Jesus;;A teacher;;A shopkeeper|Jesus forgives us through the priest.|John 20:23
+27-confession-parts|After Confession our hearts feel…|Clean and happy;;Dirty;;Grumpy|God washes our hearts clean.|Psalm 51:10
+27-confession-parts|Before saying sorry, we think about…|What we did wrong;;Our toys;;Lunch|We look at our hearts honestly.|Psalm 139:23
+27-confession-parts|After saying sorry, we try to…|Do better;;Do it again;;Hide|God helps us to change.|John 8:11
+28-altar|What is the big table in church called?|The altar;;The sofa;;The desk|The Mass is offered on the altar.|Hebrews 13:10
+28-altar|What burns near the tabernacle to show Jesus is there?|A red lamp;;A torch;;A bonfire|The sanctuary lamp is a sign that Jesus is present.|CCC 1379
+28-altar|Where does the priest read the Gospel from?|A special stand called the ambo;;The roof;;The car|God’s word is read from the ambo.|Nehemiah 8:4
+28-altar|What do we do when we pass the tabernacle?|Bow or genuflect;;Run;;Shout|We show love and respect to Jesus.|Philippians 2:10
+29-liturgical-colors|What colour do we see on the altar on most Sundays of the year?|Green;;Purple;;Black|Green is the growing colour of Ordinary Time.|GIRM 346
+29-liturgical-colors|What colour is used for martyrs and Pentecost?|Red;;Brown;;Pink|Red is the colour of fire and of love.|GIRM 346
+29-liturgical-colors|White and gold are colours for…|Happy feasts like Easter;;Sad days only;;Winter|White is for joy.|GIRM 346
+29-liturgical-colors|On one Sunday in Advent the priest may wear…|Rose pink;;Rainbow;;Silver|Rose is for joy on Gaudete Sunday.|GIRM 346
+30-fruits-spirit|The Holy Spirit helps us to share our…|Joy;;Bad temper;;Fibs|Joy is a fruit of the Spirit.|Galatians 5:22
+30-fruits-spirit|Waiting nicely without fussing is called…|Patience;;Pushing;;Pouting|Patience is a fruit of the Spirit.|Galatians 5:22
+30-fruits-spirit|Being calm and making friends again is…|Peace;;Fighting;;Shouting|Peace is a fruit of the Spirit.|Galatians 5:22
+30-fruits-spirit|Being gentle with a baby or a pet shows…|Gentleness;;Roughness;;Rudeness|Gentleness is a fruit of the Spirit.|Galatians 5:23

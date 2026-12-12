@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "When can we talk to our guardian angel?",
+      "choices": [
+        "Never",
+        "Any time, day or night",
+        "Only at school"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our angel is always near to help us.",
+      "refs": [
+        "Psalm 91:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does our guardian angel do for us?",
+      "choices": [
+        "Eats our dinner",
+        "Hides our shoes",
+        "Keeps us close to God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Angels help us follow God’s way.",
+      "refs": [
+        "CCC 336"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who sent angels to the shepherds on Christmas night?",
+      "choices": [
+        "A farmer",
+        "God",
+        "The king"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Angels sang “Glory to God!”",
+      "refs": [
+        "Luke 2:13-14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer do children often say to their angel at bedtime?",
+      "choices": [
+        "Angel of God",
+        "Twinkle Twinkle",
+        "Ring a Ring o’ Roses"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Angel of God, my guardian dear…”",
+      "refs": [
+        "Matthew 18:10"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

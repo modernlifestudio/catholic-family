@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What colour is used at Christmas?",
+      "choices": [
+        "Green",
+        "White or gold",
+        "Purple"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "White and gold are for great joy.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What colour is used on Palm Sunday and Good Friday?",
+      "choices": [
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Red reminds us of Jesus’ Passion.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The long season of green between the big feasts is called…",
+      "choices": [
+        "Ordinary Time",
+        "Snack Time",
+        "Break Time"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Ordinary Time is a time to grow.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the most important feast of the year?",
+      "choices": [
+        "Christmas Eve only",
+        "New Year",
+        "Easter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Easter is the feast of feasts.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

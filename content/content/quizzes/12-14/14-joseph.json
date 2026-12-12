@@ -22,6 +22,73 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What job is Joseph described as having?",
+      "choices": [
+        "A tax collector",
+        "A shepherd",
+        "A craftsman (tekton), often translated carpenter",
+        "A fisherman"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is called “the carpenter’s son”.",
+      "refs": [
+        "Matthew 13:55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many dreams of Joseph does Matthew record?",
+      "choices": [
+        "One",
+        "Seven",
+        "Two",
+        "Four"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "God guided Joseph through dreams.",
+      "refs": [
+        "Matthew 1:20",
+        "Matthew 2:13",
+        "Matthew 2:19",
+        "Matthew 2:22"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Joseph and Mary took Jesus to Jerusalem every year for which feast?",
+      "choices": [
+        "Passover",
+        "Christmas",
+        "Pentecost",
+        "Hanukkah only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They went up each year for the feast.",
+      "refs": [
+        "Luke 2:41"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which feast day honours Joseph the Worker?",
+      "choices": [
+        "1 May",
+        "19 March",
+        "25 December",
+        "1 November"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Pope Pius XII established it in 1955.",
+      "refs": [
+        "Matthew 13:55"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

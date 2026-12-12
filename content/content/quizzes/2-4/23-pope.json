@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Where does the Pope live?",
+      "choices": [
+        "In Rome, at the Vatican",
+        "In a lighthouse",
+        "On a boat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Pope lives in Vatican City in Rome.",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who was the very first Pope?",
+      "choices": [
+        "Saint Peter",
+        "Saint George",
+        "Noah"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus chose Peter to lead his friends.",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What colour does the Pope usually wear?",
+      "choices": [
+        "Orange",
+        "White",
+        "Green"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Pope wears a white cassock.",
+      "refs": [
+        "John 21:17"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "We pray for the Pope because he is like a…",
+      "choices": [
+        "Football coach",
+        "Shopkeeper",
+        "Shepherd for God’s family"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus asked Peter, “Feed my sheep.”",
+      "refs": [
+        "John 21:17"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

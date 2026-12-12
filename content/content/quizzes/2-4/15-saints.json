@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Where do the saints live now?",
+      "choices": [
+        "In a castle",
+        "In heaven with God",
+        "At the beach"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saints are with God in heaven.",
+      "refs": [
+        "Revelation 7:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Francis loved God and…",
+      "choices": [
+        "Shouting",
+        "Animals",
+        "Being mean"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saint Francis cared for all God made.",
+      "refs": [
+        "Psalm 145:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Can we become saints too?",
+      "choices": [
+        "Yes, with God’s help",
+        "Never",
+        "Only robots"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God calls everyone to be holy.",
+      "refs": [
+        "1 Thessalonians 4:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What day do we remember all the saints?",
+      "choices": [
+        "Pancake Day",
+        "Bin day",
+        "All Saints’ Day"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "On 1 November we remember all the saints.",
+      "refs": [
+        "Hebrews 12:1"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

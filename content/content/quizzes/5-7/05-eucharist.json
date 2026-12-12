@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What do we do before Holy Communion to get ready?",
+      "choices": [
+        "Fast for one hour",
+        "Eat a big snack",
+        "Run around"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We fast for an hour to make our hearts ready.",
+      "refs": [
+        "CCC 1387"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Where did Jesus give us the Eucharist first?",
+      "choices": [
+        "In the desert",
+        "At the Last Supper",
+        "At the seaside"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus took bread and said, “This is my body.”",
+      "refs": [
+        "Luke 22:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After Holy Communion, what is a good thing to do?",
+      "choices": [
+        "Look at a phone",
+        "Talk quietly to Jesus",
+        "Chat to friends"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is with us, so we pray and say thank you.",
+      "refs": [
+        "John 15:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The word “Eucharist” means…",
+      "choices": [
+        "Thanksgiving",
+        "Bread roll",
+        "Church bell"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "At Mass we give thanks to God.",
+      "refs": [
+        "CCC 1328"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

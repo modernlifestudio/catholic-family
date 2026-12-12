@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many commandments did God give?",
+      "choices": [
+        "Ten",
+        "Two",
+        "Three"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We can count them on our ten fingers.",
+      "refs": [
+        "Exodus 34:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God’s commandments help us to…",
+      "choices": [
+        "Be grumpy",
+        "Stay in bed",
+        "Love God and others"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s rules are for loving.",
+      "refs": [
+        "Matthew 22:37-39"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God wrote his commandments on…",
+      "choices": [
+        "Paper bags",
+        "Leaves",
+        "Stone"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Moses carried two stone tablets.",
+      "refs": [
+        "Exodus 31:18"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who climbed a mountain to hear God’s commandments?",
+      "choices": [
+        "Noah",
+        "Jonah",
+        "Moses"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Moses went up Mount Sinai.",
+      "refs": [
+        "Exodus 19:20"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

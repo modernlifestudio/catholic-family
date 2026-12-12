@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What colour does the priest wear in Advent?",
+      "choices": [
+        "Black",
+        "Purple",
+        "Green with dots"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Purple is a waiting and getting-ready colour.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who carried baby Jesus inside her before Christmas?",
+      "choices": [
+        "Sarah",
+        "Mary",
+        "Ruth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary waited for Jesus to be born.",
+      "refs": [
+        "Luke 1:31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many weeks do we wait in Advent?",
+      "choices": [
+        "About four",
+        "One day",
+        "A whole year"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Advent has four Sundays to get ready.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Advent we make our hearts ready for…",
+      "choices": [
+        "Jesus",
+        "Snowmen",
+        "Holidays"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Advent is getting our hearts ready for Jesus.",
+      "refs": [
+        "Isaiah 40:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which colour do we see on the altar all through Lent?",
+      "choices": [
+        "Purple",
+        "Yellow",
+        "Pink with stars"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Purple helps us remember Lent is a time to say sorry.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On Ash Wednesday, what shape is drawn on our forehead?",
+      "choices": [
+        "A heart",
+        "A cross",
+        "A smiley face"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The ashes are a cross to remind us to turn to God.",
+      "refs": [
+        "Joel 2:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In Lent we can give some of our things to…",
+      "choices": [
+        "People who need them",
+        "The bin",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Giving to others is one of the Lent gifts.",
+      "refs": [
+        "Matthew 6:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Lent gets us ready for which happy day?",
+      "choices": [
+        "Easter",
+        "Bonfire night",
+        "Bin day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "After Lent comes Easter joy.",
+      "refs": [
+        "Matthew 28:6"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who is baptised?",
+      "choices": [
+        "Only dogs",
+        "Only kings",
+        "Babies, children and grown-ups"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Anyone can become God’s child in Baptism.",
+      "refs": [
+        "Acts 2:38"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Baptism, what is lit?",
+      "choices": [
+        "A bonfire",
+        "A torch",
+        "A candle"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The candle shows Jesus is our light.",
+      "refs": [
+        "John 8:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At Baptism we become part of…",
+      "choices": [
+        "God’s family",
+        "A football team",
+        "A zoo"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Baptism makes us God’s children.",
+      "refs": [
+        "CCC 1213",
+        "1 John 3:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What white thing can a baby wear at Baptism?",
+      "choices": [
+        "A crown",
+        "A white garment",
+        "A rain hat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "White shows new life with Jesus.",
+      "refs": [
+        "Galatians 3:27"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Advent is the start of the Church’s…",
+      "choices": [
+        "Summer",
+        "School holidays",
+        "New year"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church year begins on the First Sunday of Advent.",
+      "refs": [
+        "CCC 524"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prophet said a virgin would have a son called Emmanuel?",
+      "choices": [
+        "Jonah",
+        "Noah",
+        "Isaiah"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Isaiah spoke of Emmanuel, “God is with us”.",
+      "refs": [
+        "Isaiah 7:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Emmanuel” means…",
+      "choices": [
+        "King of the sea",
+        "Little lamb",
+        "God is with us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is God with us.",
+      "refs": [
+        "Matthew 1:23"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who told people to “prepare the way of the Lord”?",
+      "choices": [
+        "King Herod",
+        "John the Baptist",
+        "Pontius Pilate"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John got people ready for Jesus.",
+      "refs": [
+        "Mark 1:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

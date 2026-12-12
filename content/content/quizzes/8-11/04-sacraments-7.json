@@ -42,6 +42,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which two sacraments are called sacraments of healing?",
+      "choices": [
+        "Baptism and Matrimony",
+        "Orders and Confirmation",
+        "Eucharist and Baptism",
+        "Reconciliation and Anointing of the Sick"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They bring Christ’s healing to soul and body.",
+      "refs": [
+        "CCC 1421"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which sacraments are at the service of communion?",
+      "choices": [
+        "Baptism and Eucharist",
+        "Penance and Anointing",
+        "Confirmation and Baptism",
+        "Holy Orders and Matrimony"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They are directed to the salvation of others.",
+      "refs": [
+        "CCC 1534"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

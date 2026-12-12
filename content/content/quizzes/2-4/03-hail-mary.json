@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "In the Hail Mary, who is “blessed among women”?",
+      "choices": [
+        "A teacher",
+        "Mary",
+        "A queen in a story"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The angel told Mary that God was with her.",
+      "refs": [
+        "Luke 1:42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Mary is full of…",
+      "choices": [
+        "Sand",
+        "Grace",
+        "Sweets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Full of grace” means full of God’s love.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who is the baby Mary carried, in the Hail Mary?",
+      "choices": [
+        "Peter",
+        "Jesus",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Blessed is the fruit of your womb, Jesus.”",
+      "refs": [
+        "Luke 1:42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In the Hail Mary we ask Mary to…",
+      "choices": [
+        "Bake for us",
+        "Sing loudly",
+        "Pray for us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary prays to God for us, like a loving mum.",
+      "refs": [
+        "Luke 1:43",
+        "CCC 2677"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

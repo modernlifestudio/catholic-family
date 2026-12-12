@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Jesus promised to send the Holy Spirit to be our…",
+      "choices": [
+        "Teacher of maths",
+        "Helper",
+        "Pet"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus said the Spirit would help us.",
+      "refs": [
+        "John 14:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did the Apostles see over their heads at Pentecost?",
+      "choices": [
+        "Rainbows",
+        "Tongues of fire",
+        "Hats"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Flames rested on each of them.",
+      "refs": [
+        "Acts 2:3"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many gifts of the Holy Spirit are there?",
+      "choices": [
+        "Three",
+        "Twelve",
+        "Seven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Wisdom, understanding, counsel, fortitude, knowledge, piety and fear of the Lord.",
+      "refs": [
+        "Isaiah 11:2",
+        "CCC 1831"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After the Holy Spirit came, Peter bravely…",
+      "choices": [
+        "Ran away",
+        "Went fishing",
+        "Told the crowd about Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Spirit made Peter bold.",
+      "refs": [
+        "Acts 2:14"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

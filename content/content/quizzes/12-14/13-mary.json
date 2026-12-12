@@ -22,6 +22,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Mary is called “Mother of the Church” because…",
+      "choices": [
+        "She was the first pope",
+        "She wrote the Gospels",
+        "She is mother of Christ, the Head of the Body",
+        "She founded the Church"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary’s motherhood extends to the members of Christ.",
+      "refs": [
+        "CCC 963"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did Jesus say to John from the Cross?",
+      "choices": [
+        "Go home",
+        "Feed my sheep",
+        "Follow me",
+        "Behold, your mother"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus entrusted Mary and John to each other.",
+      "refs": [
+        "John 19:27"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the Assumption?",
+      "choices": [
+        "Mary being born",
+        "The angel visiting Mary",
+        "Mary taken body and soul into heaven at the end of her earthly life",
+        "Jesus going up to heaven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Defined in 1950.",
+      "refs": [
+        "CCC 966"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prophet’s words Simeon echoed when he told Mary “a sword will pierce your soul”?",
+      "choices": [
+        "Isaiah",
+        "Jeremiah",
+        "Jonah",
+        "None: these are Simeon’s own words in the Temple"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Simeon spoke at the Presentation.",
+      "refs": [
+        "Luke 2:34-35"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -39,6 +39,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What do we call the reading from Jesus’ life at Mass?",
+      "choices": [
+        "The register",
+        "The Gospel",
+        "The weather"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Gospel tells us what Jesus said and did.",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does the priest give a talk about after the Gospel?",
+      "choices": [
+        "Football",
+        "Holidays",
+        "The readings"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The homily helps us understand God’s word.",
+      "refs": [
+        "Luke 4:21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer do we all say together on Sundays after the homily?",
+      "choices": [
+        "The alphabet",
+        "The Creed",
+        "Grace before meals"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "In the Creed we say what we believe.",
+      "refs": [
+        "CCC 194"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the last thing the priest says at Mass?",
+      "choices": [
+        "See you never",
+        "Go in peace",
+        "Hurry up"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are sent out to love and serve the Lord.",
+      "refs": [
+        "John 20:21"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

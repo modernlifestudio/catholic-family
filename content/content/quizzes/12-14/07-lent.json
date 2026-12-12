@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "What do the ashes on Ash Wednesday remind us?",
+      "choices": [
+        "We are dust and called to repent and believe the Gospel",
+        "That spring is coming",
+        "That we should clean the house",
+        "That we are better than others"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The words echo Genesis and Mark.",
+      "refs": [
+        "Genesis 3:19",
+        "Mark 1:15"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which word means giving up meat on Fridays in Lent?",
+      "choices": [
+        "Abstinence",
+        "Absolution",
+        "Adoration",
+        "Annunciation"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Abstinence is a form of penance.",
+      "refs": [
+        "CCC 1438"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Stations of the Cross follow Jesus from his condemnation to…",
+      "choices": [
+        "His burial",
+        "His birth",
+        "His Baptism",
+        "His Ascension"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The traditional fourteen stations end at the tomb.",
+      "refs": [
+        "John 19:41-42"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus warned against fasting to be seen by others. What did he tell us to do instead?",
+      "choices": [
+        "Never fast",
+        "Fast for others’ approval",
+        "Fast in secret before the Father",
+        "Fast only in public"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Father who sees in secret will reward you.",
+      "refs": [
+        "Matthew 6:16-18"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

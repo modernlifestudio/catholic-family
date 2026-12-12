@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is the first book of the Bible?",
+      "choices": [
+        "Revelation",
+        "Matthew",
+        "Genesis"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Genesis means “beginning”.",
+      "refs": [
+        "Genesis 1:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the last book of the Bible?",
+      "choices": [
+        "Psalms",
+        "Exodus",
+        "Revelation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Revelation tells of Jesus’ victory.",
+      "refs": [
+        "Revelation 22:20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The book of songs and prayers in the Bible is called…",
+      "choices": [
+        "The Proverbs only",
+        "The Acts",
+        "The Psalms"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We sing a Psalm at every Mass.",
+      "refs": [
+        "Psalm 23:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many Gospels are there?",
+      "choices": [
+        "Two",
+        "Ten",
+        "Four"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Matthew, Mark, Luke and John.",
+      "refs": [
+        "CCC 120"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

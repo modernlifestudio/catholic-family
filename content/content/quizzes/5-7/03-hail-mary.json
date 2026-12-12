@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Elizabeth’s baby jumped for joy when Mary visited. Who was he?",
+      "choices": [
+        "David",
+        "John the Baptist",
+        "Moses"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John leapt in Elizabeth’s womb.",
+      "refs": [
+        "Luke 1:41"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "“Hail” is an old word that means…",
+      "choices": [
+        "Ice falling from the sky only",
+        "Goodbye",
+        "Hello, with great joy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gabriel greeted Mary with joy.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the end of the Hail Mary, we ask Mary to pray for us now and at…",
+      "choices": [
+        "The weekend",
+        "The hour of our death",
+        "Teatime"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We ask Mary to be with us always, even at the end of life.",
+      "refs": [
+        "CCC 2677"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which town was Mary living in when the angel came?",
+      "choices": [
+        "London",
+        "Rome",
+        "Nazareth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gabriel was sent to Nazareth in Galilee.",
+      "refs": [
+        "Luke 1:26"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

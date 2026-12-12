@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What do we call the moment the priest says Jesus’ words over the bread and wine?",
+      "choices": [
+        "The Penitential Act",
+        "The Consecration",
+        "The Collect",
+        "The Dismissal"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Through Christ’s words and the Holy Spirit, bread and wine become his Body and Blood.",
+      "refs": [
+        "CCC 1376",
+        "Luke 22:19-20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What is the golden box where the Blessed Sacrament is kept called?",
+      "choices": [
+        "The ambo",
+        "The credence",
+        "The tabernacle",
+        "The font"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ is reserved there for the sick and for prayer.",
+      "refs": [
+        "CCC 1379"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

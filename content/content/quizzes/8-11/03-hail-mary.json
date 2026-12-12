@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which feast on 25 March celebrates the angel’s visit to Mary?",
+      "choices": [
+        "The Annunciation",
+        "The Assumption",
+        "The Epiphany",
+        "All Saints"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Nine months later we celebrate Christmas.",
+      "refs": [
+        "Luke 1:26-38"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did Mary answer the angel?",
+      "choices": [
+        "Let it be done to me according to your word",
+        "I am too young",
+        "Ask Joseph first",
+        "Come back later"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary’s yes is a model of faith.",
+      "refs": [
+        "Luke 1:38"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

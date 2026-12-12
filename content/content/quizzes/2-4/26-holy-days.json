@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "On Christmas Day, whose birthday do we celebrate?",
+      "choices": [
+        "Jesus’",
+        "Santa’s",
+        "The Pope’s"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christmas is Jesus’ birthday.",
+      "refs": [
+        "Luke 2:11"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On which holy day do we remember all God’s friends in heaven?",
+      "choices": [
+        "All Saints’ Day",
+        "Bonfire Night",
+        "Pancake Day"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "All Saints’ Day is 1 November.",
+      "refs": [
+        "Revelation 7:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "On a holy day, God’s family goes to…",
+      "choices": [
+        "The dentist",
+        "Bed early",
+        "Mass"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Holy days are special days for Mass.",
+      "refs": [
+        "CCC 2042"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What do we say to God on a happy holy day?",
+      "choices": [
+        "Hurry up",
+        "Thank you",
+        "Go away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We thank God for his gifts.",
+      "refs": [
+        "Psalm 118:24"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

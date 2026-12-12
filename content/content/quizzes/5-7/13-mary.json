@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Who did Mary visit after the angel came to her?",
+      "choices": [
+        "Her cousin Elizabeth",
+        "King Herod",
+        "Noah"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary hurried to help Elizabeth.",
+      "refs": [
+        "Luke 1:39-40"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What song did Mary sing to praise God?",
+      "choices": [
+        "Twinkle Twinkle",
+        "Jingle Bells",
+        "The Magnificat"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“My soul proclaims the greatness of the Lord.”",
+      "refs": [
+        "Luke 1:46-55"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At the wedding at Cana, what did Mary tell the servants?",
+      "choices": [
+        "Do whatever he tells you",
+        "Go home",
+        "Eat the cake"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary always points us to Jesus.",
+      "refs": [
+        "John 2:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who stood near the cross when Jesus died?",
+      "choices": [
+        "Moses",
+        "Mary his mother",
+        "King David"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary stayed with Jesus to the end.",
+      "refs": [
+        "John 19:25"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

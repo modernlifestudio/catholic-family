@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What did the angel say to the women at the tomb?",
+      "choices": [
+        "Go home and sleep",
+        "Come back tomorrow",
+        "He is not here; he has risen"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The angel told them Jesus had risen.",
+      "refs": [
+        "Matthew 28:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who did Jesus meet on the road to Emmaus?",
+      "choices": [
+        "A shepherd",
+        "Two disciples",
+        "Three kings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They knew him when he broke the bread.",
+      "refs": [
+        "Luke 24:30-31"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How long is the Easter season?",
+      "choices": [
+        "Four days",
+        "Fifty days",
+        "One day"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Easter is celebrated for fifty days until Pentecost.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What tall candle is lit at the Easter Vigil?",
+      "choices": [
+        "The Paschal candle",
+        "A birthday candle",
+        "A torch"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Paschal candle stands for the risen Jesus.",
+      "refs": [
+        "John 8:12"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

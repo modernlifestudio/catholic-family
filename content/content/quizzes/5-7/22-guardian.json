@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which angel helped young Tobias on his journey in the Bible?",
+      "choices": [
+        "Raphael",
+        "Michael",
+        "Gabriel"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Raphael guided and protected Tobias.",
+      "refs": [
+        "Tobit 5:4"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said children’s angels always see the face of…",
+      "choices": [
+        "The Father in heaven",
+        "The king",
+        "The moon"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Angels watch over children and see God.",
+      "refs": [
+        "Matthew 18:10"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which archangel is shown with a sword, defending God’s people?",
+      "choices": [
+        "Gabriel",
+        "Michael",
+        "Raphael"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Michael’s name means “Who is like God?”",
+      "refs": [
+        "Revelation 12:7"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Are angels people who died?",
+      "choices": [
+        "Yes, always",
+        "Only grandparents",
+        "No, angels are spirits God created"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Angels are created spirits, not people.",
+      "refs": [
+        "CCC 336"
+      ],
+      "phaseA": true
     }
   ],
   "scripture_refs": [],

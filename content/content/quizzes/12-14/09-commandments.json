@@ -22,6 +22,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which book records the Ten Commandments a second time, as Moses retells them?",
+      "choices": [
+        "Numbers",
+        "Joshua",
+        "Deuteronomy",
+        "Leviticus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Deuteronomy 5 repeats the Decalogue.",
+      "refs": [
+        "Deuteronomy 5:6-21"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which commandment protects the truth and a person’s good name?",
+      "choices": [
+        "The seventh",
+        "The eighth",
+        "The second",
+        "The fourth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The eighth forbids false witness.",
+      "refs": [
+        "Exodus 20:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "God introduced the commandments by reminding Israel that he had…",
+      "choices": [
+        "Defeated Rome",
+        "Given them a king",
+        "Brought them out of slavery in Egypt",
+        "Made them rich"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The law is a gift to a freed people.",
+      "refs": [
+        "Exodus 20:2"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which commandment asks us to respect our parents and lawful authority?",
+      "choices": [
+        "The first",
+        "The ninth",
+        "The tenth",
+        "The fourth"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Honour your father and mother.",
+      "refs": [
+        "Exodus 20:12",
+        "CCC 2199"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

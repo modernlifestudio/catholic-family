@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which date is the Solemnity of Saint Joseph?",
+      "choices": [
+        "1 May",
+        "8 December",
+        "15 August",
+        "19 March"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Saint Joseph’s great feast falls in Lent.",
+      "refs": [
+        "Matthew 1:16"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What did Joseph do after the angel’s message in his first dream?",
+      "choices": [
+        "Went fishing",
+        "Asked the king",
+        "Took Mary as his wife",
+        "Left Nazareth alone"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He did as the angel commanded.",
+      "refs": [
+        "Matthew 1:24"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -21,6 +21,71 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which season lasts fifty days and ends at Pentecost?",
+      "choices": [
+        "Lent",
+        "Advent",
+        "Ordinary Time",
+        "Easter"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The fifty days are celebrated as one great Sunday.",
+      "refs": [
+        "CCC 1169"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Church reads the Sunday Gospels on a cycle of how many years?",
+      "choices": [
+        "Seven",
+        "Three",
+        "One",
+        "Five"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Years A, B and C feature Matthew, Mark and Luke.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which Sunday celebrates the Holy Trinity?",
+      "choices": [
+        "The first Sunday of Advent",
+        "Palm Sunday",
+        "Easter Sunday",
+        "The Sunday after Pentecost"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Trinity Sunday follows Pentecost.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What makes Sunday the “first holy day of obligation”?",
+      "choices": [
+        "Shops are shut",
+        "It is the Sabbath of the Old Law",
+        "It is the day of Christ’s Resurrection",
+        "It is the weekend"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sunday is the Lord’s Day.",
+      "refs": [
+        "CCC 2177",
+        "CCC 2042"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

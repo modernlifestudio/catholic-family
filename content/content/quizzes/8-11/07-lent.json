@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which day of Holy Week remembers the Last Supper?",
+      "choices": [
+        "Holy Thursday",
+        "Palm Sunday",
+        "Good Friday",
+        "Holy Saturday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Mass of the Lord’s Supper begins the Triduum.",
+      "refs": [
+        "Luke 22:14-20"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How many days of fasting did Jesus spend in the desert?",
+      "choices": [
+        "Seven",
+        "Twelve",
+        "Three",
+        "Forty"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Lent’s forty days follow Jesus’ example.",
+      "refs": [
+        "Matthew 4:2"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

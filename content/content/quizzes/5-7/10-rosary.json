@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "How many Hail Marys are in one decade?",
+      "choices": [
+        "Twenty",
+        "Ten",
+        "Five"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A decade has ten Hail Marys.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer starts each decade of the Rosary?",
+      "choices": [
+        "Grace before meals",
+        "The Creed",
+        "The Our Father"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Each decade begins with the Our Father.",
+      "refs": [
+        "Matthew 6:9"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which prayer ends each decade?",
+      "choices": [
+        "The Angelus",
+        "The Glory Be",
+        "Happy Birthday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We praise the Trinity with the Glory Be.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "In which month do Catholics especially pray the Rosary?",
+      "choices": [
+        "June only",
+        "Never in winter",
+        "October"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "October is called the month of the Rosary.",
+      "refs": [
+        "Luke 1:28",
+        "CCC 971"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

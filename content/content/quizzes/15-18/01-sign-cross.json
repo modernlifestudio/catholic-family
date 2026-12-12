@@ -22,6 +22,74 @@
       ],
       "difficulty": 3,
       "wave3": true
+    },
+    {
+      "prompt": "Tertullian (c. 200) describes Christians tracing the cross on the forehead at every step. What does that tell us?",
+      "choices": [
+        "It was only for clergy",
+        "It was banned in the early Church",
+        "The practice is very early, not a medieval invention",
+        "It began after the Reformation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Early writers witness the sign as part of daily Christian life.",
+      "refs": [
+        "CCC 2157",
+        "Galatians 6:14"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why does the formula say “in the name” (singular) rather than “names”?",
+      "choices": [
+        "It is shorter Latin",
+        "Only the Father has a name",
+        "It is a translation slip",
+        "There is one God in three Persons"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The single name expresses the unity of the divine nature.",
+      "refs": [
+        "Matthew 28:19",
+        "CCC 233"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What two central mysteries does the Sign of the Cross confess at once?",
+      "choices": [
+        "The Assumption and Pentecost",
+        "The papacy and the councils",
+        "The Trinity and our redemption through the Cross",
+        "Creation and the Flood"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Words name the Trinity; the gesture traces the Cross.",
+      "refs": [
+        "1 Corinthians 1:18",
+        "CCC 234"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Blessing oneself with holy water on entering a church recalls which sacrament?",
+      "choices": [
+        "Baptism",
+        "Holy Orders",
+        "Anointing of the Sick",
+        "Matrimony"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Sacramentals point back to Baptism, the door to the Church.",
+      "refs": [
+        "CCC 1668",
+        "Romans 6:4"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

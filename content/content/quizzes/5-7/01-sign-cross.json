@@ -20,6 +20,67 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "Which three names do we say in the Sign of the Cross?",
+      "choices": [
+        "Morning, noon and night",
+        "Father, Son and Holy Spirit",
+        "Peter, Paul and Mary"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We name the Holy Trinity: one God in three Persons.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "When we come into church, what do we dip our fingers in before the Sign of the Cross?",
+      "choices": [
+        "Holy water",
+        "Paint",
+        "Orange juice"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Holy water reminds us of our Baptism.",
+      "refs": [
+        "CCC 1668",
+        "John 3:5"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "After touching our forehead, where do we touch next?",
+      "choices": [
+        "Our ear",
+        "Our knee",
+        "Our chest"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Forehead, chest, then left and right shoulder.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "At what times can we make the Sign of the Cross?",
+      "choices": [
+        "Only on Christmas Day",
+        "Never at home",
+        "Before and after we pray"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We can begin and end every prayer with it.",
+      "refs": [
+        "Colossians 3:17"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

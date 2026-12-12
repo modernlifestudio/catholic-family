@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which commandment says “Keep holy the Sabbath day”?",
+      "choices": [
+        "The third",
+        "The first",
+        "The fifth",
+        "The eighth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "For Christians, Sunday is the Lord’s Day.",
+      "refs": [
+        "Exodus 20:8",
+        "CCC 2174"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which commandment forbids stealing?",
+      "choices": [
+        "The second",
+        "The tenth",
+        "The seventh",
+        "The sixth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We respect what belongs to others.",
+      "refs": [
+        "Exodus 20:15"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -22,6 +22,70 @@
       ],
       "difficulty": 2,
       "wave3": true
+    },
+    {
+      "prompt": "Which apostle refused to believe until he touched Jesus’ wounds?",
+      "choices": [
+        "Philip",
+        "Matthew",
+        "Thomas",
+        "Andrew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Thomas then said, “My Lord and my God!”",
+      "refs": [
+        "John 20:24-28"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Paul lists many witnesses of the Risen Christ, including how many at once?",
+      "choices": [
+        "Twelve only",
+        "Two",
+        "Seventy",
+        "More than five hundred"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Many witnesses were still alive when Paul wrote.",
+      "refs": [
+        "1 Corinthians 15:6"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "The Easter Vigil begins outdoors with what?",
+      "choices": [
+        "A procession of palms",
+        "The washing of feet",
+        "Ashes",
+        "The blessing of the new fire"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The new fire lights the Paschal candle.",
+      "refs": [
+        "John 8:12"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Why is the Risen Jesus’ body called “glorified”?",
+      "choices": [
+        "It is real but no longer bound by space and time",
+        "It is a ghost",
+        "It is a different person",
+        "It was never wounded"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus ate with them yet appeared through locked doors.",
+      "refs": [
+        "Luke 24:39-43"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,

@@ -20,6 +20,66 @@
       ],
       "difficulty": 1,
       "wave4": true
+    },
+    {
+      "prompt": "What is a patron saint?",
+      "choices": [
+        "A pretend saint",
+        "A saint who prays for a place, job or person",
+        "A saint who owns a shop"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Many saints pray for special people and places.",
+      "refs": [
+        "Hebrews 12:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Who is the patron saint of England?",
+      "choices": [
+        "Saint Andrew",
+        "Saint George",
+        "Saint Patrick"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saint George is England’s patron.",
+      "refs": [
+        "Hebrews 12:1"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Saint Patrick taught about the Trinity using a…",
+      "choices": [
+        "Football",
+        "Ladder",
+        "Shamrock"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Three leaves, one plant: three Persons, one God.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "How do people become saints?",
+      "choices": [
+        "By being famous",
+        "By winning races",
+        "By loving God and others with God’s help"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Holiness is loving God and neighbour.",
+      "refs": [
+        "Matthew 22:37-39"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": null,
