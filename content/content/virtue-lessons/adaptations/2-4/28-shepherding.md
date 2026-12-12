@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Pastoral Care / Care for Others
 
-This week we practice **Pastoral Care / Care for Others**.
+Good Shepherd Sunday.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 10:11-18  
+**Catechism:** 754
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Jesus is the Good Shepherd who looks after His sheep. Play with a toy sheep and "find" it when it gets lost, then say, "Jesus finds us!" Let your child help look after a pet or a younger sibling. Say, "Thank You, Jesus, for looking after me." Toddlers feel safe knowing the Shepherd never loses them.

@@ -14,7 +14,7 @@ review_status: approved_draft
 Using gifts for God's glory.
 
 **Scripture:** 1 Pt 4:10  
-**CCC:** 2402-2406
+**Catechism:** 2402-2406
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+We do not own our lives, time or talents; we look after them for God. This week, think about how you use your time, money and gifts. Use one talent to help someone. Make one change to care for creation. Read the parable of the talents.

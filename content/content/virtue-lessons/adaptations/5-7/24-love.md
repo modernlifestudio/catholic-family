@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Charity / Love
 
-This week we practice **Charity / Love**.
-
 Theological virtue by which we love God above all and neighbor as ourselves (CCC 1822).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 15:9-17  
+**Catechism:** 1822-1829
+
+## In our family
+Jesus rose from the dead because His love is stronger than anything. Love means caring for others and putting them first. This week, try to do one loving thing each day without being asked. Sing Alleluia at prayers. Talk about how Jesus showed love by dying and rising for us.

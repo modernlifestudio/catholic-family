@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Abraham; Jesus in the desert.
 
-**Read:** Mk 1:12-15
+**Scripture:** Mk 1:12-15  
+**Catechism:** 1817
 
-## Challenge
-Practice **Trust in God** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Trust is believing that God is good and in charge, even when we do not understand. Jesus slept in the boat during the storm. This week, write down your worries and pray over them each night, then cross out any that have been answered. Read Matthew 6:25-34 together and talk about one thing God has looked after in the past.

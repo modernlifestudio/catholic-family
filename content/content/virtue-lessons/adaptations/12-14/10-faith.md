@@ -14,7 +14,7 @@ review_status: approved_draft
 Theological virtue by which we believe in God and all He has revealed (CCC 1814).
 
 **Scripture:** Heb 11:1  
-**CCC:** 1814-1816
+**Catechism:** 1814-1816
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Faith is not believing without reasons; it is trusting a God who has shown Himself, above all in Jesus. Doubts and questions are normal and can deepen faith if we take them seriously. This week, write down one question about the faith that genuinely puzzles you and look for a good answer in the Catechism or YOUCAT. Pray the Creed slowly at Mass, paying attention to every line.

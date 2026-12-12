@@ -14,7 +14,7 @@ review_status: approved_draft
 That they may be one.
 
 **Scripture:** Jn 17:11  
-**CCC:** 813-822
+**Catechism:** 813-822
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Division is easy; unity takes work. Jesus prayed that we would be one so the world might believe. This week, think about cliques or divisions at school or in your family. Do something to build bridges. Pray for unity among Christians and peace between people who disagree.

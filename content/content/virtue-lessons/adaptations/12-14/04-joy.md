@@ -14,7 +14,7 @@ review_status: approved_draft
 Fruit of the Spirit; Christian joy in the Lord (Phil 4:4; Gaudete).
 
 **Scripture:** Phil 4:4  
-**CCC:** 1832
+**Catechism:** 1832
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Joy is not the same as happiness. Happiness can depend on things going our way; joy rests on God's faithfulness and can live alongside sadness. This week, notice what really gives you joy and what only distracts you. Do one hidden kindness each day that nobody will thank you for, and see what it does to your mood. Share at Sunday lunch which day felt most joyful and why.

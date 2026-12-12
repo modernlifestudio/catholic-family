@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Kindness
 
-This week we practice **Kindness**.
+Fruit of the Spirit; gentle charity.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Eph 4:32  
+**Catechism:** 1832
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Kindness means being gentle and nice to others. Help your child use kind hands and kind words: please, thank you, sorry. Say, "That was kind!" Pray, "Jesus, help me be kind." Kindness is learned through lots of practice and praise.

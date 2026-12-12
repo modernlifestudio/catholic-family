@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Penance
 
-This week we practice **Penance**.
+Prayer, fasting, almsgiving (CCC 1434).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jl 2:12-13  
+**Catechism:** 1434-1439
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Penance means doing something hard to show Jesus we love Him and are sorry. Let your child choose a little Lenten job, like putting toys away without being asked or sharing a favourite toy. Put a flower sticker on a cross picture each time. Say, "I did that for Jesus!" Small, cheerful sacrifices teach big love.

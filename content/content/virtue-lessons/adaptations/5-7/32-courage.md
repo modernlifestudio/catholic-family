@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Courage of the Spirit
 
-This week we practice **Courage of the Spirit**.
-
 Pentecost boldness.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Acts 2:1-11  
+**Catechism:** 1302-1303
+
+## In our family
+At Pentecost, the Holy Spirit came like wind and fire and made the scared apostles brave. This week, learn the prayer "Come, Holy Spirit". Praise every time your child does something brave, like trying something new. Make paper flames for the prayer corner.

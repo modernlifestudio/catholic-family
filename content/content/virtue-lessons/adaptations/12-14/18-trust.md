@@ -14,7 +14,7 @@ review_status: approved_draft
 Abraham; Jesus in the desert.
 
 **Scripture:** Mk 1:12-15  
-**CCC:** 1817
+**Catechism:** 1817
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Anxiety is common, and trusting God does not mean pretending everything is fine. It means bringing our fears honestly to Him. This week, each time you feel anxious, pray "Jesus, I trust in You" and take three slow breaths. Talk to a parent about one worry you have been carrying alone. Read Psalm 46 and let it sink in.

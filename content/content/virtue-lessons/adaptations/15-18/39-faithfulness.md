@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Keeping covenant with God and others.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 10:2-12  
+**Catechism:** 1640, 2364
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Fidelity reflects God's own faithfulness to His covenant (CCC 2101, 2365). It is tested by time and difficulty. This week, reflect on Lamentations 3:22-23. Examine your commitments, to God, family, friends and studies. Choose one area where you need to be more faithful and act.

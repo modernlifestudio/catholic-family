@@ -14,7 +14,7 @@ review_status: approved_draft
 Welcoming as Christ.
 
 **Scripture:** Mk 6:30-34  
-**CCC:** 1971
+**Catechism:** 1971
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Hospitality is about making room for others: in your home, your friendship group and your attention. This week, welcome someone new: a new pupil, a lonely neighbour or a visitor at church. Put your phone away when someone comes. Read Genesis 18:1-10.

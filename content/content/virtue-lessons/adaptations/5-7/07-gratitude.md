@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Gratitude
 
-This week we practice **Gratitude**.
-
 Thanksgiving for the gift of the Son.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Lk 2:20  
+**Catechism:** 2637-2638
+
+## In our family
+Gratitude is remembering that everything good is a gift. Only one of the ten lepers came back to thank Jesus. This week, make thank-you cards or drawings for people who gave Christmas presents, and post or deliver them together. Each night, before prayers, everyone says one thing they are thankful for that is not a toy. Notice how thanking makes the heart glad.

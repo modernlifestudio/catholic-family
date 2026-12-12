@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Detachment / Poverty of Spirit
 
-This week we practice **Detachment / Poverty of Spirit**.
+Sell what you have; follow me.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 10:17-27  
+**Catechism:** 2544-2557
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Detachment means loving God more than our things. Practise letting go of a toy for a sibling's turn and say, "Jesus is our best treasure!" Give one toy away together. Little ones learn that people and God matter more than things.

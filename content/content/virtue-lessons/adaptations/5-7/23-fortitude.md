@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Fortitude
 
-This week we practice **Fortitude**.
-
 Cardinal virtue ensuring firmness in difficulties (CCC 1808).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 15:1-39  
+**Catechism:** 1808
+
+## In our family
+Fortitude means being brave to do the right thing, even when it is hard. Jesus was brave all through Holy Week. This week, follow Holy Week at home: wave palms, wash feet on Thursday, keep quiet on Good Friday afternoon. Pray, "Jesus, make me brave." Praise every time your child does something brave.

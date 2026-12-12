@@ -14,7 +14,7 @@ review_status: approved_draft
 Theological virtue by which we desire the Kingdom of Heaven and eternal life as our happiness, placing our trust in Christ's promises (CCC 1817).
 
 **Scripture:** 1 Pt 1:3  
-**CCC:** 1817-1821
+**Catechism:** 1817-1821
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Hope is a theological virtue: God gives it, and it keeps us pointed towards heaven when life feels flat or frightening. Exam pressure, friendship rows and bad news can tempt us to cynicism. This week, start each morning with the line "Jesus, I trust in You" before you check your phone. At tea, each person names one sign of God's goodness they spotted that day, however small.

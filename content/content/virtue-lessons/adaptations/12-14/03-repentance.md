@@ -14,7 +14,7 @@ review_status: approved_draft
 Turning the heart back to God (CCC 1427-1433).
 
 **Scripture:** Mk 1:4  
-**CCC:** 1427-1433
+**Catechism:** 1427-1433
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Repentance is more than feeling bad; it is a real turning of the heart, which God makes possible (CCC 1431). Pride often makes us explain our faults away. This week, look honestly at one area where you keep falling, and write down what actually triggers it. If you can, go to Confession before Christmas. Afterwards, do one concrete act that repairs a wrong you did.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Temperance
 
-This week we practice **Temperance**.
+Cardinal virtue moderating attractions of pleasures (CCC 1809).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mt 6:16-18  
+**Catechism:** 1809
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Temperance means having enough and not too much. At snack time, practise stopping at one biscuit and saying, "That's enough, thank You, God!" Praise your child for waiting. During Lent, let them choose a small thing to give up, like an extra sweet. Self-control grows slowly through gentle limits and lots of encouragement.

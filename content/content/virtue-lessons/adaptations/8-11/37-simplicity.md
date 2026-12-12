@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Traveling light for the mission.
 
-**Read:** Mk 6:7-13
+**Scripture:** Mk 6:7-13  
+**Catechism:** 2544-2547
 
-## Challenge
-Practice **Evangelical Simplicity** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Simplicity means not being cluttered by too many things, so our hearts are free for God. Jesus sent His disciples out with no money or extra clothes. This week, declutter one area, like your room, and give away what you do not need. Notice how many things you own but never use.

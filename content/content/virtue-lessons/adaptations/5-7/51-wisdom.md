@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Wisdom
 
-This week we practice **Wisdom**.
-
 Gift of the Spirit; seeing with God's eyes.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Wis 7:7-11  
+**Catechism:** 1831
+
+## In our family
+King Solomon asked God for wisdom more than riches. Wisdom means knowing what is good and true. This week, ask wise questions at tea, like "What would Jesus do?" Pray each morning for wisdom. Listen to wise people, like grandparents.

@@ -14,7 +14,7 @@ review_status: approved_draft
 Keeping covenant with God and others.
 
 **Scripture:** Mk 10:2-12  
-**CCC:** 1640, 2364
+**Catechism:** 1640, 2364
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Faithfulness means being someone people can count on. In a world of broken promises, it stands out. This week, keep every commitment you make, however small. Think about where you let people down. Be loyal to friends even when they are not around. Pray for faithfulness.

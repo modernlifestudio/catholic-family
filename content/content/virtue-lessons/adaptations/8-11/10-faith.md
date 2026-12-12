@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Theological virtue by which we believe in God and all He has revealed (CCC 1814).
 
-**Read:** Heb 11:1
+**Scripture:** Heb 11:1  
+**Catechism:** 1814-1816
 
-## Challenge
-Practice **Faith** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Faith is a gift from God and our free answer to Him: we trust Him and believe what He has revealed (CCC 1814). Abraham believed God's promise when it seemed impossible. This week, learn the Apostles' Creed by heart, one section a day, and talk about what each part means. Ask a parent or grandparent to tell the story of a time they had to trust God.

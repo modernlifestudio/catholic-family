@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Following Christ to the Cross.
 
-**Read:** Mk 14:32-42
+**Scripture:** Mk 14:32-42  
+**Catechism:** 2015
 
-## Challenge
-Practice **Perseverance** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Perseverance is sticking with something good when it gets hard or boring. Jesus fell three times on the way to Calvary, but He kept going. This week, pray the Stations of the Cross as a family. Choose one goal, like learning a prayer or finishing a project, and work on it every day without skipping.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Unity
 
-This week we practice **Unity**.
+That they may be one.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 17:11  
+**Catechism:** 813-822
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Unity means being together as God's family. Jesus prayed that His friends would be one. Hold hands in a circle for prayers. Say, "We are God's family!" Help your child include everyone in a game. Little ones learn unity when everyone belongs and nobody is left out.

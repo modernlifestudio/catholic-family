@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Mercy
 
-This week we practice **Mercy**.
+God so loved the world; Divine Mercy.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 3:16-17  
+**Catechism:** 1846-1848
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Mercy means forgiving people and being kind even when they are not kind to us. When a sibling says sorry, help your child say, "I forgive you," and share a hug. Tell the story of the Good Shepherd finding the lost sheep. Say, "Jesus always forgives us." Mercy at home teaches that love is bigger than mistakes.

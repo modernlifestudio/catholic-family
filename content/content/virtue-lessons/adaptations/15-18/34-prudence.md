@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Cardinal virtue disposing practical reason to discern true good (CCC 1806).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mt 7:24-27  
+**Catechism:** 1806
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Prudence disposes practical reason to discern our true good and choose the right means to achieve it (CCC 1806). It involves memory, docility, foresight and circumspection. This week, apply a structured discernment to a real decision. Seek counsel from someone wise. Reflect on Matthew 10:16.

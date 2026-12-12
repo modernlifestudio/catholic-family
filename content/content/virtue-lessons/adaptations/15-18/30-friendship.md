@@ -13,6 +13,8 @@ review_status: approved_draft
 
 I call you friends.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 15:15  
+**Catechism:** 2347
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Aristotle distinguished friendships of utility, pleasure and virtue; Aelred of Rievaulx wrote of spiritual friendship rooted in Christ. This week, reflect on John 15:12-17. Invest in a friendship of virtue. Pray for friends who are struggling. Examine whether any relationship is leading you away from God.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Gift of the Spirit; seeing with God's eyes.
 
-**Read:** Wis 7:7-11
+**Scripture:** Wis 7:7-11  
+**Catechism:** 1831
 
-## Challenge
-Practice **Wisdom** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Wisdom is a gift of the Holy Spirit that helps us see things as God sees them. Solomon asked for wisdom instead of riches. This week, pray each morning for wisdom. Ask an older person for advice. Read a chapter of Proverbs together.

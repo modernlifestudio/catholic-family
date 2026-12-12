@@ -14,7 +14,7 @@ review_status: approved_draft
 As the Father has forgiven you.
 
 **Scripture:** Jn 20:22-23  
-**CCC:** 2840-2845
+**Catechism:** 2840-2845
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Forgiveness is not saying what happened was fine. It is choosing not to hold it against someone, which frees you too. This week, think honestly about grudges you are holding. Pray for each person by name. If appropriate, take a step to reconcile. Receive God's forgiveness in Confession.

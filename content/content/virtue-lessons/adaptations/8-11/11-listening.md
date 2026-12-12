@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Samuel: Speak, Lord, your servant is listening.
 
-**Read:** 1 Sm 3:10
+**Scripture:** 1 Sm 3:10  
+**Catechism:** 2656
 
-## Challenge
-Practice **Listening** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Listening is a way of loving. When we really listen to someone, we give them our full attention. God speaks to us through Scripture, through prayer, through our conscience and through other people. This week, read the Sunday Gospel before Mass and listen for one phrase that stands out. At home, practise listening to the end before replying, especially in disagreements.

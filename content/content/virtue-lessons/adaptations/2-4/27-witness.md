@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Witness / Testimony
 
-This week we practice **Witness / Testimony**.
+Apostles proclaim the Resurrection.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Acts 4:32-35  
+**Catechism:** 2471-2474
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+A witness tells others about something good they have seen. The apostles told everyone, "Jesus is alive!" Help your child tell Granny or a friend one thing about Jesus, like "Jesus loves me." Wear a small cross or say grace in a café. Little ones witness by being joyful and loving in Jesus' name.

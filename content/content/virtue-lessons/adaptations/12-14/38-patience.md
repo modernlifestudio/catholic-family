@@ -14,7 +14,7 @@ review_status: approved_draft
 Fruit of the Spirit; waiting on God.
 
 **Scripture:** Mk 4:26-29  
-**CCC:** 1832
+**Catechism:** 1832
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Patience is hard in an instant world. It means accepting that good things take time, including our own growth. This week, notice what makes you most impatient. Practise waiting without reaching for your phone. Be patient with someone who annoys you. Pray for patience with yourself.

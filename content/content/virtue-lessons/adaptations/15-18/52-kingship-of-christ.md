@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Christ reigns by the Cross and truth.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 18:36-37  
+**Catechism:** 2105, 786
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Pope Pius XI instituted the feast in 1925, in Quas Primas, against secularism. Christ's kingship is universal and is fulfilled in the reign of God. This week, read Quas Primas or Colossians 1:12-20. Ask how Christ reigns in your choices, relationships and ambitions.

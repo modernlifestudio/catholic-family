@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Traveling light for the mission.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 6:7-13  
+**Catechism:** 2544-2547
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Evangelical simplicity is a call to detachment and freedom (CCC 2544-2547). The Franciscan tradition shows its joy. This week, reflect on Mark 6:7-13. Audit your possessions and spending. Choose to simplify one area of life and give the money or goods saved to the poor.

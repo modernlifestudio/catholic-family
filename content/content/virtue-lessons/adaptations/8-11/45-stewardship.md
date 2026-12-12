@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Using gifts for God's glory.
 
-**Read:** 1 Pt 4:10
+**Scripture:** 1 Pt 4:10  
+**Catechism:** 2402-2406
 
-## Challenge
-Practice **Stewardship** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Stewardship means using God's gifts, our time, talents and things, wisely and generously. Jesus told the parable of the talents. This week, think about your talents and how to use them for others. Care for creation by recycling or saving energy. Give some pocket money to charity.

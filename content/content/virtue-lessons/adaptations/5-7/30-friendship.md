@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Friendship with Christ
 
-This week we practice **Friendship with Christ**.
-
 I call you friends.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 15:15  
+**Catechism:** 2347
+
+## In our family
+Jesus calls us His friends. A good friend is kind, shares and stays loyal. This week, help your child think about how to be a good friend: invite someone to play, share a snack, say something kind. Pray for friends by name each night, and thank Jesus for being our best friend.

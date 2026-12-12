@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Surrender to Christ the King
 
-This week we practice **Surrender to Christ the King**.
+Christ reigns by the Cross and truth.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 18:36-37  
+**Catechism:** 2105
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Jesus is the King of everything. Make a paper crown for Jesus and put it by your prayer corner. Say, "Jesus is our King!" Talk about how Jesus is a kind King who loves everyone. Little ones love celebrating a good King.

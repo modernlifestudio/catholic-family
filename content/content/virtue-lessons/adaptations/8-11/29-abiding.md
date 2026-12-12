@@ -14,12 +14,8 @@ review_status: approved_draft
 
 I am the vine; remain in me.
 
-**Read:** Jn 15:1-8
+**Scripture:** Jn 15:1-8  
+**Catechism:** 787-795
 
-## Challenge
-Practice **Abiding in Christ** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+To abide means to remain or stay. Jesus told His disciples to remain in Him like branches on a vine (Jn 15). We stay connected through prayer, the sacraments and love. This week, visit the Blessed Sacrament together or pray a short spiritual communion each day. Notice what pulls you away from Jesus.

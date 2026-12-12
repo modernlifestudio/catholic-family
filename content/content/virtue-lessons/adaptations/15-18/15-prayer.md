@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Jesus rises early to pray; family prayer.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 1:35  
+**Catechism:** 2558-2565
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The Catechism describes three expressions of prayer: vocal, meditation and contemplation (CCC 2700-2724). St Teresa of Avila called mental prayer a close sharing between friends. This week, commit to fifteen minutes of mental prayer daily, using the Sunday Gospel. Keep a short prayer journal and note distractions without judging them; just return gently to God.

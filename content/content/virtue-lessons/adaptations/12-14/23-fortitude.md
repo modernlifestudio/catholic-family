@@ -14,7 +14,7 @@ review_status: approved_draft
 Cardinal virtue ensuring firmness in difficulties (CCC 1808).
 
 **Scripture:** Mk 15:1-39  
-**CCC:** 1808
+**Catechism:** 1808
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Fortitude is not the absence of fear; it is doing right despite fear. In Gethsemane, Jesus was in agony but still said, "Your will be done." This week, walk through Holy Week carefully, ideally attending the Triduum liturgies. Choose one situation where you have been afraid to stand up for what is right and ask God for courage.

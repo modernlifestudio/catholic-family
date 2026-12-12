@@ -14,7 +14,7 @@ review_status: approved_draft
 Cardinal virtue giving God and neighbor their due (CCC 1807).
 
 **Scripture:** Mic 6:8  
-**CCC:** 1807
+**Catechism:** 1807
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Justice is more than fairness to friends; it means caring about the rights and dignity of everyone, especially the vulnerable. This week, learn about one issue of injustice in the world and what Catholic organisations are doing. Treat everyone fairly, including those you do not like. Consider fair trade choices.

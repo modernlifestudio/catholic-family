@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Love of Neighbor
 
-This week we practice **Love of Neighbor**.
-
 Widow's mite; care for the poor.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 12:41-44  
+**Catechism:** 2443-2449
+
+## In our family
+Jesus said to love our neighbour as ourselves. Our neighbour is everyone, especially people in need. This week, do something kind for a neighbour, like drawing a card or helping carry shopping. Pray for neighbours by name.

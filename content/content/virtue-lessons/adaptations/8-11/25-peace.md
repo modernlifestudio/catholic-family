@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Peace of the Risen Lord (Jn 20:19-21).
 
-**Read:** Jn 20:19-21
+**Scripture:** Jn 20:19-21  
+**Catechism:** 2302-2306
 
-## Challenge
-Practice **Peace** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Peace is a gift of the risen Jesus and a fruit of the Holy Spirit. It is not just the absence of fighting; it is harmony with God and others. This week, be a peacemaker at home: step in to calm arguments instead of joining in. Pray for a country at war each night. Offer the sign of peace with meaning.

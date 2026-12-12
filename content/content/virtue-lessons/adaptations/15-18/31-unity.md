@@ -13,6 +13,8 @@ review_status: approved_draft
 
 That they may be one.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 17:11  
+**Catechism:** 813-822
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The Church is one, holy, catholic and apostolic (CCC 811-822). Division among Christians wounds that unity. This week, learn about ecumenism and the Church's efforts for unity. Reflect on John 17:20-23. Examine how you contribute to division, perhaps through gossip or contempt, and seek to build unity instead.

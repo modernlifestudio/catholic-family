@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Discipleship
 
-This week we practice **Discipleship**.
-
 Leaving nets to follow Jesus.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 1:16-20  
+**Catechism:** 618
+
+## In our family
+Jesus called fishermen like Peter and Andrew, and they left their nets to follow Him. A disciple listens to Jesus and tries to live like Him. This week, play follow the leader and then talk about how we follow Jesus. Each evening, ask, "What did I do today that Jesus would do?" Choose one Bible story about Jesus to read each night.

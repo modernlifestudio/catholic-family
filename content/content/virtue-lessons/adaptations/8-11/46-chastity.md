@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Successful integration of sexuality within the person (CCC 2337).
 
-**Read:** 1 Cor 6:19-20
+**Scripture:** 1 Cor 6:19-20  
+**Catechism:** 2337-2359
 
-## Challenge
-Practice **Chastity** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+God made our bodies good, and we are called to respect them (1 Cor 6:19). Chastity means using the gift of our bodies and love rightly. This week, think about how you treat your body and others' with respect. Be careful about what you watch and how you speak about others.

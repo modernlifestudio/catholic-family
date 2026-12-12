@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Forgiveness
 
-This week we practice **Forgiveness**.
-
 As the Father has forgiven you.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 20:22-23  
+**Catechism:** 2840-2845
+
+## In our family
+Jesus forgave Peter after Peter denied Him three times. Forgiveness means letting go of being cross with someone who has hurt us. This week, practise saying "I forgive you" out loud after an apology. Pray the Our Father slowly and stop at "as we forgive those who trespass against us".

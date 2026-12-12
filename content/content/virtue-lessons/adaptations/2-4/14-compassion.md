@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Compassion
 
-This week we practice **Compassion**.
+Jesus heals and serves; mercy in action.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 1:29-39  
+**Catechism:** 2447
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Compassion means feeling sad with someone who is sad and helping them. When a sibling falls over, show your child how to kneel down, give a gentle pat and say, "Are you all right?" Fetch a plaster together. Then pray, "Jesus, make it better." Jesus always stopped for people who were hurting, and little helpers can too.

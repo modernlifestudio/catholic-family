@@ -14,12 +14,8 @@ review_status: approved_draft
 
 God so loved the world; Divine Mercy.
 
-**Read:** Jn 3:16-17
+**Scripture:** Jn 3:16-17  
+**Catechism:** 1846-1848
 
-## Challenge
-Practice **Mercy** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Mercy is love that meets someone in their need or their sin. The father in the parable of the Prodigal Son ran to meet his son. This week, learn the corporal and spiritual works of mercy. Choose one to do as a family, like donating to a food bank or praying for the dead. Forgive someone who has hurt you, even if they have not said sorry.

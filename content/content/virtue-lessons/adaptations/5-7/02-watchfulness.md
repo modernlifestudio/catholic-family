@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Watchfulness
 
-This week we practice **Watchfulness**.
-
 Staying awake in faith, ready for the Lord's coming (Mk 13:33-37).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 13:33-37  
+**Catechism:** 672-677
+
+## In our family
+Jesus told His friends to stay awake and be ready, like a servant waiting up for his master. This week, choose one little job each evening that gets the house ready for Christmas: straightening the crib figures, folding blankets, putting shoes in pairs. Before bed, ask, "Where did I see Jesus today?" The child who notices God in the day is learning to watch.

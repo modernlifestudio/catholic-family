@@ -14,7 +14,7 @@ review_status: approved_draft
 Thanksgiving for the gift of the Son.
 
 **Scripture:** Lk 2:20  
-**CCC:** 2637-2638
+**Catechism:** 2637-2638
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Gratitude changes how we see. Complaining trains us to notice what is missing; thanksgiving trains us to notice gifts. This week, write a proper thank-you note, by hand, to someone who has helped you this year: a teacher, coach or relative. Each evening, list three specific things you are grateful for. Notice whether your mood shifts by the end of the week.

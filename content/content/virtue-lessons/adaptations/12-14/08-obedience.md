@@ -14,7 +14,7 @@ review_status: approved_draft
 Holy Family: listening and doing God's will.
 
 **Scripture:** Lk 2:51  
-**CCC:** 2716, 2825
+**Catechism:** 2716, 2825
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Obedience gets a bad name, but Christian obedience is free and loving, modelled on Jesus who was obedient unto death. It is not blind; we never obey a command to sin. This week, notice where you resist reasonable requests at home or school mainly out of pride. Choose one rule you find annoying and keep it carefully without complaint, offering it to God.

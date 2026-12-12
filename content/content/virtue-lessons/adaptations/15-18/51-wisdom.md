@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Gift of the Spirit; seeing with God's eyes.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Wis 7:7-11  
+**Catechism:** 1831
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Wisdom is the highest gift of the Holy Spirit (CCC 1831). It orders all things to God. This week, read the Book of Wisdom chapters 7 to 9. Reflect on Solomon's prayer. Ask what information you consume that does not lead to wisdom.

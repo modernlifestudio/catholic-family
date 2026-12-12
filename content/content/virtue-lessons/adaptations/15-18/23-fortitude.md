@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Cardinal virtue ensuring firmness in difficulties (CCC 1808).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 15:1-39  
+**Catechism:** 1808
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Fortitude enables one to conquer fear, even fear of death, and to face trials and persecutions (CCC 1808). The martyrs show it most clearly. This week, enter fully into the Triduum. Meditate on the Passion narrative. Ask where you are tempted to cowardice, perhaps in hiding your faith or avoiding a hard conversation, and act with courage.

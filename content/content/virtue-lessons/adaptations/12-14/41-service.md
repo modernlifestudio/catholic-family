@@ -14,7 +14,7 @@ review_status: approved_draft
 Not to be served but to serve.
 
 **Scripture:** Mk 10:42-45  
-**CCC:** 1551, 876
+**Catechism:** 1551, 876
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Service turns faith into action. Jesus washed feet; He did not wait to be asked. This week, do a hidden act of service each day. Look into volunteering, at church or a charity. Notice how you react when nobody thanks you, and offer it to God.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Reverence
 
-This week we practice **Reverence**.
+Cleansing of the Temple; holy places and times.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 2:13-25  
+**Catechism:** 2096-2097
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Reverence means showing respect for God and holy things. In church, practise whispering, genuflecting slowly and making the Sign of the Cross. Show your child how to bless themselves with holy water. Say, "This is God's house." Little ones learn reverence by watching how carefully their parents behave in holy places.

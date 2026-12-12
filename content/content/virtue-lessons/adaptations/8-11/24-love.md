@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Theological virtue by which we love God above all and neighbor as ourselves (CCC 1822).
 
-**Read:** Jn 15:9-17
+**Scripture:** Jn 15:9-17  
+**Catechism:** 1822-1829
 
-## Challenge
-Practice **Charity / Love** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Love, or charity, is the greatest virtue (1 Cor 13:13). It means willing the good of another. Jesus showed the greatest love on the cross, and His Resurrection proves love wins. This week, read 1 Corinthians 13:4-7 and choose one line to practise each day. Celebrate Easter with joy and look for ways to serve.

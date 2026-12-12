@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Love of God with Whole Heart
 
-This week we practice **Love of God with Whole Heart**.
-
 The Greatest Commandment.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 12:28-34  
+**Catechism:** 2083
+
+## In our family
+Jesus said the greatest commandment is to love God with all your heart, soul, mind and strength. This week, start each day with "I love You, God" and end it with thanks. Make Sunday Mass a special family time. Draw a heart with things you love about God.

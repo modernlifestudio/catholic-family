@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Pentecost boldness.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Acts 2:1-11  
+**Catechism:** 1302-1303
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The Holy Spirit's gift of fortitude perfects the virtue of courage (CCC 1831). At Pentecost, fear turned to boldness. This week, pray the Veni Creator Spiritus daily. Identify where fear holds you back from following Christ. Read Acts 2 and 4 and ask for the boldness of the apostles.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Hospitality
 
-This week we practice **Hospitality**.
+Welcoming as Christ.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 6:30-34  
+**Catechism:** 1971
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Hospitality means welcoming people with love. Abraham welcomed three visitors with food and water. When guests come, let your child help put out cups or offer a biscuit. Say, "Welcome!" with a smile. Toddlers learn hospitality by helping to welcome.

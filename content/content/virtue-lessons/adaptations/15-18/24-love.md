@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Theological virtue by which we love God above all and neighbor as ourselves (CCC 1822).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 15:9-17  
+**Catechism:** 1822-1829
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Charity is the theological virtue by which we love God above all things and our neighbour as ourselves for the love of God (CCC 1822). It is the form of all the virtues. This week, reflect on 1 John 4:7-21. Examine your relationships honestly. Choose one person you struggle to love and consciously will their good in prayer and action.

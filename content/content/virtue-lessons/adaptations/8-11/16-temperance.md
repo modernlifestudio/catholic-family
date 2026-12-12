@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Cardinal virtue moderating attractions of pleasures (CCC 1809).
 
-**Read:** Mt 6:16-18
+**Scripture:** Mt 6:16-18  
+**Catechism:** 1809
 
-## Challenge
-Practice **Temperance** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Temperance is the cardinal virtue that keeps our desires in balance (CCC 1809). Food, screens and games are good, but they can start to control us. This week, give up one treat or limit screen time to a set amount, and track it on a chart. When you feel the pull to overdo something, say a short prayer and do something else for five minutes.

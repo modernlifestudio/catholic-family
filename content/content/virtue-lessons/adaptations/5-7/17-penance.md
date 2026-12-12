@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Penance
 
-This week we practice **Penance**.
-
 Prayer, fasting, almsgiving (CCC 1434).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jl 2:12-13  
+**Catechism:** 1434-1439
+
+## In our family
+In Lent we do penance: we give things up and do extra good things to show God we are sorry and to grow closer to Him. This week, make a Lenten cross on paper and add a sticker for each small sacrifice, like not complaining about tea. Keep a Lenten money box for the poor. Remember that penance is done with love, not sulking.

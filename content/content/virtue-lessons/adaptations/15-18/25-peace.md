@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Peace of the Risen Lord (Jn 20:19-21).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 20:19-21  
+**Catechism:** 2302-2306
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+St Augustine defined peace as the tranquillity of order (CCC 2304). Peace on earth is the image and fruit of the peace of Christ. This week, read John 14:27 and 20:19-23. Examine relationships where you are holding on to resentment and take a step towards reconciliation. Pray for an end to a particular conflict in the world.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Staying awake in faith, ready for the Lord's coming (Mk 13:33-37).
 
-**Read:** Mk 13:33-37
+**Scripture:** Mk 13:33-37  
+**Catechism:** 672-677
 
-## Challenge
-Practice **Watchfulness** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Watchfulness means paying attention to God and not drifting through life half asleep. In Mark 13 Jesus warns that the master may come at any hour. This week, try a two-minute evening examen: what was good today, where did I let God down, and what will I do better tomorrow? Keep a small notebook by the bed and write one line each night, so you can see the week as a whole.

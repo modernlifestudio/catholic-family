@@ -14,7 +14,7 @@ review_status: approved_draft
 Theological virtue by which we love God above all and neighbor as ourselves (CCC 1822).
 
 **Scripture:** Jn 15:9-17  
-**CCC:** 1822-1829
+**Catechism:** 1822-1829
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Love is not just a feeling; it is a choice to want and work for someone else's good. The risen Jesus is love that has conquered death. This week, read 1 Corinthians 13 and replace "love" with your own name. Where does it ring false? Choose one person you find hard to love and do something good for them every day.

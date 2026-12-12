@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Sell what you have; follow me.
 
-**Read:** Mk 10:17-27
+**Scripture:** Mk 10:17-27  
+**Catechism:** 2544-2557
 
-## Challenge
-Practice **Detachment / Poverty of Spirit** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Detachment means holding things lightly so they do not hold us. The rich young man went away sad because he had many possessions (Mk 10). This week, notice what you would find hardest to give up. Give something away that costs you. Thank God for what matters most.

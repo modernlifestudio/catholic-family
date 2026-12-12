@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Cardinal virtue giving God and neighbor their due (CCC 1807).
 
-**Read:** Mic 6:8
+**Scripture:** Mic 6:8  
+**Catechism:** 1807
 
-## Challenge
-Practice **Justice** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Justice is giving God and others what is their due (CCC 1807). It includes caring for the poor and standing up for those treated unfairly. This week, notice unfairness at school and do something about it. Learn about an issue of social justice, such as fair trade. Donate to a food bank.

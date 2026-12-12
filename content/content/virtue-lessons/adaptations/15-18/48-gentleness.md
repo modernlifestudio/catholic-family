@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Learn from me, for I am gentle.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mt 11:29  
+**Catechism:** 1832
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Gentleness, or meekness, is a beatitude and a fruit of the Spirit (CCC 1716, 1832). It is power governed by love. This week, reflect on Matthew 11:28-30. Notice harshness in your speech and choose gentleness, especially in disagreement.

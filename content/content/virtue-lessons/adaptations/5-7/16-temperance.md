@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Temperance
 
-This week we practice **Temperance**.
-
 Cardinal virtue moderating attractions of pleasures (CCC 1809).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mt 6:16-18  
+**Catechism:** 1809
+
+## In our family
+Temperance helps us enjoy good things without being greedy. Jesus fasted in the desert for forty days. This week, practise waiting: no second helping of pudding until everyone has had some, and one screen show instead of two. Choose a small Lenten sacrifice as a family and put the money saved in a Lenten box for people who are hungry.

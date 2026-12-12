@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Humility
 
-This week we practice **Humility**.
-
 Mary's fiat; knowing we are creatures dependent on God (CCC 2559).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Lk 1:38  
+**Catechism:** 2559
+
+## In our family
+Being humble means not showing off and remembering that every good gift comes from God. Mary called herself the handmaid of the Lord. This week, practise letting others go first, and thanking people who help. At bedtime ask, "Who helped me today?" and thank God for them by name. If your child does something well, help them say, "Thank You, God, for helping me."

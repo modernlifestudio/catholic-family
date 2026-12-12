@@ -14,7 +14,7 @@ review_status: approved_draft
 Leaving nets to follow Jesus.
 
 **Scripture:** Mk 1:16-20  
-**CCC:** 618, 2233
+**Catechism:** 618, 2233
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Following Jesus is costly. He told His disciples to take up their cross daily. Discipleship affects how we treat people online, how we use money and what we do with free time. This week, choose one area of your life you have kept separate from your faith and invite Jesus into it. Read Mark 1:14-20 and imagine yourself in the boat when Jesus calls.

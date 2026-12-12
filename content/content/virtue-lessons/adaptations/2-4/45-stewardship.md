@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Stewardship
 
-This week we practice **Stewardship**.
+Using gifts for God's glory.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** 1 Pt 4:10  
+**Catechism:** 2402-2406
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Stewardship means looking after God's gifts. Help your child water a plant, tidy toys or pick up litter on a walk. Say, "We look after God's world!" Little ones learn care through small daily jobs.

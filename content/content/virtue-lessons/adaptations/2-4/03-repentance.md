@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Repentance / Conversion
 
-This week we practice **Repentance / Conversion**.
+Turning the heart back to God (CCC 1427-1433).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 1:4  
+**Catechism:** 1427-1433
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Repentance means saying sorry and turning back to God. When there has been a snatch or a push, kneel down at your child's level and help them say, "Sorry," and give a hug. Then say together, "Jesus, sorry. Help me be kind." Show them how quickly love comes back. Children learn that sorry is a door that opens, not a punishment.

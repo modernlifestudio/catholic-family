@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Holy Family: listening and doing God's will.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Lk 2:51  
+**Catechism:** 2716, 2825
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The word obedience comes from the Latin ob-audire, to listen intently. Christ's obedience to the Father undoes Adam's disobedience (CCC 615). Mature obedience is not servility; conscience must always be formed and followed, and no one may command sin. This week, reflect on Hebrews 5:8: Jesus learned obedience through what He suffered. Where are you being asked to listen rather than insist?

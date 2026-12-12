@@ -14,12 +14,8 @@ review_status: approved_draft
 
 That they may be one.
 
-**Read:** Jn 17:11
+**Scripture:** Jn 17:11  
+**Catechism:** 813-822
 
-## Challenge
-Practice **Unity** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Jesus prayed at the Last Supper for His followers to be one (Jn 17). Unity in the family and the Church is a sign of God's love. This week, work on a family project together where everyone has a job. Pray for Christian unity. When there is a disagreement, look for what you agree on first.

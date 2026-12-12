@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Apostles proclaim the Resurrection.
 
-**Read:** Acts 4:32-35
+**Scripture:** Acts 4:32-35  
+**Catechism:** 2471-2474
 
-## Challenge
-Practice **Witness / Testimony** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+A witness speaks about what they have seen and heard. The apostles could not stop talking about the risen Jesus, even when they were arrested. This week, look for a natural chance to mention your faith, such as saying you went to Mass. Be kind to someone left out, because actions speak loudly. Read Acts 4:13-20.

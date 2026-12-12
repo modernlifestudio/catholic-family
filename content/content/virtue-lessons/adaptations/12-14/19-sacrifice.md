@@ -14,7 +14,7 @@ review_status: approved_draft
 Offering what is costly out of love.
 
 **Scripture:** Gn 22:1-18  
-**CCC:** 2099-2100
+**Catechism:** 2099-2100
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Sacrifice is love that costs. It is the opposite of a culture that says to put yourself first. This week, notice the small sacrifices your parents make for you and thank them. Choose to give up your preferences for someone else at least once a day. Offer up something unpleasant, like a hard lesson, for someone who is struggling.

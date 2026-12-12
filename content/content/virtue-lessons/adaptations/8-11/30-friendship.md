@@ -14,12 +14,8 @@ review_status: approved_draft
 
 I call you friends.
 
-**Read:** Jn 15:15
+**Scripture:** Jn 15:15  
+**Catechism:** 2347
 
-## Challenge
-Practice **Friendship with Christ** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Jesus said, "I no longer call you servants, I call you friends." Good friends help each other become better. This week, think about your friendships: do they bring out the best in you? Do something kind for a friend. Pray for your friends by name, and talk to Jesus as a friend.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Love of God with Whole Heart
 
-This week we practice **Love of God with Whole Heart**.
+The Greatest Commandment.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 12:28-34  
+**Catechism:** 2083
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+We love God with all our heart. Say together, "I love You, God!" each morning and night. Blow a kiss to the crucifix. Sing a simple song of praise. Little ones love God by being close to Him every day.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Mary's fiat; knowing we are creatures dependent on God (CCC 2559).
 
-**Read:** Lk 1:38
+**Scripture:** Lk 1:38  
+**Catechism:** 2559, 2546
 
-## Challenge
-Practice **Humility** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Humility is seeing ourselves truthfully: we are loved by God, but we are not the centre of everything. Mary, who was full of grace, still called herself the Lord's servant. This week, try not to interrupt or correct others unless it matters. When you do something well, thank God quietly instead of pointing it out. Notice one person whose gifts you could praise sincerely, and tell them.

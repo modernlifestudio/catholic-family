@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Abiding in Christ
 
-This week we practice **Abiding in Christ**.
-
 I am the vine; remain in me.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 15:1-8  
+**Catechism:** 787-795
+
+## In our family
+Jesus said, "I am the vine, you are the branches. Stay close to me." A branch cut off from the vine cannot grow fruit. This week, draw a family vine and add a grape for each prayer or kind act. Talk about how we stay close to Jesus through prayer and Mass. Visit Jesus in church if you can.

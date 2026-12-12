@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Trust in God
 
-This week we practice **Trust in God**.
-
 Abraham; Jesus in the desert.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 1:12-15  
+**Catechism:** 1817
+
+## In our family
+Trust means believing God will take care of us, even when things are scary. Jesus told us not to worry, because our Father feeds the birds and dresses the flowers. This week, when your child is worried, help them hand the worry to Jesus with a short prayer. Learn the words "Jesus, I trust in You" from the Divine Mercy image.

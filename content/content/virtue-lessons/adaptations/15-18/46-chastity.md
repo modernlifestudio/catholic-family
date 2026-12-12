@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Successful integration of sexuality within the person (CCC 2337).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** 1 Cor 6:19-20  
+**Catechism:** 2337-2359
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Chastity is the integration of sexuality within the person (CCC 2337). It is a school of self-mastery and freedom. This week, reflect on St John Paul II's Theology of the Body. Examine your media habits. Make concrete choices to protect purity of heart and respect for others.

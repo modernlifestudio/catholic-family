@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Chastity
 
-This week we practice **Chastity**.
-
 Successful integration of sexuality within the person (CCC 2337).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** 1 Cor 6:19-20  
+**Catechism:** 2337-2359
+
+## In our family
+God made our bodies good, and we treat them, and everyone else's, with respect. This week, talk about how we care for our bodies and keep private things private. Teach that we respect other people's bodies too. Thank God for making us wonderfully.

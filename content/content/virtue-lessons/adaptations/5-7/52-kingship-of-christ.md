@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Surrender to Christ the King
 
-This week we practice **Surrender to Christ the King**.
-
 Christ reigns by the Cross and truth.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 18:36-37  
+**Catechism:** 2105
+
+## In our family
+On the last Sunday of the Church year, we celebrate Jesus Christ, King of the Universe. Jesus is a King who serves and loves. This week, make a crown for the prayer corner. Pray, "Jesus, be King of my heart." Talk about how Jesus' kingdom is love.

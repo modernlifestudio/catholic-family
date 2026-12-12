@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Sacrifice
 
-This week we practice **Sacrifice**.
-
 Offering what is costly out of love.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Gn 22:1-18  
+**Catechism:** 2099-2100
+
+## In our family
+Jesus made the greatest sacrifice when He died on the cross for us. A sacrifice means giving up something for love. This week, help your child choose one thing to give up for someone else, like the front seat in the car or the last biscuit. Look at the crucifix each night and say thank You to Jesus.

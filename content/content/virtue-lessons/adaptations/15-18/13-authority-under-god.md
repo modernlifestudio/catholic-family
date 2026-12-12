@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Jesus teaches with authority; living under God's Word.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 1:22  
+**Catechism:** 1897-1904
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The Church teaches that authority is legitimate when it seeks the common good by morally lawful means (CCC 1903). Citizens owe respect and cooperation, but also prudent criticism when authority fails. This week, read Romans 13 alongside Acts 5:29. Consider where you hold authority, in a club, a job or online, and how you could exercise it as service rather than control.

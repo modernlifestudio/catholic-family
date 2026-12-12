@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Samuel: Speak, Lord, your servant is listening.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** 1 Sm 3:10  
+**Catechism:** 2656
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Lectio divina, the slow prayerful reading of Scripture, begins with listening (CCC 2708). Benedict's Rule opens with the word "Listen". Without silence we cannot hear God or anyone else properly. This week, practise lectio divina with the Sunday Gospel: read, meditate, pray, rest. In conversations, practise reflecting back what someone has said before giving your view.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Fidelity
 
-This week we practice **Fidelity**.
+Keeping covenant with God and others.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 10:2-12  
+**Catechism:** 1640
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Faithfulness means keeping our promises. When you promise your child something, keep it and say, "I promised, and I kept it." Help them keep a little promise, like tidying up. Say, "God always keeps His promises." Reliable love teaches toddlers that God is faithful.

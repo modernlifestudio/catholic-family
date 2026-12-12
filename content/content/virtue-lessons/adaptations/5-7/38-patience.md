@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Patience
 
-This week we practice **Patience**.
-
 Fruit of the Spirit; waiting on God.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 4:26-29  
+**Catechism:** 1832
+
+## In our family
+Patience means waiting without grumbling and being calm with others. A farmer waits patiently for seeds to grow. This week, plant some seeds and watch them grow. Practise waiting your turn without fuss. When cross, count to five and say a quick prayer.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Jesus teaches with authority; living under God's Word.
 
-**Read:** Mk 1:22
+**Scripture:** Mk 1:22  
+**Catechism:** 1897-1904
 
-## Challenge
-Practice **Right Authority** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Authority is a responsibility given by God for the good of others (CCC 1897-1899). Jesus' authority came from His Father, and He used it to heal and to serve. This week, pray for leaders by name, including the Prime Minister, the King and the Pope. Talk about a time you had some authority, perhaps as a team captain or older sibling, and how you used it.

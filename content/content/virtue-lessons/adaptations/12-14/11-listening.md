@@ -14,7 +14,7 @@ review_status: approved_draft
 Samuel: Speak, Lord, your servant is listening.
 
 **Scripture:** 1 Sm 3:10  
-**CCC:** 2656
+**Catechism:** 2656
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+We live in a noisy world, and real listening is becoming rare. Yet God often speaks in a still, small voice, as Elijah discovered. This week, try ten minutes of silence each day with no music or phone, perhaps with the Sunday Gospel open. In conversations, notice how often you are planning your reply instead of listening. Ask a friend a question and give them your whole attention.

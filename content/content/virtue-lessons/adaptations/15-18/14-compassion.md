@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Jesus heals and serves; mercy in action.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 1:29-39  
+**Catechism:** 2447
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The corporal and spiritual works of mercy are compassion made concrete (CCC 2447). Pope Francis warns against the globalisation of indifference. This week, choose one work of mercy you rarely do, such as visiting the sick or comforting the sorrowful, and do it in person. Reflect on Mark 1:40-45: what would it cost you to touch someone others keep at arm's length?

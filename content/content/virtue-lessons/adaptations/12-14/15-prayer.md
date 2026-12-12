@@ -14,7 +14,7 @@ review_status: approved_draft
 Jesus rises early to pray; family prayer.
 
 **Scripture:** Mk 1:35  
-**CCC:** 2558-2565
+**Catechism:** 2558-2565
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Prayer is a relationship, not a performance. Some days it feels dry, and that is normal; faithfulness matters more than feelings. This week, set a fixed daily time for ten minutes of prayer and protect it like an appointment. Try different forms: a decade of the Rosary, reading a psalm, or simply sitting in silence. Notice which helps you most.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Chastity
 
-This week we practice **Chastity**.
+Successful integration of sexuality within the person (CCC 2337).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** 1 Cor 6:19-20  
+**Catechism:** 2337-2359
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Our bodies are a gift from God, and we take care of them. Teach your child that their body is special: wash hands, brush teeth and dress with care. Say, "God made you good!" Teach simple body safety too. Respect starts early.

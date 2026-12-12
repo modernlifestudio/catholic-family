@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Leaving nets to follow Jesus.
 
-**Read:** Mk 1:16-20
+**Scripture:** Mk 1:16-20  
+**Catechism:** 618, 2233
 
-## Challenge
-Practice **Discipleship** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+A disciple is a learner who follows a master closely. Jesus called the first disciples by the Sea of Galilee, and they left everything. Being a Christian is not just believing things about Jesus; it is following Him every day. This week, read a short passage from Mark's Gospel each evening and choose one thing Jesus did that you can copy, like noticing someone left out.

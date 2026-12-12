@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Pastoral Care / Care for Others
 
-This week we practice **Pastoral Care / Care for Others**.
-
 Good Shepherd Sunday.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 10:11-18  
+**Catechism:** 754
+
+## In our family
+Jesus said, "I am the Good Shepherd." A good shepherd knows his sheep and keeps them safe. This week, help your child care for someone smaller, like a sibling, cousin or pet. Pray for our priests and bishop, who are shepherds too. Draw a picture of Jesus carrying a lamb on His shoulders.

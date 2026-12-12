@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Service / Servant Leadership
 
-This week we practice **Service / Servant Leadership**.
+Not to be served but to serve.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 10:42-45  
+**Catechism:** 1551
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Service means helping others like Jesus did. Give your child small jobs, like carrying napkins to the table or putting socks in the basket. Say, "You are serving like Jesus!" Little helpers grow into generous servants.

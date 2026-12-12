@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Spiritual Sight
 
-This week we practice **Spiritual Sight**.
-
 Bartimaeus: Lord, that I may see.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 10:46-52  
+**Catechism:** 1151
+
+## In our family
+Jesus healed blind Bartimaeus, who shouted, "Jesus, have mercy on me!" Sight can also mean seeing with our hearts. This week, play a seeing game: spot three ways someone needs help each day. Thank God for eyes to see. Pray for people who are blind.

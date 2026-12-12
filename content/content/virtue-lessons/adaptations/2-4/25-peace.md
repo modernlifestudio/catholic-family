@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Peace
 
-This week we practice **Peace**.
+Peace of the Risen Lord (Jn 20:19-21).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 20:19-21  
+**Catechism:** 2302-2306
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Peace is the calm, happy feeling Jesus gives us. The risen Jesus said, "Peace be with you." When your child is upset, hold them and breathe slowly together, then say, "Jesus gives us peace." At Mass, practise the sign of peace with a smile or handshake. A calm parent is a little picture of God's peace.

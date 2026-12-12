@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Forgiveness
 
-This week we practice **Forgiveness**.
+As the Father has forgiven you.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 20:22-23  
+**Catechism:** 2840-2845
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Forgiveness means saying, "It's all right, I still love you," after someone says sorry. When there is a squabble, help both children say sorry and forgive. Say, "Jesus forgives us, so we forgive too." Show how quickly you forgive your child's mistakes. Forgiveness is learned most from being forgiven.

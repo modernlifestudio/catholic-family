@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Wonder / Awe
 
-This week we practice **Wonder / Awe**.
+Reverent amazement before the Incarnation.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Lk 2:10-14  
+**Catechism:** 214
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Wonder is the "wow" we feel at God's creation and at baby Jesus. Turn the lights low and look at the Christmas lights or the stars together. Whisper, "Wow! God made that!" Let your child hold a figure from the crib and look at it closely. Slow down for snowflakes, frost on leaves and puddles. A toddler's wonder is a little prayer of praise.

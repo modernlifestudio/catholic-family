@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Right Authority
 
-This week we practice **Right Authority**.
-
 Jesus teaches with authority; living under God's Word.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 1:22  
+**Catechism:** 1897-1904
+
+## In our family
+Jesus taught with authority, and people were amazed. God gives parents, teachers and priests the job of caring for us, and they answer to God. This week, pray each night for one person who has authority over your child: a teacher, the parish priest, the Pope, or the King. Talk about how good leaders serve others, like Jesus washing His friends' feet.

@@ -14,7 +14,7 @@ review_status: approved_draft
 Bartimaeus: Lord, that I may see.
 
 **Scripture:** Mk 10:46-52  
-**CCC:** 1151
+**Catechism:** 1151
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Spiritual blindness means not seeing God or others clearly, because of prejudice, busyness or pride. This week, pray Bartimaeus' prayer daily. Ask God to show you someone you overlook. Notice how you see yourself and whether it matches how God sees you.

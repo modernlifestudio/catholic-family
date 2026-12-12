@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Spiritual Sight
 
-This week we practice **Spiritual Sight**.
+Bartimaeus: Lord, that I may see.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 10:46-52  
+**Catechism:** 1151
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Jesus helped a blind man named Bartimaeus to see. Play a gentle game: cover your eyes, then uncover them and say, "I can see! Thank You, Jesus!" Point out beautiful things God made. Help your child see when someone needs a hug.

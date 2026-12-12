@@ -14,7 +14,7 @@ review_status: approved_draft
 I call you friends.
 
 **Scripture:** Jn 15:15  
-**CCC:** 2347
+**Catechism:** 2347
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Friendship is one of God's great gifts. Good friends help us grow; bad influences pull us away. This week, think honestly about your friendships. Be the kind of friend who builds others up. Pray for your friends daily. Remember Jesus is a friend who never lets you down.

@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Detachment / Poverty of Spirit
 
-This week we practice **Detachment / Poverty of Spirit**.
-
 Sell what you have; follow me.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 10:17-27  
+**Catechism:** 2544-2557
+
+## In our family
+Jesus told a rich young man to give away his things and follow Him. Detachment means not letting things become more important than God. This week, choose a favourite thing to share or give away. Talk about what really matters most: God, family, friends.

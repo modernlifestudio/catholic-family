@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Theological virtue by which we believe in God and all He has revealed (CCC 1814).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Heb 11:1  
+**Catechism:** 1814-1816
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Faith is both a personal adherence to God and assent to the whole truth He has revealed (CCC 150). Faith and reason are not enemies: as St John Paul II wrote, they are like two wings. This week, read a chapter of a serious apologetics or theology book, or a section of the Catechism on the Creed. Practise one deliberate act of faith each day: "My God, I believe in You because You are Truth itself."

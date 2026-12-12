@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Obedience
 
-This week we practice **Obedience**.
+Holy Family: listening and doing God's will.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Lk 2:51  
+**Catechism:** 2716
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Obedience means listening and doing what Mummy and Daddy ask, just as Jesus listened to Mary and Joseph. Make it a game: "Can you put your shoes by the door? Ready, steady, go!" Praise quick, cheerful listening. When it is hard, say, "Jesus helps us listen." Toddlers learn obedience from calm, clear, kind requests, repeated often.

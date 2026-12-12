@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Prayer, fasting, almsgiving (CCC 1434).
 
-**Read:** Jl 2:12-13
+**Scripture:** Jl 2:12-13  
+**Catechism:** 1434-1439
 
-## Challenge
-Practice **Penance** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Penance includes prayer, fasting and almsgiving, the three Lenten practices (CCC 1434). It is not about punishing ourselves; it is about turning back to God and loving others. This week, choose one specific sacrifice and one specific good deed. Go to Confession if you can. Keep Friday as a day without meat and with an extra prayer.

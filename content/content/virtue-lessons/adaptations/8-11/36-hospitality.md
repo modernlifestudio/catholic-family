@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Welcoming as Christ.
 
-**Read:** Mk 6:30-34
+**Scripture:** Mk 6:30-34  
+**Catechism:** 1971
 
-## Challenge
-Practice **Hospitality** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Hospitality is welcoming others as if they were Christ (Mt 25:35). Abraham welcomed three strangers who turned out to be messengers of God. This week, invite someone to your home, perhaps a neighbour or a new family from church. Help prepare and make them feel welcome.

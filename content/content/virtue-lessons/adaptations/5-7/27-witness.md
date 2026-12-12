@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Witness / Testimony
 
-This week we practice **Witness / Testimony**.
-
 Apostles proclaim the Resurrection.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Acts 4:32-35  
+**Catechism:** 2471-2474
+
+## In our family
+The apostles were witnesses: they told everyone Jesus had risen. We are witnesses when we show and tell others about Jesus. This week, help your child share one thing they love about Jesus with a friend or relative. Say grace before meals even when out. Talk about how kindness shows others Jesus.

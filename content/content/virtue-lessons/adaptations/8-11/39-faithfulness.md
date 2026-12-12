@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Keeping covenant with God and others.
 
-**Read:** Mk 10:2-12
+**Scripture:** Mk 10:2-12  
+**Catechism:** 1640, 2364
 
-## Challenge
-Practice **Fidelity** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Faithfulness means being reliable and loyal. God is always faithful to His promises. This week, think about promises you have made and whether you keep them. Be reliable in your jobs. Read about God's faithfulness to Abraham and Moses. Thank God for being faithful.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Not to be served but to serve.
 
-**Read:** Mk 10:42-45
+**Scripture:** Mk 10:42-45  
+**Catechism:** 1551, 876
 
-## Challenge
-Practice **Service / Servant Leadership** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Jesus said the greatest must be the servant of all (Mk 10:43-45). Service is love in action. This week, do one job each day without being asked. As a family, serve at church or in the community, perhaps by helping at a parish event. Notice how it feels to serve.

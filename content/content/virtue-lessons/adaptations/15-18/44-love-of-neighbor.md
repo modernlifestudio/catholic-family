@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Widow's mite; care for the poor.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 12:41-44  
+**Catechism:** 2443-2449
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Love of neighbour is inseparable from love of God (CCC 1822, 2196). It extends to enemies and to the most vulnerable. This week, reflect on Luke 10:25-37. Do a concrete act of love for someone in need. Examine how you speak about others, especially online.

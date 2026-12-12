@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Charity / Love
 
-This week we practice **Charity / Love**.
+Theological virtue by which we love God above all and neighbor as ourselves (CCC 1822).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 15:9-17  
+**Catechism:** 1822-1829
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Love means caring for others like Jesus does. Jesus is alive! Give lots of Easter hugs and say, "Jesus loves you!" Help your child do something loving, like bringing a drink to a parent. Sing an Alleluia together. A child who is loved and shown how to love is learning the heart of the Gospel.

@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Hospitality
 
-This week we practice **Hospitality**.
-
 Welcoming as Christ.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 6:30-34  
+**Catechism:** 1971
+
+## In our family
+Hospitality means welcoming others warmly, as Martha and Mary welcomed Jesus. This week, invite someone for tea or a play, and let your child help prepare. Practise greeting visitors kindly. Talk about how welcoming others is welcoming Jesus.

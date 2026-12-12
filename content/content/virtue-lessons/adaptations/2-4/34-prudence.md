@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Prudence
 
-This week we practice **Prudence**.
+Cardinal virtue disposing practical reason to discern true good (CCC 1806).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mt 7:24-27  
+**Catechism:** 1806
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Prudence means making wise choices. Before crossing a road, stop, look and listen together, and say, "We make wise choices." Let your child choose between two good options, like which coat to wear. Praise good choices. Small decisions help toddlers grow wise.

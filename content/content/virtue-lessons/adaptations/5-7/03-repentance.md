@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Repentance / Conversion
 
-This week we practice **Repentance / Conversion**.
-
 Turning the heart back to God (CCC 1427-1433).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 1:4  
+**Catechism:** 1427-1433
+
+## In our family
+John the Baptist told people to get ready for Jesus by turning away from wrong things. This week, after any quarrel, practise the three steps: say sorry, put it right, start again. Make a "fresh start" jar: each time someone says sorry and makes up, add a dried bean. On Sunday count the beans and thank Jesus for every fresh start the family has had.

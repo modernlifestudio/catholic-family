@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Staying awake in faith, ready for the Lord's coming (Mk 13:33-37).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 13:33-37  
+**Catechism:** 672-677
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Vigilance in the Christian sense is the alert heart that refuses to be lulled into spiritual sleep. Jesus in Gethsemane asked His friends to watch one hour, and they could not. This week, keep a nightly examen of conscience in the tradition of St Ignatius: gratitude, review, sorrow, resolution. Ask which habits dull your attention to God, and choose one to fast from until the third Sunday of Advent.

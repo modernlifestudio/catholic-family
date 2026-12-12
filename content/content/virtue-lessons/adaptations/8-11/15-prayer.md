@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Jesus rises early to pray; family prayer.
 
-**Read:** Mk 1:35
+**Scripture:** Mk 1:35  
+**Catechism:** 2558-2565
 
-## Challenge
-Practice **Prayer** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Prayer is raising our hearts and minds to God (CCC 2559). Jesus prayed in the early morning, on mountains and before big decisions. This week, try praying at three set times: morning, before meals and at bedtime. Use the ACTS pattern: Adoration, Contrition, Thanksgiving, Supplication. Choose one prayer from the family's prayer book to learn by heart.

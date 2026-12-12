@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Watchfulness
 
-This week we practice **Watchfulness**.
+Staying awake in faith, ready for the Lord's coming (Mk 13:33-37).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 13:33-37  
+**Catechism:** 672-677
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Being watchful means keeping our eyes and hearts ready for Jesus. Play a gentle game of "Who is at the door?" and open it to find Daddy or a teddy waiting. Then say, "We are ready for Jesus!" Tidy one toy away before bed so the room is ready too. A child learns watchfulness by doing small, cheerful jobs before the visitor comes.

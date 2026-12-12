@@ -14,12 +14,8 @@ review_status: approved_draft
 
 As the Father has forgiven you.
 
-**Read:** Jn 20:22-23
+**Scripture:** Jn 20:22-23  
+**Catechism:** 2840-2845
 
-## Challenge
-Practice **Forgiveness** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Forgiveness is a choice to let go of a grudge and wish the other person well. The risen Jesus forgave Peter by the lake, asking three times, "Do you love me?" This week, think of someone you need to forgive. Pray for them daily. Go to Confession and receive God's forgiveness so you can share it.

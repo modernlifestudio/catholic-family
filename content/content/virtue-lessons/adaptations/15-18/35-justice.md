@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Cardinal virtue giving God and neighbor their due (CCC 1807).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mic 6:8  
+**Catechism:** 1807
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Justice is the cardinal virtue of giving each their due (CCC 1807). Catholic Social Teaching extends it to the common good, solidarity and the preferential option for the poor. This week, read a section of the Compendium of the Social Doctrine. Examine your own fairness. Take one concrete action for justice.

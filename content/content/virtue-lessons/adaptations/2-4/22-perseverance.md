@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Perseverance
 
-This week we practice **Perseverance**.
+Following Christ to the Cross.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 14:32-42  
+**Catechism:** 2015
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Perseverance means keeping going when something is hard. When your child struggles with a puzzle or shoes, say, "Keep trying, you can do it!" and help a little. Celebrate when they finish. Pray, "Jesus, help me keep going." Jesus kept carrying His cross, and little ones can keep going too.

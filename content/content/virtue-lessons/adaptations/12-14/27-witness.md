@@ -14,7 +14,7 @@ review_status: approved_draft
 Apostles proclaim the Resurrection.
 
 **Scripture:** Acts 4:32-35  
-**CCC:** 2471-2474
+**Catechism:** 2471-2474
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Witnessing to Christ does not mean preaching at people. It means living so that your faith is visible and being ready to explain it gently (1 Pt 3:15). This week, think about whether your friends know you are Catholic. If the subject comes up, be honest and kind. Let your choices online and offline speak too.

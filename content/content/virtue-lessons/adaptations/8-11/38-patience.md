@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Fruit of the Spirit; waiting on God.
 
-**Read:** Mk 4:26-29
+**Scripture:** Mk 4:26-29  
+**Catechism:** 1832
 
-## Challenge
-Practice **Patience** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Patience is bearing difficulties calmly and waiting without frustration. It is a fruit of the Spirit. Jesus told parables of seeds growing slowly. This week, notice when you are impatient, perhaps with siblings or slow internet, and practise a calm response. Plant seeds and watch them grow.

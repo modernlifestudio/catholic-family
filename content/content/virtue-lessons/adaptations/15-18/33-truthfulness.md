@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Living in the Spirit of truth.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 16:13  
+**Catechism:** 2464-2470
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The Eighth Commandment forbids misrepresenting the truth (CCC 2464-2487). Truthfulness also includes discretion: not every truth needs telling. This week, examine your speech for lies, exaggeration, gossip and detraction. Reflect on Ephesians 4:15, speaking the truth in love. Correct one untruth you have told.

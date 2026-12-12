@@ -14,7 +14,7 @@ review_status: approved_draft
 Christ reigns by the Cross and truth.
 
 **Scripture:** Jn 18:36-37  
-**CCC:** 2105, 786
+**Catechism:** 2105, 786
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Jesus' kingship is not about power but truth and love. He rules from the cross. This week, read John 18:33-37. Ask which areas of your life you have not yet handed over. Pray for the coming of His kingdom each day.

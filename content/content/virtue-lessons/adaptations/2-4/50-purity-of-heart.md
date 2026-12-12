@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Purity of Heart
 
-This week we practice **Purity of Heart**.
+Blessed are the clean of heart.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mt 5:8  
+**Catechism:** 2518-2533
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Purity of heart means having a clean, loving heart. Jesus said the pure in heart will see God. At bedtime, help your child say sorry for anything unkind and say, "Jesus, make my heart clean." Fill the day with good stories and songs.

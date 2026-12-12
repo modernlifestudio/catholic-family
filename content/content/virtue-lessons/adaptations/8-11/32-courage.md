@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Pentecost boldness.
 
-**Read:** Acts 2:1-11
+**Scripture:** Acts 2:1-11  
+**Catechism:** 1302-1303
 
-## Challenge
-Practice **Courage of the Spirit** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Courage is doing what is right even when you are afraid. At Pentecost, the frightened apostles became bold preachers. This week, learn the gifts of the Holy Spirit. Pray "Come, Holy Spirit" each morning. Do one brave thing, like standing up for someone or admitting a mistake.

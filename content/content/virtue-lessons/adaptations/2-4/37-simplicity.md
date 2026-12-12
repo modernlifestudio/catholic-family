@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Evangelical Simplicity
 
-This week we practice **Evangelical Simplicity**.
+Traveling light for the mission.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 6:7-13  
+**Catechism:** 2544-2547
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Simplicity means being happy with what we have. Spend time playing with simple things, like boxes, sticks or water. Say, "We have enough, thank You, God!" Give one unused toy to someone else. Little ones are naturally simple; help them stay content.

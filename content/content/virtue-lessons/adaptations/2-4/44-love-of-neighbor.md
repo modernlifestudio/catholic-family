@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Love of Neighbor
 
-This week we practice **Love of Neighbor**.
+Widow's mite; care for the poor.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 12:41-44  
+**Catechism:** 2443-2449
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Jesus said to love our neighbour. Help your child be kind to someone: share a toy, give a smile, draw a picture for a neighbour. Say, "That's loving like Jesus!" Little ones love their neighbour through simple kindness.

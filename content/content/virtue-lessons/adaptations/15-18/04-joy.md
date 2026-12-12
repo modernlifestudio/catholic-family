@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Fruit of the Spirit; Christian joy in the Lord (Phil 4:4; Gaudete).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Phil 4:4  
+**Catechism:** 1832
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Joy is a fruit of charity (CCC 1829): it springs from love and is compatible with suffering, as the saints show. St Philip Neri and St Thomas More kept their humour even in hardship. This week, read Philippians 4:4-7, written by Paul from prison. Practise gratitude deliberately: three specific thanksgivings each night. Ask honestly where envy or comparison is stealing your joy, and give that to God.

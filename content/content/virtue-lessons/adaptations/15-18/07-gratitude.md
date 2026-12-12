@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Thanksgiving for the gift of the Son.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Lk 2:20  
+**Catechism:** 2637-2638
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Gratitude is a form of justice towards God, the giver of all good things, and it lies at the heart of the Eucharist, the great act of thanksgiving (CCC 1360). Ingratitude often hides as entitlement. This week, try a full day without complaining and keep count of how often you nearly do. Write to someone who shaped your faith and tell them specifically what you owe them.

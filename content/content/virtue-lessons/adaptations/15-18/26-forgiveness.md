@@ -13,6 +13,8 @@ review_status: approved_draft
 
 As the Father has forgiven you.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 20:22-23  
+**Catechism:** 2840-2845
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Forgiveness lies at the heart of the Gospel and the Our Father (CCC 2838-2845). It does not require pretending or putting oneself in danger, but it does require letting go of revenge. This week, reflect on John 21:15-19. Pray daily for someone who has hurt you. Consider whether there is a reconciliation you need to seek.

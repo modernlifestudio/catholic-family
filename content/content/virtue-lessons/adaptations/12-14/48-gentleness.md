@@ -14,7 +14,7 @@ review_status: approved_draft
 Learn from me, for I am gentle.
 
 **Scripture:** Mt 11:29  
-**CCC:** 1832
+**Catechism:** 1832
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Gentleness is not weakness; it is strength with self-control. It shows in how we treat people, especially when we are frustrated. This week, notice when you are harsh, in words or online, and choose gentleness. Pray for a gentle heart.

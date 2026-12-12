@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Joy
 
-This week we practice **Joy**.
+Fruit of the Spirit; Christian joy in the Lord (Phil 4:4; Gaudete).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Phil 4:4  
+**Catechism:** 1832
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Joy is the happy feeling that comes from knowing Jesus loves us. On Gaudete Sunday the Church lights a pink candle because Christmas is close. Sing a simple song like "Rejoice in the Lord always" while you clap. When your child laughs, say, "Thank You, Jesus, for joy!" A home where people sing, clap and thank God is a home that teaches joy.

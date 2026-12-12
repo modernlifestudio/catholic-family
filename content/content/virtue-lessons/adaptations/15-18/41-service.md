@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Not to be served but to serve.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 10:42-45  
+**Catechism:** 1551, 876
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Christ came to serve and give His life as a ransom for many (Mk 10:45). Service is the measure of Christian greatness. This week, commit to an act of service with no recognition. Consider regular volunteering. Reflect on John 13:1-17 and where you need to wash feet.

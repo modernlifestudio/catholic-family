@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Reverent amazement before the Incarnation.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Lk 2:10-14  
+**Catechism:** 214
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Wonder opens the mind to truth. Plato said philosophy begins in wonder, and the Christian tradition adds that adoration completes it. The Word made flesh is the greatest surprise in history. This week, read the prologue of John's Gospel aloud. Spend ten minutes in silence before the Blessed Sacrament if you can. Ask whether familiarity has made Christmas seem ordinary, and what might restore your astonishment.

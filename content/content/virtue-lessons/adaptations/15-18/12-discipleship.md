@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Leaving nets to follow Jesus.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 1:16-20  
+**Catechism:** 618, 2233
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Discipleship is the lifelong apprenticeship of a Christian to Christ. Dietrich Bonhoeffer warned against "cheap grace", grace without discipleship. Pope Francis speaks of missionary disciples: everyone who follows Jesus is also sent. This week, examine your use of time, money and attention as a disciple would. Choose one concrete step, such as daily Scripture reading or regular service, to grow in following Him.

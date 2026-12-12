@@ -14,7 +14,7 @@ review_status: approved_draft
 Cardinal virtue moderating attractions of pleasures (CCC 1809).
 
 **Scripture:** Mt 6:16-18  
-**CCC:** 1809
+**Catechism:** 1809
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Temperance is freedom, not misery. If you cannot stop scrolling, snacking or gaming, something else is in charge. This week, choose one area where you have least control and set a clear limit, such as no phone in the bedroom at night. Fast from one thing on Fridays. When the urge comes, pray a Hail Mary and notice that it passes.

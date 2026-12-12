@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Fruit of the Spirit; gentle charity.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Eph 4:32  
+**Catechism:** 1832
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Kindness is a fruit of the Spirit and an expression of charity (CCC 1832). It often requires courage. This week, reflect on Colossians 3:12-14. Examine your speech for sarcasm and contempt. Practise deliberate kindness towards someone you find difficult.

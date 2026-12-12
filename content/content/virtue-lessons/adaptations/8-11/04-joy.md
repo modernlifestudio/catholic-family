@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Fruit of the Spirit; Christian joy in the Lord (Phil 4:4; Gaudete).
 
-**Read:** Phil 4:4
+**Scripture:** Phil 4:4  
+**Catechism:** 1832
 
-## Challenge
-Practice **Joy** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Christian joy is a fruit of the Holy Spirit. It does not depend on everything going well; it comes from knowing we are loved by God. On Gaudete Sunday the priest may wear rose vestments. This week, keep a gratitude list on the fridge where anyone can add a line, and aim for twenty by Sunday. When someone is grumpy, try serving them cheerfully instead of complaining back.

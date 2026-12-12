@@ -14,7 +14,7 @@ review_status: approved_draft
 The Greatest Commandment.
 
 **Scripture:** Mk 12:28-34  
-**CCC:** 2083
+**Catechism:** 2083
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Loving God with all your heart means He comes first, not as one interest among many. This week, notice what really comes first in your day. Give God the first five minutes each morning. Pray the Act of Love. Ask where you need to put God first.

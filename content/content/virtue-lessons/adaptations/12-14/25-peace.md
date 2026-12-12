@@ -14,7 +14,7 @@ review_status: approved_draft
 Peace of the Risen Lord (Jn 20:19-21).
 
 **Scripture:** Jn 20:19-21  
-**CCC:** 2302-2306
+**Catechism:** 2302-2306
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Peace starts inside. If we are at war with ourselves, we often take it out on others. This week, notice what disturbs your inner peace, perhaps comparison or conflict, and bring it to prayer. Be the first to make peace after a disagreement. Pray for peace in a specific place in the world.

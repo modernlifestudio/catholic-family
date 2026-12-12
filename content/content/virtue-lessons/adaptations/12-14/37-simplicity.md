@@ -14,7 +14,7 @@ review_status: approved_draft
 Traveling light for the mission.
 
 **Scripture:** Mk 6:7-13  
-**CCC:** 2544-2547
+**Catechism:** 2544-2547
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Simplicity is freedom from the constant pressure to have more, look better and keep up. This week, declutter something, whether your room, your phone or your schedule. Try a day without buying anything. Notice how advertising and social media shape your wants.

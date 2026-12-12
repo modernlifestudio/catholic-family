@@ -14,7 +14,7 @@ review_status: approved_draft
 God so loved the world; Divine Mercy.
 
 **Scripture:** Jn 3:16-17  
-**CCC:** 1846-1848
+**Catechism:** 1846-1848
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Mercy is not pretending wrong does not matter; it is choosing love over revenge. God's mercy is endless, and we are called to share it. This week, think of someone you find hard to forgive and pray for them daily. Go to Confession and receive God's mercy for yourself. Do one work of mercy you have never done before.

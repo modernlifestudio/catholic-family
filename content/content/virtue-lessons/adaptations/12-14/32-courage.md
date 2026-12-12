@@ -14,7 +14,7 @@ review_status: approved_draft
 Pentecost boldness.
 
 **Scripture:** Acts 2:1-11  
-**CCC:** 1302-1303
+**Catechism:** 1302-1303
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Courage is not loudness; it is doing right when it costs you. The Holy Spirit gives the gift of fortitude. This week, pray the Come, Holy Spirit each morning. Think of a situation where you have been afraid to speak up or do right, and ask the Spirit for courage. If you are confirmed, remember the gifts you received.

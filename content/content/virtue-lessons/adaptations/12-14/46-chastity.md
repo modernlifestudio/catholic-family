@@ -14,7 +14,7 @@ review_status: approved_draft
 Successful integration of sexuality within the person (CCC 2337).
 
 **Scripture:** 1 Cor 6:19-20  
-**CCC:** 2337-2359
+**Catechism:** 2337-2359
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Chastity is about respect and freedom, not repression. It means seeing others as persons, not objects. This week, think about how media and online content shape how you see others. Make one choice to protect your heart and mind. Talk to a trusted adult if you need to.

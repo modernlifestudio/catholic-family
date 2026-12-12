@@ -14,7 +14,7 @@ review_status: approved_draft
 Widow's mite; care for the poor.
 
 **Scripture:** Mk 12:41-44  
-**CCC:** 2443-2449
+**Catechism:** 2443-2449
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Loving your neighbour includes people you find difficult, people online and people far away. This week, do something kind for someone you would usually ignore. Think about how your words online affect others. Pray for someone you find difficult.

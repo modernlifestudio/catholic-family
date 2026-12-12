@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Gentleness / Meekness
 
-This week we practice **Gentleness / Meekness**.
+Learn from me, for I am gentle.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mt 11:29  
+**Catechism:** 1832
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Gentleness means soft hands and a soft voice. Practise stroking a pet or a teddy gently. Say, "Gentle hands!" Jesus is gentle, like a shepherd holding a lamb. Stay calm yourself, because toddlers copy what they see.

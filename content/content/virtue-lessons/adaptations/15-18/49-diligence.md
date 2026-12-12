@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Faithful work as gift to God.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Col 3:23  
+**Catechism:** 2427
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Diligence opposes sloth, a capital sin (CCC 1866, 2094). Work done with love sanctifies us, as St Josemaría Escrivá taught. This week, reflect on Colossians 3:23-24. Offer your work daily. Tackle one task you have been avoiding.

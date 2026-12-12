@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Reverent amazement before the Incarnation.
 
-**Read:** Lk 2:10-14
+**Scripture:** Lk 2:10-14  
+**Catechism:** 214
 
-## Challenge
-Practice **Wonder / Awe** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Wonder is the beginning of praise. The shepherds hurried to Bethlehem and went home glorifying God for all they had seen. This week, read Luke 2:8-20 in the dark by the light of the tree or a candle. Choose one thing from nature or science that amazes you, find out a little more about it, and share it at tea. Notice how the God who made galaxies chose to become a baby.

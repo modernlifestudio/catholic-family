@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Sacrifice
 
-This week we practice **Sacrifice**.
+Offering what is costly out of love.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Gn 22:1-18  
+**Catechism:** 2099-2100
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+A sacrifice is giving up something we like because we love someone. Jesus gave His life for us because He loves us. Let your child give a favourite toy to a sibling for a turn, and say, "That was a loving gift!" Look at a crucifix together and say, "Thank You, Jesus, for loving me so much."

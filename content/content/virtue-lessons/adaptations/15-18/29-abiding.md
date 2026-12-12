@@ -13,6 +13,8 @@ review_status: approved_draft
 
 I am the vine; remain in me.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 15:1-8  
+**Catechism:** 787-795
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Abiding in Christ is the mystery of our union with Him through grace, especially the Eucharist (CCC 787, 1391). Fruitfulness flows from union, not frantic activity. This week, prioritise daily prayer and, if possible, weekday Mass. Reflect on John 15:1-11. Examine what branches in your life need pruning.

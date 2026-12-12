@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Prayer, fasting, almsgiving (CCC 1434).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jl 2:12-13  
+**Catechism:** 1434-1439
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The Church teaches that interior penance is a radical reorientation of life, expressed in visible signs (CCC 1430-1431). Penance united to Christ's sacrifice has value for others too. This week, keep the Friday abstinence faithfully and add one mortification hidden from everyone. Pair it with almsgiving to a specific cause. Make a good Confession and reflect on Joel 2:12-13.

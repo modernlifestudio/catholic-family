@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Widow's mite; care for the poor.
 
-**Read:** Mk 12:41-44
+**Scripture:** Mk 12:41-44  
+**Catechism:** 2443-2449
 
-## Challenge
-Practice **Love of Neighbor** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Jesus said the second great commandment is to love your neighbour as yourself (Mk 12:31). This week, do something practical for a neighbour, perhaps an elderly person on your road. Treat everyone kindly, even people who annoy you. Pray for them.

@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Obedience
 
-This week we practice **Obedience**.
-
 Holy Family: listening and doing God's will.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Lk 2:51  
+**Catechism:** 2716
+
+## In our family
+Jesus obeyed Mary and Joseph in Nazareth, even though He is God. Obedience means doing what we are asked quickly and with a good heart. This week, practise "first time listening": when a parent asks something, try to do it straight away without moaning. Keep a sticker chart for cheerful jobs. At night thank Jesus for showing us how to obey with love.

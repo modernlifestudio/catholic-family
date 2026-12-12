@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Discipleship
 
-This week we practice **Discipleship**.
+Leaving nets to follow Jesus.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 1:16-20  
+**Catechism:** 618
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+A disciple is a friend who follows Jesus. Play "follow the leader" around the room, copying what the leader does. Then say, "We follow Jesus!" Show your child a picture of Jesus and the fishermen. When they share or help, say, "That's what Jesus does!" Little ones learn to follow Jesus by copying the people who love them.

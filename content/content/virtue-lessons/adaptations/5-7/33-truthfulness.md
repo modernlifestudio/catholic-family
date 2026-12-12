@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Truthfulness
 
-This week we practice **Truthfulness**.
-
 Living in the Spirit of truth.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 16:13  
+**Catechism:** 2464-2470
+
+## In our family
+Truthfulness means telling the truth, even when it is hard. Jesus said, "I am the truth." This week, praise your child each time they own up honestly. Talk about why lies hurt friendships. Read a story about honesty together and pray, "Jesus, help me always tell the truth."

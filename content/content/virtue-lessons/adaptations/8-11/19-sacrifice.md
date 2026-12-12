@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Offering what is costly out of love.
 
-**Read:** Gn 22:1-18
+**Scripture:** Gn 22:1-18  
+**Catechism:** 2099-2100
 
-## Challenge
-Practice **Sacrifice** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Sacrifice means offering something precious out of love. Jesus said there is no greater love than to lay down your life for your friends. This week, choose one small daily sacrifice and offer it for a specific person, such as a sick relative. Learn the Morning Offering and pray it each day, giving God all your joys and sufferings.

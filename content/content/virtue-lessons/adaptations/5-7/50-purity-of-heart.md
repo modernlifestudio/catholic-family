@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Purity of Heart
 
-This week we practice **Purity of Heart**.
-
 Blessed are the clean of heart.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mt 5:8  
+**Catechism:** 2518-2533
+
+## In our family
+Jesus said, "Blessed are the pure in heart, for they shall see God." A pure heart is full of love and good things. This week, think about what we fill our hearts with: good stories, songs and pictures. Say sorry each night and ask Jesus for a clean heart.

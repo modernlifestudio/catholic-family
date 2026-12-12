@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Patience
 
-This week we practice **Patience**.
+Fruit of the Spirit; waiting on God.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 4:26-29  
+**Catechism:** 1832
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Patience means waiting calmly. Practise waiting games, like counting to ten before a treat. Say, "Good waiting!" When your child is frustrated, breathe together and say, "Jesus helps us wait." Plant a seed and wait for it to grow. Patience is learned in small daily waits.

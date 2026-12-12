@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Peace
 
-This week we practice **Peace**.
-
 Peace of the Risen Lord (Jn 20:19-21).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 20:19-21  
+**Catechism:** 2302-2306
+
+## In our family
+After He rose, Jesus said to His friends, "Peace be with you." Peace means being calm inside and getting on with others. This week, when there is a quarrel, help everyone take a breath, say sorry and make peace. At Mass, offer the sign of peace kindly. Pray for peace in the world each night.

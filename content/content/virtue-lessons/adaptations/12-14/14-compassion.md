@@ -14,7 +14,7 @@ review_status: approved_draft
 Jesus heals and serves; mercy in action.
 
 **Scripture:** Mk 1:29-39  
-**CCC:** 2447
+**Catechism:** 2447
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Compassion is not a mood; it is choosing to come close to suffering instead of scrolling past it. Jesus touched the untouchable. This week, sit with someone at lunch who is usually alone, or message a friend who has gone quiet. Learn about one group suffering in the world right now and pray for them daily. Ask what keeps you at a safe distance from other people's pain.

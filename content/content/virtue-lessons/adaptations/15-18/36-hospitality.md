@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Welcoming as Christ.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 6:30-34  
+**Catechism:** 1971
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Hospitality is a biblical virtue rooted in welcoming the stranger (Heb 13:2). St Benedict told monks to receive guests as Christ. This week, reflect on how you treat strangers and newcomers. Offer hospitality to someone in need of welcome. Consider how your parish welcomes refugees and newcomers.

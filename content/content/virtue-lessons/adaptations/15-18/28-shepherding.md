@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Good Shepherd Sunday.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 10:11-18  
+**Catechism:** 754
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Good Shepherd Sunday is a day of prayer for vocations. The shepherd lays down his life; he does not exploit the flock (Ez 34). This week, pray for vocations, including discernment of your own. Reflect on how you exercise influence over others. Consider writing a note of thanks to a priest who has helped you.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Holy Family: listening and doing God's will.
 
-**Read:** Lk 2:51
+**Scripture:** Lk 2:51  
+**Catechism:** 2716, 2825
 
-## Challenge
-Practice **Obedience** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+After the finding in the Temple, Jesus went down to Nazareth and was obedient to Mary and Joseph (Lk 2:51). Obedience is not being a pushover; it is trusting that those God has placed over us want our good. This week, do jobs when you are asked rather than after the third reminder. If you disagree with a rule, ask respectfully about it later instead of arguing in the moment.

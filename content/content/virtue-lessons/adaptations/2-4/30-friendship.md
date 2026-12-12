@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Friendship with Christ
 
-This week we practice **Friendship with Christ**.
+I call you friends.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 15:15  
+**Catechism:** 2347
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Jesus is our best friend. He said, "I call you friends." Help your child invite a friend to play and share their toys. Say, "Jesus loves our friends too." Pray for friends by name at bedtime. Little ones learn friendship through sharing, taking turns and kind words.

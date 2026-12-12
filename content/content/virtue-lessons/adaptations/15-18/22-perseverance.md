@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Following Christ to the Cross.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 14:32-42  
+**Catechism:** 2015
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Final perseverance, the grace to remain faithful until death, is a gift we pray for (CCC 2016). Day-to-day perseverance builds the habit. This week, recommit to your Lenten resolutions. Pray the Stations of the Cross. Reflect on Hebrews 12:1-3: run the race with perseverance, keeping your eyes on Jesus.

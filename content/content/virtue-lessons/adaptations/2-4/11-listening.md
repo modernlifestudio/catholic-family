@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Listening
 
-This week we practice **Listening**.
+Samuel: Speak, Lord, your servant is listening.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** 1 Sm 3:10  
+**Catechism:** 2656
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Listening means being quiet so we can hear. Samuel heard God calling in the night. Play a listening game: everyone closes their eyes and stays still to hear a bird, a car or the clock. Then whisper, "Speak, Lord, I'm listening." Practise listening when someone talks by looking at their face. Quiet moments, even short ones, help toddlers hear God.

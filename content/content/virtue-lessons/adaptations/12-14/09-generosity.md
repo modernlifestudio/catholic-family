@@ -14,7 +14,7 @@ review_status: approved_draft
 Magi offering gifts; sharing what we have.
 
 **Scripture:** Mt 2:11  
-**CCC:** 1936-1938
+**Catechism:** 1936-1938
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Real generosity costs something. Jesus praised the widow who gave two small coins because she gave from her poverty. This week, give some of your own money, not your parents', to a cause you care about, and give an hour of your time to someone who needs it. Notice where you hold back because you are worried about having enough, and ask God for a freer heart.

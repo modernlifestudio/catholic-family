@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Bartimaeus: Lord, that I may see.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 10:46-52  
+**Catechism:** 1151
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Bartimaeus' cry is the root of the Jesus Prayer (CCC 2667-2668). Faith is a kind of seeing. This week, pray the Jesus Prayer often. Reflect on Mark 10:46-52. Ask what prejudice or blindness affects how you see others and ask for healing.

@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Magi offering gifts; sharing what we have.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mt 2:11  
+**Catechism:** 1936-1938
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Generosity flows from the conviction that all we have is gift and stewardship. The Church's teaching on the universal destination of goods (CCC 2402-2406) reminds us that our possessions are meant to serve others too. This week, review how you spend money and time. Choose a regular commitment, such as a small monthly donation or a weekly volunteering slot, and begin it now rather than one day.

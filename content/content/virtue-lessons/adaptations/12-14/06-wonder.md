@@ -14,7 +14,7 @@ review_status: approved_draft
 Reverent amazement before the Incarnation.
 
 **Scripture:** Lk 2:10-14  
-**CCC:** 214
+**Catechism:** 214
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Wonder is the opposite of boredom. When we lose it, nothing impresses us, not even God becoming man. The Incarnation means the Creator of the universe was laid in a feeding trough. This week, spend five quiet minutes before the crib or a nativity image and simply look. Write down one question about the Incarnation you would like answered, and explore it with a parent or priest.

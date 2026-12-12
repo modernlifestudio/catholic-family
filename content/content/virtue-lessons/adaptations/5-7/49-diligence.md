@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Diligence
 
-This week we practice **Diligence**.
-
 Faithful work as gift to God.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Col 3:23  
+**Catechism:** 2427
+
+## In our family
+Diligence means working hard and doing our best. St Joseph worked carefully as a carpenter. This week, help your child finish one job well each day. Praise effort. Pray, "Jesus, help me do my best."

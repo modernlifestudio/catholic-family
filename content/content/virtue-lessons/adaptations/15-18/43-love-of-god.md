@@ -13,6 +13,8 @@ review_status: approved_draft
 
 The Greatest Commandment.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 12:28-34  
+**Catechism:** 2083
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Love of God above all things is the first and greatest commandment (CCC 2083-2094). It excludes indifference, ingratitude and lukewarmness. This week, reflect on Deuteronomy 6:4-9. Examine your priorities. Pray the Act of Love daily and give God your first and best time.

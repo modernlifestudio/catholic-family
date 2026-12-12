@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Christ reigns by the Cross and truth.
 
-**Read:** Jn 18:36-37
+**Scripture:** Jn 18:36-37  
+**Catechism:** 2105, 786
 
-## Challenge
-Practice **Surrender to Christ the King** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Christ the King ends the Church's year. Jesus is a King whose throne was the cross and whose kingdom is truth and love. This week, read Daniel 7:13-14 and John 18:33-37. Pray, "Jesus, be King of my life." Ask where Jesus is not yet King in your life.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Good Shepherd Sunday.
 
-**Read:** Jn 10:11-18
+**Scripture:** Jn 10:11-18  
+**Catechism:** 754
 
-## Challenge
-Practice **Pastoral Care / Care for Others** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Jesus, the Good Shepherd, knows His sheep and lays down His life for them (Jn 10). Priests and bishops share in His shepherding, and parents shepherd their families. This week, pray for vocations to the priesthood each day. Look out for younger children at school and help them. Read Psalm 23 together.

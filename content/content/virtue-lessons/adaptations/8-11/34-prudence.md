@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Cardinal virtue disposing practical reason to discern true good (CCC 1806).
 
-**Read:** Mt 7:24-27
+**Scripture:** Mt 7:24-27  
+**Catechism:** 1806
 
-## Challenge
-Practice **Prudence** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Prudence is the virtue of practical wisdom: knowing what is good and how to do it (CCC 1806). It is the charioteer of the virtues. This week, before any decision, stop, think about the consequences and pray briefly. Ask a parent's advice about one choice. Read Proverbs 3:5-6.

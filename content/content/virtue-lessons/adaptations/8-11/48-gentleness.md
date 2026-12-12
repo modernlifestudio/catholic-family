@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Learn from me, for I am gentle.
 
-**Read:** Mt 11:29
+**Scripture:** Mt 11:29  
+**Catechism:** 1832
 
-## Challenge
-Practice **Gentleness / Meekness** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Gentleness is strength under control. Jesus was gentle with sinners and children, but strong against injustice. This week, notice when you are harsh or rough, and choose gentleness instead. Read Matthew 11:28-30.

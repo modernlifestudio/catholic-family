@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Prayer
 
-This week we practice **Prayer**.
+Jesus rises early to pray; family prayer.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 1:35  
+**Catechism:** 2558-2565
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Prayer is talking and listening to God, our Father who loves us. Make a little prayer corner with a cross, a candle (unlit for safety) and a picture of Mary. Visit it each day and let your child say, "Hello, Jesus!" and one thing they love. Folded hands, a quiet voice and a short, happy routine help toddlers learn that God is always near.

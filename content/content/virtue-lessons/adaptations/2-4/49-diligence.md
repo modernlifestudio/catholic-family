@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Diligence
 
-This week we practice **Diligence**.
+Faithful work as gift to God.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Col 3:23  
+**Catechism:** 2427
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Diligence means working hard and finishing what we start. Help your child finish a small job, like tidying blocks. Say, "Good work, you finished!" Praise effort, not just results. Little ones learn hard work through small jobs done well.

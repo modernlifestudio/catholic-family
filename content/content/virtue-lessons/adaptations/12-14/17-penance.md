@@ -14,7 +14,7 @@ review_status: approved_draft
 Prayer, fasting, almsgiving (CCC 1434).
 
 **Scripture:** Jl 2:12-13  
-**CCC:** 1434-1439
+**Catechism:** 1434-1439
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Penance trains the heart. When we freely give up something good, we learn we are not ruled by our wants, and we make space for God. This week, choose a penance that actually costs you, perhaps a favourite app or snack, and pair it with a positive act such as helping at home. Go to Confession and do your penance promptly.

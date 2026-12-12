@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Apostles proclaim the Resurrection.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Acts 4:32-35  
+**Catechism:** 2471-2474
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+The word martyr means witness. Most of us are called to everyday witness: integrity, charity and readiness to give reasons for our hope (1 Pt 3:15). This week, reflect on how your faith shows in your studies, friendships and online life. Prepare a short, honest answer to "Why are you a Catholic?" and be ready to share it.

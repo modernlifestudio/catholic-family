@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Abiding in Christ
 
-This week we practice **Abiding in Christ**.
+I am the vine; remain in me.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 15:1-8  
+**Catechism:** 787-795
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Abiding means staying close to Jesus. Jesus said, "I am the vine, you are the branches." Draw a vine with your child, adding a leaf for every day they pray. Say, "We stay close to Jesus!" Cuddle up for bedtime prayers. Staying close to Mum and Dad helps little ones learn to stay close to God.

@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Cardinal virtue moderating attractions of pleasures (CCC 1809).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mt 6:16-18  
+**Catechism:** 1809
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Temperance moderates the attraction of pleasures and ensures the will's mastery over instincts (CCC 1809). Modern technology is built to defeat it. This week, audit your screen time honestly and set limits on the apps that most capture you. Keep the Friday fast seriously. Reflect on 1 Corinthians 9:24-27: Paul compares self-discipline to athletic training.

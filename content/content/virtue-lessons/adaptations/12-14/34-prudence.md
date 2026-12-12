@@ -14,7 +14,7 @@ review_status: approved_draft
 Cardinal virtue disposing practical reason to discern true good (CCC 1806).
 
 **Scripture:** Mt 7:24-27  
-**CCC:** 1806
+**Catechism:** 1806
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Prudence is wisdom in action. It means thinking ahead, taking advice and choosing well, not just following impulses or the crowd. This week, think through one decision carefully: options, consequences, advice, prayer. Notice where you act impulsively, especially online. Ask someone wise for advice.

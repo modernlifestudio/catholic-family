@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Living in the Spirit of truth.
 
-**Read:** Jn 16:13
+**Scripture:** Jn 16:13  
+**Catechism:** 2464-2470
 
-## Challenge
-Practice **Truthfulness** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Truthfulness means being honest in words and actions (CCC 2468). Lies damage trust. This week, notice small lies, exaggerations or excuses, and try to cut them out. Own up to a mistake you have been hiding. Read Matthew 5:37: "Let your yes mean yes."

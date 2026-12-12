@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Magi offering gifts; sharing what we have.
 
-**Read:** Mt 2:11
+**Scripture:** Mt 2:11  
+**Catechism:** 1936-1938
 
-## Challenge
-Practice **Generosity** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Generosity is giving freely, from what we have and not only from what is left over. The Magi gave Jesus their best treasures. This week, give some of your Christmas money to a cause the family chooses, such as a food bank or CAFOD. Give time too: help someone with a job without being asked. Talk at tea about why giving can feel better than getting.

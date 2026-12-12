@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Cleansing of the Temple; holy places and times.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Jn 2:13-25  
+**Catechism:** 2096-2097
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Reverence flows from the virtue of religion, by which we give God the worship due to Him (CCC 2095-2096). The Second Commandment calls us to respect God's name. This week, examine your posture, speech and attention at Mass. Make a visit to the Blessed Sacrament and spend time in adoration. Reflect on Exodus 3:5: "Take off your shoes, for this is holy ground."

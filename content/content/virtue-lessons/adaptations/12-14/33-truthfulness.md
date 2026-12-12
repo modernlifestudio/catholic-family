@@ -14,7 +14,7 @@ review_status: approved_draft
 Living in the Spirit of truth.
 
 **Scripture:** Jn 16:13  
-**CCC:** 2464-2470
+**Catechism:** 2464-2470
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Honesty takes courage. Small lies, white lies or exaggerating online can become habits. This week, notice where you shade the truth, including on social media. Own up to something you have been hiding. Speak the truth kindly, even when it is not what people want to hear.

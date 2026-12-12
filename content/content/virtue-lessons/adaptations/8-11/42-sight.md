@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Bartimaeus: Lord, that I may see.
 
-**Read:** Mk 10:46-52
+**Scripture:** Mk 10:46-52  
+**Catechism:** 1151
 
-## Challenge
-Practice **Spiritual Sight** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Bartimaeus asked Jesus, "Let me see again," and followed Him (Mk 10:46-52). Spiritual sight means seeing people and situations as God sees them. This week, ask God to open your eyes to someone you usually overlook. Pray Bartimaeus' prayer: "Jesus, have mercy on me."

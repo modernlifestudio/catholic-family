@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Justice
 
-This week we practice **Justice**.
-
 Cardinal virtue giving God and neighbor their due (CCC 1807).
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mic 6:8  
+**Catechism:** 1807
+
+## In our family
+Justice means being fair and making sure everyone is treated rightly. Jesus cared especially for the poor and those treated unfairly. This week, practise fair turns at home. Put something in the food bank basket at church. Pray for people who are treated unfairly.

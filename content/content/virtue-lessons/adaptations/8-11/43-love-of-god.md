@@ -14,12 +14,8 @@ review_status: approved_draft
 
 The Greatest Commandment.
 
-**Read:** Mk 12:28-34
+**Scripture:** Mk 12:28-34  
+**Catechism:** 2083
 
-## Challenge
-Practice **Love of God with Whole Heart** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Jesus said the first commandment is to love God with everything (Mk 12:30). We show love for God through prayer, worship and obedience. This week, give God the first moments of each day. Make Mass a priority. Learn the Act of Love and pray it daily.

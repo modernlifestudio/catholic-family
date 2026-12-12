@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Justice
 
-This week we practice **Justice**.
+Cardinal virtue giving God and neighbor their due (CCC 1807).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mic 6:8  
+**Catechism:** 1807
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Justice means being fair and giving everyone what they need. Practise fair sharing: cut the cake into equal pieces and let one child cut and the other choose. Say, "Jesus wants everyone treated fairly." Pray for children who do not have enough food. Fairness at home is the first lesson in justice.

@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Fruit of the Spirit; gentle charity.
 
-**Read:** Eph 4:32
+**Scripture:** Eph 4:32  
+**Catechism:** 1832
 
-## Challenge
-Practice **Kindness** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Kindness is a fruit of the Holy Spirit (Gal 5:22). It means treating others with warmth and care. This week, do a kind act each day for someone who would not expect it. Notice unkind words you say and replace them with kind ones.

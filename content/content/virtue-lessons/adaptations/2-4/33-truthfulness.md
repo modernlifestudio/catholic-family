@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Truthfulness
 
-This week we practice **Truthfulness**.
+Living in the Spirit of truth.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Jn 16:13  
+**Catechism:** 2464-2470
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Truthfulness means telling the truth. When your child tells the truth about a spill or an accident, praise them: "Thank you for being honest!" Stay calm so honesty feels safe. Say, "Jesus always tells the truth." Toddlers learn honesty best when the truth is met with kindness.

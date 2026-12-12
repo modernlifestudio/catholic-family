@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Compassion
 
-This week we practice **Compassion**.
-
 Jesus heals and serves; mercy in action.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Mk 1:29-39  
+**Catechism:** 2447
+
+## In our family
+Jesus felt sorry for the crowds and for sick people, so He stopped to help them. Compassion means noticing when someone is hurting and doing something kind. This week, look out for anyone who is sad or left out at school or at home, and do one thing to cheer them. At bedtime pray for someone who is poorly or lonely, and draw them a get-well picture.

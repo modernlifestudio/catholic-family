@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Using gifts for God's glory.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** 1 Pt 4:10  
+**Catechism:** 2402-2406
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Stewardship expresses the truth that all is gift (CCC 2402-2406). Pope Francis' Laudato Si' extends it to care for our common home. This week, read a section of Laudato Si'. Audit your use of time, talents and resources. Make one concrete change.

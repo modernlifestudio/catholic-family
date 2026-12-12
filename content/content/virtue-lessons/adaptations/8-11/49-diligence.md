@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Faithful work as gift to God.
 
-**Read:** Col 3:23
+**Scripture:** Col 3:23  
+**Catechism:** 2427
 
-## Challenge
-Practice **Diligence** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Diligence is doing our work carefully and well, as if for God (Col 3:23). It is the opposite of laziness. This week, finish homework and jobs carefully without rushing. Offer your work to God each morning. Notice where you cut corners.

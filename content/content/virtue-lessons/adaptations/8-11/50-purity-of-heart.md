@@ -14,12 +14,8 @@ review_status: approved_draft
 
 Blessed are the clean of heart.
 
-**Read:** Mt 5:8
+**Scripture:** Mt 5:8  
+**Catechism:** 2518-2533
 
-## Challenge
-Practice **Purity of Heart** in three places: home, school/friends, and prayer.
-
-## Discuss
-What does this virtue look like when it is hard?
-
-**Pray:** Come, Holy Spirit. Amen.
+## In our family
+Purity of heart means wanting what is good and keeping our hearts clean from things that harm them (Mt 5:8). This week, think about what you watch, read and listen to. Choose things that fill you with good. Go to Confession for a clean heart.

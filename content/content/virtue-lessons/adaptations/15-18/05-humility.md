@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Mary's fiat; knowing we are creatures dependent on God (CCC 2559).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Lk 1:38  
+**Catechism:** 2559, 2546
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+St Teresa of Avila said humility is truth. It means knowing our dependence on God and our real gifts without inflating or denying them. Pride, the root of many sins, hides behind self-justification and comparison. This week, pray the Litany of Humility each day, attributed to Cardinal Merry del Val. Do one task beneath your dignity without being asked, and accept one correction gracefully.

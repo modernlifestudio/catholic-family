@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Blessed are the clean of heart.
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mt 5:8  
+**Catechism:** 2518-2533
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Purity of heart is the precondition of the vision of God (CCC 2518-2519). It involves the intellect, the will and the senses. This week, reflect on Psalm 51 and Matthew 5:8. Examine what you consume. Make a firm decision to guard your heart.

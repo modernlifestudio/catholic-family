@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Gratitude
 
-This week we practice **Gratitude**.
+Thanksgiving for the gift of the Son.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Lk 2:20  
+**Catechism:** 2637-2638
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Gratitude means saying thank you to God and to each other. After Christmas presents, help your child say thank you to the giver with a hug or a drawing. At grace, let them name one food they like: "Thank You, God, for toast!" Simple thank-yous, said often, build a grateful heart long before a child can understand the word.

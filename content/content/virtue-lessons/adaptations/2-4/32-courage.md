@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Courage of the Spirit
 
-This week we practice **Courage of the Spirit**.
+Pentecost boldness.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Acts 2:1-11  
+**Catechism:** 1302-1303
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Courage means being brave with God's help. At Pentecost the Holy Spirit made the apostles brave. When your child is scared, pray, "Come, Holy Spirit, make me brave." Praise brave moments. Make a paper flame and put it by your prayer corner as a sign of the Spirit.

@@ -13,6 +13,8 @@ review_status: approved_draft
 
 Turning the heart back to God (CCC 1427-1433).
 
-Study the CCC paragraphs listed. Distinguish acquired virtue and infused virtue; relate to grace and the sacraments.
+**Scripture:** Mk 1:4  
+**Catechism:** 1427-1433
 
-**Examine:** Where is vice opposing this virtue in my habits?
+## In our family
+Metanoia, the Greek word behind repentance, means a change of mind and heart. The Catechism teaches that interior conversion bears fruit in fasting, prayer and almsgiving (CCC 1434). This week, make a thorough examination of conscience using the Ten Commandments and book a time for Confession. Then choose one way to make amends, such as an apology you have been avoiding or returning something you borrowed.

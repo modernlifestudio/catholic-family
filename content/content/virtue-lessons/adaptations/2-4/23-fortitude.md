@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Fortitude
 
-This week we practice **Fortitude**.
+Cardinal virtue ensuring firmness in difficulties (CCC 1808).
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 15:1-39  
+**Catechism:** 1808
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Fortitude means being brave and strong with God's help. Tell the story of Jesus carrying His cross. When your child is scared, say, "God makes you brave!" and hold their hand. Praise brave moments, like trying a new food or saying hello. Little acts of courage, done with God, build a strong heart.

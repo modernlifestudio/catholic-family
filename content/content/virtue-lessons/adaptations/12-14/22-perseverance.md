@@ -14,7 +14,7 @@ review_status: approved_draft
 Following Christ to the Cross.
 
 **Scripture:** Mk 14:32-42  
-**CCC:** 2015
+**Catechism:** 2015
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Perseverance is tested when the excitement fades. Lent can feel long by now. This week, look back at your Lenten promises: are you keeping them? If you have slipped, start again without guilt. Pray the Stations of the Cross. Choose one hard thing, in school or sport, and commit to it daily.

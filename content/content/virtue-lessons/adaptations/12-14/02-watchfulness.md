@@ -14,7 +14,7 @@ review_status: approved_draft
 Staying awake in faith, ready for the Lord's coming (Mk 13:33-37).
 
 **Scripture:** Mk 13:33-37  
-**CCC:** 672-677
+**Catechism:** 672-677
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+To keep watch is to guard your heart, because what we feed our attention shapes who we become. Endless scrolling can leave us dull to God and to the people beside us. This week, set one daily phone-free window, perhaps the first half hour after school, and use part of it for a short Gospel reading. Notice whether you feel more awake or more restless, and talk about it on Sunday.

@@ -14,7 +14,7 @@ review_status: approved_draft
 Good Shepherd Sunday.
 
 **Scripture:** Jn 10:11-18  
-**CCC:** 754
+**Catechism:** 754
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+We all have people we influence, younger siblings, teammates and friends. Shepherding means caring for others' good, not controlling them. This week, think about who looks up to you and what example you set. Pray for your parish priest by name. Pray about whether God might be calling you to a vocation.

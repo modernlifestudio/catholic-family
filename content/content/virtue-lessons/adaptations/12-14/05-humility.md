@@ -14,7 +14,7 @@ review_status: approved_draft
 Mary's fiat; knowing we are creatures dependent on God (CCC 2559).
 
 **Scripture:** Lk 1:38  
-**CCC:** 2559, 2546
+**Catechism:** 2559, 2546
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Humility is not thinking badly of yourself; it is thinking of yourself less, and seeing truly. It frees us from the exhausting work of keeping up an image online and offline. This week, resist the urge to have the last word in an argument. Ask a parent or teacher for honest feedback on something and receive it without defending yourself. Pray the Litany of Humility once and notice which line stings.

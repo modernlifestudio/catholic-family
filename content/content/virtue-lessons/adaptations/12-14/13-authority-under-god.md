@@ -14,7 +14,7 @@ review_status: approved_draft
 Jesus teaches with authority; living under God's Word.
 
 **Scripture:** Mk 1:22  
-**CCC:** 1897-1904
+**Catechism:** 1897-1904
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+All human authority comes from God and must serve the common good. That means we respect lawful authority, but no leader can command us to do evil. This week, read about a saint who had to choose between earthly and divine authority, such as St Thomas More. Notice how you treat younger pupils or siblings when you have power over them.

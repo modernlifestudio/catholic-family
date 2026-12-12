@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Wonder / Awe
 
-This week we practice **Wonder / Awe**.
-
 Reverent amazement before the Incarnation.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Lk 2:10-14  
+**Catechism:** 214
+
+## In our family
+Wonder means stopping to marvel at what God has done. The shepherds were amazed when the angels sang. This week, go on a short wonder walk outside, even round the garden, and find three things God made that are beautiful or surprising. At home, sit by the crib with the lights off and a single candle, and let everyone say one thing about Jesus that amazes them.

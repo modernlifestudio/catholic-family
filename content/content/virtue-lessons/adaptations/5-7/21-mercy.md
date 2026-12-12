@@ -11,9 +11,10 @@ review_status: approved_draft
 
 # Mercy
 
-This week we practice **Mercy**.
-
 God so loved the world; Divine Mercy.
 
-**Try:** Name the virtue each morning.  
-**Pray:** Jesus, help me grow. Amen.
+**Scripture:** Jn 3:16-17  
+**Catechism:** 1846-1848
+
+## In our family
+Mercy means being kind and forgiving, just as God is with us. Jesus told the story of the Prodigal Son, whose father ran to hug him. This week, practise forgiving quickly at home. Learn the Divine Mercy prayer: "Jesus, I trust in You." Do one kind thing for someone who has not been kind to you.

@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Right Authority
 
-This week we practice **Right Authority**.
+Jesus teaches with authority; living under God's Word.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Mk 1:22  
+**Catechism:** 1897-1904
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Jesus is the King, and grown-ups who care for us help us follow Him. Talk about the helpers your child knows: Mummy, Daddy, the priest, a teacher, a lollipop lady. Say a short prayer for each of them by name. Explain simply, "Jesus helps them help us." Children feel safe when they know who looks after them and that God looks after everyone.

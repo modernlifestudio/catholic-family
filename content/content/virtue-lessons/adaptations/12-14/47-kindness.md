@@ -14,7 +14,7 @@ review_status: approved_draft
 Fruit of the Spirit; gentle charity.
 
 **Scripture:** Eph 4:32  
-**CCC:** 1832
+**Catechism:** 1832
 
-## Challenge
-Track the virtue daily (✓/✗). Midweek confession of failures to God; Sunday thanksgiving.
+## In our family
+Kindness can feel weak, but it takes strength. In a culture of mockery, it stands out. This week, notice how you speak about others, including online. Do one unexpected kindness each day. Stand up for someone being treated unkindly.

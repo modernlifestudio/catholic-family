@@ -12,9 +12,10 @@ review_status: approved_draft
 
 # Wisdom
 
-This week we practice **Wisdom**.
+Gift of the Spirit; seeing with God's eyes.
 
-Simple meaning: we say yes to God's love in a special way.
+**Scripture:** Wis 7:7-11  
+**Catechism:** 1831
 
-**Try:** One small kind act.  
-**Pray:** Jesus, help me. Amen.
+## In our family
+Wisdom means knowing what is good and doing it. Solomon asked God for wisdom. Help your child make wise choices: "Should we share or snatch?" Say, "That was wise!" Pray, "God, make me wise."
