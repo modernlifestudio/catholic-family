@@ -4,18 +4,19 @@ saint_id: lucy
 age_group: "2-4"
 title: "Saint Lucy"
 feast_date: "12-13"
-one_liner: "Saint Lucy loved Jesus."
-scripture_refs: ["Mt 5:14-16"]
-ccc_refs: ["2473-2474"]
-sources: ["General Roman Calendar Dec 13"]
+one_liner: "Lucy's name means light."
+scripture_refs: ["Jn 8:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Lucy
-**Feast:** 12-13
+**Feast:** 13 December
 
-Saint Lucy loved Jesus.
+Lucy's name means light. Jesus is our Light.
 
-**Try this:** Draw a heart. Say: Jesus, I love You!
+**Try this:** Light a candle and say: Jesus, You are my light.
 
-**Pray:** Saint Lucy, pray for us.
+**Pray:** Dear Jesus, help me love You like Lucy. Amen.

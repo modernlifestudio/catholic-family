@@ -4,15 +4,19 @@ saint_id: michael-archangel
 age_group: "2-4"
 title: "Saint Michael the Archangel"
 feast_date: "09-29"
-one_liner: "Saint Michael the Archangel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Michael is a strong angel who protects us."
+scripture_refs: ["Rev 12:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Michael the Archangel
+**Feast:** 29 September
 
-Saint Michael the Archangel loved God.
+Michael is a strong angel who protects us.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Stand like a strong angel and say: St Michael, protect me.
+
+**Pray:** Dear Jesus, help me love You like Michael the Archangel. Amen.

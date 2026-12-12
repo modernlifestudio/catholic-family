@@ -4,20 +4,20 @@ saint_id: all-saints
 age_group: "12-14"
 title: "All Saints"
 feast_date: "11-01"
-one_liner: "All Saints"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "A saint is not someone perfect but someone who let God's love transform them."
+scripture_refs: ["Rev 7:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # All Saints
+**Feast:** 1 November  
+**Lived:** —
 
-**Feast:** 11-01  
-**Role:** Solemnity
+A saint is not someone perfect but someone who let God's love transform them. The communion of saints means they pray for us now.
 
-Profile from General Roman / US calendar tradition. Patronage: holiness.
+**Try this:** Discuss someone you know who seems close to God.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** All Saints, pray for us.

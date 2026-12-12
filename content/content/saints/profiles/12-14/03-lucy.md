@@ -4,18 +4,21 @@ saint_id: lucy
 age_group: "12-14"
 title: "Saint Lucy"
 feast_date: "12-13"
-one_liner: "Virgin and martyr of the Diocletian persecution. Her name means light; she is invoked for diseases of the eyes."
-scripture_refs: ["Mt 5:14-16"]
-ccc_refs: ["2473-2474"]
-sources: ["General Roman Calendar Dec 13"]
+one_liner: "Lucy's feast falls in the long nights of Advent, reminding us that Christ is the light no darkness can overcome."
+scripture_refs: ["Jn 8:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Lucy
-**Feast:** 12-13
+**Feast:** 13 December  
+**Lived:** d. 304  
+**Place:** Syracuse, Sicily
 
-Virgin and martyr of the Diocletian persecution. Her name means light; she is invoked for diseases of the eyes.
+Lucy's feast falls in the long nights of Advent, reminding us that Christ is the light no darkness can overcome.
 
-**Try this:** Journal: How does courage look in my life? CCC 2473-2474.
+**Try this:** Discuss where you need light in your life.
 
 **Pray:** Saint Lucy, pray for us.

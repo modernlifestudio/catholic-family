@@ -4,20 +4,20 @@ saint_id: michael-archangel
 age_group: "15-18"
 title: "Saint Michael the Archangel"
 feast_date: "09-29"
-one_liner: "Saint Michael the Archangel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Michael appears in Daniel, Jude and Revelation; the Church honours him as protector of the faithful (CCC 328-336)."
+scripture_refs: ["Rev 12:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Michael the Archangel
+**Feast:** 29 September  
+**Lived:** —
 
-**Feast:** 09-29  
-**Role:** Archangel
+Michael appears in Daniel, Jude and Revelation; the Church honours him as protector of the faithful (CCC 328-336). Michaelmas is a traditional English quarter day.
 
-Saint Michael the Archangel. Patronage: police, soldiers, sick.
+**Try this:** Pray the St Michael prayer and reflect on spiritual warfare.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Michael the Archangel, pray for us.

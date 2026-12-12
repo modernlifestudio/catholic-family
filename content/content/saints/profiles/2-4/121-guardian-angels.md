@@ -4,15 +4,19 @@ saint_id: guardian-angels
 age_group: "2-4"
 title: "The Holy Guardian Angels"
 feast_date: "10-02"
-one_liner: "The Holy Guardian Angels"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "God gave you your own angel to look after you."
+scripture_refs: ["Mt 18:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Holy Guardian Angels
+**Feast:** 2 October
 
-The Holy Guardian Angels loved God.
+God gave you your own angel to look after you.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say the Angel of God prayer at bedtime.
+
+**Pray:** Dear Jesus, help me love You like The Holy Guardian Angels. Amen.

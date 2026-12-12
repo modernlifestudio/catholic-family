@@ -4,18 +4,21 @@ saint_id: lucy
 age_group: "5-7"
 title: "Saint Lucy"
 feast_date: "12-13"
-one_liner: "Saint Lucy shows us how to love Jesus."
-scripture_refs: ["Mt 5:14-16"]
-ccc_refs: ["2473-2474"]
-sources: ["General Roman Calendar Dec 13"]
+one_liner: "Lucy shared her riches with the poor and loved Jesus."
+scripture_refs: ["Jn 8:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Lucy
-**Feast:** 12-13
+**Feast:** 13 December  
+**Lived:** d. 304  
+**Place:** Syracuse, Sicily
 
-Saint Lucy shows us how to love Jesus.
+Lucy shared her riches with the poor and loved Jesus. Her feast brings light in dark December.
 
-**Try this:** Virtue: courage. Do one kind act today.
+**Try this:** Make a candle crown from paper.
 
 **Pray:** Saint Lucy, pray for us.

@@ -4,20 +4,20 @@ saint_id: michael-archangel
 age_group: "12-14"
 title: "Saint Michael the Archangel"
 feast_date: "09-29"
-one_liner: "Saint Michael the Archangel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pope Leo XIII wrote the Prayer to St Michael, once said after every Low Mass."
+scripture_refs: ["Rev 12:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Michael the Archangel
+**Feast:** 29 September  
+**Lived:** —
 
-**Feast:** 09-29  
-**Role:** Archangel
+Pope Leo XIII wrote the Prayer to St Michael, once said after every Low Mass. Many parishes have brought it back.
 
-Profile from General Roman / US calendar tradition. Patronage: police, soldiers, sick.
+**Try this:** Discuss why Christians pray for protection from evil.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Michael the Archangel, pray for us.
