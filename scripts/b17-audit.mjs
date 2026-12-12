@@ -15,6 +15,7 @@ const tagged=(arr)=>({A:arr.filter(x=>x.yearCycle==='A').length,B:arr.filter(x=>
 p('## Cycle A/B/C pools (items tagged per cycle; untagged = shared fallback, used by Cycle B today)');
 for(const [name,arr] of [['Daily prayer prompts',prompts],['Bible stories (age)',bible.filter(b=>b.kind==='bible-story')],['Virtue lessons',virtues.lessons.filter(l=>l.ageGroup!=='master')],['Discussions',formation.discussions],['Printables',formation.printables]]) p('- '+name+':', JSON.stringify(tagged(arr)));
 p('- Quizzes: orders per band', JSON.stringify(Object.fromEntries(AGES.map(a=>[a,quizzes.filter(q=>q.ageGroup===a).length])))+' (Cycle B uses 1-52, Cycle C 53-104, Cycle A reuses 1-52 offset by 26 weeks)');
+p('- Browse lists: Pray tab uses promptsForCycle; Bible stories and printables library lists use listForCycle (cycle-tagged items replace shared ones week-for-week and band-for-band; Cycle A falls back to shared).');
 p('- Mass companions by cycle:', JSON.stringify(tagged(formation.massCompanions))); p('- Daily plans by cycle:', JSON.stringify(tagged(cal.dailyPlans))); p('');
 p('## Repetition inside existing pools');
 for(const a of AGES){ const ps=prompts.filter(x=>x.ageGroup===a); p('- Prompts '+a+': '+ps.length+' days, '+new Set(ps.map(x=>x.reflection)).size+' distinct reflections, '+new Set(ps.map(x=>x.intention)).size+' distinct intentions'); }
