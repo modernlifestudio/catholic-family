@@ -29,3 +29,11 @@
 15-saints|What do we call the day the Church remembers a saint?|Their feast day;;Their party day;;Their holiday;;Their test day|Each saint has a feast in the calendar.|Hebrews 12:1
 15-saints|The Communion of Saints joins the Church on earth, in purgatory and in…|Heaven;;Space;;Rome only;;History books|All members of Christ are united.|CCC 954
 16-mass-parts|What is the reading from the Psalms sung between the readings called?|The Responsorial Psalm;;The Creed;;The Gloria;;The Collect|The people answer with a repeated response.|GIRM 62; Psalm 95:1
+17-holy-spirit|In which sacrament does the bishop lay hands on us and anoint us with chrism?|Confirmation;;Baptism;;Matrimony;;Anointing of the Sick|Confirmation completes baptismal grace.|CCC 1285
+17-holy-spirit|Which of these is one of the seven gifts of the Holy Spirit?|Wisdom;;Wealth;;Speed;;Fame|Wisdom helps us see things as God sees them.|Isaiah 11:2; CCC 1831
+18-year-b|Which colour is worn on the Solemnity of Christ the King?|White;;Purple;;Green;;Red|It is a great feast of the Lord.|GIRM 346
+18-year-b|What season comes right after the Christmas season?|Ordinary Time;;Lent;;Easter;;Advent|After the Baptism of the Lord, Ordinary Time begins.|CCC 1168
+19-works-mercy|Which is a spiritual work of mercy you might do for a friend who is unsure about God?|Counsel the doubtful;;Bury the dead;;Feed the hungry;;Visit the imprisoned|We can listen and share our faith kindly.|CCC 2447
+19-works-mercy|Jesus said when we give alms we should not let our left hand know what…|Our right hand is doing;;Our feet are doing;;Our friends think;;The priest says|Give quietly, for God, not for praise.|Matthew 6:3
+20-creation|What did God make on the fourth day?|The sun, moon and stars;;Fish and birds;;Plants;;People|God set lights in the sky.|Genesis 1:14-19
+20-creation|What does it mean that humans are “stewards” of creation?|We care for God’s world, which is not ours to waste;;We own the earth;;We can do anything we like;;Animals look after us|God entrusted the earth to us.|Genesis 2:15; CCC 2415

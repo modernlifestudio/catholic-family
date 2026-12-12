@@ -43,6 +43,38 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "Which is a spiritual work of mercy you might do for a friend who is unsure about God?",
+      "choices": [
+        "Bury the dead",
+        "Feed the hungry",
+        "Visit the imprisoned",
+        "Counsel the doubtful"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We can listen and share our faith kindly.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Jesus said when we give alms we should not let our left hand know what…",
+      "choices": [
+        "Our friends think",
+        "The priest says",
+        "Our right hand is doing",
+        "Our feet are doing"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Give quietly, for God, not for praise.",
+      "refs": [
+        "Matthew 6:3"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "In which sacrament does the bishop lay hands on us and anoint us with chrism?",
+      "choices": [
+        "Confirmation",
+        "Baptism",
+        "Matrimony",
+        "Anointing of the Sick"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Confirmation completes baptismal grace.",
+      "refs": [
+        "CCC 1285"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "Which of these is one of the seven gifts of the Holy Spirit?",
+      "choices": [
+        "Speed",
+        "Fame",
+        "Wisdom",
+        "Wealth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Wisdom helps us see things as God sees them.",
+      "refs": [
+        "Isaiah 11:2",
+        "CCC 1831"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {

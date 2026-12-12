@@ -15,7 +15,7 @@ const quizzes = JSON.parse(fs.readFileSync(path.join(root, 'src/generated/quizze
 const verified = new Set<number>(JSON.parse(fs.readFileSync(path.join(root, 'content/quiz-bank/verified-ccc.json'), 'utf8')).paragraphs);
 const BANDS = ['2-4', '5-7', '8-11', '12-14', '15-18'];
 /** Phase A authored range so far: quiz order numbers that now carry their own full set. Raise as banks grow. */
-const AUTHORED_THROUGH: Record<string, number> = { '2-4': 30, '5-7': 30, '8-11': 16, '12-14': 20, '15-18': 20 };
+const AUTHORED_THROUGH: Record<string, number> = { '2-4': 30, '5-7': 30, '8-11': 20, '12-14': 20, '15-18': 20 };
 
 test('Phase A: every quiz in the authored range has 5+ of its own questions (no pooling needed)', () => {
   for (const band of BANDS) {

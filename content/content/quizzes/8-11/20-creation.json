@@ -43,6 +43,39 @@
       ],
       "difficulty": 2,
       "wave4": true
+    },
+    {
+      "prompt": "What did God make on the fourth day?",
+      "choices": [
+        "People",
+        "The sun, moon and stars",
+        "Fish and birds",
+        "Plants"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God set lights in the sky.",
+      "refs": [
+        "Genesis 1:14-19"
+      ],
+      "phaseA": true
+    },
+    {
+      "prompt": "What does it mean that humans are “stewards” of creation?",
+      "choices": [
+        "We can do anything we like",
+        "Animals look after us",
+        "We care for God’s world, which is not ours to waste",
+        "We own the earth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God entrusted the earth to us.",
+      "refs": [
+        "Genesis 2:15",
+        "CCC 2415"
+      ],
+      "phaseA": true
     }
   ],
   "puzzle": {
