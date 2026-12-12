@@ -121,7 +121,7 @@ const words = (s: string) => s.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '').sp
 const STORY_MIN: Record<string, number> = { '2-4': 160, '5-7': 260, '8-11': 400, '12-14': 600, '15-18': 600 };
 
 test('Build 14: all 260 Bible stories meet their band depth minimum', () => {
-  const list = stories.filter((s) => s.kind === 'bible-story');
+  const list = stories.filter((s) => s.kind === 'bible-story' && !(s as { yearCycle?: string }).yearCycle);
   assert.equal(list.length, 260);
   for (const band of BANDS) {
     const inBand = list.filter((s) => s.ageGroup === band);
@@ -204,4 +204,16 @@ test('Build 14: Quiet Pages have no duplicate SVG ids and the designed PDF has b
   }
   const s = fs.readFileSync(path.join(root, 'src/app/printable/[id].tsx'), 'utf8');
   assert.ok(s.indexOf('requireParent()') < s.indexOf('window.open'), 'web print view is gated too');
+});
+
+test('Build 17: every live Cycle C (Year of Luke) Bible story meets the same band depth minimum, all five bands per week', () => {
+  const list = stories.filter((s) => s.kind === 'bible-story' && (s as { yearCycle?: string }).yearCycle === 'C') as (Story & { weekNumber: number })[];
+  assert.ok(list.length >= 20, String(list.length));
+  const weeks = new Set(list.map((s) => s.weekNumber));
+  assert.equal(list.length, weeks.size * 5, 'every live week carries all five bands');
+  for (const s of list) {
+    const story = s.body.replace(/^# .*$/m, '').replace(/^\*\*(Scripture|Theme|Catechism|Read|Bible|Testament)[^*]*:\*\*.*$/gim, '');
+    assert.ok(words(story) >= STORY_MIN[s.ageGroup], s.id + ' has ' + words(story) + ' words');
+  }
+  assert.ok(!fs.existsSync(path.join(root, 'content/b17/m2/bible-c-drafts')), 'draft folder removed');
 });
