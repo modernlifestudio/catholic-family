@@ -153,3 +153,22 @@ test('every age band has a varied daily prayer prompt pool (no single repeated r
   }
 });
 
+
+
+test('Cycle C (Year of Luke) virtue lessons and discussions cover 52 weeks in every band and win for Cycle C', () => {
+  const lessons = (gen('virtues.json').lessons as { ageGroup: string; weekNumber: number | null; body: string; id: string; yearCycle?: string }[]);
+  const talks = (gen('formation.json').discussions as { ageGroup: string; weekNumber: number | null; body: string; id: string; yearCycle?: string }[]);
+  for (const a of AGES) {
+    const c = lessons.filter((l) => l.ageGroup === a && l.yearCycle === 'C');
+    assert.deepEqual(c.map((l) => l.weekNumber).sort((x, y) => (x ?? 0) - (y ?? 0)), Array.from({ length: 52 }, (_, i) => i + 1), 'virtue weeks ' + a);
+    for (const l of c) { assert.ok(l.body.length >= 300, l.id); assert.match(l.body, /Year C/, l.id); assert.doesNotMatch(l.body, BANNED_POOL, l.id); }
+    const d = talks.filter((t) => t.ageGroup === a && t.yearCycle === 'C');
+    assert.equal(d.length, 52, 'discussions ' + a);
+    for (const t of d) assert.doesNotMatch(t.body, BANNED_POOL, t.id);
+    const picked = pickForCycle(lessons, 'C', (l) => l.ageGroup === a && l.weekNumber === 34);
+    assert.equal(picked?.yearCycle, 'C');
+    const pickedB = pickForCycle(lessons, 'B', (l) => l.ageGroup === a && l.weekNumber === 34);
+    assert.ok(pickedB && !pickedB.yearCycle);
+  }
+});
+

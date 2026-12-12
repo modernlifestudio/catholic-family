@@ -1,0 +1,29 @@
+---
+id: discuss-c-repentance-8-11
+age_group: "8-11"
+title: "Family Discussion: What Should We Do?"
+theme: "Repentance / Conversion"
+week_number: 3
+year_cycle: C
+scripture_refs: ["Lk 3:10-18"]
+ccc_refs: ["1427-1433"]
+sources: ["Lectionary for Mass, Sunday Year C", "shared/virtues.json"]
+review_status: approved_draft
+---
+
+# Discussion: What Should We Do?
+
+**Sunday Gospel (Year C):** Lk 3:10-18  
+**Virtue of the week:** Repentance / Conversion
+
+## Open
+Read Lk 3:10-18 together, one voice at a time.
+
+## Questions
+1. If John came to our house, what would he tell us to share?
+2. Where do you see repentance / conversion in this Gospel?
+3. What would make it hard to live this at school?
+4. What is one thing our family will do before next Sunday?
+
+## Closing prayer
+Lord Jesus, thank You for speaking to our family in this Gospel. Help us to grow in repentance / conversion this week. Amen.

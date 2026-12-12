@@ -1,0 +1,27 @@
+---
+id: discuss-c-justice-2-4
+age_group: "2-4"
+title: "Family Discussion: Martha and Mary"
+theme: "Justice"
+week_number: 35
+year_cycle: C
+scripture_refs: ["Lk 10:38-42"]
+ccc_refs: ["1807"]
+sources: ["Lectionary for Mass, Sunday Year C", "shared/virtues.json"]
+review_status: approved_draft
+---
+
+# Discussion: Martha and Mary
+
+**Sunday Gospel (Year C):** Lk 10:38-42  
+**Virtue of the week:** Justice
+
+## Open
+Jesus visited His friends Martha and Mary. Martha rushed about cooking and tidying. Mary sat at Jesus' feet and listened to Him. Martha said, "Tell Mary to help me!" Jesus said kindly, "Martha, you are worried about many things. Mary has chosen the best thing: listening to Me."
+
+## Questions
+1. Who is in the story?
+2. Can we be justice like Jesus today?
+
+## Closing prayer
+Lord Jesus, thank You for speaking to our family in this Gospel. Help us to grow in justice this week. Amen.
