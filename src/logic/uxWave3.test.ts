@@ -123,8 +123,12 @@ test('Wave 3: 14 Stations of the Cross with emblems, Scripture, two age reflecti
 test('Wave 3: UK and Ireland customs and Holy Days cover all three nations', () => {
   assert.deepEqual(HOLY_DAY_RULES.map((r) => r.nation), NATIONS);
   const ew = HOLY_DAY_RULES.find((r) => r.nation === 'England & Wales')!;
-  assert.deepEqual(ew.days.map((d) => d.date), ['25 December', '29 June', '15 August', '1 November']);
-  assert.match(ew.moved, /Epiphany, the Ascension and Corpus Christi/);
+  assert.deepEqual(ew.days.map((d) => d.name), ['Christmas Day', 'The Epiphany', 'The Ascension', 'Saints Peter and Paul', 'The Assumption of Mary', 'All Saints']);
+  assert.match(ew.moved, /Corpus Christi/);
+  const sc = HOLY_DAY_RULES.find((r) => r.nation === 'Scotland')!;
+  assert.deepEqual(sc.days.map((d) => d.name), ['Christmas Day', 'The Ascension', 'Saints Peter and Paul', 'The Assumption of Mary', 'All Saints']);
+  assert.match(sc.moved, /Epiphany and Corpus Christi/);
+  assert.equal(HOLY_DAY_RULES.find((r) => r.nation === 'Ireland')!.days.length, 6);
   assert.ok(HOLY_DAY_RULES.find((r) => r.nation === 'Ireland')!.days.some((d) => d.name === 'Saint Patrick'));
   const ids = HOME_CUSTOMS.map((c) => c.id);
   for (const must of ['st-brigid-cross', 'shrove-tuesday', 'ash-wednesday', 'mothering-sunday', 'st-patrick', 'st-george', 'ascension', 'corpus-christi', 'peter-paul', 'assumption', 'all-saints', 'advent-wreath', 'christingle', 'crib-blessing', 'epiphany-chalking']) assert.ok(ids.includes(must), must);
