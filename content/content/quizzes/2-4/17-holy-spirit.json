@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Holy Spirit came upon the Church at:",
+      "prompt": "The Holy Spirit came like which bird when Jesus was baptised?",
       "choices": [
-        "Christmas",
-        "Pentecost",
-        "Halloween"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Confirmation seals us with the gift of the:",
-      "choices": [
-        "Holy Spirit",
-        "internet",
-        "sports trophy"
+        "A dove",
+        "An owl",
+        "A parrot"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit came down like a dove.",
+      "refs": [
+        "Mark 1:10"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Our Lady of Fatima asked for",
+      "prompt": "How many shepherd children saw Mary at Fatima?",
       "choices": [
-        "prayer and conversion",
-        "more candy",
-        "less Mass",
-        "silence forever"
+        "One",
+        "Ten",
+        "Three"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Lucia, Francisco and Jacinta saw Mary at Fatima in 1917.",
+      "refs": [
+        "Luke 1:48"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

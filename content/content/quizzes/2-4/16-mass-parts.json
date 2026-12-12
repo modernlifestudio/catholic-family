@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The two main parts of the Mass are Liturgy of the ____ and Liturgy of the ____.",
+      "prompt": "What do we say at the end of the prayers at Mass?",
       "choices": [
-        "Word / Eucharist",
-        "Songs / Announcements",
-        "Coffee / Donuts"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We stand for the reading of the:",
-      "choices": [
-        "bulletin",
-        "Gospel",
-        "weather report"
+        "Hooray",
+        "Amen",
+        "Goodbye"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "“Amen” means “Yes, I believe!”",
+      "refs": [
+        "1 Corinthians 14:16"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

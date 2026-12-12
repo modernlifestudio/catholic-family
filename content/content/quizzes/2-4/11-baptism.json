@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism makes us:",
+      "prompt": "What is poured on a baby at Baptism?",
       "choices": [
-        "members of the Church / children of God",
-        "popes",
-        "angels"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The ordinary minister of Baptism is a:",
-      "choices": [
-        "only a parent",
-        "bishop, priest, or deacon",
-        "only a saint"
+        "Sand",
+        "Water",
+        "Juice"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "At Baptism water is poured and we become God’s children.",
+      "refs": [
+        "John 3:5"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

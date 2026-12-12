@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Who baptised Jesus?",
+      "choices": [
+        "Saint Peter",
+        "Saint Paul",
+        "John the Baptist"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus was baptised by John in the River Jordan.",
+      "refs": [
+        "CCC 1213",
+        "Mark 1:9"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

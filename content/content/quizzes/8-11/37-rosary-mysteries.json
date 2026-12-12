@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Pope added the Luminous Mysteries in 2002?",
+      "choices": [
+        "Saint Pius X",
+        "Pope Francis",
+        "Saint John Paul II"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saint John Paul II added the Mysteries of Light.",
+      "refs": [
+        "Luke 1:26-38"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

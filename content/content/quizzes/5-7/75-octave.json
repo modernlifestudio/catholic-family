@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "First eight Easter days have special",
+      "prompt": "What word do we sing again and again at Easter?",
       "choices": [
-        "solemnity",
-        "sadness",
-        "silence",
-        "boredom"
+        "Goodbye",
+        "Alleluia",
+        "Hush"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Alleluia is the song of",
-      "choices": [
-        "Easter",
-        "Lent only",
-        "Advent only",
-        "Good Friday"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“Alleluia” means “Praise the Lord!”",
+      "refs": [
+        "Psalm 150:1"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

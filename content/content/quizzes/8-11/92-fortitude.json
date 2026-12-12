@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue gives us courage to do right even when it is hard?",
+      "choices": [
+        "Greed",
+        "Fortitude",
+        "Jealousy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Fortitude makes us firm in difficulties.",
+      "refs": [
+        "CCC 1808"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

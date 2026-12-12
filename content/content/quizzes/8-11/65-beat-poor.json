@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which saint gave away his rich clothes to live simply and serve the poor?",
+      "choices": [
+        "Saint George",
+        "Saint Thomas Aquinas",
+        "Saint Francis of Assisi"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Francis showed what being poor in spirit can look like.",
+      "refs": [
+        "CCC 2546",
+        "Matthew 5:3"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

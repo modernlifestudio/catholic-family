@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism makes us:",
+      "prompt": "What do we light at a Baptism as a sign of Jesus, the Light of the World?",
       "choices": [
-        "members of the Church / children of God",
-        "popes",
-        "angels",
-        "invisible"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The ordinary minister of Baptism is a:",
-      "choices": [
-        "only a parent",
-        "bishop, priest, or deacon",
-        "only a saint",
-        "teacher"
+        "A bonfire",
+        "A candle",
+        "A torch"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The baptismal candle is lit from the Easter candle.",
+      "refs": [
+        "John 8:12"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

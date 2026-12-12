@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which title does the Church give Saint Joseph as Jesus’ protector?",
+      "choices": [
+        "King of the Jews",
+        "Guardian of the Redeemer",
+        "Prince of the Apostles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph protected and raised Jesus as his father on earth.",
+      "refs": [
+        "CCC 437",
+        "Matthew 1:24"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

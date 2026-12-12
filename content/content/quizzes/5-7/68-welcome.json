@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Welcoming strangers is",
+      "prompt": "Who stopped to help the hurt man on the road in Jesus’ story?",
       "choices": [
-        "mercy",
-        "fear",
-        "exclusion",
-        "pride"
+        "A robber",
+        "A king",
+        "The Good Samaritan"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Hospitality shows Gods",
-      "choices": [
-        "welcome",
-        "anger only",
-        "absence",
-        "boredom"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Samaritan showed love to a stranger.",
+      "refs": [
+        "Luke 10:33"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

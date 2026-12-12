@@ -15,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which is a corporal work of mercy?",
+      "choices": [
+        "Admonish the sinner",
+        "Pray for the dead",
+        "Visit the imprisoned"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Visiting prisoners cares for people’s bodily needs and company.",
+      "refs": [
+        "CCC 2447",
+        "Matthew 25:36"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

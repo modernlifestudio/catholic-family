@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which hymn of praise begins with the angels’ song at Bethlehem?",
+      "choices": [
+        "The Creed",
+        "The Sanctus",
+        "The Gloria"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Gloria begins with the angels’ song, “Glory to God in the highest.”",
+      "refs": [
+        "GIRM 53",
+        "Luke 2:14"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

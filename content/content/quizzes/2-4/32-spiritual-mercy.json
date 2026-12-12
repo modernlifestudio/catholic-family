@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Instructing the ignorant is a",
+      "prompt": "A friend is sad. What can we do?",
       "choices": [
-        "spiritual work of mercy",
-        "sport",
-        "crime"
+        "Ignore them",
+        "Give them a hug and pray for them",
+        "Tease them"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We can comfort people who are sad.",
+      "refs": [
+        "Romans 12:15"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

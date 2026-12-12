@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "How many Persons in the one God?",
+      "prompt": "How many Persons are in the one God?",
       "choices": [
-        "1",
-        "2",
-        "3",
-        "4"
+        "Five",
+        "Two",
+        "Three"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The third Person is the",
-      "choices": [
-        "Holy Spirit",
-        "angel",
-        "apostle",
-        "saint"
+      "type": "multiple_choice",
+      "explanation": "One God in three Persons: Father, Son and Holy Spirit.",
+      "refs": [
+        "CCC 234"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

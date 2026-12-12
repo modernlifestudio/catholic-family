@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which feast on 1 November celebrates every saint in heaven?",
+      "choices": [
+        "All Souls’ Day",
+        "All Saints’ Day",
+        "Corpus Christi"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "All Saints’ Day celebrates the whole family of God in heaven.",
+      "refs": [
+        "CCC 954",
+        "Hebrews 12:1"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

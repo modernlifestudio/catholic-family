@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the Paschal Mystery mean?",
+      "choices": [
+        "The story of Noah",
+        "Jesus’ Passion, death, Resurrection and Ascension",
+        "Only Christmas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Through the Paschal Mystery Jesus saves us.",
+      "refs": [
+        "CCC 1067"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

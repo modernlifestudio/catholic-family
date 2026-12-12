@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Thanksgiving and praise are forms of",
+      "prompt": "Which of these is a way to pray?",
       "choices": [
-        "prayer",
-        "sports",
-        "taxes",
-        "shopping"
+        "Arguing with friends",
+        "Ignoring God",
+        "Saying thank you to God"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Highest prayer of the Church is",
-      "choices": [
-        "Eucharist",
-        "games",
-        "argument",
-        "gossip"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Thanksgiving is one of the ways to pray.",
+      "refs": [
+        "CCC 2638"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

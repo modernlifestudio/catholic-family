@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "First Glorious Mystery is the",
+      "prompt": "After Jesus rose, where did he go up to?",
       "choices": [
-        "Resurrection",
-        "Nativity",
-        "Annunciation"
+        "The beach",
+        "The shops",
+        "Heaven"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Fifth is Coronation of",
-      "choices": [
-        "Mary",
-        "Caesar",
-        "David without Mary"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus went up to heaven to be with his Father.",
+      "refs": [
+        "Acts 1:9"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

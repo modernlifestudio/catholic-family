@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Feeding the hungry is a ____ work of mercy.",
+      "prompt": "Jesus said whatever we do for the least of his brothers and sisters, we do for…",
       "choices": [
-        "corporal",
-        "invisible",
-        "optional myth",
-        "musical"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Praying for the living and the dead is a ____ work of mercy.",
-      "choices": [
-        "corporal",
-        "spiritual",
-        "athletic",
-        "financial only"
+        "Only ourselves",
+        "Jesus",
+        "Nobody"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "When we help others, we help Jesus.",
+      "refs": [
+        "Matthew 25:40"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

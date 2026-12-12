@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confirmation seals the gift of the",
+      "prompt": "Who usually confirms us?",
       "choices": [
-        "Holy Spirit",
-        "internet",
-        "trophy",
-        "license"
+        "The bishop",
+        "The headteacher",
+        "A friend"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Traditional number of Spirit gifts",
-      "choices": [
-        "3",
-        "5",
-        "7",
-        "12"
+      "type": "multiple_choice",
+      "explanation": "The bishop lays hands on us and anoints us with oil.",
+      "refs": [
+        "Acts 8:17"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

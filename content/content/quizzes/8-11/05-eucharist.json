@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "At the Last Supper, which words did Jesus say over the bread?",
+      "choices": [
+        "“Remember the bread”",
+        "“This is my body”",
+        "“This is a sign”"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “This is my body, which is given for you.”",
+      "refs": [
+        "CCC 1324",
+        "Luke 22:19"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

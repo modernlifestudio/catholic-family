@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "We ____ Mary; we ____ God alone.",
+      "prompt": "Which angel visited Mary to say she would be Jesus’ mother?",
       "choices": [
-        "worship / honor",
-        "honor / worship",
-        "ignore / forget",
-        "fear / fear"
+        "Raphael",
+        "Michael",
+        "Gabriel"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The Immaculate Conception means Mary was:",
-      "choices": [
-        "not real",
-        "conceived without original sin",
-        "an apostle",
-        "a priest"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The angel Gabriel brought God’s message to Mary.",
+      "refs": [
+        "Luke 1:26"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

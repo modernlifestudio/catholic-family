@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "In the Our Father, what do we ask for each day?",
+      "choices": [
+        "Our daily bread",
+        "Good marks",
+        "A long holiday"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We ask for what we need, and we share with others.",
+      "refs": [
+        "CCC 2830",
+        "Matthew 6:11"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

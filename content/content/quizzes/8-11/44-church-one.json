@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What did Jesus pray for at the Last Supper, “that they may all be…”?",
+      "choices": [
+        "One",
+        "Rich",
+        "Famous"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed for the unity of his followers.",
+      "refs": [
+        "CCC 815",
+        "John 17:21"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

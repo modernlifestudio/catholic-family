@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Christ the King ends the",
+      "prompt": "Jesus is the King of…",
       "choices": [
-        "liturgical year",
-        "school forever",
-        "Bible"
+        "Everything",
+        "Nothing",
+        "Only one house"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Jesus is the King of heaven and earth.",
+      "refs": [
+        "John 18:37"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

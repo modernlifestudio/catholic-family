@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Temperance moderates",
+      "prompt": "Temperance helps us to have…",
       "choices": [
-        "pleasures",
-        "prayer",
-        "hope",
-        "charity"
+        "Nothing at all",
+        "Just enough",
+        "Everything at once"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Fasting trains",
-      "choices": [
-        "temperance",
-        "hatred",
-        "greed",
-        "envy"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Temperance keeps our wants in balance.",
+      "refs": [
+        "Philippians 4:5"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

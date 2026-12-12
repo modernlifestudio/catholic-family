@@ -26,6 +26,22 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What do we think about while praying each decade of the Rosary?",
+      "choices": [
+        "A mystery from the life of Jesus and Mary",
+        "Nothing in particular",
+        "Our shopping list"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Rosary is a Gospel prayer: we meditate on Jesus’ life with Mary.",
+      "refs": [
+        "CCC 971"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

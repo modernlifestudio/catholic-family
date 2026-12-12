@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "On Easter we celebrate that Jesus:",
+      "prompt": "What happy thing happened on Easter morning?",
       "choices": [
-        "went on a trip",
-        "rose from the dead",
-        "became an angel"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Easter Season lasts about how many days until Pentecost?",
-      "choices": [
-        "3",
-        "12",
-        "40"
+        "Everyone went to sleep",
+        "It snowed",
+        "Jesus rose to new life"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "On Easter Jesus rose from the dead. Alleluia!",
+      "refs": [
+        "Matthew 28:6"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

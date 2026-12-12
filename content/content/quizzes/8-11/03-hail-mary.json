@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The second half of the Hail Mary, “Holy Mary, Mother of God…”, asks Mary to do what?",
+      "choices": [
+        "Grant our wishes",
+        "Forgive our sins herself",
+        "Pray for us now and at the hour of our death"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We ask Mary to pray for us; only God forgives sins.",
+      "refs": [
+        "CCC 2676",
+        "Luke 1:42"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

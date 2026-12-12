@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Guardian angels",
+      "prompt": "Which day do we celebrate the Guardian Angels?",
       "choices": [
-        "guard and guide",
-        "scare only",
-        "replace God",
-        "do homework"
+        "2 October",
+        "1 April",
+        "25 December"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Feast of Guardian Angels",
-      "choices": [
-        "Oct 2",
-        "Dec 25 only",
-        "never",
-        "July 4"
+      "type": "multiple_choice",
+      "explanation": "The feast of the Guardian Angels is on 2 October.",
+      "refs": [
+        "Matthew 18:10"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

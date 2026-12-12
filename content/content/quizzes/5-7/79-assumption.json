@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mary assumed into",
+      "prompt": "What do we celebrate on 15 August?",
       "choices": [
-        "heaven",
-        "sea",
-        "museum",
-        "nowhere"
+        "Mary taken up into heaven",
+        "Jesus’ birthday",
+        "Saint Patrick"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Points to our hope of",
-      "choices": [
-        "resurrection",
-        "forgetting God",
-        "endless work",
-        "despair"
+      "type": "multiple_choice",
+      "explanation": "The Assumption celebrates Mary taken to heaven, body and soul.",
+      "refs": [
+        "CCC 966"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

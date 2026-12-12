@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue helps us use good things in balance?",
+      "choices": [
+        "Anger",
+        "Vanity",
+        "Temperance"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Temperance moderates our desires.",
+      "refs": [
+        "CCC 1809"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

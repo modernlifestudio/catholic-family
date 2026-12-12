@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Justice gives others their",
+      "prompt": "Being fair and giving people what is right is called…",
       "choices": [
-        "due",
-        "leftovers",
-        "nothing",
-        "insults"
+        "Justice",
+        "Juggling",
+        "Jealousy"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Worship owed to God is",
-      "choices": [
-        "justice",
-        "optional sport",
-        "gossip",
-        "mute rule"
+      "type": "multiple_choice",
+      "explanation": "Justice means giving everyone their due.",
+      "refs": [
+        "Micah 6:8"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

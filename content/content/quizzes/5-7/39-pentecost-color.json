@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The liturgical color of Pentecost is often",
+      "prompt": "After the Holy Spirit came, what could the Apostles suddenly do?",
       "choices": [
-        "red",
-        "green always",
-        "black always",
-        "plaid"
+        "Fly",
+        "Speak so everyone understood",
+        "Become invisible"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "People from many lands heard them in their own languages.",
+      "refs": [
+        "Acts 2:6"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

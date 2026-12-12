@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "To which saint did Jesus show his Sacred Heart in France?",
+      "choices": [
+        "Saint Joan of Arc",
+        "Saint Margaret Mary Alacoque",
+        "Saint Bernadette"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus asked Saint Margaret Mary to spread devotion to his Heart.",
+      "refs": [
+        "CCC 478"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Prudence discerns the true",
+      "prompt": "Jesus said a wise man built his house on…",
       "choices": [
-        "good",
-        "gossip",
-        "lie",
-        "sinful shortcut"
+        "Rock",
+        "Water",
+        "Sand"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Prudence is a",
-      "choices": [
-        "cardinal virtue",
-        "sin",
-        "accident",
-        "hobby"
+      "type": "multiple_choice",
+      "explanation": "Building on rock means listening to Jesus and doing what he says.",
+      "refs": [
+        "Matthew 7:24"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

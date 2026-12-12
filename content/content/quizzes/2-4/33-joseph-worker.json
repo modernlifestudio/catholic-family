@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "May 1 honors St Joseph as",
+      "prompt": "What did Joseph teach Jesus to do?",
       "choices": [
-        "worker",
-        "astronaut",
-        "inventor of phones"
+        "Drive a bus",
+        "Fly a plane",
+        "Work with wood"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus learned carpentry from Joseph.",
+      "refs": [
+        "Mark 6:3"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

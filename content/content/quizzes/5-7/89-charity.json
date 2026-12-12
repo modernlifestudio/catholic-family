@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Greatest theological virtue is",
+      "prompt": "Saint Paul said the greatest of faith, hope and love is…",
       "choices": [
-        "charity",
-        "pride",
-        "envy",
-        "wrath"
+        "Faith",
+        "Love",
+        "Hope"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Love God and neighbor as",
-      "choices": [
-        "yourself",
-        "enemy to crush",
-        "object",
-        "tool"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "“The greatest of these is love.”",
+      "refs": [
+        "1 Corinthians 13:13"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

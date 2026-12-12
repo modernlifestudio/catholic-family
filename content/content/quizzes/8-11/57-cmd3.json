@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Besides going to Mass, how else do we keep Sunday holy?",
+      "choices": [
+        "Doing extra homework only",
+        "Rest and time with family",
+        "Ignoring others"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Sunday is for worship, rest and kindness.",
+      "refs": [
+        "CCC 2174",
+        "CCC 2184"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

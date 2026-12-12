@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Sunday is Christ the King?",
+      "choices": [
+        "The last Sunday of the Church year",
+        "Easter Sunday",
+        "The first Sunday of Advent"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The year ends by proclaiming Jesus King of the universe.",
+      "refs": [
+        "John 18:37"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

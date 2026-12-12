@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Unites Church on earth and in",
+      "prompt": "Who are in God’s big family, the Communion of Saints?",
       "choices": [
-        "heaven",
-        "nowhere",
-        "leagues",
-        "schools only"
+        "Only people in our street",
+        "Only angels",
+        "People on earth, in purgatory and in heaven"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We ask saints to",
-      "choices": [
-        "intercede",
-        "be worshipped as God",
-        "replace Jesus",
-        "do magic"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s family includes the living and the dead joined in Christ.",
+      "refs": [
+        "CCC 954"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

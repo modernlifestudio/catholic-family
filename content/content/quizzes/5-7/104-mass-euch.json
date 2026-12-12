@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Consecration makes bread and wine",
+      "prompt": "Which two gifts are brought to the altar at Mass?",
       "choices": [
-        "Christs Body and Blood",
-        "symbols only",
-        "plain food",
-        "nothing"
+        "Milk and honey",
+        "Bread and wine",
+        "Flowers and candles"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Amen means",
-      "choices": [
-        "I believe",
-        "maybe",
-        "never",
-        "goodbye"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Bread and wine are offered and become Jesus’ Body and Blood.",
+      "refs": [
+        "CCC 1350"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

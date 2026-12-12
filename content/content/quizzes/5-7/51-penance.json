@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confession needs sorrow, confession, and",
+      "prompt": "After Confession, the priest gives us a “penance”. What is it?",
       "choices": [
-        "penance",
-        "bribe",
-        "hiding",
-        "forgetting"
+        "A punishment forever",
+        "A prayer or kind act to help us make up",
+        "A prize"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Priests absolve in the person of",
-      "choices": [
-        "Christ",
-        "themselves alone",
-        "Caesar",
-        "a coach"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Penance helps heal and make things right.",
+      "refs": [
+        "CCC 1459"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

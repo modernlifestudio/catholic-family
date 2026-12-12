@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Christmas is a holy day celebrating",
+      "prompt": "Why is Sunday special for Christians?",
       "choices": [
-        "Jesus' birth",
-        "Halloween",
-        "summer",
-        "taxes"
+        "There is no school",
+        "It is the shortest day",
+        "Jesus rose from the dead on Sunday"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sunday is the Lord’s Day, the day of the Resurrection.",
+      "refs": [
+        "Mark 16:2"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

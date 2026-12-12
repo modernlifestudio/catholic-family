@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which of these is one of the basic forms of prayer?",
+      "choices": [
+        "Praise",
+        "Complaining",
+        "Bragging"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Blessing, petition, intercession, thanksgiving and praise are forms of prayer.",
+      "refs": [
+        "CCC 2626",
+        "CCC 2639"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

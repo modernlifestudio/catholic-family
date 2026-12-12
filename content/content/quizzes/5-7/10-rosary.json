@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A decade of the Rosary has how many Hail Marys?",
+      "prompt": "Which prayer do we say ten times in each decade of the Rosary?",
       "choices": [
-        "3",
-        "5",
-        "10",
-        "20"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The Rosary helps us meditate on the mysteries of:",
-      "choices": [
-        "sports scores",
-        "Christ's life",
-        "weather",
-        "math"
+        "The Creed",
+        "The Hail Mary",
+        "Grace before meals"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Each decade has one Our Father, ten Hail Marys and a Glory Be.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

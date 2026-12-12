@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Who are the successors of the Apostles today?",
+      "choices": [
+        "The altar servers",
+        "Kings and queens",
+        "The bishops"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Bishops carry on the Apostles’ mission.",
+      "refs": [
+        "CCC 857",
+        "Ephesians 2:20"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

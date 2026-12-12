@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Year B Gospels often from",
+      "prompt": "Jesus called fishermen to be his friends. What did they catch?",
       "choices": [
-        "Mark",
-        "Thomas only",
-        "phone book"
+        "Balloons",
+        "Fish",
+        "Butterflies"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Advent 2026-2027 is Year",
-      "choices": [
-        "B",
-        "Z",
-        "X"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, “Follow me, and I will make you fishers of people.”",
+      "refs": [
+        "Mark 1:17"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

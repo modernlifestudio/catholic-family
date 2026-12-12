@@ -6,17 +6,6 @@
   "quiz_type": "multiple_choice+puzzle",
   "questions": [
     {
-      "prompt": "You shall not",
-      "choices": [
-        "steal",
-        "pray",
-        "hope",
-        "love"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Justice respects others",
       "choices": [
         "property",
@@ -26,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Zacchaeus met Jesus and promised to pay back four times what he had…",
+      "choices": [
+        "Borrowed from a library",
+        "Taken unfairly",
+        "Found in the street"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Justice means giving back what was taken.",
+      "refs": [
+        "CCC 2412",
+        "Luke 19:8"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

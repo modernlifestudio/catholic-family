@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "We hear",
+      "prompt": "At Mass, what do we do when the Gospel is read?",
       "choices": [
-        "Sacred Scripture",
-        "ads",
-        "recipes",
-        "scores"
+        "Stand to listen to Jesus’ words",
+        "Sit and read a comic",
+        "Leave the church"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We stand for the",
-      "choices": [
-        "Gospel",
-        "weather",
-        "credits",
-        "never"
+      "type": "multiple_choice",
+      "explanation": "We stand for the Gospel because it tells us about Jesus.",
+      "refs": [
+        "Luke 4:16-21"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

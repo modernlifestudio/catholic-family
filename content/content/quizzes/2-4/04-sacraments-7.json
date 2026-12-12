@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "How many sacraments are there?",
+      "prompt": "How many special sacraments did Jesus give us? Count on your fingers!",
       "choices": [
-        "3",
-        "5",
-        "7"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Baptism, Confirmation, and Eucharist are sacraments of:",
-      "choices": [
-        "Healing",
-        "Initiation",
-        "Service"
+        "Ten",
+        "Seven",
+        "Two"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "There are seven sacraments, like seven gifts from Jesus.",
+      "refs": [
+        "CCC 1210"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

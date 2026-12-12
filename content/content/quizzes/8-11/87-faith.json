@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue lets us believe in God and all he has revealed?",
+      "choices": [
+        "Faith",
+        "Justice",
+        "Temperance"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith is a gift by which we trust God and believe what he reveals.",
+      "refs": [
+        "CCC 1814",
+        "Hebrews 11:1"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

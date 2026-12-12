@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Who taught the Our Father?",
+      "prompt": "Which prayer did Jesus teach his friends when they asked, “Teach us to pray”?",
       "choices": [
-        "Moses",
-        "Jesus",
-        "Peter",
-        "David"
+        "The Our Father",
+        "The Glory Be",
+        "The Hail Holy Queen"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "'Hallowed' means:",
-      "choices": [
-        "hollow",
-        "made fun of",
-        "holy / honored as holy",
-        "hungry"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus taught his disciples the Our Father himself.",
+      "refs": [
+        "Luke 11:1-2"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

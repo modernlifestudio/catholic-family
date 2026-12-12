@@ -6,24 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Unites Church on earth and in",
+      "prompt": "Can we ask a saint to pray for us?",
       "choices": [
-        "heaven",
-        "nowhere",
-        "leagues"
+        "No",
+        "Yes",
+        "Only grown-ups can"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We ask saints to",
-      "choices": [
-        "intercede",
-        "be worshipped as God",
-        "replace Jesus"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The saints are God’s friends, and they pray for us.",
+      "refs": [
+        "James 5:16"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

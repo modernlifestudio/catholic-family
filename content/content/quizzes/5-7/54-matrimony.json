@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Marriage serves spouses and",
+      "prompt": "Where did Jesus do his first miracle?",
       "choices": [
-        "children",
-        "fame",
-        "taxes",
-        "sports"
+        "At the beach",
+        "At school",
+        "At a wedding in Cana"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Christian marriage is a",
-      "choices": [
-        "sacrament",
-        "hobby",
-        "temp contract",
-        "club"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus blessed marriage by being present at Cana.",
+      "refs": [
+        "John 2:1-11"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

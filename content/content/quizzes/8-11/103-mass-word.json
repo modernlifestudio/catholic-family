@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "After the readings, who preaches the homily?",
+      "choices": [
+        "The reader",
+        "The choir",
+        "The priest or deacon"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The homily helps us apply God’s word to our lives.",
+      "refs": [
+        "CCC 1349"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

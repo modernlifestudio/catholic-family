@@ -15,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which letter of Saint Paul lists the fruits of the Spirit?",
+      "choices": [
+        "Galatians",
+        "Hebrews",
+        "Jude"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Galatians 5 lists love, joy, peace, patience and more.",
+      "refs": [
+        "CCC 1832",
+        "Galatians 5:22-23"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

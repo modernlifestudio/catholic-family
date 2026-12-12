@@ -6,22 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "What do the years of Jesus’ hidden life at Nazareth with Mary and Joseph teach us?",
+      "prompt": "Why does Matthew call Joseph a “just man”?",
       "choices": [
-        "Work has no value",
-        "Jesus did nothing for thirty years",
-        "Holiness can be lived in ordinary family life and daily work",
-        "Holiness only happens in the Temple"
+        "He was faithful to God’s law and acted with mercy towards Mary",
+        "He was a judge",
+        "He was rich"
       ],
-      "answer_index": 2,
+      "answer_index": 0,
       "type": "multiple_choice",
-      "explanation": "The hidden life at Nazareth lets everyone enter into fellowship with Jesus in the most ordinary events of daily life.",
+      "explanation": "Joseph’s justice was shown in obedience and compassion.",
       "refs": [
-        "CCC 533",
-        "Luke 2:51"
+        "CCC 437",
+        "Matthew 1:19"
       ],
       "difficulty": 3,
-      "wave3": true
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

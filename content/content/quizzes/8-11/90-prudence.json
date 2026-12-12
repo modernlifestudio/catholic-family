@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue helps us choose the right way to do good?",
+      "choices": [
+        "Envy",
+        "Pride",
+        "Prudence"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Prudence guides the other virtues.",
+      "refs": [
+        "CCC 1806"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

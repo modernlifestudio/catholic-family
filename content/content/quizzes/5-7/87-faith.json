@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Faith believes what God has",
+      "prompt": "Which Apostle said, “My Lord and my God!” when he saw Jesus?",
       "choices": [
-        "revealed",
-        "joked",
-        "hidden forever",
-        "never spoken"
+        "Thomas",
+        "Judas",
+        "Matthew"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Faith is a theological",
-      "choices": [
-        "virtue",
-        "sport",
-        "app",
-        "tax"
+      "type": "multiple_choice",
+      "explanation": "Thomas believed when he saw the risen Jesus.",
+      "refs": [
+        "John 20:28"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

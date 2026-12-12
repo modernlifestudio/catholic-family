@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Forgiveness is taught in the",
+      "prompt": "Which prayer asks God to “forgive us our trespasses, as we forgive”?",
       "choices": [
-        "Our Father",
-        "weather report",
-        "cheer",
-        "nothing"
+        "The Hail Mary",
+        "The Our Father",
+        "The Creed"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Forgiveness needs Gods",
-      "choices": [
-        "grace",
-        "revenge",
-        "gossip",
-        "pride"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "In the Our Father we promise to forgive others.",
+      "refs": [
+        "Matthew 6:12"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

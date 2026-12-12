@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "How many petitions does the Our Father have?",
+      "choices": [
+        "Seven",
+        "Three",
+        "Ten"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Our Father has seven petitions.",
+      "refs": [
+        "CCC 2803"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

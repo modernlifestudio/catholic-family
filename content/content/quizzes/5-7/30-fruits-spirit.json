@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Love, joy, and peace are fruits of the",
+      "prompt": "Which of these is a fruit of the Holy Spirit?",
       "choices": [
-        "Holy Spirit",
-        "grocery store only",
-        "internet",
-        "Roman Empire"
+        "Joy",
+        "Laziness",
+        "Grumpiness"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Love, joy and peace are fruits of the Spirit.",
+      "refs": [
+        "Galatians 5:22"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

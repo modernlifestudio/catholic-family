@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Sacred Heart devotion honors",
+      "prompt": "What is the heart of Jesus full of?",
       "choices": [
-        "Jesus' love",
-        "a sports team",
-        "weather",
-        "money"
+        "Sadness only",
+        "Love",
+        "Anger"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Sacred Heart reminds us of Jesus’ great love.",
+      "refs": [
+        "Matthew 11:29"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

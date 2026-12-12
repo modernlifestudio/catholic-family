@@ -17,22 +17,22 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Who did the angel tell, in a dream, to take Mary as his wife?",
+      "prompt": "In Matthew’s Gospel, how does God guide Joseph at key moments?",
       "choices": [
-        "John",
-        "Joachim",
-        "Joseph",
-        "Zechariah"
+        "Through a letter from the Temple",
+        "Through a vote of the Apostles",
+        "Through dreams, which Joseph obeys at once"
       ],
       "answer_index": 2,
       "type": "multiple_choice",
-      "explanation": "An angel appeared to Joseph in a dream and told him not to fear taking Mary as his wife.",
+      "explanation": "Each time Joseph wakes and acts, a model of quiet obedience.",
       "refs": [
-        "CCC 437",
-        "Matthew 1:20"
+        "Matthew 1:24",
+        "Matthew 2:14"
       ],
       "difficulty": 2,
-      "wave3": true
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

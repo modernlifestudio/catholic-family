@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Church is holy because of",
+      "prompt": "What do we call people the Church says are in heaven with God?",
       "choices": [
-        "Christ",
-        "our perfection",
-        "angels",
-        "robots"
+        "Mayors",
+        "Captains",
+        "Saints"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Holiness is",
-      "choices": [
-        "possible by grace",
-        "impossible",
-        "clergy only",
-        "a game"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church is holy, and saints show us how to live.",
+      "refs": [
+        "CCC 828"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

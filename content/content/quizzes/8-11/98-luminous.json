@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Luminous Mystery shows Jesus shining with light on a mountain?",
+      "choices": [
+        "The Transfiguration",
+        "The Baptism",
+        "The Wedding at Cana"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter, James and John saw Jesus’ glory.",
+      "refs": [
+        "Matthew 17:2"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

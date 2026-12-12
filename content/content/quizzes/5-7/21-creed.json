@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "I believe in God the Father",
+      "prompt": "Which prayer begins “I believe in God, the Father almighty”?",
       "choices": [
-        "Apostles' Creed",
-        "Nicene only never",
-        "nothing",
-        "sports cheer"
+        "The Grace",
+        "The Hail Mary",
+        "The Creed"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Creed says what we believe as Catholics.",
+      "refs": [
+        "CCC 194"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

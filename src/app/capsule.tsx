@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { AppText, Button, Card, Field, Screen } from '../components/ui';
+import { AppText, Button, Card, EmptyState, Field, Screen } from '../components/ui';
 import { addIntention, markAnswered, reopenIntention, yearOfGrace } from '../features/logic';
 import { useT } from '../i18n/useT';
 import { formatLong, localIso } from '../logic/dates';
@@ -47,7 +47,8 @@ export default function CapsuleScreen() {
           <AppText variant="small">A good moment to read this together is the Solemnity of Christ the King or New Year’s Eve.</AppText>
         </Card>
       ) : null}
-      <AppText variant="heading">Still praying ({open.length})</AppText>
+      <AppText variant="heading">Still praying</AppText>
+      {open.length === 0 ? <EmptyState title="No intentions yet" body="Add someone or something to pray for above, and carry it together as a family." /> : null}
       {open.map((item) => (
         <Card key={item.id}>
           <AppText>{item.text}</AppText>
@@ -67,7 +68,7 @@ export default function CapsuleScreen() {
           )}
         </Card>
       ))}
-      <AppText variant="heading">Answered ({answered.length})</AppText>
+      {answered.length > 0 ? <AppText variant="heading">Answered</AppText> : null}
       {answered.map((item) => (
         <Card key={item.id}>
           <AppText>✓ {item.text}</AppText>

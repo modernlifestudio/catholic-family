@@ -17,22 +17,22 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "What happened at Pentecost?",
+      "prompt": "What Jewish feast were people in Jerusalem celebrating on the first Pentecost?",
       "choices": [
-        "Jesus ascended",
-        "The Last Supper",
-        "The Holy Spirit came upon the disciples and the Church was made manifest",
-        "Jesus was born"
+        "The feast of Tabernacles",
+        "The feast of Weeks, fifty days after Passover",
+        "Hanukkah"
       ],
-      "answer_index": 2,
+      "answer_index": 1,
       "type": "multiple_choice",
-      "explanation": "On Pentecost the Holy Spirit is poured out and the Church is revealed to the world.",
+      "explanation": "Pentecost was a harvest feast of Weeks; the Church’s harvest began that day.",
       "refs": [
         "CCC 731",
-        "Acts 2:1-4"
+        "Acts 2:1"
       ],
       "difficulty": 2,
-      "wave3": true
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

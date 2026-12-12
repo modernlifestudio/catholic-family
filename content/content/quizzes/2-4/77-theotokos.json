@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mother of God protects truth about",
+      "prompt": "Mary is the Mother of…",
       "choices": [
-        "Jesus",
-        "weather",
-        "sports"
+        "God’s Son, Jesus",
+        "A king of Rome",
+        "Nobody"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Theotokos means God-",
-      "choices": [
-        "bearer",
-        "denier",
-        "forgetter"
+      "type": "multiple_choice",
+      "explanation": "Mary is the Mother of God because Jesus is God.",
+      "refs": [
+        "Luke 1:43"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

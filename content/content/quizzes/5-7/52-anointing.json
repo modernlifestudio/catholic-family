@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Anointing is for the seriously",
+      "prompt": "What does the priest use to anoint the sick?",
       "choices": [
-        "ill",
-        "bored",
-        "snacky",
-        "late"
+        "Glue",
+        "Holy oil",
+        "Paint"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "It can bring peace, strength, and sometimes",
-      "choices": [
-        "healing",
-        "guaranteed riches",
-        "fame",
-        "phones"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The priest prays and anoints with blessed oil.",
+      "refs": [
+        "James 5:14"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

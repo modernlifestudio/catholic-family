@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Gospel is the shortest of the four?",
+      "choices": [
+        "Mark",
+        "John",
+        "Matthew"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mark’s Gospel is the shortest and is read in Year B.",
+      "refs": [
+        "Mark 1:1"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

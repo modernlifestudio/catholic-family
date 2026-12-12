@@ -15,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "How many days after Easter is Pentecost?",
+      "choices": [
+        "Fifty",
+        "Seven",
+        "Forty"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "“Pentecost” means fiftieth day.",
+      "refs": [
+        "CCC 731",
+        "Acts 2:1-4"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

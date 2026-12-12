@@ -41,7 +41,7 @@ export default function AssistantScreen() {
   const reply = asked ? answerQuestion(asked, index) : null;
 
   return (
-    <Screen back title="Parent assistant" kicker="Templates and search">
+    <Screen back title="Ask the library" kicker="Search what is on this device">
       <Banner text="No API key is required. If you later add a model, do not send children’s names, and do not let it invent prayers or citations. This screen will keep using the library until that work is done." />
       <Field label="Question" value={query} onChangeText={setQuery} placeholder="Ask about prayer, Mass, a saint…" />
       <Button label="Search the library" onPress={() => setAsked(query.trim())} />

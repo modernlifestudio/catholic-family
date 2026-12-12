@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "How many sacraments are there?",
+      "prompt": "Which sacrament do we receive first?",
       "choices": [
-        "3",
-        "5",
-        "7",
-        "12"
+        "Baptism",
+        "Marriage",
+        "Holy Orders"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Baptism, Confirmation, and Eucharist are sacraments of:",
-      "choices": [
-        "Healing",
-        "Initiation",
-        "Service",
-        "Only for priests"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Baptism is the door to all the other sacraments.",
+      "refs": [
+        "CCC 1213"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

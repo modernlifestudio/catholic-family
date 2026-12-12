@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent's three pillars include prayer, fasting, and:",
+      "prompt": "How many days long is Lent, like Jesus in the desert?",
       "choices": [
-        "shopping",
-        "almsgiving",
-        "sleeping in",
-        "video games"
+        "Forty",
+        "Seven",
+        "A hundred"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Ash Wednesday begins:",
-      "choices": [
-        "Advent",
-        "Lent",
-        "Easter",
-        "Ordinary Time"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed and fasted for forty days in the desert.",
+      "refs": [
+        "Matthew 4:2"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

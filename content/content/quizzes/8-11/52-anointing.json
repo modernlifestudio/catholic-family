@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Apostle wrote, “Is anyone among you sick? Let him call for the elders of the Church”?",
+      "choices": [
+        "John",
+        "James",
+        "Jude"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Anointing of the Sick is rooted in James 5.",
+      "refs": [
+        "CCC 1514",
+        "James 5:14"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

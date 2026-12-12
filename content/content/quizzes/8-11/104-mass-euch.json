@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the most important moment, when bread and wine become Christ’s Body and Blood?",
+      "choices": [
+        "The consecration",
+        "The final hymn",
+        "The collection"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "At the consecration the priest says Jesus’ words over the bread and wine.",
+      "refs": [
+        "CCC 1350",
+        "CCC 1374"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

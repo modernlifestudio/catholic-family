@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What did the Israelites make and worship in the desert, breaking the first commandment?",
+      "choices": [
+        "A wooden boat",
+        "A golden calf",
+        "A tall tower"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Worshipping anything other than God is idolatry.",
+      "refs": [
+        "CCC 2111",
+        "Exodus 32:4"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

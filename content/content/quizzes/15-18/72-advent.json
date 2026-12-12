@@ -6,22 +6,22 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Which prophet’s voice does the Church hear most in Advent, foretelling “a voice crying in the wilderness”?",
+      "prompt": "Why does the Church use violet in Advent but not in the same spirit as Lent?",
       "choices": [
-        "Amos",
-        "Isaiah",
-        "Daniel",
-        "Jonah"
+        "Advent is the same as Lent",
+        "Advent is joyful expectation, not chiefly penance",
+        "Violet means sorrow only"
       ],
       "answer_index": 1,
       "type": "multiple_choice",
-      "explanation": "Isaiah’s prophecy of the voice in the wilderness is fulfilled in John the Baptist, who prepares the way of the Lord.",
+      "explanation": "Advent prepares with hope; its tone is expectant joy.",
       "refs": [
-        "Isaiah 40:3",
-        "Mark 1:2-3"
+        "CCC 524",
+        "GIRM 346"
       ],
       "difficulty": 3,
-      "wave3": true
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

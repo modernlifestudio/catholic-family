@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which council in 431 declared Mary “Theotokos”, Mother of God?",
+      "choices": [
+        "The Council of Trent",
+        "The Council of Ephesus",
+        "Vatican II"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Ephesus taught that Mary is truly Mother of God.",
+      "refs": [
+        "CCC 495",
+        "Luke 1:43"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

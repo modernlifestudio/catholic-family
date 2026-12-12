@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Paschal Mystery ends with the",
+      "prompt": "How many days after he died did Jesus rise?",
       "choices": [
-        "Resurrection",
-        "vacation",
-        "party",
-        "invention"
+        "After a year",
+        "On the third day",
+        "After a week"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We celebrate it especially at",
-      "choices": [
-        "Mass",
-        "mall",
-        "recess",
-        "nap"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus rose on the third day.",
+      "refs": [
+        "1 Corinthians 15:4"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

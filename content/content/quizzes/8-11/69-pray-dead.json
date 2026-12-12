@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which day is set aside to pray for all the faithful departed?",
+      "choices": [
+        "Ash Wednesday",
+        "Pentecost",
+        "All Souls’ Day, 2 November"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church prays for the dead, especially on All Souls’ Day.",
+      "refs": [
+        "CCC 958",
+        "2 Maccabees 12:46"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

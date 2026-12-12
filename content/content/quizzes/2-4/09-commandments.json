@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Ten Commandments were given to:",
+      "prompt": "Who gave Moses the Ten Commandments?",
       "choices": [
-        "Peter",
-        "Moses",
-        "Paul"
+        "God",
+        "A soldier",
+        "A farmer"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The greatest commandments are love of God and love of:",
-      "choices": [
-        "money",
-        "neighbor",
-        "pets only"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God gave Moses ten rules to help us love.",
+      "refs": [
+        "Exodus 20:1"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

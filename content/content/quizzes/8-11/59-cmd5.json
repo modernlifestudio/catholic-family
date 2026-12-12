@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the fifth commandment teach about every human life?",
+      "choices": [
+        "It is sacred",
+        "It is cheap",
+        "It belongs to the strongest"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Life is a gift from God from beginning to end.",
+      "refs": [
+        "CCC 2258"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

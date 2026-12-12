@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Besides our parents, whom does the fourth commandment ask us to respect?",
+      "choices": [
+        "No one else",
+        "Teachers and others in authority",
+        "Only ourselves"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We honour those who care for and guide us.",
+      "refs": [
+        "CCC 2199"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

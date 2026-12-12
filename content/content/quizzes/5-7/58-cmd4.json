@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Honor your father and",
+      "prompt": "Which commandment asks us to honour our parents?",
       "choices": [
-        "mother",
-        "enemies",
-        "screens",
-        "money"
+        "The fourth",
+        "The first",
+        "The tenth"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Also respect lawful",
-      "choices": [
-        "authority",
-        "chaos",
-        "cruelty",
-        "lying"
+      "type": "multiple_choice",
+      "explanation": "“Honour your father and your mother.”",
+      "refs": [
+        "Exodus 20:12"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

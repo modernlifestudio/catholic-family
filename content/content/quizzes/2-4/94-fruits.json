@@ -6,24 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Love, joy, peace are fruits of the",
+      "prompt": "When we wait our turn nicely, the Holy Spirit is helping us to be…",
       "choices": [
-        "Holy Spirit",
-        "flesh",
-        "Empire"
+        "Sulky",
+        "Bossy",
+        "Patient"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Spirit living opposes works of the",
-      "choices": [
-        "flesh",
-        "sacraments",
-        "Church"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Patience is a fruit of the Holy Spirit.",
+      "refs": [
+        "Galatians 5:22"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

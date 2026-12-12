@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "After confession we do the",
+      "prompt": "What do we say to God when we have done something wrong?",
       "choices": [
-        "penance",
-        "shopping",
-        "racing"
+        "Go away",
+        "Not me",
+        "Sorry"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saying sorry helps us be friends with God again.",
+      "refs": [
+        "1 John 1:9"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

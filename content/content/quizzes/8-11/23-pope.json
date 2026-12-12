@@ -15,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Where does the Pope live and work?",
+      "choices": [
+        "Jerusalem",
+        "Paris",
+        "Vatican City in Rome"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Pope is the Bishop of Rome, successor of Saint Peter.",
+      "refs": [
+        "CCC 881",
+        "Matthew 16:18"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

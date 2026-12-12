@@ -6,24 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Joseph is patron of the universal",
+      "prompt": "Who looked after baby Jesus with Mary?",
       "choices": [
-        "Church",
-        "weather",
-        "internet"
+        "A soldier",
+        "A shepherd",
+        "Saint Joseph"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Joseph was Jesus",
-      "choices": [
-        "foster father",
-        "enemy",
-        "stranger"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph cared for Jesus and Mary with love.",
+      "refs": [
+        "Matthew 1:24"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

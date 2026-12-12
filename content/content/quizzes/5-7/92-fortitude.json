@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Fortitude gives firmness in",
+      "prompt": "Which young shepherd bravely faced Goliath?",
       "choices": [
-        "difficulties",
-        "comfort only",
-        "complaining",
-        "quitting"
+        "David",
+        "Saul",
+        "Jonah"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Martyrs show fortitude for",
-      "choices": [
-        "Christ",
-        "fame",
-        "wealth",
-        "hobbies"
+      "type": "multiple_choice",
+      "explanation": "David trusted God and was brave.",
+      "refs": [
+        "1 Samuel 17:45"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

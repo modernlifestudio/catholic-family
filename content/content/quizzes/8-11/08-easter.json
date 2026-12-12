@@ -26,6 +26,23 @@
       ],
       "answer_index": 3,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the great candle lit at the Easter Vigil called?",
+      "choices": [
+        "The Advent candle",
+        "The sanctuary lamp",
+        "The Paschal candle"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Paschal candle stands for the risen Christ, the Light of the world.",
+      "refs": [
+        "CCC 1169",
+        "John 8:12"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

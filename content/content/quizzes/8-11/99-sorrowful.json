@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the fourth Sorrowful Mystery?",
+      "choices": [
+        "The Agony in the Garden",
+        "The Carrying of the Cross",
+        "The Crucifixion"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus carried his cross to Calvary.",
+      "refs": [
+        "CCC 612",
+        "John 19:17"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

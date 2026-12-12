@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Beatitude says the merciful will be shown mercy?",
+      "choices": [
+        "Blessed are the peacemakers",
+        "Blessed are the meek",
+        "Blessed are the merciful"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mercy given brings mercy received.",
+      "refs": [
+        "Matthew 5:7"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue means loving God above all and our neighbour as ourselves?",
+      "choices": [
+        "Charity",
+        "Prudence",
+        "Fortitude"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Charity is the greatest virtue.",
+      "refs": [
+        "CCC 1822",
+        "1 Corinthians 13:13"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

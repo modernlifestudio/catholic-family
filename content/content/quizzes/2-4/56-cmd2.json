@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Do not take the Lords name in",
+      "prompt": "How should we say God’s name?",
       "choices": [
-        "vain",
-        "praise",
-        "prayer"
+        "Never at all",
+        "In a cross voice",
+        "Gently and kindly"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Misusing holy names",
-      "choices": [
-        "offends God",
-        "is encouraged",
-        "does not matter"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s name is holy.",
+      "refs": [
+        "Exodus 20:7"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Joseph was the ____ father of Jesus.",
+      "prompt": "How did God tell Joseph to take Mary and Jesus to Egypt?",
       "choices": [
-        "foster / earthly",
-        "biological (as God)",
-        "unrelated",
-        "Roman"
+        "In a letter",
+        "In a dream",
+        "On the radio"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Joseph's feast as Spouse of Mary is:",
-      "choices": [
-        "March 19",
-        "December 25",
-        "July 4",
-        "October 31"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "An angel spoke to Joseph in a dream.",
+      "refs": [
+        "Matthew 2:13"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

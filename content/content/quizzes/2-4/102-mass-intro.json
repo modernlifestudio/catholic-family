@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Mass opens with Sign of Cross and often",
+      "prompt": "At the start of Mass, what do we do with our hands?",
       "choices": [
-        "Penitential Act",
-        "sports",
-        "weather"
+        "Wave goodbye",
+        "Clap loudly",
+        "Make the Sign of the Cross"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We confess sins before sacred",
-      "choices": [
-        "mysteries",
-        "gossip",
-        "ads"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mass begins with the Sign of the Cross.",
+      "refs": [
+        "Matthew 28:19"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

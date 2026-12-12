@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Spirit came upon the",
+      "prompt": "Who was with the Apostles in the upper room before Pentecost?",
       "choices": [
-        "Apostles",
-        "army",
-        "weather",
-        "market"
+        "Mary, Jesus’ mother",
+        "Pontius Pilate",
+        "King Herod"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Pentecost color is often",
-      "choices": [
-        "red",
-        "violet only",
-        "black only",
-        "none"
+      "type": "multiple_choice",
+      "explanation": "Mary prayed with the Apostles as they waited for the Holy Spirit.",
+      "refs": [
+        "Acts 1:14"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

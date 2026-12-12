@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The two main parts of the Mass are Liturgy of the ____ and Liturgy of the ____.",
-      "choices": [
-        "Word / Eucharist",
-        "Songs / Announcements",
-        "Coffee / Donuts",
-        "Old / New"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We stand for the reading of the:",
-      "choices": [
-        "bulletin",
-        "Gospel",
-        "weather report",
-        "credits"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Put these parts of Mass in order.",
       "choices": [],
       "answer_index": 0,
@@ -45,6 +23,22 @@
         "We receive Communion",
         "We are sent out"
       ]
+    },
+    {
+      "prompt": "What is the first big part of Mass, when we listen to readings?",
+      "choices": [
+        "The Procession of Toys",
+        "The Coffee Morning",
+        "The Liturgy of the Word"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "First we listen (the Word), then Jesus feeds us (the Eucharist).",
+      "refs": [
+        "CCC 1346"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

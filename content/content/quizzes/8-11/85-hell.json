@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Why do we say hell is a choice?",
+      "choices": [
+        "God forces people there",
+        "It is freely choosing to refuse God’s love for ever",
+        "Everyone goes there first"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God wants everyone saved; hell is self-exclusion from him.",
+      "refs": [
+        "CCC 1033",
+        "1 Timothy 2:4"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

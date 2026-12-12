@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Jesus told the Apostles to baptise “in the name of the Father and of the Son and of the Holy Spirit”. Which prayer-gesture repeats those words?",
+      "choices": [
+        "The Sign of the Cross",
+        "The Our Father",
+        "The Gloria"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Sign of the Cross echoes Jesus’ command to baptise and reminds us of our Baptism.",
+      "refs": [
+        "CCC 2157",
+        "Matthew 28:19"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

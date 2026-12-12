@@ -26,6 +26,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which prophet’s words, “Prepare the way of the Lord”, are read in Advent?",
+      "choices": [
+        "Amos",
+        "Isaiah",
+        "Jonah"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John the Baptist fulfilled Isaiah’s words by preparing the way for Jesus.",
+      "refs": [
+        "CCC 524",
+        "Isaiah 40:3"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

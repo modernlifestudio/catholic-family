@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What do we say the Creed is, because it sums up our faith?",
+      "choices": [
+        "A song for Christmas",
+        "A summary of what Christians believe",
+        "A list of rules"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Creed sums up the faith handed down from the Apostles.",
+      "refs": [
+        "CCC 194"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Gospel says “The Word became flesh”?",
+      "choices": [
+        "Mark",
+        "John",
+        "Acts"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John 1:14 tells of God’s Son becoming man.",
+      "refs": [
+        "CCC 461",
+        "John 1:14"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

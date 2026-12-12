@@ -26,6 +26,22 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "With which holy oil is a person anointed at Confirmation?",
+      "choices": [
+        "Olive oil from the kitchen",
+        "Chrism",
+        "Oil of the sick"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Chrism is consecrated by the bishop for Confirmation.",
+      "refs": [
+        "CCC 1285"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

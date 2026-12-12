@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The first book of the Bible is",
+      "prompt": "What are the two big parts of the Bible?",
       "choices": [
-        "Matthew",
-        "Genesis",
-        "Psalms",
-        "Acts"
+        "The Old Testament and New Testament",
+        "The Front and the Back",
+        "The Big Book and the Little Book"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Old Testament is before Jesus; the New Testament is about Jesus and the early Church.",
+      "refs": [
+        "CCC 120"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

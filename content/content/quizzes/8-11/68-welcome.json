@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "As a baby, Jesus and his family had to flee to which country?",
+      "choices": [
+        "Egypt",
+        "Babylon",
+        "Greece"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Holy Family were refugees in Egypt.",
+      "refs": [
+        "CCC 2241",
+        "Matthew 2:14"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

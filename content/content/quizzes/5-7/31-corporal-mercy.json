@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Visiting the sick is a work of mercy that is",
+      "prompt": "Which is a work of mercy for the body?",
       "choices": [
-        "corporal",
-        "impossible",
-        "forbidden",
-        "musical"
+        "Give drink to the thirsty",
+        "Win a race",
+        "Tell a joke"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Feeding the hungry and giving drink to the thirsty are works of mercy.",
+      "refs": [
+        "Matthew 25:35"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

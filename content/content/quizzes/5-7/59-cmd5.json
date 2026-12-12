@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "You shall not",
+      "prompt": "The fifth commandment asks us to protect…",
       "choices": [
-        "kill",
-        "pray",
-        "share",
-        "rest"
+        "Toys",
+        "Life",
+        "Sweets"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Life is sacred from conception to",
-      "choices": [
-        "natural death",
-        "fame",
-        "graduation",
-        "Friday"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Every life is precious to God.",
+      "refs": [
+        "Exodus 20:13"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

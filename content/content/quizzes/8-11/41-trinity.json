@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "At Jesus’ baptism, how were all three Persons of the Trinity shown?",
+      "choices": [
+        "Three angels sang",
+        "Three stars appeared",
+        "The Son baptised, the Spirit as a dove, the Father’s voice"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "At the Jordan the whole Trinity was revealed.",
+      "refs": [
+        "CCC 234",
+        "Mark 1:10-11"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

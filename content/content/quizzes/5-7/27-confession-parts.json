@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "After confession we do the",
+      "prompt": "What prayer do we say in Confession to tell God we are sorry?",
       "choices": [
-        "penance",
-        "shopping",
-        "racing",
-        "ignoring"
+        "A birthday song",
+        "An Act of Contrition",
+        "The Our Father only"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Act of Contrition says sorry and promises to try again.",
+      "refs": [
+        "CCC 1451"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Includes Wedding at",
+      "prompt": "Who baptised Jesus in the River Jordan?",
       "choices": [
-        "Cana",
-        "Jericho",
-        "Babel",
-        "Eden dance"
+        "Paul",
+        "Peter",
+        "John the Baptist"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Proposed by St. John Paul",
-      "choices": [
-        "II",
-        "I only",
-        "XXIII only",
-        "never"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John baptised Jesus, and the Father’s voice was heard.",
+      "refs": [
+        "Matthew 3:13"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

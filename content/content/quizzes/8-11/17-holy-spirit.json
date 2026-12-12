@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which gift of the Holy Spirit helps us to know right from wrong and choose well?",
+      "choices": [
+        "Fame",
+        "Counsel",
+        "Laziness"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Counsel (right judgment) is one of the seven gifts of the Holy Spirit.",
+      "refs": [
+        "CCC 1831",
+        "Isaiah 11:2"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

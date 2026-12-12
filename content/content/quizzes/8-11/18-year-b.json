@@ -26,6 +26,22 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "On which Sunday does the Church’s new year begin?",
+      "choices": [
+        "Easter Sunday",
+        "The First Sunday of Advent",
+        "New Year’s Day"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The liturgical year starts with Advent.",
+      "refs": [
+        "CCC 524"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

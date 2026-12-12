@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Where did Mary stand when Jesus was dying?",
+      "choices": [
+        "In the Temple",
+        "In Bethlehem",
+        "At the foot of the cross"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "From the cross Jesus gave Mary to John, and to us, as mother.",
+      "refs": [
+        "CCC 963",
+        "John 19:26-27"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

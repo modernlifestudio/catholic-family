@@ -15,6 +15,22 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "How many books are in the Catholic Bible?",
+      "choices": [
+        "73",
+        "66",
+        "12"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Catholic Bible has 46 Old Testament and 27 New Testament books.",
+      "refs": [
+        "CCC 120"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

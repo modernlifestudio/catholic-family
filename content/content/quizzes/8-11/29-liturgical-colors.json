@@ -45,6 +45,22 @@
           "Pentecost and martyrs"
         ]
       ]
+    },
+    {
+      "prompt": "Which colour is worn on Palm Sunday and Good Friday?",
+      "choices": [
+        "Green",
+        "White",
+        "Red"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Red recalls Jesus’ Passion and the martyrs.",
+      "refs": [
+        "GIRM 346"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

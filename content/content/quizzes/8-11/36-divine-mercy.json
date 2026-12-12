@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Polish saint received the message of Divine Mercy?",
+      "choices": [
+        "Saint Faustina",
+        "Saint John Paul II",
+        "Saint Maximilian Kolbe"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Saint Faustina recorded Jesus’ words, “Jesus, I trust in you.”",
+      "refs": [
+        "CCC 1846"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

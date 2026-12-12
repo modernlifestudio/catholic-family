@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the Second Sunday of Easter also called?",
+      "choices": [
+        "Palm Sunday",
+        "Trinity Sunday",
+        "Divine Mercy Sunday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saint John Paul II named it Divine Mercy Sunday.",
+      "refs": [
+        "John 20:19-23"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

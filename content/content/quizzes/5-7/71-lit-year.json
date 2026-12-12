@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Liturgical year begins with",
+      "prompt": "What colour is used in Ordinary Time?",
       "choices": [
-        "Advent",
-        "Halloween",
-        "summer",
-        "tax day"
+        "Black",
+        "Blue",
+        "Green"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Ordinary Time focuses on Jesus",
-      "choices": [
-        "ministry",
-        "vacation",
-        "shopping",
-        "silence"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Green is the colour of growing in faith.",
+      "refs": [
+        "GIRM 346"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

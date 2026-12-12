@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "When does each person meet Christ as judge?",
+      "choices": [
+        "Only at age 100",
+        "Never",
+        "Immediately after death"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Each soul is judged at death; Christ will also come again at the end.",
+      "refs": [
+        "CCC 1022"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

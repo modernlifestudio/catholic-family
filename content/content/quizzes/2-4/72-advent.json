@@ -6,24 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Advent means",
+      "prompt": "What lights do we light one by one in Advent?",
       "choices": [
-        "coming",
-        "ending",
-        "forgetting"
+        "Fireworks",
+        "Torches",
+        "Candles on the wreath"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Prepare for Christmas and Christs",
-      "choices": [
-        "return",
-        "retirement",
-        "vanishing"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Each week we light another Advent candle as Christmas gets closer.",
+      "refs": [
+        "Isaiah 9:2"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

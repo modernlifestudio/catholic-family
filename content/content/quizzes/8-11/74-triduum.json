@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which three days make up the Easter Triduum?",
+      "choices": [
+        "Holy Thursday evening, Good Friday, Holy Saturday into Easter Sunday",
+        "Christmas Eve to Boxing Day",
+        "Monday to Wednesday of Holy Week"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Triduum is the high point of the whole Church year.",
+      "refs": [
+        "CCC 1168"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

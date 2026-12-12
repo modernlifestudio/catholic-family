@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Hallowed means Gods name is",
+      "prompt": "In the Our Father, what do we ask God to “deliver us” from?",
       "choices": [
-        "holy",
-        "forgotten",
-        "mocked",
-        "unprayed"
+        "School",
+        "Evil",
+        "Rain"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Forgive us as we forgive teaches",
-      "choices": [
-        "mercy",
-        "revenge",
-        "pride",
-        "greed"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We ask God to keep us safe from evil.",
+      "refs": [
+        "Matthew 6:13"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

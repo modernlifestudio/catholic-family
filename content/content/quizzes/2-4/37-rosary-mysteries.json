@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Joyful Mysteries include the",
+      "prompt": "When we pray the Rosary, whose life do we think about?",
       "choices": [
-        "Annunciation",
-        "Crucifixion only",
-        "Pentecost only"
+        "A cartoon cat",
+        "Jesus and Mary",
+        "A pirate"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Rosary walks us through the lives of Jesus and Mary.",
+      "refs": [
+        "Luke 2:19"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

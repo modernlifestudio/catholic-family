@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the Assumption celebrate?",
+      "choices": [
+        "Jesus’ Ascension",
+        "The coming of the Spirit",
+        "Mary taken body and soul into heaven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "At the end of her life Mary was taken up to heaven.",
+      "refs": [
+        "CCC 966"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Blessed are the merciful, for they will be shown",
+      "prompt": "Jesus said happy are the people who make what?",
       "choices": [
-        "money",
-        "mercy",
-        "fame"
+        "Mess",
+        "Peace",
+        "Noise"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "“Blessed are the peacemakers.”",
+      "refs": [
+        "Matthew 5:9"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

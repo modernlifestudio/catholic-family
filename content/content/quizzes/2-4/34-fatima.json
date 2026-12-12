@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Our Lady of Fatima asked for",
+      "prompt": "At Fatima, Mary asked three children to pray what?",
       "choices": [
-        "prayer and conversion",
-        "more candy",
-        "less Mass"
+        "Nothing",
+        "The Rosary",
+        "A song about cars"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary asked the children at Fatima to pray the Rosary.",
+      "refs": [
+        "Luke 1:28"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

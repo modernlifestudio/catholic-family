@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Protects",
+      "prompt": "A husband and wife promise to be…",
       "choices": [
-        "chastity",
-        "gossip",
-        "theft",
-        "laziness"
+        "Famous",
+        "Faithful to each other",
+        "Busy"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Chastity is for",
-      "choices": [
-        "all states of life",
-        "no one",
-        "monks only",
-        "kids only"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God asks married people to be faithful.",
+      "refs": [
+        "Matthew 19:6"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

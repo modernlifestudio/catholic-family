@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Do not bear false",
+      "prompt": "Telling a lie is against which commandment?",
       "choices": [
-        "witness",
-        "gifts",
-        "flowers",
-        "songs"
+        "The first",
+        "The third",
+        "The eighth"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Truthfulness builds",
-      "choices": [
-        "trust",
-        "trees only",
-        "weather",
-        "nothing"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "“You shall not bear false witness.”",
+      "refs": [
+        "Exodus 20:16"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

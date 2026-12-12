@@ -6,26 +6,21 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Love, joy, peace are fruits of the",
+      "prompt": "Which of these is NOT a fruit of the Holy Spirit?",
       "choices": [
-        "Holy Spirit",
-        "flesh",
-        "Empire",
-        "market"
+        "Gentleness",
+        "Jealousy",
+        "Kindness"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Spirit living opposes works of the",
-      "choices": [
-        "flesh",
-        "sacraments",
-        "Church",
-        "Bible"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Love, joy, peace, patience, kindness and gentleness are fruits of the Spirit.",
+      "refs": [
+        "Galatians 5:22-23"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

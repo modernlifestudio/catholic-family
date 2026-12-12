@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "In the Eucharist, bread and wine become:",
+      "prompt": "What do we call receiving Jesus in the Eucharist for the very first time?",
       "choices": [
-        "Only symbols",
-        "Jesus' Body and Blood",
-        "Just blessed bread",
-        "Nothing special"
+        "First Birthday",
+        "First Day at School",
+        "First Holy Communion"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The Eucharist is the ____ of the Christian life.",
-      "choices": [
-        "side note",
-        "source and summit",
-        "optional extra",
-        "same as any meal"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "First Holy Communion is when we first receive Jesus in the Eucharist.",
+      "refs": [
+        "John 6:35"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

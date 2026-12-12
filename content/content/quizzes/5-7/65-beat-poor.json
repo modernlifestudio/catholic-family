@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Poor in spirit trusts God over",
+      "prompt": "Jesus said the kingdom of heaven belongs to the…",
       "choices": [
-        "riches",
-        "breathing",
-        "prayer",
-        "sharing"
+        "Proud",
+        "Poor in spirit",
+        "Loudest"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Beatitudes are central to Jesus",
-      "choices": [
-        "teaching",
-        "jokes",
-        "silence",
-        "taxes"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "People who know they need God are blessed.",
+      "refs": [
+        "Matthew 5:3"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

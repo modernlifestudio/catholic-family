@@ -17,22 +17,21 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "The communion of saints joins which three states of the Church?",
+      "prompt": "What does “communion in spiritual goods” mean for the Church?",
       "choices": [
-        "Bishops, priests and deacons",
-        "Children, parents and grandparents",
-        "Pilgrims on earth, those being purified, and the blessed in heaven",
-        "Europe, Africa and Asia"
+        "The good done by each member helps all the others",
+        "Everyone owns the same things",
+        "Saints share their money"
       ],
-      "answer_index": 2,
+      "answer_index": 0,
       "type": "multiple_choice",
-      "explanation": "The Church on earth, those being purified and those in glory are joined in one communion.",
+      "explanation": "In the communion of saints, every holy act benefits the whole Body.",
       "refs": [
-        "CCC 954",
-        "Hebrews 12:1"
+        "CCC 954"
       ],
       "difficulty": 2,
-      "wave3": true
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

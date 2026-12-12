@@ -26,6 +26,22 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which three sacraments are called sacraments of initiation?",
+      "choices": [
+        "Confession, Anointing and Marriage",
+        "Baptism, Confirmation and Eucharist",
+        "Marriage, Holy Orders and Anointing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "These three sacraments bring us fully into the life of the Church.",
+      "refs": [
+        "CCC 1212"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

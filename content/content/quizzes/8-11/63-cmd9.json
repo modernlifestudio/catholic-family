@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Beatitude goes with keeping our hearts clean?",
+      "choices": [
+        "Blessed are the meek",
+        "Blessed are those who mourn",
+        "Blessed are the pure in heart"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The pure in heart will see God.",
+      "refs": [
+        "CCC 2518",
+        "Matthew 5:8"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

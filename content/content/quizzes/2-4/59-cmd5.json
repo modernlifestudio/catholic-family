@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "You shall not",
+      "prompt": "God asks us to be gentle and never to…",
       "choices": [
-        "kill",
-        "pray",
-        "share"
+        "Share",
+        "Hurt others",
+        "Smile"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Life is sacred from conception to",
-      "choices": [
-        "natural death",
-        "fame",
-        "graduation"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God wants us to care for everyone.",
+      "refs": [
+        "Exodus 20:13"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Instructing the ignorant is a",
+      "prompt": "Which is a work of mercy for the heart and soul?",
       "choices": [
-        "spiritual work of mercy",
-        "sport",
-        "crime",
-        "joke"
+        "Go on holiday",
+        "Buy a sweet",
+        "Pray for others"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Praying for the living and the dead is a spiritual work of mercy.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

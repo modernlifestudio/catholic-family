@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which symbol is often used for hope?",
+      "choices": [
+        "An anchor",
+        "A sword",
+        "A crown"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Hope anchors our souls in God’s promises.",
+      "refs": [
+        "CCC 1817",
+        "Hebrews 6:19"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

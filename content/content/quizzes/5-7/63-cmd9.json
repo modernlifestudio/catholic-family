@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Guards purity of",
+      "prompt": "Jesus said who will see God?",
       "choices": [
-        "heart",
-        "shoes",
-        "phones",
-        "schedules"
+        "The fastest runners",
+        "The pure in heart",
+        "The richest"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Modesty protects",
-      "choices": [
-        "persons",
-        "money",
-        "scores",
-        "apps"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Keeping our hearts clean helps us see God.",
+      "refs": [
+        "Matthew 5:8"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

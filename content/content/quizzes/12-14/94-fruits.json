@@ -15,24 +15,6 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
-    },
-    {
-      "prompt": "How many fruits of the Spirit does the Church’s tradition list?",
-      "choices": [
-        "Twelve",
-        "Nine",
-        "Seven",
-        "Three"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice",
-      "explanation": "Church tradition lists twelve fruits of the Spirit.",
-      "refs": [
-        "CCC 1832",
-        "Galatians 5:22-23"
-      ],
-      "difficulty": 2,
-      "wave3": true
     }
   ],
   "puzzle": null,

@@ -26,6 +26,23 @@
       ],
       "answer_index": 2,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "On which mountain-side sermon does Matthew’s Gospel place the Our Father?",
+      "choices": [
+        "The Last Supper",
+        "The Transfiguration",
+        "The Sermon on the Mount"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "In Matthew, Jesus teaches the Our Father during the Sermon on the Mount.",
+      "refs": [
+        "CCC 2759",
+        "Matthew 6:9-13"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

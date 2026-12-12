@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which king did the Holy Family escape from by going to Egypt?",
+      "choices": [
+        "Solomon",
+        "David",
+        "Herod"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "An angel warned Joseph in a dream to flee from Herod.",
+      "refs": [
+        "Matthew 2:13"
+      ],
+      "difficulty": 2,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": {

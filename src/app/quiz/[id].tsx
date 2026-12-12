@@ -81,12 +81,12 @@ export default function QuizScreen() {
         <Card>
           <AppText variant="label">Completed</AppText>
           <AppText variant="heading">
-            {saved?.score != null ? `${saved.score} of ${saved.total ?? total} matched the library` : 'You finished this quiz'}
+            {saved?.score != null ? `You answered ${saved.score} of ${saved.total ?? total} like the library` : 'You finished this quiz'}
           </AppText>
           {day ? <AppText variant="small">Marked complete on {formatLong(day)}.</AppText> : null}
           {saved?.attempts && saved.attempts.length > 0 ? (
             <AppText variant="small">
-              {saved.attempts.length === 1 ? '1 attempt' : saved.attempts.length + ' attempts'} · best {Math.max(...saved.attempts.map((a) => a.score))} of {saved.total ?? total} · {saved.attempts.slice(-3).map((a) => a.score + '/' + a.total).join(', ')}
+              {saved.attempts.length === 1 ? 'Played once' : 'Played ' + saved.attempts.length + ' times'}. Come back to it whenever you like.
             </AppText>
           ) : null}
           <View style={{ gap: 8, marginTop: 8 }}>
@@ -117,9 +117,9 @@ export default function QuizScreen() {
       {finished ? (
         <Card>
           <AppText variant="heading">
-            {score} of {total} matched the library
+            You answered {score} of {total} like the library
           </AppText>
-          <AppText variant="small">There is no streak and no leaderboard. You can leave it here.</AppText>
+          <AppText variant="small">Take it at your own pace. Each explanation is there to talk about together.</AppText>
           {justMarked ? (
             <View style={{ gap: 8, marginTop: 8 }}>
               <Banner text="Quiz marked complete. It is saved in your family’s progress." />

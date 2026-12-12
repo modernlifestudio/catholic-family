@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Visiting the sick is a work of mercy that is",
+      "prompt": "A friend is sick. What can we do?",
       "choices": [
-        "corporal",
-        "impossible",
-        "forbidden"
+        "Laugh at them",
+        "Take their toys",
+        "Visit or make them a card"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus asks us to care for people who are ill.",
+      "refs": [
+        "Matthew 25:36"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

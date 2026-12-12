@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Angel of God is a prayer to",
+      "prompt": "What does our guardian angel do?",
       "choices": [
-        "my guardian angel",
-        "a ghost",
-        "the weather",
-        "a celebrity"
+        "Gives us homework",
+        "Hides from us",
+        "Guards and guides us"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God gives each of us an angel to protect us.",
+      "refs": [
+        "Psalm 91:11"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

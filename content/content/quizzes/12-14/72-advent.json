@@ -17,22 +17,21 @@
       "type": "multiple_choice"
     },
     {
-      "prompt": "Advent looks forward to two comings of Christ. Which two?",
+      "prompt": "Which two comings of Christ does Advent prepare for?",
       "choices": [
         "Palm Sunday and Easter",
-        "His birth at Christmas and his coming in glory at the end of time",
-        "Pentecost and the Ascension",
-        "His Baptism and the Transfiguration"
+        "His birth at Bethlehem and his return in glory",
+        "His baptism and his Transfiguration"
       ],
       "answer_index": 1,
       "type": "multiple_choice",
-      "explanation": "In Advent the Church relives the long wait for the Messiah and renews her longing for his second coming.",
+      "explanation": "Advent recalls the first coming and looks to the second.",
       "refs": [
-        "CCC 524",
-        "Isaiah 40:3"
+        "CCC 524"
       ],
       "difficulty": 2,
-      "wave3": true
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": null,

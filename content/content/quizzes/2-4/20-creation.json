@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "God created the world and called it:",
+      "prompt": "Who made the sun, the moon and the animals?",
       "choices": [
-        "useless",
-        "good",
-        "a mistake"
+        "Nobody",
+        "A robot",
+        "God"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Care for creation is part of respecting God the:",
-      "choices": [
-        "Creator",
-        "weather app",
-        "emperor"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God made everything, and it is good.",
+      "refs": [
+        "Genesis 1:1"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

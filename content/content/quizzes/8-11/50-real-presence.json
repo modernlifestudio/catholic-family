@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does “transubstantiation” describe?",
+      "choices": [
+        "Bread and wine becoming Christ’s Body and Blood",
+        "Water becoming ice",
+        "A saint being canonised"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The substance changes, though the appearance stays.",
+      "refs": [
+        "CCC 1374",
+        "CCC 1376"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

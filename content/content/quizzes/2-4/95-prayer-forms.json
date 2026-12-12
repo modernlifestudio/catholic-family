@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Thanksgiving and praise are forms of",
+      "prompt": "We can say “Thank you, God” for…",
       "choices": [
-        "prayer",
-        "sports",
-        "taxes"
+        "Everything good",
+        "Nothing",
+        "Only toys"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Highest prayer of the Church is",
-      "choices": [
-        "Eucharist",
-        "games",
-        "argument"
+      "type": "multiple_choice",
+      "explanation": "Thank-you prayers are a happy way to pray.",
+      "refs": [
+        "1 Thessalonians 5:18"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

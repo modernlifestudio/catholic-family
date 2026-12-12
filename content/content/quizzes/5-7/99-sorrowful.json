@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Includes Agony in the",
+      "prompt": "Where did Jesus pray the night before he died?",
       "choices": [
-        "Garden",
-        "stadium",
-        "market",
-        "desert only"
+        "In the Garden of Gethsemane",
+        "On a boat",
+        "In Bethlehem"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Meditate on Christs",
-      "choices": [
-        "Passion",
-        "vacation",
-        "jokes",
-        "census"
+      "type": "multiple_choice",
+      "explanation": "Jesus prayed in the garden before his Passion.",
+      "refs": [
+        "Matthew 26:36"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

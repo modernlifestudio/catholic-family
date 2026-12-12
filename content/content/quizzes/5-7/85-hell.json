@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Hell is separation from",
+      "prompt": "What does God want for every person?",
       "choices": [
-        "God",
-        "homework",
-        "sports",
-        "weather"
+        "To be with him for ever",
+        "To be alone",
+        "To be lost"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "God respects human",
-      "choices": [
-        "freedom",
-        "forced love",
-        "robots",
-        "chance"
+      "type": "multiple_choice",
+      "explanation": "God wants everyone to be saved.",
+      "refs": [
+        "1 Timothy 2:4"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

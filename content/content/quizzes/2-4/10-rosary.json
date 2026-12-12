@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "A decade of the Rosary has how many Hail Marys?",
+      "prompt": "What do we hold when we pray the Rosary?",
       "choices": [
-        "3",
-        "5",
-        "10"
+        "A ball",
+        "A spoon",
+        "Beads"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "The Rosary helps us meditate on the mysteries of:",
-      "choices": [
-        "sports scores",
-        "Christ's life",
-        "weather"
+      "type": "multiple_choice",
+      "explanation": "We count our prayers on Rosary beads.",
+      "refs": [
+        "Luke 1:28"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

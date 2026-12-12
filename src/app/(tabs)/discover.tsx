@@ -2,7 +2,7 @@ import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { View } from 'react-native';
 import { YearSwitcher } from '../../components/YearSwitcher';
-import { AppText, Card, Screen, SearchField } from '../../components/ui';
+import { AppText, EmptyState, Card, Screen, SearchField } from '../../components/ui';
 import { bibleStories, guides, massCompanions, prayers, printables, quizzes, resolveCycle, saints, searchIndex } from '../../content/catalog';
 import { itemMatchesAge, preferAgeItems } from '../../logic/age';
 import { localIso } from '../../logic/dates';
@@ -36,7 +36,7 @@ export default function DiscoverScreen() {
       <SearchField value={query} onChangeText={setQuery} placeholder="Search stories, saints, prayers" />
       {query.trim() ? (
         <View style={{ gap: 8 }}>
-          {results.length === 0 ? <AppText>No library titles match that search.</AppText> : null}
+          {results.length === 0 ? <EmptyState title="Nothing found" body="Try a shorter word, a saint’s name or a feast." /> : null}
           {results.map((doc) => (
             <Card key={`${doc.kind}-${doc.id}-${doc.ageGroup ?? ''}`} onPress={() => openDoc(doc.kind, doc.id)}>
               <AppText variant="label">{kindLabel(doc.kind)}</AppText>

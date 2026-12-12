@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "You shall not",
+      "prompt": "If we break something that isn’t ours, we should…",
       "choices": [
-        "steal",
-        "pray",
-        "hope",
-        "love"
+        "Say sorry and help fix it",
+        "Blame someone",
+        "Hide it"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Justice respects others",
-      "choices": [
-        "property",
-        "right to lie",
-        "right to hate",
-        "fame"
+      "type": "multiple_choice",
+      "explanation": "Stealing and damage need to be put right.",
+      "refs": [
+        "Exodus 20:15"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

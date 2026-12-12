@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the word “Advent” mean?",
+      "choices": [
+        "Waiting room",
+        "Winter",
+        "Coming"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Advent means “coming”: we prepare for Christ’s coming at Christmas and at the end of time.",
+      "refs": [
+        "CCC 524"
+      ],
+      "difficulty": 2,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": {

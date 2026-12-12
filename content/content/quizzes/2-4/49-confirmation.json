@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Confirmation seals the gift of the",
+      "prompt": "In Confirmation, who comes to make us strong?",
       "choices": [
-        "Holy Spirit",
-        "internet",
-        "trophy"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Traditional number of Spirit gifts",
-      "choices": [
-        "3",
-        "5",
-        "7"
+        "A giant",
+        "A superhero",
+        "The Holy Spirit"
       ],
       "answer_index": 2,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit gives us strength.",
+      "refs": [
+        "Acts 8:17"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

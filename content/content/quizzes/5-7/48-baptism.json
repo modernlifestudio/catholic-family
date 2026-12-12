@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Baptism makes us",
+      "prompt": "Baptism washes away which sin we are born with?",
       "choices": [
-        "children of God",
-        "automatic popes",
-        "invisible",
-        "rich"
+        "Original sin",
+        "Nobody’s",
+        "Tomorrow’s mistakes"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Baptism joins us to",
-      "choices": [
-        "Christ and the Church",
-        "a club",
-        "a team",
-        "nowhere"
+      "type": "multiple_choice",
+      "explanation": "Baptism takes away original sin and makes us God’s children.",
+      "refs": [
+        "CCC 1263"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

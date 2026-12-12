@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Angel of God is a prayer to",
+      "prompt": "Who does God send to look after each of us?",
       "choices": [
-        "my guardian angel",
-        "a ghost",
-        "the weather"
+        "A ghost",
+        "A guardian angel",
+        "A dragon"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Each of us has a guardian angel.",
+      "refs": [
+        "Matthew 18:10"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

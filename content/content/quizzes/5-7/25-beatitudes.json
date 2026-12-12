@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Blessed are the merciful, for they will be shown",
+      "prompt": "Jesus said, “Blessed are the pure in heart, for they shall see…”",
       "choices": [
-        "money",
-        "mercy",
-        "fame",
-        "nothing"
+        "The sea",
+        "God",
+        "Everything at once"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Jesus promised that the pure in heart will see God.",
+      "refs": [
+        "Matthew 5:8"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

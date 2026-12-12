@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which sacrament is a lifelong covenant between a man and a woman?",
+      "choices": [
+        "Matrimony",
+        "Confirmation",
+        "Holy Orders"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "In Matrimony the couple give themselves to each other for life.",
+      "refs": [
+        "CCC 1623",
+        "Mark 10:9"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "First Glorious Mystery is the",
+      "prompt": "Which Glorious Mystery remembers the Holy Spirit coming?",
       "choices": [
-        "Resurrection",
-        "Nativity",
-        "Annunciation",
-        "Temptation"
+        "Pentecost",
+        "The Wedding at Cana",
+        "The Nativity"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Fifth is Coronation of",
-      "choices": [
-        "Mary",
-        "Caesar",
-        "David without Mary",
-        "no one"
+      "type": "multiple_choice",
+      "explanation": "At Pentecost the Holy Spirit came upon the Apostles.",
+      "refs": [
+        "Acts 2:4"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

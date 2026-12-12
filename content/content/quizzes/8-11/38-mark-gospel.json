@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which friend of Saint Peter is traditionally the author of Mark’s Gospel?",
+      "choices": [
+        "Luke",
+        "John Mark",
+        "Mark Antony"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Tradition links Mark’s Gospel to Peter’s preaching.",
+      "refs": [
+        "1 Peter 5:13"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

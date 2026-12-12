@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Holy Spirit came upon the Church at:",
+      "prompt": "What day do we remember the Holy Spirit coming to the Apostles?",
       "choices": [
-        "Christmas",
         "Pentecost",
-        "Halloween",
+        "Christmas",
         "Ash Wednesday"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Confirmation seals us with the gift of the:",
-      "choices": [
-        "Holy Spirit",
-        "internet",
-        "sports trophy",
-        "driver license"
-      ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Pentecost is fifty days after Easter.",
+      "refs": [
+        "Acts 2:1"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

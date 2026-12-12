@@ -45,6 +45,22 @@
         "The Presentation",
         "The Finding in the Temple"
       ]
+    },
+    {
+      "prompt": "Which Joyful Mystery recalls Mary and Joseph bringing baby Jesus to the Temple?",
+      "choices": [
+        "The Annunciation",
+        "The Visitation",
+        "The Presentation"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Simeon recognised Jesus as the light for all nations.",
+      "refs": [
+        "Luke 2:22-32"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

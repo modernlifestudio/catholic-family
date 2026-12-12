@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is almsgiving?",
+      "choices": [
+        "Going to bed early",
+        "Giving up chocolate only",
+        "Giving to people in need"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Prayer, fasting and almsgiving are the pillars of Lent.",
+      "refs": [
+        "CCC 1434",
+        "Matthew 6:2-4"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

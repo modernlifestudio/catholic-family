@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Saints in heaven ____ for us.",
+      "prompt": "Can the saints in heaven pray for us?",
       "choices": [
-        "charge money",
-        "intercede / pray",
-        "forget us",
-        "compete"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "All Saints Day is:",
-      "choices": [
-        "Nov 1",
-        "Dec 25",
-        "Feb 14",
-        "Aug 1"
+        "Yes, they pray for us",
+        "Only on their birthday",
+        "No, never"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The saints are close to God and pray for us.",
+      "refs": [
+        "CCC 956"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

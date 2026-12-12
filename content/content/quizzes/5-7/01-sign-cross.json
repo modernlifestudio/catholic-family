@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "How many Persons are in the Holy Trinity?",
+      "prompt": "In whose name do we make the Sign of the Cross?",
       "choices": [
-        "One",
-        "Two",
-        "Three",
-        "Four"
+        "The Father, the Son and the Holy Spirit",
+        "The priest and the bishop",
+        "The saints and angels"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We begin prayers with the Sign of the ____.",
-      "choices": [
-        "Star",
-        "Cross",
-        "Moon",
-        "Fish"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We pray in the name of the one God: Father, Son and Holy Spirit.",
+      "refs": [
+        "Matthew 28:19"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

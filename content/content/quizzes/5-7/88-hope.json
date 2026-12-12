@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Hope trusts eternal",
+      "prompt": "What sign of hope did God put in the sky after the Flood?",
       "choices": [
-        "life",
-        "despair",
-        "revenge",
-        "boredom"
+        "A comet",
+        "A rainbow",
+        "A moon"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Hope is founded on",
-      "choices": [
-        "Christ",
-        "luck",
-        "money",
-        "fame"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The rainbow was a sign of God’s promise.",
+      "refs": [
+        "Genesis 9:13"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

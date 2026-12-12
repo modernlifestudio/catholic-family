@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which day is a Holy Day of Obligation celebrating Jesus’ birth?",
+      "choices": [
+        "Christmas Day",
+        "Shrove Tuesday",
+        "Halloween"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "On Holy Days of Obligation Catholics go to Mass, as on Sundays.",
+      "refs": [
+        "CCC 2042"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

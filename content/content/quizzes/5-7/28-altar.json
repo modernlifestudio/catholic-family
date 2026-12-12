@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The altar is where we celebrate the",
+      "prompt": "What is the font in church for?",
       "choices": [
-        "Eucharist",
-        "birthday party only",
-        "sports",
-        "sleep"
+        "Baptisms",
+        "Lunch",
+        "Washing hands after football"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The font holds the water for Baptism.",
+      "refs": [
+        "John 3:5"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

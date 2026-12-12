@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Poor in spirit trusts God over",
+      "prompt": "Who do we need most?",
       "choices": [
-        "riches",
-        "breathing",
-        "prayer"
+        "A new phone",
+        "Sweets",
+        "God"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Beatitudes are central to Jesus",
-      "choices": [
-        "teaching",
-        "jokes",
-        "silence"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We need God more than anything.",
+      "refs": [
+        "Matthew 5:3"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

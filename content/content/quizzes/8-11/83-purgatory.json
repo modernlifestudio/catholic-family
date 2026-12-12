@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "How does the Church describe purgatory?",
+      "choices": [
+        "A final purifying before heaven",
+        "A place of no return",
+        "Another name for heaven"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Those who die in God’s friendship but are not yet fully pure are purified.",
+      "refs": [
+        "CCC 1030"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

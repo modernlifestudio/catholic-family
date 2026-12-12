@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "I believe in God the Father",
+      "prompt": "When we say “I believe in God”, are we saying yes or no to God?",
       "choices": [
-        "Apostles' Creed",
-        "Nicene only never",
-        "nothing"
+        "Maybe",
+        "No",
+        "Yes"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Creed is our big “yes, I believe!”",
+      "refs": [
+        "Romans 10:9"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

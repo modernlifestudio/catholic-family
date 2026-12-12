@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The merciful receive",
+      "prompt": "When someone says sorry to us, we…",
       "choices": [
-        "mercy",
-        "revenge",
-        "fame"
+        "Stay cross for ever",
+        "Push them",
+        "Forgive them"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mercy is key to the",
-      "choices": [
-        "Kingdom",
-        "Empire",
-        "market"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God forgives us, so we forgive too.",
+      "refs": [
+        "Matthew 5:7"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

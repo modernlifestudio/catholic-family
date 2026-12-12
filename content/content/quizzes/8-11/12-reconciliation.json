@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What did Jesus give the Apostles power to do on Easter evening?",
+      "choices": [
+        "Choose a king",
+        "Build churches",
+        "Forgive sins"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus breathed on them and said, “Whose sins you forgive are forgiven.”",
+      "refs": [
+        "CCC 1423",
+        "John 20:22-23"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

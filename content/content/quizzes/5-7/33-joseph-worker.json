@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "May 1 honors St Joseph as",
+      "prompt": "Joseph worked hard to look after his…",
       "choices": [
-        "worker",
-        "astronaut",
-        "inventor of phones",
-        "pilot only"
+        "Castle",
+        "Family, Mary and Jesus",
+        "Football team"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph cared for the Holy Family by his work.",
+      "refs": [
+        "Matthew 13:55"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

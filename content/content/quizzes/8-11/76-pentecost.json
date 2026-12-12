@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "At Pentecost, how many people were baptised after Peter preached?",
+      "choices": [
+        "About three thousand",
+        "Twelve",
+        "One hundred"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter’s preaching led about three thousand people to be baptised.",
+      "refs": [
+        "Acts 2:41"
+      ],
+      "difficulty": 2,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": {

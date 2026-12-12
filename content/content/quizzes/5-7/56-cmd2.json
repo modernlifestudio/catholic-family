@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Do not take the Lords name in",
+      "prompt": "God’s name is…",
       "choices": [
-        "vain",
-        "praise",
-        "prayer",
-        "blessing"
+        "Holy",
+        "A joke",
+        "Secret"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Misusing holy names",
-      "choices": [
-        "offends God",
-        "is encouraged",
-        "does not matter",
-        "is required"
+      "type": "multiple_choice",
+      "explanation": "We say God’s name with love and respect.",
+      "refs": [
+        "Exodus 20:7"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

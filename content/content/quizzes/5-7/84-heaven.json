@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Heaven is life with the",
+      "prompt": "Jesus said, “In my Father’s house there are many…”",
       "choices": [
-        "Holy Trinity",
-        "internet",
-        "money",
-        "fame"
+        "Cars",
+        "Rooms",
+        "Toys"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Blessed see God in beatific",
-      "choices": [
-        "vision",
-        "confusion",
-        "nightmare",
-        "argument"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus goes to prepare a place for us.",
+      "refs": [
+        "John 14:2"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

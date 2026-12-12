@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Pope is the Bishop of",
+      "prompt": "Which Apostle was the first Pope?",
       "choices": [
-        "London",
-        "Rome",
-        "Paris",
-        "nowhere"
+        "Saint Luke",
+        "Saint Paul",
+        "Saint Peter"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus made Peter the rock of his Church.",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

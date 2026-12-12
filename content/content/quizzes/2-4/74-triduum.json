@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Triduum includes Thursday, Friday, and",
+      "prompt": "On Good Friday, what do we remember?",
       "choices": [
-        "Easter Vigil",
-        "Halloween",
-        "Ash Wednesday"
+        "A birthday",
+        "Jesus dying on the cross",
+        "A holiday"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Holy Thursday recalls the",
-      "choices": [
-        "Last Supper",
-        "census",
-        "Olympics"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Good Friday is a quiet day to remember Jesus’ love.",
+      "refs": [
+        "John 19:30"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

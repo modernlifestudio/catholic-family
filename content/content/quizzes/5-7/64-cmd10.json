@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Do not covet neighbors",
+      "prompt": "To “covet” means to…",
       "choices": [
-        "goods",
-        "prayers",
-        "virtues",
-        "Mass"
+        "Want what belongs to someone else",
+        "Share",
+        "Pray"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Envy opposes",
-      "choices": [
-        "charity",
-        "holy water",
-        "candles",
-        "hope as sin"
+      "type": "multiple_choice",
+      "explanation": "The tenth commandment asks us to be thankful, not greedy.",
+      "refs": [
+        "Exodus 20:17"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

@@ -15,6 +15,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which archangel’s name means “Who is like God?”",
+      "choices": [
+        "Gabriel",
+        "Raphael",
+        "Michael"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Saint Michael is the protector who fights evil.",
+      "refs": [
+        "CCC 336",
+        "Revelation 12:7"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

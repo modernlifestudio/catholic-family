@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "On which date is Saint Joseph the Worker celebrated?",
+      "choices": [
+        "19 March",
+        "25 December",
+        "1 May"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church honours human work on 1 May with Saint Joseph.",
+      "refs": [
+        "CCC 2427"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

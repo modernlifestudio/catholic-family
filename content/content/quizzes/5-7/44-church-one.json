@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Church is one in Lord, faith, and",
+      "prompt": "What do Catholics everywhere share at every Mass?",
       "choices": [
-        "Baptism",
-        "hobby",
-        "dialect",
-        "nation"
+        "The same school",
+        "The same shoes",
+        "The one Eucharist"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Jesus prayed that His followers be",
-      "choices": [
-        "one",
-        "rich",
-        "famous",
-        "hidden"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "One bread, one body: the Eucharist makes us one.",
+      "refs": [
+        "1 Corinthians 10:17"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

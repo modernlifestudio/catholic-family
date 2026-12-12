@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Advent prepares us for:",
+      "prompt": "How many candles are on an Advent wreath?",
       "choices": [
-        "Halloween",
-        "Christmas and Christ's return",
-        "Summer",
-        "Only school"
+        "Seven",
+        "Four",
+        "Two"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Gaudete Sunday is the ____ Sunday of Advent.",
-      "choices": [
-        "First",
-        "Second",
-        "Third",
-        "Fourth"
+      "type": "multiple_choice",
+      "explanation": "Four candles mark the four Sundays of Advent.",
+      "refs": [
+        "Isaiah 40:3"
       ],
-      "answer_index": 2,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

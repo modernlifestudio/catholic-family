@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Purification for those who die in Gods",
+      "prompt": "After All Saints’ Day, which day do we pray for all who have died?",
       "choices": [
-        "grace",
-        "hatred",
-        "rejection of God",
-        "despair"
+        "Pancake Day",
+        "May Day",
+        "All Souls’ Day"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Help holy souls by",
-      "choices": [
-        "prayer and Masses",
-        "forgetting",
-        "mocking",
-        "ignoring"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "On 2 November we pray for the souls of the faithful departed.",
+      "refs": [
+        "2 Maccabees 12:46"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

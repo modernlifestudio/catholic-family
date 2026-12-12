@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Joyful Mysteries include the",
+      "prompt": "Which set of mysteries tells of Jesus’ birth?",
       "choices": [
-        "Annunciation",
-        "Crucifixion only",
-        "Pentecost only",
-        "none"
+        "The Sorrowful Mysteries",
+        "The Glorious Mysteries",
+        "The Joyful Mysteries"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Joyful Mysteries include the Nativity.",
+      "refs": [
+        "Luke 2:7"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

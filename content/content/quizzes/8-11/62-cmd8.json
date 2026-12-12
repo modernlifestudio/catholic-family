@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is gossip that harms someone’s good name called?",
+      "choices": [
+        "Prayer",
+        "Detraction or slander",
+        "Praise"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The eighth commandment protects truth and people’s reputations.",
+      "refs": [
+        "CCC 2483",
+        "Ephesians 4:25"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

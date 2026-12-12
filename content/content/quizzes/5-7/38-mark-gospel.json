@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Year B features especially the Gospel of",
+      "prompt": "In Mark’s Gospel, who did Jesus lift up and bless?",
       "choices": [
-        "Mark",
-        "only Thomas",
-        "only Judas",
-        "none"
+        "Only kings",
+        "Only grown-ups",
+        "Little children"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus took the children in his arms and blessed them.",
+      "refs": [
+        "Mark 10:16"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What do Catholics mean by Mary’s Immaculate Conception?",
+      "choices": [
+        "Mary never died",
+        "Mary was kept free from original sin from her conception",
+        "Jesus was born at Christmas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "By God’s grace Mary was preserved from original sin.",
+      "refs": [
+        "CCC 491"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

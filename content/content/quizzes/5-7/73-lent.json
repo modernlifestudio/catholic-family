@@ -6,28 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent pillars: prayer, fasting, and",
-      "choices": [
-        "almsgiving",
-        "shopping",
-        "sleep",
-        "complaining"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Ash Wednesday begins",
-      "choices": [
-        "Lent",
-        "Christmas",
-        "OT only",
-        "Pentecost"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Match each Lent practice to what it means.",
       "choices": [],
       "answer_index": 0,
@@ -52,6 +30,22 @@
           "Giving to people in need"
         ]
       ]
+    },
+    {
+      "prompt": "What are the three things we do in Lent?",
+      "choices": [
+        "Eat, sleep and play",
+        "Pray, fast and give",
+        "Sing, dance and shout"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prayer, fasting and almsgiving are the three pillars of Lent.",
+      "refs": [
+        "Matthew 6:1-18"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

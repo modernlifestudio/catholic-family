@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "In which country is Fatima?",
+      "choices": [
+        "Ireland",
+        "Portugal",
+        "Spain"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary appeared to three children at Fatima, Portugal, in 1917.",
+      "refs": [
+        "CCC 67"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

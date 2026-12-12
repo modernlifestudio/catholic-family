@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Sacred Heart devotion honors",
+      "prompt": "Jesus’ Sacred Heart shows us that he…",
       "choices": [
-        "Jesus' love",
-        "a sports team",
-        "weather"
+        "Is sleepy",
+        "Loves us very much",
+        "Is angry"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Sacred Heart is a picture of Jesus’ great love.",
+      "refs": [
+        "John 15:9"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The first three commandments are about loving God. What are the other seven about?",
+      "choices": [
+        "Church buildings",
+        "Keeping fit",
+        "Loving our neighbour"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus summed up the commandments as love of God and love of neighbour.",
+      "refs": [
+        "CCC 2056",
+        "Matthew 22:37-40"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

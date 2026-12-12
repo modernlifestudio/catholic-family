@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "How many corporal works of mercy are there?",
+      "choices": [
+        "Seven",
+        "Twelve",
+        "Three"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "There are seven corporal and seven spiritual works of mercy.",
+      "refs": [
+        "CCC 2447",
+        "Matthew 25:35-36"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

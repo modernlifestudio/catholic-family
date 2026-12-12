@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which of these is a spiritual work of mercy, caring for someone’s soul?",
+      "choices": [
+        "Bury the dead",
+        "Clothe the naked",
+        "Bear wrongs patiently"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Bearing wrongs patiently cares for others’ souls and our own.",
+      "refs": [
+        "CCC 2447"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

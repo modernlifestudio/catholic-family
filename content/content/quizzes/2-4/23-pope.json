@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The Pope is the Bishop of",
+      "prompt": "Who is the Pope?",
       "choices": [
-        "London",
-        "Rome",
-        "Paris"
+        "The leader of the whole Church",
+        "A football player",
+        "A king of a castle"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Pope helps lead God’s family all over the world.",
+      "refs": [
+        "Matthew 16:18"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

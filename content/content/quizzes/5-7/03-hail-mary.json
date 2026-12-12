@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The first words of the Hail Mary come from which angel's greeting?",
+      "prompt": "Which cousin of Mary said, “Blessed is the fruit of your womb”?",
       "choices": [
-        "Gabriel",
-        "Michael",
-        "Raphael",
-        "Uriel"
-      ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Mary is Mother of:",
-      "choices": [
-        "the Apostles only",
-        "God (Jesus)",
-        "angels",
-        "no one"
+        "Anna",
+        "Elizabeth",
+        "Martha"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "Elizabeth greeted Mary with joy when she visited her.",
+      "refs": [
+        "Luke 1:42"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

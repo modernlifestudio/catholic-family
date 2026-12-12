@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the tenth commandment ask us to avoid?",
+      "choices": [
+        "Sleep",
+        "Envy and greed",
+        "Sharing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We should be glad for others’ good things.",
+      "refs": [
+        "CCC 2536"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

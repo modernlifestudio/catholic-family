@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "In Year B, Sundays often feature the Gospel of:",
+      "prompt": "Which season comes just before Christmas?",
       "choices": [
-        "Matthew",
-        "Mark",
-        "only John always",
-        "Thomas"
+        "Easter",
+        "Advent",
+        "Lent"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Our app year begins Advent:",
-      "choices": [
-        "2025",
-        "2026",
-        "2030",
-        "2010"
+      "type": "multiple_choice",
+      "explanation": "Advent is our time of getting ready.",
+      "refs": [
+        "CCC 524"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

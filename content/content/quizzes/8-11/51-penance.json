@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which story shows a son coming home and being forgiven?",
+      "choices": [
+        "David and Goliath",
+        "Jonah and the Whale",
+        "The Prodigal Son"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The father’s welcome shows God’s mercy.",
+      "refs": [
+        "CCC 1459",
+        "Luke 15:20"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

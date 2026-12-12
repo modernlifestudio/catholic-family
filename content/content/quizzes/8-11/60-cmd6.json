@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue helps us to respect our bodies and others’ bodies?",
+      "choices": [
+        "Chastity",
+        "Greed",
+        "Pride"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Chastity is respect and self-control in love.",
+      "refs": [
+        "CCC 2348"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

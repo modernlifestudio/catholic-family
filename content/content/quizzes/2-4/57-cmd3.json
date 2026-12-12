@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Keep holy the",
+      "prompt": "Which day is the Lord’s special day?",
       "choices": [
-        "Lords Day",
-        "party night",
-        "Monday only"
+        "Sunday",
+        "Washday",
+        "Bin day"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Sunday Mass binds Catholics who are",
-      "choices": [
-        "able",
-        "always asleep",
-        "pets"
+      "type": "multiple_choice",
+      "explanation": "Sunday is the day Jesus rose.",
+      "refs": [
+        "Mark 16:2"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

@@ -15,6 +15,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What word starts each Beatitude?",
+      "choices": [
+        "Blessed",
+        "Never",
+        "Remember"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Each Beatitude begins “Blessed are…”, meaning truly happy.",
+      "refs": [
+        "CCC 1716",
+        "Matthew 5:3-12"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

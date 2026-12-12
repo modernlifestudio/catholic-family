@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "In Confession we tell sins to the priest who acts in the person of:",
+      "prompt": "Who forgives our sins in Confession?",
       "choices": [
-        "a coach",
-        "Christ",
-        "a judge only",
-        "a king"
+        "Nobody",
+        "The teacher",
+        "God, through the priest"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Being sorry for sin because we love God is called:",
-      "choices": [
-        "attrition only",
-        "perfect contrition (charity)",
-        "pride",
-        "envy"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The priest acts for Jesus, who forgives our sins.",
+      "refs": [
+        "John 20:23"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

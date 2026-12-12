@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "The Church is holy because she is joined to whom?",
+      "choices": [
+        "A building",
+        "Christ",
+        "A government"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christ loved the Church and gave himself up for her.",
+      "refs": [
+        "CCC 827",
+        "Ephesians 5:25-26"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

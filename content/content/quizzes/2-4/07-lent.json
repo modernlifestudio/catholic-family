@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent's three pillars include prayer, fasting, and:",
+      "prompt": "In Lent, what can we do to love Jesus more?",
       "choices": [
-        "shopping",
-        "almsgiving",
-        "sleeping in"
+        "Shout loudly",
+        "Pray and be kind",
+        "Hide our toys from others"
       ],
       "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Ash Wednesday begins:",
-      "choices": [
-        "Advent",
-        "Lent",
-        "Easter"
+      "type": "multiple_choice",
+      "explanation": "In Lent we pray, give and help others.",
+      "refs": [
+        "Matthew 6:6"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

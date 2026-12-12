@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "At death we face particular",
+      "prompt": "Jesus is our judge and also our…",
       "choices": [
-        "judgment",
-        "vacation",
-        "party",
-        "void"
+        "Saviour",
+        "Enemy",
+        "Stranger"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Christ is the just",
-      "choices": [
-        "Judge",
-        "hobby",
-        "accident",
-        "myth"
+      "type": "multiple_choice",
+      "explanation": "Jesus judges with love and wants to save us.",
+      "refs": [
+        "John 3:17"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

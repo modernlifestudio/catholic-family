@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "In Genesis, God put the first man in the garden to do what?",
+      "choices": [
+        "Leave it alone",
+        "Till it and keep it",
+        "Sell it"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are stewards who care for God’s creation.",
+      "refs": [
+        "CCC 2415",
+        "Genesis 2:15"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

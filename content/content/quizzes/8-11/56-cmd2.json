@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which prayer begins by asking that God’s name be “hallowed”?",
+      "choices": [
+        "The Glory Be",
+        "The Hail Mary",
+        "The Our Father"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "To hallow is to treat as holy.",
+      "refs": [
+        "CCC 2142",
+        "Matthew 6:9"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

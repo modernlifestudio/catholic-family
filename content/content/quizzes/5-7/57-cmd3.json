@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Keep holy the",
+      "prompt": "What do Catholics do every Sunday?",
       "choices": [
-        "Lords Day",
-        "party night",
-        "Monday only",
-        "never"
+        "Go to Mass",
+        "Nothing",
+        "Wash the car"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Sunday Mass binds Catholics who are",
-      "choices": [
-        "able",
-        "always asleep",
-        "pets",
-        "robots"
+      "type": "multiple_choice",
+      "explanation": "We keep the Lord’s Day holy by going to Mass.",
+      "refs": [
+        "CCC 2042"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

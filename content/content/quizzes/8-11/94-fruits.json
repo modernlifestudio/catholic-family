@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What are fruits of the Spirit a sign of?",
+      "choices": [
+        "A healthy diet",
+        "The Holy Spirit at work in our lives",
+        "Good luck"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The fruits are perfections the Spirit forms in us.",
+      "refs": [
+        "CCC 1832"
+      ],
+      "difficulty": 2,
+      "wave4": true,
+      "second": true
     }
   ],
   "puzzle": {

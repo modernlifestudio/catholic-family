@@ -26,6 +26,23 @@
       ],
       "answer_index": 1,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What is the first day of Lent called?",
+      "choices": [
+        "Pentecost",
+        "Ash Wednesday",
+        "Palm Sunday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Lent begins with ashes as a sign that we turn back to God.",
+      "refs": [
+        "CCC 540",
+        "Joel 2:12"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

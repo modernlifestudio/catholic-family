@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Worship",
+      "prompt": "The first commandment says to love God…",
       "choices": [
-        "God alone",
-        "money",
-        "celebrities",
-        "self only"
+        "Above all things",
+        "Once a year",
+        "Only when we are sad"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Idolatry replaces God with a",
-      "choices": [
-        "creature",
-        "friendship",
-        "homework",
-        "practice"
+      "type": "multiple_choice",
+      "explanation": "We put God first in our lives.",
+      "refs": [
+        "Exodus 20:3"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

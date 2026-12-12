@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the Church call seeing God face to face in heaven?",
+      "choices": [
+        "The beatific vision",
+        "The final whistle",
+        "The great flood"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Heaven is perfect life with God.",
+      "refs": [
+        "CCC 1024",
+        "CCC 1028"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

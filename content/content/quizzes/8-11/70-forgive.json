@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Jesus told Peter to forgive not seven times but…",
+      "choices": [
+        "Twice",
+        "Seventy-seven times",
+        "Once"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus means we should forgive without limit.",
+      "refs": [
+        "Matthew 18:21-22"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

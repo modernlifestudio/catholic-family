@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Lent pillars: prayer, fasting, and",
+      "prompt": "In Lent we pray, we give and we…",
       "choices": [
-        "almsgiving",
-        "shopping",
-        "sleep"
+        "Sleep all day",
+        "Shout",
+        "Give up a treat"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Ash Wednesday begins",
-      "choices": [
-        "Lent",
-        "Christmas",
-        "OT only"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Lent is pray, fast and give.",
+      "refs": [
+        "Matthew 6:16"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

@@ -6,26 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Feeding hungry is a corporal work of",
+      "prompt": "How many loaves did the boy share so Jesus could feed the crowd?",
       "choices": [
-        "mercy",
-        "magic",
-        "music",
-        "math"
+        "Fifty",
+        "One",
+        "Five"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Done to the least is done to",
-      "choices": [
-        "Jesus",
-        "no one",
-        "Caesar",
-        "self only"
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus fed thousands with five loaves and two fish.",
+      "refs": [
+        "John 6:9"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

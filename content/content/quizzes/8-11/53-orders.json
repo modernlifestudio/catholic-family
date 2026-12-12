@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which three ranks are in Holy Orders?",
+      "choices": [
+        "Reader, server and singer",
+        "Bishop, priest and deacon",
+        "Pope, king and judge"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Holy Orders has three degrees.",
+      "refs": [
+        "CCC 1554"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

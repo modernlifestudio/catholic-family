@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which virtue gives God and neighbour what is due to them?",
+      "choices": [
+        "Gluttony",
+        "Justice",
+        "Sloth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Justice respects the rights of everyone.",
+      "refs": [
+        "CCC 1807"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

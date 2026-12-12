@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "We hear",
+      "prompt": "At Mass, what book do we hear stories from?",
       "choices": [
-        "Sacred Scripture",
-        "ads",
-        "recipes"
+        "The Bible",
+        "A comic",
+        "A shopping list"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We stand for the",
-      "choices": [
-        "Gospel",
-        "weather",
-        "credits"
+      "type": "multiple_choice",
+      "explanation": "At Mass we listen to God’s word from the Bible.",
+      "refs": [
+        "Psalm 119:105"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

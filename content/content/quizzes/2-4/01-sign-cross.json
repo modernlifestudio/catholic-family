@@ -6,26 +6,6 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "How many Persons are in the Holy Trinity?",
-      "choices": [
-        "One",
-        "Two",
-        "Three"
-      ],
-      "answer_index": 2,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "We begin prayers with the Sign of the ____.",
-      "choices": [
-        "Star",
-        "Cross",
-        "Moon"
-      ],
-      "answer_index": 1,
-      "type": "multiple_choice"
-    },
-    {
       "prompt": "Put the Sign of the Cross in order.",
       "choices": [],
       "answer_index": 0,
@@ -42,6 +22,22 @@
         "Left shoulder",
         "Right shoulder"
       ]
+    },
+    {
+      "prompt": "When we make the Sign of the Cross, which hand do we use?",
+      "choices": [
+        "Our foot",
+        "Our right hand",
+        "Our nose"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We touch head, chest and shoulders with our right hand and say God’s name.",
+      "refs": [
+        "Matthew 28:19"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

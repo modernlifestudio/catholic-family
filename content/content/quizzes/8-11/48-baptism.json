@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Baptism leaves a permanent spiritual mark. How many times can someone be baptised?",
+      "choices": [
+        "Three times",
+        "Once",
+        "Every year"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Baptism seals us for ever as belonging to Christ.",
+      "refs": [
+        "CCC 1262",
+        "CCC 1272"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

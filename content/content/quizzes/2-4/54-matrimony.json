@@ -6,24 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Marriage serves spouses and",
+      "prompt": "A man and a woman make promises to God at a…",
       "choices": [
-        "children",
-        "fame",
-        "taxes"
+        "Picnic",
+        "Wedding",
+        "Birthday party"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
-    },
-    {
-      "prompt": "Christian marriage is a",
-      "choices": [
-        "sacrament",
-        "hobby",
-        "temp contract"
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At a wedding, husband and wife promise to love each other.",
+      "refs": [
+        "Genesis 2:24"
       ],
-      "answer_index": 0,
-      "type": "multiple_choice"
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "puzzle": null,

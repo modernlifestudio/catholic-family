@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What must we do before going to Confession?",
+      "choices": [
+        "Write an essay",
+        "Examine our conscience",
+        "Fast for a week"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "An examination of conscience helps us see our sins honestly.",
+      "refs": [
+        "CCC 1454"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

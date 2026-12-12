@@ -26,6 +26,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Which Glorious Mystery is the last one?",
+      "choices": [
+        "The Resurrection",
+        "The Ascension",
+        "The Coronation of Mary"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The fifth Glorious Mystery honours Mary as Queen of heaven.",
+      "refs": [
+        "CCC 966"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

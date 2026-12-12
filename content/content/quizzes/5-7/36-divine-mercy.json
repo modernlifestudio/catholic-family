@@ -6,15 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "Divine Mercy Sunday is the",
+      "prompt": "In Jesus’ story, what did the father do when his lost son came home?",
       "choices": [
-        "Second Sunday of Easter",
-        "First Sunday of Advent",
-        "Halloween",
-        "never"
+        "Ran and hugged him",
+        "Sent him away",
+        "Shut the door"
       ],
       "answer_index": 0,
-      "type": "multiple_choice"
+      "type": "multiple_choice",
+      "explanation": "The father in the parable shows God’s mercy.",
+      "refs": [
+        "Luke 15:20"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

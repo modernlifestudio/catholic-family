@@ -46,6 +46,23 @@
         "Communion Rite",
         "Concluding Rites"
       ]
+    },
+    {
+      "prompt": "What are the two main parts of the Mass?",
+      "choices": [
+        "The Songs and the Silence",
+        "The Liturgy of the Word and the Liturgy of the Eucharist",
+        "The Entrance and the Exit"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are fed first by God’s word and then by the Eucharist.",
+      "refs": [
+        "CCC 1346",
+        "GIRM 28"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

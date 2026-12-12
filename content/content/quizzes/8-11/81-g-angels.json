@@ -26,6 +26,23 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "Jesus said children’s angels always see the face of whom?",
+      "choices": [
+        "God the Father",
+        "The king",
+        "Moses"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus taught that children have angels before God.",
+      "refs": [
+        "CCC 336",
+        "Matthew 18:10"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "puzzle": {

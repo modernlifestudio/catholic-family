@@ -6,14 +6,20 @@
   "quiz_type": "multiple_choice",
   "questions": [
     {
-      "prompt": "The first book of the Bible is",
+      "prompt": "Who is the Bible about?",
       "choices": [
-        "Matthew",
-        "Genesis",
-        "Psalms"
+        "God and his people",
+        "Space aliens",
+        "Dinosaurs"
       ],
-      "answer_index": 1,
-      "type": "multiple_choice"
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Bible tells the story of God’s love.",
+      "refs": [
+        "2 Timothy 3:16"
+      ],
+      "difficulty": 1,
+      "wave4": true
     }
   ],
   "scripture_refs": [],

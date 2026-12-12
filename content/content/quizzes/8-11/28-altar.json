@@ -15,6 +15,22 @@
       ],
       "answer_index": 0,
       "type": "multiple_choice"
+    },
+    {
+      "prompt": "What does the red sanctuary lamp near the tabernacle tell us?",
+      "choices": [
+        "Jesus is present in the Blessed Sacrament",
+        "The church is closed",
+        "Mass is over"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The lamp burns to honour Jesus’ presence.",
+      "refs": [
+        "CCC 1379"
+      ],
+      "difficulty": 2,
+      "wave4": true
     }
   ],
   "scripture_refs": [],
