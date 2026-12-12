@@ -4,15 +4,19 @@ saint_id: columban
 age_group: "2-4"
 title: "Saint Columban"
 feast_date: "11-23"
-one_liner: "Saint Columban"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Columban travelled far to tell people about Jesus."
+scripture_refs: ["Gen 12:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Columban
+**Feast:** 23 November
 
-Saint Columban loved God.
+Columban travelled far to tell people about Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Go on a family prayer walk.
+
+**Pray:** Dear Jesus, help me love You like Columban. Amen.

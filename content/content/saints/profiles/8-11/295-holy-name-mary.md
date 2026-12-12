@@ -4,20 +4,20 @@ saint_id: holy-name-mary
 age_group: "8-11"
 title: "Most Holy Name of Mary"
 feast_date: "09-12"
-one_liner: "Most Holy Name of Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Luke tells us \"the virgin's name was Mary.\" This feast spread through the whole Church after the relief of Vienna in 1683, when Christian forces defeated an Ottoman army after praying to Mary."
+scripture_refs: ["Lk 1:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Most Holy Name of Mary
+**Feast:** 12 September  
+**Lived:** —
 
-**Feast:** 09-12  
-**Role:** Optional Memorial
+Luke tells us "the virgin's name was Mary." This feast spread through the whole Church after the relief of Vienna in 1683, when Christian forces defeated an Ottoman army after praying to Mary. Devotion to Mary's name parallels devotion to the Holy Name of Jesus.
 
-The Church honors Most Holy Name of Mary. Traditional patronage: Mary.
+**Try this:** Read Luke 1:26-38 and listen for Mary's name.
 
-**Try:** Learn one fact; imitate one virtue.
-
-**Pray:** Most Holy Name of Mary, pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

@@ -4,19 +4,21 @@ saint_id: columban
 age_group: "5-7"
 title: "Saint Columban"
 feast_date: "11-23"
-one_liner: "Saint Columban"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Columban was an Irish monk who travelled to France and Italy to share Jesus."
+scripture_refs: ["Gen 12:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Columban
+**Feast:** 23 November  
+**Lived:** c. 543–615  
+**Place:** Ireland, France and Italy
 
-**Feast:** 11-23
+Columban was an Irish monk who travelled to France and Italy to share Jesus.
 
-Saint Columban is a friend of Jesus in heaven.
-
-**Patron ideas:** —
+**Try this:** Find Ireland and Italy on a map.
 
 **Pray:** Saint Columban, pray for us.

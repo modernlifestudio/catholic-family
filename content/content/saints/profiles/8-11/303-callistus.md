@@ -4,20 +4,21 @@ saint_id: callistus
 age_group: "8-11"
 title: "Saint Callistus I"
 feast_date: "10-14"
-one_liner: "Saint Callistus I"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Callistus was a slave who got into trouble with money and was sent to the mines."
+scripture_refs: ["Lk 15:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Callistus I
+**Feast:** 14 October  
+**Lived:** died c. 222  
+**Place:** Rome
 
-**Feast:** 10-14  
-**Role:** Pope and Martyr
+Callistus was a slave who got into trouble with money and was sent to the mines. Later he was put in charge of a Christian cemetery on the Appian Way, now called the Catacomb of Callistus, and then became Pope. Hippolytus criticised him for being too merciful to sinners.
 
-The Church honors Saint Callistus I. Traditional patronage: —.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Look up the Catacombs of Callistus.
 
 **Pray:** Saint Callistus I, pray for us.

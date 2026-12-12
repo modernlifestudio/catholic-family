@@ -4,15 +4,19 @@ saint_id: francis-xavier-seelos
 age_group: "2-4"
 title: "Blessed Francis Xavier Seelos"
 feast_date: "10-05"
-one_liner: "Blessed Francis Xavier Seelos"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Francis was a priest who was very kind to everyone."
+scripture_refs: ["Lk 15:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Blessed Francis Xavier Seelos
+**Feast:** 5 October
 
-Blessed Francis Xavier Seelos loved God.
+Francis was a priest who was very kind to everyone.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Be kind to someone who feels bad.
+
+**Pray:** Dear Jesus, help me love You like Francis Xavier Seelos. Amen.

@@ -17,7 +17,7 @@ rewritten_in: build17
 **Lived:** c. 909–988  
 **Place:** Glastonbury and Canterbury, England
 
-Dunstan's reforms shaped English monastic life. The coronation rite he helped write was used at the coronation of King Charles III.
+Dunstan's reforms shaped English monastic life. Elements of the coronation rite he shaped still echo in English coronations today.
 
 **Try this:** Read James 4:7-10 and pray for the monarchy.
 

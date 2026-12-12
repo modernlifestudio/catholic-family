@@ -4,20 +4,21 @@ saint_id: damasus
 age_group: "15-18"
 title: "Saint Damasus I"
 feast_date: "12-11"
-one_liner: "Saint Damasus I"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Damasus helped make Latin the language of the Roman liturgy."
+scripture_refs: ["Ps 145:4"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Damasus I
+**Feast:** 11 December  
+**Lived:** c. 305–384  
+**Place:** Rome
 
-**Feast:** 12-11  
-**Role:** Pope
+Damasus helped make Latin the language of the Roman liturgy.
 
-Saint Damasus I. Patronage: archaeologists.
+**Try this:** Read Psalm 145:4 and journal on handing on faith.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Damasus I, pray for us.

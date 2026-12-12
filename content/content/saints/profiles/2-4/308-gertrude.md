@@ -4,15 +4,19 @@ saint_id: gertrude
 age_group: "2-4"
 title: "Saint Gertrude"
 feast_date: "11-16"
-one_liner: "Saint Gertrude"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gertrude loved Jesus' heart."
+scripture_refs: ["Mt 11:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Gertrude
+**Feast:** 16 November
 
-Saint Gertrude loved God.
+Gertrude loved Jesus' heart.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Put your hand on your heart and pray.
+
+**Pray:** Dear Jesus, help me love You like Gertrude. Amen.

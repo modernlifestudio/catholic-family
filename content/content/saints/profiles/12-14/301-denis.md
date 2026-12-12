@@ -4,20 +4,21 @@ saint_id: denis
 age_group: "12-14"
 title: "Saint Denis and Companions"
 feast_date: "10-09"
-one_liner: "Saint Denis and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The legend is a picture of how faith keeps going even after defeat."
+scripture_refs: ["Mt 10:28"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Denis and Companions
+**Feast:** 9 October  
+**Lived:** died c. 258  
+**Place:** Paris, France
 
-**Feast:** 10-09  
-**Role:** Martyrs
+The legend is a picture of how faith keeps going even after defeat.
 
-Profile from General Roman / US calendar tradition. Patronage: France.
+**Try this:** Discuss what the legend of Denis teaches.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Denis and Companions, pray for us.

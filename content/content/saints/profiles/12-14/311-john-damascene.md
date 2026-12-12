@@ -4,20 +4,21 @@ saint_id: john-damascene
 age_group: "12-14"
 title: "Saint John Damascene"
 feast_date: "12-04"
-one_liner: "Saint John Damascene"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John wrote: I do not worship matter; I worship the Creator of matter who became matter for my sake."
+scripture_refs: ["Col 1:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Damascene
+**Feast:** 4 December  
+**Lived:** c. 675–749  
+**Place:** Damascus and Jerusalem
 
-**Feast:** 12-04  
-**Role:** Priest and Doctor
+John wrote: I do not worship matter; I worship the Creator of matter who became matter for my sake.
 
-Profile from General Roman / US calendar tradition. Patronage: icon makers.
+**Try this:** Discuss why images help us pray.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint John Damascene, pray for us.

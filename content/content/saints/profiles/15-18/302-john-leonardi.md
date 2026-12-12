@@ -4,20 +4,21 @@ saint_id: john-leonardi
 age_group: "15-18"
 title: "Saint John Leonardi"
 feast_date: "10-09"
-one_liner: "Saint John Leonardi"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John is patron of pharmacists."
+scripture_refs: ["Mk 16:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Leonardi
+**Feast:** 9 October  
+**Lived:** 1541–1609  
+**Place:** Lucca, Italy
 
-**Feast:** 10-09  
-**Role:** Priest
+John is patron of pharmacists. His support for training missionaries helped shape the Congregation for the Propagation of the Faith, the Church's great missionary office.
 
-Saint John Leonardi. Patronage: pharmacists.
+**Try this:** Read Mark 16:15 and pray for missionaries and pharmacists.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint John Leonardi, pray for us.

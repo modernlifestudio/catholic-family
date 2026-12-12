@@ -4,20 +4,20 @@ saint_id: holy-name-mary
 age_group: "12-14"
 title: "Most Holy Name of Mary"
 feast_date: "09-12"
-one_liner: "Most Holy Name of Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Saint Bernard wrote: in danger, in doubt, think of Mary, call upon Mary."
+scripture_refs: ["Lk 1:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Most Holy Name of Mary
+**Feast:** 12 September  
+**Lived:** —
 
-**Feast:** 09-12  
-**Role:** Optional Memorial
+Saint Bernard wrote: in danger, in doubt, think of Mary, call upon Mary. Her name reminds us of her care.
 
-Profile from General Roman / US calendar tradition. Patronage: Mary.
+**Try this:** Discuss times you could call on Mary's help.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

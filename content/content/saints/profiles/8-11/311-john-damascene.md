@@ -4,20 +4,21 @@ saint_id: john-damascene
 age_group: "8-11"
 title: "Saint John Damascene"
 feast_date: "12-04"
-one_liner: "Saint John Damascene"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John worked for the Muslim caliph in Damascus, then became a monk near Jerusalem."
+scripture_refs: ["Col 1:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Damascene
+**Feast:** 4 December  
+**Lived:** c. 675–749  
+**Place:** Damascus and Jerusalem
 
-**Feast:** 12-04  
-**Role:** Priest and Doctor
+John worked for the Muslim caliph in Damascus, then became a monk near Jerusalem. When the Byzantine emperor banned icons, John wrote that because God became man in Jesus, it is right to make images of Him. The Second Council of Nicaea in 787 agreed.
 
-The Church honors Saint John Damascene. Traditional patronage: icon makers.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read Colossians 1:15 together.
 
 **Pray:** Saint John Damascene, pray for us.

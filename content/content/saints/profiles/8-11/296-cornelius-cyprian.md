@@ -4,20 +4,21 @@ saint_id: cornelius-cyprian
 age_group: "8-11"
 title: "Saints Cornelius and Cyprian"
 feast_date: "09-16"
-one_liner: "Saints Cornelius and Cyprian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Cornelius was Pope during a time of persecution and division."
+scripture_refs: ["Jn 17:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Cornelius and Cyprian
+**Feast:** 16 September  
+**Lived:** died 253 and 258  
+**Place:** Rome and Carthage
 
-**Feast:** 09-16  
-**Role:** Martyrs
+Cornelius was Pope during a time of persecution and division. Some said Christians who had given in under torture could never be forgiven. Cornelius said they could return after penance. Cyprian, Bishop of Carthage, supported him. Both died as martyrs. Their names are in the Roman Canon.
 
-The Church honors Saints Cornelius and Cyprian. Traditional patronage: unity.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Listen for their names in the First Eucharistic Prayer.
 
 **Pray:** Saints Cornelius and Cyprian, pray for us.

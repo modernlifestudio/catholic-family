@@ -4,20 +4,21 @@ saint_id: januarius
 age_group: "15-18"
 title: "Saint Januarius"
 feast_date: "09-19"
-one_liner: "Saint Januarius"
+one_liner: "Januarius is patron of Naples, and many pray to him for protection from Vesuvius."
 scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Januarius
+**Feast:** 19 September  
+**Lived:** died c. 305  
+**Place:** Naples, Italy
 
-**Feast:** 09-19  
-**Role:** Bishop and Martyr
+Januarius is patron of Naples, and many pray to him for protection from Vesuvius.
 
-Saint Januarius. Patronage: Naples.
+**Try this:** Read Hebrews 12:1-2 and journal on the witnesses who inspire you.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Januarius, pray for us.

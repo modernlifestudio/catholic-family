@@ -4,20 +4,21 @@ saint_id: our-lady-loreto
 age_group: "15-18"
 title: "Our Lady of Loreto"
 feast_date: "12-10"
-one_liner: "Our Lady of Loreto"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Our Lady of Loreto is patron of pilots and air travellers."
+scripture_refs: ["Lk 1:38"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Our Lady of Loreto
+**Feast:** 10 December  
+**Lived:** —  
+**Place:** Loreto, Italy
 
-**Feast:** 12-10  
-**Role:** Optional Memorial
+Our Lady of Loreto is patron of pilots and air travellers. The Litany of Loreto is approved for public prayer, and Pope Francis added three new invocations in 2020.
 
-Our Lady of Loreto. Patronage: aviators.
+**Try this:** Read Luke 1:26-38 and pray the Litany of Loreto.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Our Lady of Loreto, pray for us.

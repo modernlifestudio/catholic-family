@@ -4,20 +4,21 @@ saint_id: john-eudes
 age_group: "12-14"
 title: "Saint John Eudes"
 feast_date: "08-19"
-one_liner: "Saint John Eudes"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John was the first to write a liturgical feast in honour of the Hearts of Jesus and Mary, before Margaret Mary's visions."
+scripture_refs: ["Mt 11:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Eudes
+**Feast:** 19 August  
+**Lived:** 1601–1680  
+**Place:** Normandy, France
 
-**Feast:** 08-19  
-**Role:** Priest
+John was the first to write a liturgical feast in honour of the Hearts of Jesus and Mary, before Margaret Mary's visions. Love, not rules alone, was at the centre of his faith.
 
-Profile from General Roman / US calendar tradition. Patronage: Sacred Heart devotion.
+**Try this:** Discuss what the Sacred Heart and Immaculate Heart mean to you.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint John Eudes, pray for us.

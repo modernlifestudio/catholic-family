@@ -4,15 +4,19 @@ saint_id: joseph-calasanz
 age_group: "2-4"
 title: "Saint Joseph Calasanz"
 feast_date: "08-25"
-one_liner: "Saint Joseph Calasanz"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Joseph started free schools for poor children."
+scripture_refs: ["Mk 10:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph Calasanz
+**Feast:** 25 August
 
-Saint Joseph Calasanz loved God.
+Joseph started free schools for poor children.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Thank God for your school.
+
+**Pray:** Dear Jesus, help me love You like Joseph Calasanz. Amen.

@@ -4,20 +4,21 @@ saint_id: clement-i
 age_group: "15-18"
 title: "Saint Clement I"
 feast_date: "11-23"
-one_liner: "Saint Clement I"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Clement is named in the Roman Canon."
+scripture_refs: ["1 Pet 5:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Clement I
+**Feast:** 23 November  
+**Lived:** died c. 99  
+**Place:** Rome
 
-**Feast:** 11-23  
-**Role:** Pope and Martyr
+Clement is named in the Roman Canon. His letter to Corinth is evidence that the Bishop of Rome cared for other churches from the earliest times.
 
-Saint Clement I. Patronage: marble workers.
+**Try this:** Read 1 Peter 5:1-4 and pray for Church leaders.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Clement I, pray for us.

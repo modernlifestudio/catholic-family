@@ -4,20 +4,21 @@ saint_id: clement-i
 age_group: "12-14"
 title: "Saint Clement I"
 feast_date: "11-23"
-one_liner: "Saint Clement I"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Clement's letter shows the early Bishop of Rome helping another church settle a quarrel."
+scripture_refs: ["1 Pet 5:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Clement I
+**Feast:** 23 November  
+**Lived:** died c. 99  
+**Place:** Rome
 
-**Feast:** 11-23  
-**Role:** Pope and Martyr
+Clement's letter shows the early Bishop of Rome helping another church settle a quarrel.
 
-Profile from General Roman / US calendar tradition. Patronage: marble workers.
+**Try this:** Discuss why unity matters in the Church.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Clement I, pray for us.

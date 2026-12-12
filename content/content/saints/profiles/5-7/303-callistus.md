@@ -4,19 +4,21 @@ saint_id: callistus
 age_group: "5-7"
 title: "Saint Callistus I"
 feast_date: "10-14"
-one_liner: "Saint Callistus I"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Callistus was once a slave."
+scripture_refs: ["Lk 15:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Callistus I
+**Feast:** 14 October  
+**Lived:** died c. 222  
+**Place:** Rome
 
-**Feast:** 10-14
+Callistus was once a slave. He became Pope and taught that God forgives people who are sorry.
 
-Saint Callistus I is a friend of Jesus in heaven.
-
-**Patron ideas:** —
+**Try this:** Say sorry to God.
 
 **Pray:** Saint Callistus I, pray for us.

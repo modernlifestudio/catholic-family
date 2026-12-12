@@ -4,20 +4,21 @@ saint_id: john-capistrano
 age_group: "15-18"
 title: "Saint John of Capistrano"
 feast_date: "10-23"
-one_liner: "Saint John of Capistrano"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John is patron of military chaplains."
+scripture_refs: ["Eph 6:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John of Capistrano
+**Feast:** 23 October  
+**Lived:** 1386–1456  
+**Place:** Italy and Hungary
 
-**Feast:** 10-23  
-**Role:** Priest
+John is patron of military chaplains. The mission of San Juan Capistrano in California is named after him.
 
-Saint John of Capistrano. Patronage: jurists.
+**Try this:** Read Ephesians 6:10-18 and pray for military chaplains.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint John of Capistrano, pray for us.

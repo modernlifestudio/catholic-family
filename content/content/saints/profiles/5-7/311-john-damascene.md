@@ -4,19 +4,21 @@ saint_id: john-damascene
 age_group: "5-7"
 title: "Saint John Damascene"
 feast_date: "12-04"
-one_liner: "Saint John Damascene"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John lived in Damascus and wrote that holy pictures, called icons, help us love Jesus."
+scripture_refs: ["Col 1:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Damascene
+**Feast:** 4 December  
+**Lived:** c. 675–749  
+**Place:** Damascus and Jerusalem
 
-**Feast:** 12-04
+John lived in Damascus and wrote that holy pictures, called icons, help us love Jesus.
 
-Saint John Damascene is a friend of Jesus in heaven.
-
-**Patron ideas:** icon makers
+**Try this:** Look at a picture of Jesus.
 
 **Pray:** Saint John Damascene, pray for us.

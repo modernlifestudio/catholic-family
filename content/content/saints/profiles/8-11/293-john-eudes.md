@@ -4,20 +4,21 @@ saint_id: john-eudes
 age_group: "8-11"
 title: "Saint John Eudes"
 feast_date: "08-19"
-one_liner: "Saint John Eudes"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John Eudes was a French priest who cared for plague victims, living in a large barrel in a field so he would not infect others."
+scripture_refs: ["Mt 11:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Eudes
+**Feast:** 19 August  
+**Lived:** 1601–1680  
+**Place:** Normandy, France
 
-**Feast:** 08-19  
-**Role:** Priest
+John Eudes was a French priest who cared for plague victims, living in a large barrel in a field so he would not infect others. He preached hundreds of parish missions, founded the Congregation of Jesus and Mary to train priests, and the Sisters of Our Lady of Charity to help women in difficulty.
 
-The Church honors Saint John Eudes. Traditional patronage: Sacred Heart devotion.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read Matthew 11:28-30 together.
 
 **Pray:** Saint John Eudes, pray for us.

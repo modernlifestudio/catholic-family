@@ -4,20 +4,21 @@ saint_id: john-capistrano
 age_group: "8-11"
 title: "Saint John of Capistrano"
 feast_date: "10-23"
-one_liner: "Saint John of Capistrano"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John was a lawyer and governor of Perugia."
+scripture_refs: ["Eph 6:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John of Capistrano
+**Feast:** 23 October  
+**Lived:** 1386–1456  
+**Place:** Italy and Hungary
 
-**Feast:** 10-23  
-**Role:** Priest
+John was a lawyer and governor of Perugia. Imprisoned during a war, he had a conversion and became a Franciscan. He preached across Europe, and at the age of 70 he rallied troops at the siege of Belgrade in 1456, which saved Hungary. He died of plague soon after.
 
-The Church honors Saint John of Capistrano. Traditional patronage: jurists.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Perugia and Belgrade on a map.
 
 **Pray:** Saint John of Capistrano, pray for us.

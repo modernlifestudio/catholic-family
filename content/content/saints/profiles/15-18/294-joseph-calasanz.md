@@ -4,20 +4,21 @@ saint_id: joseph-calasanz
 age_group: "15-18"
 title: "Saint Joseph Calasanz"
 feast_date: "08-25"
-one_liner: "Saint Joseph Calasanz"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Patron of Christian schools, Joseph believed education of the poor was the reform of society."
+scripture_refs: ["Mk 10:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph Calasanz
+**Feast:** 25 August  
+**Lived:** 1557–1648  
+**Place:** Aragon and Rome
 
-**Feast:** 08-25  
-**Role:** Priest
+Patron of Christian schools, Joseph believed education of the poor was the reform of society.
 
-Saint Joseph Calasanz. Patronage: Catholic schools.
+**Try this:** Read Mark 10:13-16 and pray for children who cannot go to school.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Joseph Calasanz, pray for us.

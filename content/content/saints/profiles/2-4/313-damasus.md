@@ -4,15 +4,19 @@ saint_id: damasus
 age_group: "2-4"
 title: "Saint Damasus I"
 feast_date: "12-11"
-one_liner: "Saint Damasus I"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Damasus was a Pope who honoured the martyrs."
+scripture_refs: ["Ps 145:4"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Damasus I
+**Feast:** 11 December
 
-Saint Damasus I loved God.
+Damasus was a Pope who honoured the martyrs.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say a prayer for brave Christians.
+
+**Pray:** Dear Jesus, help me love You like Damasus I. Amen.

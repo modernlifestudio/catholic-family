@@ -70,7 +70,7 @@ test('all new and rewritten Build 17 saint profiles meet the length bar and cont
       profiles++;
     });
   }
-  // 123 new Build 17 saints plus 60 older saints rewritten so far (5 profiles each).
+  // 123 new Build 17 saints plus all 276 older saints rewritten (5 profiles each).
   assert.ok(profiles >= 915, 'expected at least 915 checked profiles, got ' + profiles);
 });
 
@@ -93,10 +93,10 @@ test('260 age-tailored family actions resolve for every week and age band and ch
   assert.equal(buildDayPlan(date, '5-7', source).action, buildDayPlan(date, '15-18', source).action, 'shared family action stays the same');
 });
 
-test('older filler saint profiles only ever go down (ratchet: 22 left after the seventh rewrite pass)', () => {
+test('older filler saint profiles only ever go down (ratchet: 0 left: every older saint rewritten)', () => {
   const filler = /Profile from General Roman|Verify feast observance|consult a reliable Catholic source|is a friend of Jesus in heaven|Learn one fact; imitate one virtue|Go deeper:|Saint\(s\), pray for us|Status note/;
   const left = saints.filter((s) => AGES.some((a) => filler.test(s.profiles[a]?.body ?? '') || (s.profiles[a]?.body ?? '').length < 120));
-  assert.ok(left.length <= 22, 'filler saints went up to ' + left.length);
+  assert.ok(left.length <= 0, 'filler saints went up to ' + left.length);
 });
 
 // Build 17: cycle-tag wiring in the content build (scripts/lib/cycle-tag.mjs, used by build-catalog for prompts, Bible stories, virtue lessons, discussions, printables and quizzes).

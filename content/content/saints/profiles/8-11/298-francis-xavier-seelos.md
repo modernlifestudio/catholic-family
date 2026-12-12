@@ -4,20 +4,21 @@ saint_id: francis-xavier-seelos
 age_group: "8-11"
 title: "Blessed Francis Xavier Seelos"
 feast_date: "10-05"
-one_liner: "Blessed Francis Xavier Seelos"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Francis Xavier Seelos was a Bavarian Redemptorist who sailed to America to serve German immigrants."
+scripture_refs: ["Lk 15:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Blessed Francis Xavier Seelos
+**Feast:** 5 October  
+**Lived:** 1819–1867  
+**Place:** Bavaria and the USA
 
-**Feast:** 10-05  
-**Role:** Priest (US)
+Francis Xavier Seelos was a Bavarian Redemptorist who sailed to America to serve German immigrants. He worked with Saint John Neumann in Pittsburgh and was known as a kind confessor, with long queues outside his confessional. He died in New Orleans after caring for yellow fever victims.
 
-The Church honors Blessed Francis Xavier Seelos. Traditional patronage: missionaries.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Bavaria and New Orleans on a map.
 
 **Pray:** Blessed Francis Xavier Seelos, pray for us.

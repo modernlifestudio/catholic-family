@@ -4,20 +4,21 @@ saint_id: marie-rose-durocher
 age_group: "15-18"
 title: "Blessed Marie Rose Durocher"
 feast_date: "10-06"
-one_liner: "Blessed Marie Rose Durocher"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Beatified in 1982, Marie Rose's congregation spread to the USA and Africa."
+scripture_refs: ["Mt 19:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Blessed Marie Rose Durocher
+**Feast:** 6 October  
+**Lived:** 1811–1849  
+**Place:** Quebec, Canada
 
-**Feast:** 10-06  
-**Role:** Virgin (US)
+Beatified in 1982, Marie Rose's congregation spread to the USA and Africa.
 
-Blessed Marie Rose Durocher. Patronage: Canada.
+**Try this:** Read Matthew 19:13-15 and pray for teachers.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Blessed Marie Rose Durocher, pray for us.

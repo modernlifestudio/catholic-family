@@ -4,20 +4,21 @@ saint_id: francis-xavier-seelos
 age_group: "12-14"
 title: "Blessed Francis Xavier Seelos"
 feast_date: "10-05"
-one_liner: "Blessed Francis Xavier Seelos"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Seelos was known for his smile and gentleness."
+scripture_refs: ["Lk 15:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Blessed Francis Xavier Seelos
+**Feast:** 5 October  
+**Lived:** 1819–1867  
+**Place:** Bavaria and the USA
 
-**Feast:** 10-05  
-**Role:** Priest (US)
+Seelos was known for his smile and gentleness. People felt they could come back to God when they met him.
 
-Profile from General Roman / US calendar tradition. Patronage: missionaries.
+**Try this:** Discuss how kindness can help people return to faith.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Blessed Francis Xavier Seelos, pray for us.

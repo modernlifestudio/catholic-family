@@ -4,15 +4,19 @@ saint_id: paul-of-cross
 age_group: "2-4"
 title: "Saint Paul of the Cross"
 feast_date: "10-20"
-one_liner: "Saint Paul of the Cross"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Paul loved Jesus on the Cross."
+scripture_refs: ["Gal 6:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Paul of the Cross
+**Feast:** 20 October
 
-Saint Paul of the Cross loved God.
+Paul loved Jesus on the Cross.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Look at a crucifix and say thank you, Jesus.
+
+**Pray:** Dear Jesus, help me love You like Paul of the Cross. Amen.
