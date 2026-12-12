@@ -16,7 +16,7 @@ review_status: approved_draft
 **Lived:** c. 1000–1073  
 **Place:** Silos, Spain
 
-Dominic rebuilt Silos Abbey and freed captives. St Dominic Guzmán's mother prayed at his shrine.
+Dominic rebuilt Silos Abbey and freed captives. St Dominic Guzmán's mother prayed at his shrine before he was born.
 
 **Try this:** Pray for expectant mothers.
 

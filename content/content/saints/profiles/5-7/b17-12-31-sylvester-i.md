@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Sylvester was Pope when Christians could worship freely.
 
-**Try this:** Pray thanks.
+**Try this:** Pray thanks for the year.
 
 **Pray:** Saint Sylvester I, pray for us.

@@ -4,7 +4,7 @@ saint_id: mary-di-rosa
 age_group: "15-18"
 title: "Saint Mary Di Rosa"
 feast_date: "12-15"
-one_liner: "Canonised 1954."
+one_liner: "Canonised in 1954, Mary Di Rosa (Paola Di Rosa) founded the Handmaids of Charity in 1840."
 scripture_refs: ["Mt 25:36"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1813–1855  
 **Place:** Brescia, Italy
 
-Canonised 1954.
+Canonised in 1954, Mary Di Rosa (Paola Di Rosa) founded the Handmaids of Charity in 1840. Her work during the cholera outbreak of 1836 anticipated modern nursing.
 
-**Try this:** Reflect on care.
+**Try this:** Reflect on care for the sick (CCC 1503).
 
 **Pray:** Saint Mary Di Rosa, pray for us.

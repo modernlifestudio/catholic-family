@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Rupert was a bishop who built a church in Salzburg and helped people mine salt.
 
-**Try this:** Talk about being "salt of the earth".
+**Try this:** Talk about what it means to be "salt of the earth".
 
 **Pray:** Saint Rupert of Salzburg, pray for us.

@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** —  
 **Place:** Genazzano, Italy
 
-Mary's counsel always points to Jesus.
+Mary's counsel always points to Jesus. Asking for advice from wise people and from God is a sign of maturity, not weakness.
 
-**Try this:** Discuss making choices.
+**Try this:** Discuss a decision you are facing and who could advise you.
 
 **Pray:** Our Lady of Good Counsel, pray for us.

@@ -36,6 +36,8 @@ export type PlanSource = {
   yearLabel?: string;
   weekdayNote?: string;
   allYears?: { cycle: string; start: string; end: string; label?: string }[];
+  /** Build 17: age-tailored family action for each virtue week (1-52) and age band. */
+  ageActions?: { week: number; actions: Record<string, string> }[];
 };
 
 export type DayPlan = {
@@ -58,6 +60,8 @@ export type DayPlan = {
   sunday: SundayCelebration | null;
   mass: MassCompanion | null;
   action: string | null;
+  /** The active child's age-tailored action for this week's virtue, shown alongside the shared family plan. */
+  ageAction: string | null;
   upcoming: { date: string; title: string } | null;
 };
 
@@ -93,6 +97,16 @@ export function quizOrderForWeek(week: number, cycle: string): number {
   if (cycle === 'C') return week + 52;
   if (cycle === 'A') return ((week + 25) % 52) + 1;
   return week;
+}
+
+export function ageActionFor(
+  ageActions: PlanSource['ageActions'],
+  week: number | null,
+  age: AgeBand,
+): string | null {
+  if (!ageActions || !week) return null;
+  const normalised = ((week - 1) % 52) + 1;
+  return ageActions.find((item) => item.week === normalised)?.actions[age] ?? null;
 }
 
 export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): DayPlan {
@@ -170,6 +184,7 @@ export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): Da
     sunday,
     mass,
     action: daily?.action ?? null,
+    ageAction: inLibrary ? ageActionFor(source.ageActions, weekNumber, age) : null,
     upcoming,
   };
 }

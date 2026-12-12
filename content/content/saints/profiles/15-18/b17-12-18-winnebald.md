@@ -4,7 +4,7 @@ saint_id: winnebald
 age_group: "15-18"
 title: "Saint Winnebald"
 feast_date: "12-18"
-one_liner: "Son of Richard."
+one_liner: "The Martyrology lists him on 18 December."
 scripture_refs: ["Heb 11:13"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** d. 761  
 **Place:** Heidenheim, Germany
 
-Son of Richard.
+The Martyrology lists him on 18 December. His Life was written by the nun Hugeburc.
 
-**Try this:** Reflect.
+**Try this:** Reflect on family and mission.
 
 **Pray:** Saint Winnebald, pray for us.

@@ -4,7 +4,7 @@ saint_id: paschal-baylon
 age_group: "12-14"
 title: "Saint Paschal Baylon"
 feast_date: "05-17"
-one_liner: "He is patron of Eucharistic congresses."
+one_liner: "Paschal never became a priest or a scholar, yet he is patron of Eucharistic congresses."
 scripture_refs: ["Jn 6:35"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1540–1592  
 **Place:** Spain
 
-He is patron of Eucharistic congresses.
+Paschal never became a priest or a scholar, yet he is patron of Eucharistic congresses. Adoration is open to everyone.
 
-**Try this:** Discuss Adoration.
+**Try this:** Discuss what you could say to Jesus in a few minutes of adoration.
 
 **Pray:** Saint Paschal Baylon, pray for us.

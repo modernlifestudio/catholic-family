@@ -14,8 +14,8 @@ review_status: approved_draft
 # Saint Sylvester I
 **Feast:** 31 December
 
-Sylvester was a pope.
+Sylvester was a pope. On his day we say thank you for the year.
 
-**Try this:** Thank God for this year.
+**Try this:** Thank God for one happy thing this year.
 
 **Pray:** Dear Jesus, help me love You like Sylvester I. Amen.

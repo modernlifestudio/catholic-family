@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Pachomius started the first monasteries where monks lived together.
 
-**Try this:** Do a job together.
+**Try this:** Do a job together as a family.
 
 **Pray:** Saint Pachomius, pray for us.

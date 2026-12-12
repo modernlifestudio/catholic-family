@@ -9,6 +9,7 @@ import { buildDayPlan } from '../logic/plan';
 import { packKind } from '../logic/sheets';
 import { extractQuestions } from '../logic/text';
 import { useFamily } from '../state/FamilyContext';
+import { AGE_LABELS } from '../logic/age';
 
 export default function PlanScreen() {
   const params = useLocalSearchParams<{ date?: string }>();
@@ -67,6 +68,12 @@ export default function PlanScreen() {
           <AppText variant="heading">{plan.virtue.title}</AppText>
           <AppText>{plan.virtue.definition}</AppText>
           {plan.action ? <AppText variant="small">{plan.action}</AppText> : null}
+          {plan.ageAction ? (
+            <View style={{ marginTop: 8 }}>
+              <AppText variant="label">For {AGE_LABELS[ageBand]}</AppText>
+              <AppText>{plan.ageAction}</AppText>
+            </View>
+          ) : null}
           <Row>
             <Button label="Open virtue" tone="secondary" onPress={() => router.push({ pathname: '/virtue/[id]', params: { id: plan.virtueLesson?.id || plan.virtue!.id } })} />
             <Button label={done.includes('virtue') ? 'Virtue marked' : 'Mark virtue'} onPress={() => toggle('virtue')} />

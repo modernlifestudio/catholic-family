@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 9th century BC  
 **Place:** Israel
 
-The Roman Martyrology commemorates Elisha on 14 June.
+The Roman Martyrology commemorates Elisha on 14 June. Jesus cites the healing of Naaman (Lk 4:27).
 
-**Try this:** Reflect on prophecy.
+**Try this:** Reflect on how Elisha prefigures Christ.
 
 **Pray:** Saint Elisha the Prophet, pray for us.

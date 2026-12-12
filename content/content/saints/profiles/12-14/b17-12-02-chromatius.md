@@ -4,7 +4,7 @@ saint_id: chromatius
 age_group: "12-14"
 title: "Saint Chromatius of Aquileia"
 feast_date: "12-02"
-one_liner: "Friendship among saints."
+one_liner: "Chromatius was a loyal friend to saints when they were in trouble."
 scripture_refs: ["Mt 5:14"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** d. 407  
 **Place:** Aquileia, Italy
 
-Friendship among saints.
+Chromatius was a loyal friend to saints when they were in trouble. Loyalty means standing by people when it is not popular.
 
-**Try this:** Discuss loyalty.
+**Try this:** Discuss what makes a loyal friend.
 
 **Pray:** Saint Chromatius of Aquileia, pray for us.

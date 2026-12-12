@@ -4,7 +4,7 @@ saint_id: rose-viterbo
 age_group: "15-18"
 title: "Saint Rose of Viterbo"
 feast_date: "09-04"
-one_liner: "Rose's incorrupt body is kept in Viterbo, carried each year in the Macchina di Santa Rosa procession on 3 September."
+one_liner: "Rose's incorrupt body is kept in Viterbo, and each September the town carries a towering illuminated \"Macchina di Santa Rosa\" through the streets."
 scripture_refs: ["1 Tim 4:12"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1233–1251  
 **Place:** Viterbo, Italy
 
-Rose's incorrupt body is kept in Viterbo, carried each year in the Macchina di Santa Rosa procession on 3 September.
+Rose's incorrupt body is kept in Viterbo, and each September the town carries a towering illuminated "Macchina di Santa Rosa" through the streets. A teenage laywoman reshaped her town's faith.
 
-**Try this:** Reflect on 1 Tim 4:12.
+**Try this:** Reflect on 1 Tim 4:12 and how you could lead by example now.
 
 **Pray:** Saint Rose of Viterbo, pray for us.

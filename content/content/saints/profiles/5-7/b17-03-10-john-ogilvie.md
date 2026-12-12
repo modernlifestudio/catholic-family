@@ -18,6 +18,6 @@ review_status: approved_draft
 
 John came home to Scotland secretly to say Mass for Catholics when it was against the law.
 
-**Try this:** Thank God that we can go to Mass.
+**Try this:** Thank God that we can go to Mass freely.
 
 **Pray:** Saint John Ogilvie, pray for us.

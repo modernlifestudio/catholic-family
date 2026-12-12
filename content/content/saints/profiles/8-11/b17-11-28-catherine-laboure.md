@@ -4,7 +4,7 @@ saint_id: catherine-laboure
 age_group: "8-11"
 title: "Saint Catherine Labouré"
 feast_date: "11-28"
-one_liner: "Catherine received the Miraculous Medal, then worked unnoticed for 46 years caring for elderly men."
+one_liner: "Catherine was a farmer's daughter who became a Daughter of Charity in Paris."
 scripture_refs: ["Lk 1:38"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1806–1876  
 **Place:** Paris, France
 
-Catherine received the Miraculous Medal, then worked unnoticed for 46 years caring for elderly men. Many keep her feast on 28 November; the Roman Martyrology lists her on 31 December.
+Catherine was a farmer's daughter who became a Daughter of Charity in Paris. Mary appeared to her and asked for the Miraculous Medal. Catherine told only her confessor, then spent 46 years quietly caring for elderly men.
 
-**Try this:** Pray for the elderly.
+**Try this:** Do a kind job today without telling anyone.
 
 **Pray:** Saint Catherine Labouré, pray for us.

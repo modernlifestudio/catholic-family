@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Patron of Switzerland, Nicholas's counsel at Stans preserved the Swiss Confederation. Tradition says he lived on the Eucharist alone for many years.
 
-**Try this:** Journal on his prayer and detachment.
+**Try this:** Journal on his prayer and on detachment.
 
 **Pray:** Saint Nicholas of Flüe, pray for us.

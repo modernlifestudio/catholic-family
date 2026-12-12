@@ -4,7 +4,7 @@ saint_id: pachomius
 age_group: "8-11"
 title: "Saint Pachomius"
 feast_date: "05-09"
-one_liner: "Pachomius was a soldier who became Christian after Christians helped him."
+one_liner: "Pachomius was a young soldier when Christians in a town brought him food and kindness."
 scripture_refs: ["Acts 2:42"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** c. 292–348  
 **Place:** Egypt
 
-Pachomius was a soldier who became Christian after Christians helped him. He founded communal monasteries.
+Pachomius was a young soldier when Christians in a town brought him food and kindness. He was so moved that he became a Christian. Later he founded communities where monks prayed, worked and ate together.
 
-**Try this:** Thank God for kind strangers.
+**Try this:** Thank God for kind strangers and be one today.
 
 **Pray:** Saint Pachomius, pray for us.

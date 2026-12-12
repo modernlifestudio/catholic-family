@@ -4,7 +4,7 @@ saint_id: ignatius-laconi
 age_group: "5-7"
 title: "Saint Ignatius of Laconi"
 feast_date: "05-11"
-one_liner: "Ignatius collected food for the friars and was kind to all."
+one_liner: "Ignatius walked around town collecting food for the friars, and he was kind to everyone he met."
 scripture_refs: ["Mt 6:33"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1701–1781  
 **Place:** Sardinia
 
-Ignatius collected food for the friars and was kind to all.
+Ignatius walked around town collecting food for the friars, and he was kind to everyone he met.
 
-**Try this:** Be kind.
+**Try this:** Say something kind to three people today.
 
 **Pray:** Saint Ignatius of Laconi, pray for us.

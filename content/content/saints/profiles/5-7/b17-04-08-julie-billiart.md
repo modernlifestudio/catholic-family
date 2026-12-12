@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Julie could not walk for years, but she taught children about God. Then she was healed!
 
-**Try this:** Thank God for your legs.
+**Try this:** Thank God for your legs by dancing.
 
 **Pray:** Saint Julie Billiart, pray for us.

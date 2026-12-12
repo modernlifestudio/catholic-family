@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Nicholas was a farmer, soldier and judge. With his wife Dorothea's agreement he became a hermit. His advice stopped a civil war in Switzerland in 1481.
 
-**Try this:** Find Switzerland on a map.
+**Try this:** Find Switzerland on a map and pray for peace there.
 
 **Pray:** Saint Nicholas of Flüe, pray for us.

@@ -16,6 +16,6 @@ review_status: approved_draft
 
 Marie was a mummy who loved God.
 
-**Try this:** Help your mum.
+**Try this:** Help your mum or dad.
 
 **Pray:** Dear Jesus, help me love You like Marie of the Incarnation (Madame Acarie). Amen.

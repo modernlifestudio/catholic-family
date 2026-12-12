@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** d. 1154  
 **Place:** York, England
 
-William suffered injustice without bitterness.
+William suffered injustice without bitterness. He even refused to punish the people who had opposed him.
 
-**Try this:** Discuss handling unfairness.
+**Try this:** Discuss what it takes to let go of a grudge.
 
 **Pray:** Saint William of York, pray for us.

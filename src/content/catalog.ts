@@ -7,6 +7,7 @@ import quizzesJson from '../generated/quizzes.json';
 import saintsJson from '../generated/saints.json';
 import statsJson from '../generated/stats.json';
 import virtuesJson from '../generated/virtues.json';
+import familyActionsJson from '../generated/family-actions.json';
 import type {
   BibleStory,
   CalendarMeta,
@@ -61,6 +62,7 @@ export const printables = (formationJson as { printables: Printable[] }).printab
 export const guides = (formationJson as { guides: ParentGuide[] }).guides;
 export const monthlyChallenges = (formationJson as { monthly: MonthlyChallenge[] }).monthly;
 export const contentStats = statsJson as ContentStats;
+export const familyActions = (familyActionsJson as { weeks: { week: number; actions: Record<string, string> }[] }).weeks;
 
 const bibleById = new Map(bibleStories.map((story) => [story.id, story]));
 const saintById = new Map(saints.map((saint) => [saint.id, saint]));
@@ -127,6 +129,7 @@ export function planSource(cycle: CycleId): PlanSource {
       end: item.meta.end,
       label: item.meta.liturgicalYear,
     })),
+    ageActions: familyActions,
     seasons: seasons.filter((season) => !season.ageGroup && season.yearCycle === cycle && Boolean(season.startDate)),
     dailyPlans: dailyPlans.filter((plan) => plan.yearCycle === cycle),
     prompts,

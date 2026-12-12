@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1st century  
 **Place:** Corinth, Ephesus, Rome
 
-Paul calls them co-workers (Rom 16:3).
+Paul calls them co-workers (Rom 16:3). They model the domestic church and lay ministry in the early Church.
 
-**Try this:** Reflect on the domestic church.
+**Try this:** Reflect on CCC 1656-1657.
 
 **Pray:** Saints Aquila and Priscilla, pray for us.

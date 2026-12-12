@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Landry was a bishop who started a hospital in Paris.
 
-**Try this:** Pray for doctors.
+**Try this:** Pray for doctors and nurses.
 
 **Pray:** Saint Landericus (Landry) of Paris, pray for us.

@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Euphrasia went to live with nuns when she was little. She did humble jobs with a happy heart.
 
-**Try this:** Do a job cheerfully.
+**Try this:** Do a job at home cheerfully, without being asked.
 
 **Pray:** Saint Euphrasia, pray for us.

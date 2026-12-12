@@ -4,7 +4,7 @@ saint_id: rufina-secunda
 age_group: "5-7"
 title: "Saints Rufina and Secunda"
 feast_date: "07-10"
-one_liner: "They were brave sisters."
+one_liner: "Rufina and Secunda were sisters who stayed brave for Jesus together."
 scripture_refs: ["Ps 133:1"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,7 +16,7 @@ review_status: approved_draft
 **Lived:** d. c. 257  
 **Place:** Rome
 
-They were brave sisters.
+Rufina and Secunda were sisters who stayed brave for Jesus together.
 
 **Try this:** Pray for courage.
 

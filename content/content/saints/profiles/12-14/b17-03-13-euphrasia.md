@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Euphrasia gave away her inheritance and chose hidden service. Humility is strength, not weakness.
 
-**Try this:** Talk about pride and humility.
+**Try this:** Talk about the difference between pride and healthy confidence.
 
 **Pray:** Saint Euphrasia, pray for us.

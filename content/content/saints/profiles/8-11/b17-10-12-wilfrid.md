@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** c. 633–709  
 **Place:** Northumbria and Sussex
 
-Wilfrid was bishop of York and a missionary. When exiled to Sussex during a famine he taught people to fish and they listened about Jesus.
+Wilfrid was bishop of York and a missionary. When he was exiled to Sussex during a famine, he taught the hungry people to fish with nets. They were so grateful they listened to him speak about Jesus.
 
-**Try this:** Read Mk 1:17.
+**Try this:** Read Mark 1:17 and talk about being "fishers of people".
 
 **Pray:** Saint Wilfrid, pray for us.

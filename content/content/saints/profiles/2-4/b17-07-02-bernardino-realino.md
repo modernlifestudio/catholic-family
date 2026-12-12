@@ -16,6 +16,6 @@ review_status: approved_draft
 
 Bernardino was a kind priest.
 
-**Try this:** Be kind.
+**Try this:** Be kind to someone today.
 
 **Pray:** Dear Jesus, help me love You like Bernardino Realino. Amen.

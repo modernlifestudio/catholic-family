@@ -16,6 +16,6 @@ review_status: approved_draft
 
 Alphonsa smiled even when she hurt.
 
-**Try this:** Smile.
+**Try this:** Smile at someone.
 
 **Pray:** Dear Jesus, help me love You like Alphonsa. Amen.

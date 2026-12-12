@@ -16,6 +16,6 @@ review_status: approved_draft
 
 Rupert helped people know Jesus.
 
-**Try this:** Taste a tiny pinch of salt.
+**Try this:** Taste a tiny pinch of salt and thank God.
 
 **Pray:** Dear Jesus, help me love You like Rupert of Salzburg. Amen.

@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1st century  
 **Place:** Emmaus
 
-The Roman Martyrology commemorates Cleopas on 25 September. Emmaus has a Eucharistic shape: Word, then breaking of bread (CCC 1347).
+The Roman Martyrology commemorates Cleopas on 25 September. Emmaus has a Eucharistic shape: Word, then breaking of bread, then mission back to Jerusalem (CCC 1347).
 
-**Try this:** Reflect on Lk 24:13-35.
+**Try this:** Read Lk 24:13-35 slowly and journal on the moment their eyes were opened.
 
 **Pray:** Saint Cleopas, pray for us.

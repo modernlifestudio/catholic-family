@@ -4,7 +4,7 @@ saint_id: waldetrudis
 age_group: "12-14"
 title: "Saint Waldetrudis (Waudru)"
 feast_date: "04-09"
-one_liner: "Her family shows holiness is a family project."
+one_liner: "A whole family of saints shows that holiness is learnt at home, through prayer, example and love."
 scripture_refs: ["Ps 128:3"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** d. c. 688  
 **Place:** Mons, Belgium
 
-Her family shows holiness is a family project.
+A whole family of saints shows that holiness is learnt at home, through prayer, example and love. Waldetrudis's sister Aldegund is a saint too.
 
-**Try this:** Talk about holiness at home.
+**Try this:** Talk about one way our home could be more like a little church.
 
 **Pray:** Saint Waldetrudis (Waudru), pray for us.

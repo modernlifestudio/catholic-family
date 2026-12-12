@@ -18,6 +18,6 @@ review_status: approved_draft
 
 Benjamin was a deacon in Persia who would not stop preaching about Jesus.
 
-**Try this:** Pray for deacons.
+**Try this:** Pray for the deacons in our parish.
 
 **Pray:** Saint Benjamin, pray for us.

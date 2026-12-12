@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1st century  
 **Place:** Jerusalem
 
-The Roman Martyrology remembers Simeon on 8 October. His canticle is prayed at Night Prayer.
+The Roman Martyrology remembers Simeon on 8 October. His canticle (Lk 2:29-32) is prayed every night at Compline, closing the Church's day with his words of fulfilled hope.
 
-**Try this:** Pray Compline tonight.
+**Try this:** Pray Night Prayer tonight and journal on the Nunc Dimittis.
 
 **Pray:** Saint Simeon, pray for us.

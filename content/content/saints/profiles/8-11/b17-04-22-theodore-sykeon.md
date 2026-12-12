@@ -4,7 +4,7 @@ saint_id: theodore-sykeon
 age_group: "8-11"
 title: "Saint Theodore of Sykeon"
 feast_date: "04-22"
-one_liner: "Theodore began praying as a child and became a monk and bishop."
+one_liner: "Theodore began praying in a little chapel as a child and became a monk and later a bishop."
 scripture_refs: ["Ps 34:4"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** d. 613  
 **Place:** Galatia (Turkey)
 
-Theodore began praying as a child and became a monk and bishop. He was known for healing and wise advice.
+Theodore began praying in a little chapel as a child and became a monk and later a bishop. He was famous for healing the sick and giving wise advice to emperors and farmers alike.
 
-**Try this:** Visit or call someone unwell.
+**Try this:** Visit, call or send a card to someone unwell.
 
 **Pray:** Saint Theodore of Sykeon, pray for us.

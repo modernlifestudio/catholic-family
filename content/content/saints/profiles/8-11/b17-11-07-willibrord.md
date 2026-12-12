@@ -4,7 +4,7 @@ saint_id: willibrord
 age_group: "8-11"
 title: "Saint Willibrord"
 feast_date: "11-07"
-one_liner: "Willibrord, from Northumbria, became the first bishop of Utrecht and founded Echternach Abbey in Luxembourg."
+one_liner: "Willibrord was a monk from Northumbria who sailed to Frisia, in what is now the Netherlands."
 scripture_refs: ["Is 52:7"]
 ccc_refs: ["946-962"]
 sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 658–739  
 **Place:** Utrecht, Netherlands
 
-Willibrord, from Northumbria, became the first bishop of Utrecht and founded Echternach Abbey in Luxembourg. Every Whit Tuesday people still dance in procession there in his honour.
+Willibrord was a monk from Northumbria who sailed to Frisia, in what is now the Netherlands. He became the first bishop of Utrecht and founded Echternach Abbey in Luxembourg. Every Whit Tuesday people there still dance in a joyful procession in his honour.
 
-**Try this:** Pray for missionaries.
+**Try this:** Find Utrecht and Echternach on a map.
 
 **Pray:** Saint Willibrord, pray for us.

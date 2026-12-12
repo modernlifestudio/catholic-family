@@ -16,8 +16,8 @@ review_status: approved_draft
 **Lived:** 1091–1136  
 **Place:** Disibodenberg, Germany
 
-Teachers shape saints.
+Teachers shape saints. Jutta's quiet faithfulness helped form one of the Church's greatest women.
 
-**Try this:** Discuss.
+**Try this:** Discuss who has shaped your faith most.
 
 **Pray:** Blessed Jutta of Sponheim, pray for us.

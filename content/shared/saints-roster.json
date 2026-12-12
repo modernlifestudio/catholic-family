@@ -4339,7 +4339,8 @@
       "feast_date": "04-12",
       "role": "Bishop",
       "patronage": [
-        "fishermen"
+        "fishermen",
+        "babies"
       ],
       "priority_for_weekly_stories": false,
       "review_status": "approved_draft",
@@ -4564,7 +4565,8 @@
       "feast_date": "05-28",
       "role": "Martyr",
       "patronage": [
-        "England"
+        "England",
+        "mothers"
       ],
       "priority_for_weekly_stories": false,
       "review_status": "approved_draft",
