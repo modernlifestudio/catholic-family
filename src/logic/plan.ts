@@ -188,3 +188,11 @@ export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): Da
     upcoming,
   };
 }
+
+/** Build 17: the Everyday prompt list for one band and cycle. Cycle-tagged prompts replace the shared pool when present; otherwise the shared pool is used. */
+export function promptsForCycle<T extends { ageGroup: string }>(items: T[], age: string, cycle: string): T[] {
+  const cycleOf = (item: T) => (item as { yearCycle?: string | null }).yearCycle ?? null;
+  const band = items.filter((item) => item.ageGroup === age);
+  const tagged = band.filter((item) => cycleOf(item) === cycle);
+  return tagged.length ? tagged : band.filter((item) => !cycleOf(item));
+}

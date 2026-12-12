@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { saints, quizzes, familyActions, planSource } from '../content/catalog';
-import { pickForCycle, quizOrderForWeek, ageActionFor, buildDayPlan } from './plan';
+import { pickForCycle, quizOrderForWeek, ageActionFor, buildDayPlan, promptsForCycle } from './plan';
 
 const AGES = ['2-4', '5-7', '8-11', '12-14', '15-18'] as const;
 
@@ -172,3 +172,45 @@ test('Cycle C (Year of Luke) virtue lessons and discussions cover 52 weeks in ev
   }
 });
 
+
+
+test('Cycle C printables: 52 shared outlines and 52 packs per band, tagged C, citing Luke Year C and the Catechism', () => {
+  const items = gen('formation.json').printables as { id: string; ageGroup: string | null; weekNumber: number | null; yearCycle?: string; body: string; scriptureRefs: string[]; cccRefs: string[] }[];
+  const c = items.filter((p) => p.yearCycle === 'C');
+  assert.equal(c.length, 312);
+  assert.equal(c.filter((p) => !p.ageGroup).length, 52);
+  assert.equal(new Set(c.map((p) => p.id)).size, 312);
+  for (const a of AGES) {
+    const band = c.filter((p) => p.ageGroup === a);
+    assert.deepEqual(band.map((p) => p.weekNumber).sort((x, y) => (x ?? 0) - (y ?? 0)), Array.from({ length: 52 }, (_, i) => i + 1), a);
+    assert.equal(new Set(band.map((p) => p.body)).size, 52, 'packs repeat in ' + a);
+    for (const p of band) { assert.match(p.body, /Year C/); assert.ok(p.scriptureRefs.length > 0 && p.cccRefs.length > 0, p.id); assert.doesNotMatch(p.body, BANNED_POOL, p.id); }
+  }
+  const src = planSource('C');
+  const picked = pickForCycle(src.printableWeeks, 'C', (i) => i.weekNumber === 34 && i.ageGroup === '8-11');
+  assert.equal(picked?.yearCycle, 'C');
+  assert.ok(!pickForCycle(src.printableWeeks, 'B', (i) => i.weekNumber === 34 && i.ageGroup === '8-11')?.yearCycle);
+});
+
+test('Cycle C daily prayer prompts: 365 per band, all reflections distinct, 52+ intentions, and the Pray tab filters by cycle', () => {
+  const prompts = gen('prompts.json') as { ageGroup: string; reflection: string; intention: string; yearCycle?: string | null; id: string; dayIndex: number }[];
+  for (const a of AGES) {
+    const c = prompts.filter((p) => p.ageGroup === a && p.yearCycle === 'C');
+    assert.equal(c.length, 365, a);
+    assert.equal(new Set(c.map((p) => p.dayIndex)).size, 365);
+    assert.equal(new Set(c.map((p) => p.reflection)).size, 365, 'Cycle C reflections repeat in ' + a);
+    assert.ok(new Set(c.map((p) => p.intention)).size >= 52, 'Cycle C intentions too few in ' + a);
+    for (const p of c) assert.doesNotMatch(p.reflection + ' ' + p.intention, BANNED_POOL, p.id);
+    const shared = prompts.filter((p) => p.ageGroup === a && !p.yearCycle);
+    assert.ok(new Set(shared.map((p) => p.intention)).size >= 52, 'shared intentions too few in ' + a);
+    const listC = promptsForCycle(prompts, a, 'C');
+    assert.equal(listC.length, 365); assert.ok(listC.every((p) => p.yearCycle === 'C'));
+    const listB = promptsForCycle(prompts, a, 'B');
+    assert.equal(listB.length, 365); assert.ok(listB.every((p) => !p.yearCycle));
+    assert.ok(promptsForCycle(prompts, a, 'A').every((p) => !p.yearCycle), 'Cycle A falls back to shared');
+  }
+  const start = planSource('C').start;
+  assert.equal(buildDayPlan(start, '8-11', planSource('C')).prompt?.id, 'prayer-c-8-11-day-001');
+  const screen = fs.readFileSync(new URL('../app/(tabs)/prayers.tsx', import.meta.url), 'utf8');
+  assert.match(screen, /promptsForCycle\(prompts, ageBand, cycle\)/);
+});

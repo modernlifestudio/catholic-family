@@ -6,7 +6,7 @@ import { getPrayer, planSource, prayers, prompts, resolveCycle } from '../../con
 import { itemMatchesAge } from '../../logic/age';
 import { formatLong, localIso } from '../../logic/dates';
 import { familyYear } from '../../logic/family';
-import { buildDayPlan } from '../../logic/plan';
+import { buildDayPlan, promptsForCycle } from '../../logic/plan';
 import { prayerLocked } from '../../logic/premium';
 import { prayerResults, type PrayerFilter } from '../../logic/present';
 import { previewText } from '../../logic/text';
@@ -39,12 +39,12 @@ export default function PrayScreen() {
     () =>
       prayerResults({
         prayers: prayers.filter((prayer) => itemMatchesAge({ ages: prayer.ages }, ageBand, access)),
-        prompts: prompts.filter((prompt) => prompt.ageGroup === ageBand),
+        prompts: promptsForCycle(prompts, ageBand, cycle),
         filter,
         query,
         titleOf: (id) => (id ? getPrayer(id)?.title ?? '' : ''),
       }),
-    [ageBand, access, filter, query],
+    [ageBand, access, filter, query, cycle],
   );
 
   const rows: Row[] = useMemo(() => {
