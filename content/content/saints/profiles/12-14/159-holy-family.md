@@ -4,20 +4,21 @@ saint_id: holy-family
 age_group: "12-14"
 title: "The Holy Family"
 feast_date: "movable"
-one_liner: "The Holy Family"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Holy Family was not trouble free: they knew poverty, danger and worry."
+scripture_refs: ["Lk 2:52"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Holy Family
+**Feast:** moveable feast  
+**Lived:** —  
+**Place:** Nazareth
 
-**Feast:** movable  
-**Role:** Feast
+The Holy Family was not trouble free: they knew poverty, danger and worry. Love, prayer and faithfulness held them together.
 
-Profile from General Roman / US calendar tradition. Patronage: families.
+**Try this:** Discuss what your family could learn from the Holy Family.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Jesus, Mary and Joseph, bless our family. Amen.

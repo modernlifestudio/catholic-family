@@ -4,20 +4,21 @@ saint_id: florian
 age_group: "12-14"
 title: "Saint Florian"
 feast_date: "05-04"
-one_liner: "Saint Florian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Florian could have hidden his faith but chose to stand with persecuted Christians."
+scripture_refs: ["Is 43:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Florian
+**Feast:** 4 May  
+**Lived:** died 304  
+**Place:** Austria
 
-**Feast:** 05-04  
-**Role:** Martyr
+Florian could have hidden his faith but chose to stand with persecuted Christians.
 
-Profile from General Roman / US calendar tradition. Patronage: firefighters, Austria.
+**Try this:** Discuss how to protect others when they are in danger.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Florian, pray for us.

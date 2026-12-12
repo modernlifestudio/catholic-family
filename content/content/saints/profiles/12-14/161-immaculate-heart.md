@@ -4,20 +4,20 @@ saint_id: immaculate-heart
 age_group: "12-14"
 title: "Immaculate Heart of Mary"
 feast_date: "movable"
-one_liner: "Immaculate Heart of Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Mary's heart was pure because God preserved her from sin."
+scripture_refs: ["Lk 2:51"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Immaculate Heart of Mary
+**Feast:** moveable feast  
+**Lived:** —
 
-**Feast:** movable  
-**Role:** Memorial
+Mary's heart was pure because God preserved her from sin. She shows us how to treasure God's word.
 
-Profile from General Roman / US calendar tradition. Patronage: Mary, reparation.
+**Try this:** Discuss what it means to keep God's word in your heart.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Immaculate Heart of Mary, pray for us.

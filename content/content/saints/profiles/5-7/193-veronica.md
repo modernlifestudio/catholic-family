@@ -4,19 +4,21 @@ saint_id: veronica
 age_group: "5-7"
 title: "Saint Veronica"
 feast_date: "07-12"
-one_liner: "Saint Veronica"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Veronica was brave."
+scripture_refs: ["Is 53:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Veronica
+**Feast:** 12 July  
+**Lived:** first century  
+**Place:** Jerusalem
 
-**Feast:** 07-12
+Veronica was brave. She wiped Jesus' face as He carried the Cross.
 
-Saint Veronica is a friend of Jesus in heaven.
-
-**Patron ideas:** photographers, laundry workers
+**Try this:** Look at the Sixth Station of the Cross.
 
 **Pray:** Saint Veronica, pray for us.

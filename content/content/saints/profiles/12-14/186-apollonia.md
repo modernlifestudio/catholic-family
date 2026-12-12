@@ -4,20 +4,21 @@ saint_id: apollonia
 age_group: "12-14"
 title: "Saint Apollonia"
 feast_date: "02-09"
-one_liner: "Saint Apollonia"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Apollonia's courage came late in life, showing that holiness is possible at any age."
+scripture_refs: ["Mt 10:28"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Apollonia
+**Feast:** 9 February  
+**Lived:** died 249  
+**Place:** Alexandria, Egypt
 
-**Feast:** 02-09  
-**Role:** Virgin and Martyr
+Apollonia's courage came late in life, showing that holiness is possible at any age.
 
-Profile from General Roman / US calendar tradition. Patronage: dentists, toothache.
+**Try this:** Discuss why faith is worth standing up for.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Apollonia, pray for us.

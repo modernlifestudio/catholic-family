@@ -4,20 +4,21 @@ saint_id: edward-confessor
 age_group: "12-14"
 title: "Saint Edward the Confessor"
 feast_date: "10-13"
-one_liner: "Saint Edward the Confessor"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Edward's reign was not perfect, but he preferred peace to war."
+scripture_refs: ["Ps 72:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Edward the Confessor
+**Feast:** 13 October  
+**Lived:** c. 1003–1066  
+**Place:** England
 
-**Feast:** 10-13  
-**Role:** 
+Edward's reign was not perfect, but he preferred peace to war. English monarchs are still crowned near his shrine.
 
-Profile from General Roman / US calendar tradition. Patronage: difficult marriages, kings.
+**Try this:** Discuss what a good leader should do.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Edward the Confessor, pray for us.

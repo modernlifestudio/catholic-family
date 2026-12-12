@@ -4,20 +4,21 @@ saint_id: rose-philippine
 age_group: "8-11"
 title: "Saint Rose Philippine Duchesne"
 feast_date: "11-18"
-one_liner: "Saint Rose Philippine Duchesne"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Rose Philippine Duchesne joined the Society of the Sacred Heart and longed for years to be a missionary."
+scripture_refs: ["Is 40:31"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Rose Philippine Duchesne
+**Feast:** 18 November  
+**Lived:** 1769–1852  
+**Place:** France and the USA
 
-**Feast:** 11-18  
-**Role:** Virgin (US)
+Rose Philippine Duchesne joined the Society of the Sacred Heart and longed for years to be a missionary. In 1818, at 49, she sailed to America and opened the first free school west of the Mississippi. At 72 she went to serve the Potawatomi people; though she could not learn their language, they called her "Woman Who Prays Always."
 
-The Church honors Saint Rose Philippine Duchesne. Traditional patronage: missionaries.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find the Mississippi River on a map.
 
 **Pray:** Saint Rose Philippine Duchesne, pray for us.

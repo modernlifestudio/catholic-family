@@ -4,20 +4,21 @@ saint_id: juan-diego
 age_group: "8-11"
 title: "Saint Juan Diego"
 feast_date: "12-09"
-one_liner: "Saint Juan Diego"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Juan Diego Cuauhtlatoatzin was an Aztec farmer who became a Christian."
+scripture_refs: ["Lk 1:48"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Juan Diego
+**Feast:** 9 December  
+**Lived:** 1474–1548  
+**Place:** Mexico
 
-**Feast:** 12-09  
-**Role:** 
+Juan Diego Cuauhtlatoatzin was an Aztec farmer who became a Christian. In December 1531, on Tepeyac Hill, Mary appeared to him and asked for a church. When the bishop wanted a sign, she gave him Castilian roses in winter. When he opened his tilma, the roses fell out and her image was on the cloth.
 
-The Church honors Saint Juan Diego. Traditional patronage: indigenous peoples, Mexico.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Mexico City on a map and pray for Mexico.
 
 **Pray:** Saint Juan Diego, pray for us.

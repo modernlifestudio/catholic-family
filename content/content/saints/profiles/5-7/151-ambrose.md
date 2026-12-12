@@ -4,19 +4,21 @@ saint_id: ambrose
 age_group: "5-7"
 title: "Saint Ambrose"
 feast_date: "12-07"
-one_liner: "Saint Ambrose"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ambrose was a governor when people shouted, \"Ambrose for bishop!\" He became a great bishop who wrote hymns and taught Saint Augustine."
+scripture_refs: ["Ps 119:105"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ambrose
+**Feast:** 7 December  
+**Lived:** c. 340–397  
+**Place:** Milan, Italy
 
-**Feast:** 12-07
+Ambrose was a governor when people shouted, "Ambrose for bishop!" He became a great bishop who wrote hymns and taught Saint Augustine.
 
-Saint Ambrose is a friend of Jesus in heaven.
-
-**Patron ideas:** beekeepers, learning
+**Try this:** Sing a hymn at church.
 
 **Pray:** Saint Ambrose, pray for us.

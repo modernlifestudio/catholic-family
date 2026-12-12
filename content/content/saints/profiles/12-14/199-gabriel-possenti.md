@@ -4,20 +4,21 @@ saint_id: gabriel-possenti
 age_group: "12-14"
 title: "Saint Gabriel of Our Lady of Sorrows"
 feast_date: "02-27"
-one_liner: "Saint Gabriel of Our Lady of Sorrows"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gabriel had been popular and full of plans, and his decision surprised his family and friends."
+scripture_refs: ["Lk 2:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Gabriel of Our Lady of Sorrows
+**Feast:** 27 February  
+**Lived:** 1838–1862  
+**Place:** Assisi and Isola, Italy
 
-**Feast:** 02-27  
-**Role:** Religious
+Gabriel had been popular and full of plans, and his decision surprised his family and friends. In the monastery he stayed cheerful and did small duties with great love, and he had a deep devotion to Mary's sorrows. He shows that following God does not kill joy.
 
-Profile from General Roman / US calendar tradition. Patronage: students, youth.
+**Try this:** Discuss how to keep joy while following God seriously.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Gabriel of Our Lady of Sorrows, pray for us.

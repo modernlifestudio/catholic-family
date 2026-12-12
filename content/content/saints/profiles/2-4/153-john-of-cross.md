@@ -4,15 +4,19 @@ saint_id: john-of-cross
 age_group: "2-4"
 title: "Saint John of the Cross"
 feast_date: "12-14"
-one_liner: "Saint John of the Cross"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John loved Jesus and wrote beautiful poems about Him."
+scripture_refs: ["Song 3:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John of the Cross
+**Feast:** 14 December
 
-Saint John of the Cross loved God.
+John loved Jesus and wrote beautiful poems about Him.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say a short poem to Jesus.
+
+**Pray:** Dear Jesus, help me love You like John of the Cross. Amen.

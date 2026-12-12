@@ -4,20 +4,21 @@ saint_id: erasmus
 age_group: "12-14"
 title: "Saint Erasmus"
 feast_date: "06-02"
-one_liner: "Saint Erasmus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Erasmus is one of the Fourteen Holy Helpers, saints prayed to for help in illness and danger."
+scripture_refs: ["Ps 107:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Erasmus
+**Feast:** 2 June  
+**Lived:** died c. 303  
+**Place:** Formia, Italy
 
-**Feast:** 06-02  
-**Role:** Bishop and Martyr
+Erasmus is one of the Fourteen Holy Helpers, saints prayed to for help in illness and danger.
 
-Profile from General Roman / US calendar tradition. Patronage: sailors, childbirth.
+**Try this:** Discuss which saints you ask for help.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Erasmus, pray for us.

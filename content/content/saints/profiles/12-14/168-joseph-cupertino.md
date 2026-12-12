@@ -4,20 +4,21 @@ saint_id: joseph-cupertino
 age_group: "12-14"
 title: "Saint Joseph of Cupertino"
 feast_date: "09-18"
-one_liner: "Saint Joseph of Cupertino"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Joseph shows God does not need us to be clever or impressive."
+scripture_refs: ["1 Cor 1:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph of Cupertino
+**Feast:** 18 September  
+**Lived:** 1603–1663  
+**Place:** Apulia, Italy
 
-**Feast:** 09-18  
-**Role:** Priest
+Joseph shows God does not need us to be clever or impressive. Humble love is what matters most.
 
-Profile from General Roman / US calendar tradition. Patronage: students, air travelers, test takers.
+**Try this:** Discuss why God might choose people the world overlooks.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Joseph of Cupertino, pray for us.

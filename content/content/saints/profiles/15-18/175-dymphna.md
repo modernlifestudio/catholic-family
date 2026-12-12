@@ -4,20 +4,21 @@ saint_id: dymphna
 age_group: "15-18"
 title: "Saint Dymphna"
 feast_date: "05-15"
-one_liner: "Saint Dymphna"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Dymphna is patron of mental health."
+scripture_refs: ["Ps 34:18"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Dymphna
+**Feast:** 15 May  
+**Lived:** seventh century  
+**Place:** Ireland and Geel, Belgium
 
-**Feast:** 05-15  
-**Role:** Virgin and Martyr
+Dymphna is patron of mental health. The Church teaches care for the whole person, body and mind.
 
-Saint Dymphna. Patronage: mental illness, epilepsy.
+**Try this:** Pray for mental health workers and learn about local support services.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Dymphna, pray for us.

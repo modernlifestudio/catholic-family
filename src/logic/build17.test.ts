@@ -93,10 +93,10 @@ test('260 age-tailored family actions resolve for every week and age band and ch
   assert.equal(buildDayPlan(date, '5-7', source).action, buildDayPlan(date, '15-18', source).action, 'shared family action stays the same');
 });
 
-test('older filler saint profiles only ever go down (ratchet: 158 left after the third rewrite pass)', () => {
+test('older filler saint profiles only ever go down (ratchet: 108 left after the fourth rewrite pass)', () => {
   const filler = /Profile from General Roman|Verify feast observance|consult a reliable Catholic source|is a friend of Jesus in heaven|Learn one fact; imitate one virtue|Go deeper:|Saint\(s\), pray for us|Status note/;
   const left = saints.filter((s) => AGES.some((a) => filler.test(s.profiles[a]?.body ?? '') || (s.profiles[a]?.body ?? '').length < 120));
-  assert.ok(left.length <= 158, 'filler saints went up to ' + left.length);
+  assert.ok(left.length <= 108, 'filler saints went up to ' + left.length);
 });
 
 // Build 17: cycle-tag wiring in the content build (scripts/lib/cycle-tag.mjs, used by build-catalog for prompts, Bible stories, virtue lessons, discussions, printables and quizzes).

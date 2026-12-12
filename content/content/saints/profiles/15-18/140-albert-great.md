@@ -4,20 +4,21 @@ saint_id: albert-great
 age_group: "15-18"
 title: "Saint Albert the Great"
 feast_date: "11-15"
-one_liner: "Saint Albert the Great"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Patron of scientists, Albert insisted on observation and experiment."
+scripture_refs: ["Ps 19:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Albert the Great
+**Feast:** 15 November  
+**Lived:** c. 1200–1280  
+**Place:** Germany and Paris
 
-**Feast:** 11-15  
-**Role:** Bishop and Doctor
+Patron of scientists, Albert insisted on observation and experiment. The Church teaches faith and reason cannot contradict (CCC 159).
 
-Saint Albert the Great. Patronage: scientists, philosophers.
+**Try this:** Read Psalm 19:1-6 and CCC 159 and journal on wonder at creation.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Albert the Great, pray for us.

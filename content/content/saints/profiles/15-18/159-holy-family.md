@@ -4,20 +4,21 @@ saint_id: holy-family
 age_group: "15-18"
 title: "The Holy Family"
 feast_date: "movable"
-one_liner: "The Holy Family"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The family is the domestic church, the first school of prayer and virtue (CCC 1655-1666)."
+scripture_refs: ["Lk 2:52"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Holy Family
+**Feast:** moveable feast  
+**Lived:** —  
+**Place:** Nazareth
 
-**Feast:** movable  
-**Role:** Feast
+The family is the domestic church, the first school of prayer and virtue (CCC 1655-1666).
 
-The Holy Family. Patronage: families.
+**Try this:** Read CCC 2204-2206 and plan a family prayer time.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Jesus, Mary and Joseph, bless our family. Amen.

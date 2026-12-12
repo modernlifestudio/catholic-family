@@ -4,20 +4,21 @@ saint_id: peter-canisius
 age_group: "8-11"
 title: "Saint Peter Canisius"
 feast_date: "12-21"
-one_liner: "Saint Peter Canisius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter Canisius was the first Dutch Jesuit."
+scripture_refs: ["2 Tim 4:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Canisius
+**Feast:** 21 December  
+**Lived:** 1521–1597  
+**Place:** Netherlands and Germany
 
-**Feast:** 12-21  
-**Role:** Priest and Doctor
+Peter Canisius was the first Dutch Jesuit. During the Reformation he travelled thousands of miles across Germany, Austria and Switzerland, founding schools and colleges. His catechisms, written in question-and-answer form, went through hundreds of editions. He insisted on charity with Protestants rather than insults.
 
-The Church honors Saint Peter Canisius. Traditional patronage: Germany, Catechism.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Write three questions and answers about Jesus.
 
 **Pray:** Saint Peter Canisius, pray for us.

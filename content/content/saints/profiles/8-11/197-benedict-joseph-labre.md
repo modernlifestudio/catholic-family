@@ -4,20 +4,21 @@ saint_id: benedict-joseph-labre
 age_group: "8-11"
 title: "Saint Benedict Joseph Labre"
 feast_date: "04-16"
-one_liner: "Saint Benedict Joseph Labre"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Benedict Joseph Labre tried to join several monasteries but was turned away."
+scripture_refs: ["Mt 8:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Benedict Joseph Labre
+**Feast:** 16 April  
+**Lived:** 1748–1783  
+**Place:** France and Rome
 
-**Feast:** 04-16  
-**Role:** 
+Benedict Joseph Labre tried to join several monasteries but was turned away. He became a wandering pilgrim, walking to shrines across Europe, then lived in Rome sleeping in the Colosseum. He spent hours in adoration and gave away food he was given.
 
-The Church honors Saint Benedict Joseph Labre. Traditional patronage: homeless, pilgrims.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Pray for people sleeping on the streets.
 
 **Pray:** Saint Benedict Joseph Labre, pray for us.

@@ -4,20 +4,21 @@ saint_id: zelie-louis-martin
 age_group: "12-14"
 title: "Saints Louis and Zelie Martin"
 feast_date: "07-12"
-one_liner: "Saints Louis and Zelie Martin"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "They showed holiness in marriage, work and suffering."
+scripture_refs: ["Ps 128:3"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Louis and Zelie Martin
+**Feast:** 12 July  
+**Lived:** 1823–1894 and 1831–1877  
+**Place:** Alençon, France
 
-**Feast:** 07-12  
-**Role:** Parents of St. Therese
+They showed holiness in marriage, work and suffering. They were the first married couple canonised together, in 2015.
 
-Profile from General Roman / US calendar tradition. Patronage: marriage, parents.
+**Try this:** Discuss how a family helps each other become saints.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saints Louis and Zélie Martin, pray for us.

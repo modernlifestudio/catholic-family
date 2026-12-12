@@ -4,20 +4,21 @@ saint_id: peter-canisius
 age_group: "15-18"
 title: "Saint Peter Canisius"
 feast_date: "12-21"
-one_liner: "Saint Peter Canisius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Called the Second Apostle of Germany and a Doctor of the Church, Canisius shows catechesis as a work of mercy."
+scripture_refs: ["2 Tim 4:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Canisius
+**Feast:** 21 December  
+**Lived:** 1521–1597  
+**Place:** Netherlands and Germany
 
-**Feast:** 12-21  
-**Role:** Priest and Doctor
+Called the Second Apostle of Germany and a Doctor of the Church, Canisius shows catechesis as a work of mercy.
 
-Saint Peter Canisius. Patronage: Germany, Catechism.
+**Try this:** Read 2 Timothy 4:1-5 and practise explaining one belief kindly.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Peter Canisius, pray for us.

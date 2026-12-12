@@ -4,20 +4,21 @@ saint_id: ambrose
 age_group: "15-18"
 title: "Saint Ambrose"
 feast_date: "12-07"
-one_liner: "Saint Ambrose"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "A Doctor of the Church, Ambrose wrote hymns still sung in the Liturgy of the Hours and taught on the sacraments in De Mysteriis."
+scripture_refs: ["Ps 119:105"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ambrose
+**Feast:** 7 December  
+**Lived:** c. 340–397  
+**Place:** Milan, Italy
 
-**Feast:** 12-07  
-**Role:** Bishop and Doctor
+A Doctor of the Church, Ambrose wrote hymns still sung in the Liturgy of the Hours and taught on the sacraments in De Mysteriis.
 
-Saint Ambrose. Patronage: beekeepers, learning.
+**Try this:** Read part of Ambrose's On the Mysteries and journal on baptism.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Ambrose, pray for us.

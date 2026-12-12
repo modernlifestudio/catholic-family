@@ -4,20 +4,21 @@ saint_id: hubert
 age_group: "12-14"
 title: "Saint Hubert"
 feast_date: "11-03"
-one_liner: "Saint Hubert"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Hubert's story reminds us God can reach us anywhere, even when we are distracted."
+scripture_refs: ["Ps 104:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Hubert
+**Feast:** 3 November  
+**Lived:** c. 656–727  
+**Place:** Belgium
 
-**Feast:** 11-03  
-**Role:** Bishop
+Hubert's story reminds us God can reach us anywhere, even when we are distracted. Hunters honour him by hunting fairly and respecting animals.
 
-Profile from General Roman / US calendar tradition. Patronage: hunters, dogs.
+**Try this:** Discuss how to care for animals and creation.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Hubert, pray for us.

@@ -4,15 +4,19 @@ saint_id: catherine-alexandria
 age_group: "2-4"
 title: "Saint Catherine of Alexandria"
 feast_date: "11-25"
-one_liner: "Saint Catherine of Alexandria"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Catherine was clever and brave, and she loved Jesus."
+scripture_refs: ["Prov 31:26"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Catherine of Alexandria
+**Feast:** 25 November
 
-Saint Catherine of Alexandria loved God.
+Catherine was clever and brave, and she loved Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say a prayer before learning something new.
+
+**Pray:** Dear Jesus, help me love You like Catherine of Alexandria. Amen.

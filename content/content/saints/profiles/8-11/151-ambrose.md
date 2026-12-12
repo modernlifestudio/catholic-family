@@ -4,20 +4,21 @@ saint_id: ambrose
 age_group: "8-11"
 title: "Saint Ambrose"
 feast_date: "12-07"
-one_liner: "Saint Ambrose"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ambrose was the Roman governor in Milan, not yet even baptised, when a child is said to have cried, \"Ambrose for bishop!\" and the crowd agreed."
+scripture_refs: ["Ps 119:105"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ambrose
+**Feast:** 7 December  
+**Lived:** c. 340–397  
+**Place:** Milan, Italy
 
-**Feast:** 12-07  
-**Role:** Bishop and Doctor
+Ambrose was the Roman governor in Milan, not yet even baptised, when a child is said to have cried, "Ambrose for bishop!" and the crowd agreed. Within a week he was baptised and ordained. He preached so well that he helped convert Augustine and baptised him at Easter 387. He even made Emperor Theodosius do public penance for a massacre.
 
-The Church honors Saint Ambrose. Traditional patronage: beekeepers, learning.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read Psalm 119:105 and talk about God's word as a lamp.
 
 **Pray:** Saint Ambrose, pray for us.

@@ -4,19 +4,21 @@ saint_id: catherine-alexandria
 age_group: "5-7"
 title: "Saint Catherine of Alexandria"
 feast_date: "11-25"
-one_liner: "Saint Catherine of Alexandria"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Catherine was a very clever young woman who told the emperor about Jesus."
+scripture_refs: ["Prov 31:26"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Catherine of Alexandria
+**Feast:** 25 November  
+**Lived:** died c. 305  
+**Place:** Alexandria, Egypt
 
-**Feast:** 11-25
+Catherine was a very clever young woman who told the emperor about Jesus. She won arguments with wise men about God.
 
-Saint Catherine of Alexandria is a friend of Jesus in heaven.
-
-**Patron ideas:** philosophers, students
+**Try this:** Ask a grown-up a big question about God.
 
 **Pray:** Saint Catherine of Alexandria, pray for us.

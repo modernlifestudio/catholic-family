@@ -4,19 +4,21 @@ saint_id: rose-philippine
 age_group: "5-7"
 title: "Saint Rose Philippine Duchesne"
 feast_date: "11-18"
-one_liner: "Saint Rose Philippine Duchesne"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Rose was a French nun who went to America to teach children."
+scripture_refs: ["Is 40:31"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Rose Philippine Duchesne
+**Feast:** 18 November  
+**Lived:** 1769–1852  
+**Place:** France and the USA
 
-**Feast:** 11-18
+Rose was a French nun who went to America to teach children. The Native American people called her "the woman who prays always".
 
-Saint Rose Philippine Duchesne is a friend of Jesus in heaven.
-
-**Patron ideas:** missionaries
+**Try this:** Pray for teachers.
 
 **Pray:** Saint Rose Philippine Duchesne, pray for us.

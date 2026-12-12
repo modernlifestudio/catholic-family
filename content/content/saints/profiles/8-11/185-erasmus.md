@@ -4,20 +4,21 @@ saint_id: erasmus
 age_group: "8-11"
 title: "Saint Erasmus"
 feast_date: "06-02"
-one_liner: "Saint Erasmus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Erasmus, also known as Saint Elmo, was Bishop of Formia in Italy."
+scripture_refs: ["Ps 107:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Erasmus
+**Feast:** 2 June  
+**Lived:** died c. 303  
+**Place:** Formia, Italy
 
-**Feast:** 06-02  
-**Role:** Bishop and Martyr
+Erasmus, also known as Saint Elmo, was Bishop of Formia in Italy. He suffered under Diocletian and was martyred around 303. Sailors called the glowing lights on ships' masts in storms "Saint Elmo's fire", a sign of his protection.
 
-The Church honors Saint Erasmus. Traditional patronage: sailors, childbirth.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Look up Saint Elmo's fire and pray for sailors.
 
 **Pray:** Saint Erasmus, pray for us.

@@ -4,20 +4,20 @@ saint_id: immaculate-heart
 age_group: "15-18"
 title: "Immaculate Heart of Mary"
 feast_date: "movable"
-one_liner: "Immaculate Heart of Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pius XII consecrated the world to the Immaculate Heart in 1942."
+scripture_refs: ["Lk 2:51"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Immaculate Heart of Mary
+**Feast:** moveable feast  
+**Lived:** —
 
-**Feast:** movable  
-**Role:** Memorial
+Pius XII consecrated the world to the Immaculate Heart in 1942. Devotion to Mary's heart leads to her Son.
 
-Immaculate Heart of Mary. Patronage: Mary, reparation.
+**Try this:** Pray the First Saturday devotion and reflect on Luke 2:51.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Immaculate Heart of Mary, pray for us.

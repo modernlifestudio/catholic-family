@@ -4,20 +4,21 @@ saint_id: josaphat
 age_group: "8-11"
 title: "Saint Josaphat"
 feast_date: "11-12"
-one_liner: "Saint Josaphat"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Josaphat Kuntsevych was a monk and archbishop in what is now Belarus."
+scripture_refs: ["Jn 17:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Josaphat
+**Feast:** 12 November  
+**Lived:** c. 1580–1623  
+**Place:** Ukraine and Belarus
 
-**Feast:** 11-12  
-**Role:** Bishop and Martyr
+Josaphat Kuntsevych was a monk and archbishop in what is now Belarus. He worked for the union of Orthodox Christians in the region with the Catholic Church, keeping their Byzantine liturgy. He was much loved, but opponents killed him in Vitebsk in 1623. He forgave them.
 
-The Church honors Saint Josaphat. Traditional patronage: Ukraine, Christian unity.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Ukraine and Belarus on a map.
 
 **Pray:** Saint Josaphat, pray for us.

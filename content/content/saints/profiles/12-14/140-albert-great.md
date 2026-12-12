@@ -4,20 +4,21 @@ saint_id: albert-great
 age_group: "12-14"
 title: "Saint Albert the Great"
 feast_date: "11-15"
-one_liner: "Saint Albert the Great"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Albert believed studying nature was a way to praise God."
+scripture_refs: ["Ps 19:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Albert the Great
+**Feast:** 15 November  
+**Lived:** c. 1200–1280  
+**Place:** Germany and Paris
 
-**Feast:** 11-15  
-**Role:** Bishop and Doctor
+Albert believed studying nature was a way to praise God. He also defended Thomas's teaching after his death.
 
-Profile from General Roman / US calendar tradition. Patronage: scientists, philosophers.
+**Try this:** Discuss why science and faith are friends.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Albert the Great, pray for us.

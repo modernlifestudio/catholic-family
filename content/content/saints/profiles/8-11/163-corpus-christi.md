@@ -4,20 +4,20 @@ saint_id: corpus-christi
 age_group: "8-11"
 title: "Most Holy Body and Blood of Christ"
 feast_date: "movable"
-one_liner: "Most Holy Body and Blood of Christ"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Corpus Christi means \"the Body of Christ\"."
+scripture_refs: ["Jn 6:51"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Most Holy Body and Blood of Christ
+**Feast:** moveable feast  
+**Lived:** —
 
-**Feast:** movable  
-**Role:** Solemnity
+Corpus Christi means "the Body of Christ". The feast began in the thirteenth century after Saint Juliana of Liège asked for it, and Saint Thomas Aquinas wrote hymns for it. Jesus said, "I am the living bread that came down from heaven."
 
-The Church honors Most Holy Body and Blood of Christ. Traditional patronage: Eucharist.
+**Try this:** Read John 6:51-58 before Sunday Mass.
 
-**Try:** Learn one fact; imitate one virtue.
-
-**Pray:** Most Holy Body and Blood of Christ, pray for us.
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

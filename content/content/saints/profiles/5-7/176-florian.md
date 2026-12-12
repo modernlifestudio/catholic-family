@@ -4,19 +4,21 @@ saint_id: florian
 age_group: "5-7"
 title: "Saint Florian"
 feast_date: "05-04"
-one_liner: "Saint Florian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Florian was a Roman soldier who would not stop loving Jesus."
+scripture_refs: ["Is 43:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Florian
+**Feast:** 4 May  
+**Lived:** died 304  
+**Place:** Austria
 
-**Feast:** 05-04
+Florian was a Roman soldier who would not stop loving Jesus. Today he is the patron saint of firefighters.
 
-Saint Florian is a friend of Jesus in heaven.
-
-**Patron ideas:** firefighters, Austria
+**Try this:** Draw a fire engine and say a prayer.
 
 **Pray:** Saint Florian, pray for us.

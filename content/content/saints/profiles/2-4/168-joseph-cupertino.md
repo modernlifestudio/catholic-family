@@ -4,15 +4,19 @@ saint_id: joseph-cupertino
 age_group: "2-4"
 title: "Saint Joseph of Cupertino"
 feast_date: "09-18"
-one_liner: "Saint Joseph of Cupertino"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Joseph found learning hard, but he loved God very much."
+scripture_refs: ["1 Cor 1:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph of Cupertino
+**Feast:** 18 September
 
-Saint Joseph of Cupertino loved God.
+Joseph found learning hard, but he loved God very much.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say a prayer before you try something hard.
+
+**Pray:** Dear Jesus, help me love You like Joseph of Cupertino. Amen.

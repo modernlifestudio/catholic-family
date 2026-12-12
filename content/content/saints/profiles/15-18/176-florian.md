@@ -4,20 +4,21 @@ saint_id: florian
 age_group: "15-18"
 title: "Saint Florian"
 feast_date: "05-04"
-one_liner: "Saint Florian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Patron of firefighters, Florian is honoured across central Europe."
+scripture_refs: ["Is 43:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Florian
+**Feast:** 4 May  
+**Lived:** died 304  
+**Place:** Austria
 
-**Feast:** 05-04  
-**Role:** Martyr
+Patron of firefighters, Florian is honoured across central Europe. Fire stations sometimes display his image.
 
-Saint Florian. Patronage: firefighters, Austria.
+**Try this:** Read Isaiah 43:1-3 and pray for firefighters.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Florian, pray for us.

@@ -4,20 +4,21 @@ saint_id: walburga
 age_group: "15-18"
 title: "Saint Walburga"
 feast_date: "02-25"
-one_liner: "Saint Walburga"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Walburga's feast is linked to Walpurgis Night."
+scripture_refs: ["Ps 107:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Walburga
+**Feast:** 25 February  
+**Lived:** c. 710–779  
+**Place:** Wessex and Germany
 
-**Feast:** 02-25  
-**Role:** Abbess
+Walburga's feast is linked to Walpurgis Night. Her relics are in Eichstätt.
 
-Saint Walburga. Patronage: sailors, against storms.
+**Try this:** Pray for missionaries from Britain.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Walburga, pray for us.

@@ -4,19 +4,21 @@ saint_id: lateran
 age_group: "5-7"
 title: "Dedication of the Lateran Basilica"
 feast_date: "11-09"
-one_liner: "Dedication of the Lateran Basilica"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Lateran is the Pope's cathedral, the mother church of all churches."
+scripture_refs: ["1 Cor 3:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Dedication of the Lateran Basilica
+**Feast:** 9 November  
+**Lived:** —  
+**Place:** Rome
 
-**Feast:** 11-09
+The Lateran is the Pope's cathedral, the mother church of all churches. Our bodies are temples of God too!
 
-Dedication of the Lateran Basilica is a friend of Jesus in heaven.
+**Try this:** Look round your church and name what you see.
 
-**Patron ideas:** Church of Rome
-
-**Pray:** Dedication of the Lateran Basilica, pray for us.
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

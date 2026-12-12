@@ -4,20 +4,21 @@ saint_id: catherine-alexandria
 age_group: "15-18"
 title: "Saint Catherine of Alexandria"
 feast_date: "11-25"
-one_liner: "Saint Catherine of Alexandria"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Catherine was one of the voices Joan of Arc heard."
+scripture_refs: ["Prov 31:26"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Catherine of Alexandria
+**Feast:** 25 November  
+**Lived:** died c. 305  
+**Place:** Alexandria, Egypt
 
-**Feast:** 11-25  
-**Role:** Virgin and Martyr
+Catherine was one of the voices Joan of Arc heard. Her monastery at Sinai is among the oldest working monasteries in the world.
 
-Saint Catherine of Alexandria. Patronage: philosophers, students.
+**Try this:** Read Proverbs 31:26 and journal on using your mind for God.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Catherine of Alexandria, pray for us.

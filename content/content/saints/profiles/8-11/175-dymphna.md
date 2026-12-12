@@ -4,20 +4,21 @@ saint_id: dymphna
 age_group: "8-11"
 title: "Saint Dymphna"
 feast_date: "05-15"
-one_liner: "Saint Dymphna"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "According to tradition, Dymphna was the daughter of a pagan Irish king and a Christian mother."
+scripture_refs: ["Ps 34:18"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Dymphna
+**Feast:** 15 May  
+**Lived:** seventh century  
+**Place:** Ireland and Geel, Belgium
 
-**Feast:** 05-15  
-**Role:** Virgin and Martyr
+According to tradition, Dymphna was the daughter of a pagan Irish king and a Christian mother. After her mother died, her father, mentally unwell, wanted to marry her. She fled with her priest Gerebernus to Geel in Belgium, where her father found them and killed them.
 
-The Church honors Saint Dymphna. Traditional patronage: mental illness, epilepsy.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Ireland and Belgium on a map.
 
 **Pray:** Saint Dymphna, pray for us.

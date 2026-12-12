@@ -4,20 +4,21 @@ saint_id: raymond-nonnatus
 age_group: "15-18"
 title: "Saint Raymond Nonnatus"
 feast_date: "08-31"
-one_liner: "Saint Raymond Nonnatus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Patron of midwives and expectant mothers, Raymond's life reflects Christ's ransom."
+scripture_refs: ["Jn 15:13"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Raymond Nonnatus
+**Feast:** 31 August  
+**Lived:** 1204–1240  
+**Place:** Catalonia, Spain
 
-**Feast:** 08-31  
-**Role:** Priest
+Patron of midwives and expectant mothers, Raymond's life reflects Christ's ransom.
 
-Saint Raymond Nonnatus. Patronage: childbirth, midwives.
+**Try this:** Read John 15:13 and pray for expectant mothers.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Raymond Nonnatus, pray for us.

@@ -4,20 +4,21 @@ saint_id: simon-jude
 age_group: "15-18"
 title: "Saints Simon and Jude"
 feast_date: "10-28"
-one_liner: "Saints Simon and Jude"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Letter of Jude urges Christians to contend for the faith once handed down to the saints."
+scripture_refs: ["Jn 14:22"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Simon and Jude
+**Feast:** 28 October  
+**Lived:** first century  
+**Place:** Galilee and Persia
 
-**Feast:** 10-28  
-**Role:** Apostles
+The Letter of Jude urges Christians to contend for the faith once handed down to the saints. Both apostles are linked with the foundation of the Church on the Twelve (Revelation 21:14).
 
-Saints Simon and Jude. Patronage: hopeless cases, hospitals.
+**Try this:** Read the Letter of Jude (one chapter) and journal on verses 20-21.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saints Simon and Jude, pray for us.

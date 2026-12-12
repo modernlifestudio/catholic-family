@@ -4,20 +4,21 @@ saint_id: catherine-alexandria
 age_group: "8-11"
 title: "Saint Catherine of Alexandria"
 feast_date: "11-25"
-one_liner: "Saint Catherine of Alexandria"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "According to ancient tradition, Catherine was a learned young noblewoman of Alexandria who protested against the persecution of Christians."
+scripture_refs: ["Prov 31:26"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Catherine of Alexandria
+**Feast:** 25 November  
+**Lived:** died c. 305  
+**Place:** Alexandria, Egypt
 
-**Feast:** 11-25  
-**Role:** Virgin and Martyr
+According to ancient tradition, Catherine was a learned young noblewoman of Alexandria who protested against the persecution of Christians. The emperor sent fifty philosophers to argue with her, and she converted many of them. She was sentenced to be broken on a spiked wheel, which shattered, and she was then beheaded.
 
-The Church honors Saint Catherine of Alexandria. Traditional patronage: philosophers, students.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Draw a Catherine wheel and talk about her courage.
 
 **Pray:** Saint Catherine of Alexandria, pray for us.

@@ -4,19 +4,21 @@ saint_id: genevieve
 age_group: "5-7"
 title: "Saint Genevieve"
 feast_date: "01-03"
-one_liner: "Saint Genevieve"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Genevieve lived in Paris."
+scripture_refs: ["Jas 5:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Genevieve
+**Feast:** 3 January  
+**Lived:** c. 422–512  
+**Place:** Paris, France
 
-**Feast:** 01-03
+Genevieve lived in Paris. When enemies came, she told people to pray, and the city was saved.
 
-Saint Genevieve is a friend of Jesus in heaven.
-
-**Patron ideas:** Paris, disasters
+**Try this:** Say a prayer for your town.
 
 **Pray:** Saint Genevieve, pray for us.

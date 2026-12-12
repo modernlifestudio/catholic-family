@@ -4,20 +4,21 @@ saint_id: walburga
 age_group: "8-11"
 title: "Saint Walburga"
 feast_date: "02-25"
-one_liner: "Saint Walburga"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Walburga was born in Wessex, the sister of Saints Willibald and Winnibald and niece of Saint Boniface."
+scripture_refs: ["Ps 107:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Walburga
+**Feast:** 25 February  
+**Lived:** c. 710–779  
+**Place:** Wessex and Germany
 
-**Feast:** 02-25  
-**Role:** Abbess
+Walburga was born in Wessex, the sister of Saints Willibald and Winnibald and niece of Saint Boniface. She went to Germany to help with his mission and became abbess of Heidenheim. A story says she calmed a storm on her voyage by prayer.
 
-The Church honors Saint Walburga. Traditional patronage: sailors, against storms.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Wessex and Germany on a map.
 
 **Pray:** Saint Walburga, pray for us.

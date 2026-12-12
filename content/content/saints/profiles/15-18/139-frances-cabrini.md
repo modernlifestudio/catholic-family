@@ -4,20 +4,21 @@ saint_id: frances-cabrini
 age_group: "15-18"
 title: "Saint Frances Xavier Cabrini"
 feast_date: "11-13"
-one_liner: "Saint Frances Xavier Cabrini"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "In 1946 she became the first US citizen to be canonised."
+scripture_refs: ["Mt 25:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Frances Xavier Cabrini
+**Feast:** 13 November  
+**Lived:** 1850–1917  
+**Place:** Italy and the USA
 
-**Feast:** 11-13  
-**Role:** Virgin (US Memorial)
+In 1946 she became the first US citizen to be canonised. The Church teaches nations should welcome migrants as far as they can (CCC 2241).
 
-Saint Frances Xavier Cabrini. Patronage: immigrants.
+**Try this:** Read Matthew 25:35 and CCC 2241 and pray for refugees.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Frances Xavier Cabrini, pray for us.

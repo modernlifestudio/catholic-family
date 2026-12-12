@@ -4,19 +4,21 @@ saint_id: francis-xavier
 age_group: "5-7"
 title: "Saint Francis Xavier"
 feast_date: "12-03"
-one_liner: "Saint Francis Xavier"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Francis was one of the first Jesuits."
+scripture_refs: ["Mk 16:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis Xavier
+**Feast:** 3 December  
+**Lived:** 1506–1552  
+**Place:** Spain, India and Japan
 
-**Feast:** 12-03
+Francis was one of the first Jesuits. He sailed to India and Japan to tell people about Jesus and baptised many thousands.
 
-Saint Francis Xavier is a friend of Jesus in heaven.
-
-**Patron ideas:** missions, India, Japan
+**Try this:** Pray for missionaries today.
 
 **Pray:** Saint Francis Xavier, pray for us.

@@ -4,20 +4,21 @@ saint_id: walburga
 age_group: "12-14"
 title: "Saint Walburga"
 feast_date: "02-25"
-one_liner: "Saint Walburga"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Walburga was a missionary woman who led a community and healed people."
+scripture_refs: ["Ps 107:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Walburga
+**Feast:** 25 February  
+**Lived:** c. 710–779  
+**Place:** Wessex and Germany
 
-**Feast:** 02-25  
-**Role:** Abbess
+Walburga was a missionary woman who led a community and healed people.
 
-Profile from General Roman / US calendar tradition. Patronage: sailors, against storms.
+**Try this:** Discuss how women shaped the early Church in Europe.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Walburga, pray for us.

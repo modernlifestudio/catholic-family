@@ -4,20 +4,21 @@ saint_id: martin-de-porres
 age_group: "12-14"
 title: "Saint Martin de Porres"
 feast_date: "11-03"
-one_liner: "Saint Martin de Porres"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Martin was at first allowed only as a lay helper because of his race."
+scripture_refs: ["Lk 10:37"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Martin de Porres
+**Feast:** 3 November  
+**Lived:** 1579–1639  
+**Place:** Lima, Peru
 
-**Feast:** 11-03  
-**Role:** Religious
+Martin was at first allowed only as a lay helper because of his race. He served with humility and joy, and became the friend of Saint Rose of Lima.
 
-Profile from General Roman / US calendar tradition. Patronage: social justice, public health.
+**Try this:** Discuss how to treat everyone with equal dignity.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Martin de Porres, pray for us.

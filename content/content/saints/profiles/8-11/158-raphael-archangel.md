@@ -4,20 +4,20 @@ saint_id: raphael-archangel
 age_group: "8-11"
 title: "Saint Raphael the Archangel"
 feast_date: "09-29"
-one_liner: "Saint Raphael the Archangel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Raphael appears in the Book of Tobit."
+scripture_refs: ["Tob 12:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Raphael the Archangel
+**Feast:** 29 September  
+**Lived:** —
 
-**Feast:** 09-29  
-**Role:** Archangel
+Raphael appears in the Book of Tobit. Disguised as a man, he guided Tobias on a long journey, helped him marry Sarah and showed him how to cure his father Tobit's blindness. At the end he revealed, "I am Raphael, one of the seven angels who stand before the Lord."
 
-The Church honors Saint Raphael the Archangel. Traditional patronage: travelers, healing.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read Tobit 12:6-15 together.
 
 **Pray:** Saint Raphael the Archangel, pray for us.

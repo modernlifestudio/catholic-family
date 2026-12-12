@@ -4,20 +4,21 @@ saint_id: presentation-mary
 age_group: "8-11"
 title: "Presentation of the Blessed Virgin Mary"
 feast_date: "11-21"
-one_liner: "Presentation of the Blessed Virgin Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Bible does not tell this story, but an ancient writing called the Protoevangelium of James does."
+scripture_refs: ["Ps 45:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Presentation of the Blessed Virgin Mary
+**Feast:** 21 November  
+**Lived:** —  
+**Place:** Jerusalem
 
-**Feast:** 11-21  
-**Role:** Memorial
+The Bible does not tell this story, but an ancient writing called the Protoevangelium of James does. It says Joachim and Anne brought young Mary to the Temple in Jerusalem, where she lived and prayed. The feast celebrates Mary giving her whole life to God from the start.
 
-The Church honors Presentation of the Blessed Virgin Mary. Traditional patronage: Mary.
+**Try this:** Read Psalm 45:13-15 and offer God your day.
 
-**Try:** Learn one fact; imitate one virtue.
-
-**Pray:** Presentation of the Blessed Virgin Mary, pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

@@ -4,20 +4,20 @@ saint_id: christ-king
 age_group: "8-11"
 title: "Our Lord Jesus Christ King of the Universe"
 feast_date: "movable"
-one_liner: "Our Lord Jesus Christ King of the Universe"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pope Pius XI started this feast in 1925, when dictators were rising in Europe."
+scripture_refs: ["Jn 18:37"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Our Lord Jesus Christ King of the Universe
+**Feast:** moveable feast  
+**Lived:** —
 
-**Feast:** movable  
-**Role:** Solemnity
+Pope Pius XI started this feast in 1925, when dictators were rising in Europe. It is the last Sunday of the liturgical year, before Advent. Jesus told Pilate, "My kingdom is not of this world," and wore a crown of thorns, not gold.
 
-The Church honors Our Lord Jesus Christ King of the Universe. Traditional patronage: kingship of Christ.
+**Try this:** Read John 18:33-37 and draw a crown of thorns.
 
-**Try:** Learn one fact; imitate one virtue.
-
-**Pray:** Our Lord Jesus Christ King of the Universe, pray for us.
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

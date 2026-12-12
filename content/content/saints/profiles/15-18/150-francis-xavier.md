@@ -4,20 +4,21 @@ saint_id: francis-xavier
 age_group: "15-18"
 title: "Saint Francis Xavier"
 feast_date: "12-03"
-one_liner: "Saint Francis Xavier"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Patron of missions with Saint Thérèse, Francis was canonised in 1622."
+scripture_refs: ["Mk 16:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Francis Xavier
+**Feast:** 3 December  
+**Lived:** 1506–1552  
+**Place:** Spain, India and Japan
 
-**Feast:** 12-03  
-**Role:** Priest
+Patron of missions with Saint Thérèse, Francis was canonised in 1622. His zeal answered Jesus' command to make disciples of all nations (CCC 849).
 
-Saint Francis Xavier. Patronage: missions, India, Japan.
+**Try this:** Read Mark 16:15-20 and pray for a missionary by name.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Francis Xavier, pray for us.

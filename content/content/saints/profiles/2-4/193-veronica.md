@@ -4,15 +4,19 @@ saint_id: veronica
 age_group: "2-4"
 title: "Saint Veronica"
 feast_date: "07-12"
-one_liner: "Saint Veronica"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Veronica wiped Jesus' face when He was carrying the Cross."
+scripture_refs: ["Is 53:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Veronica
+**Feast:** 12 July
 
-Saint Veronica loved God.
+Veronica wiped Jesus' face when He was carrying the Cross.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Wipe someone's face gently or offer a tissue.
+
+**Pray:** Dear Jesus, help me love You like Veronica. Amen.

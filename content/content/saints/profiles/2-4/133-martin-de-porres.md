@@ -4,15 +4,19 @@ saint_id: martin-de-porres
 age_group: "2-4"
 title: "Saint Martin de Porres"
 feast_date: "11-03"
-one_liner: "Saint Martin de Porres"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Martin was kind to everyone, even mice!"
+scripture_refs: ["Lk 10:37"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Martin de Porres
+**Feast:** 3 November
 
-Saint Martin de Porres loved God.
+Martin was kind to everyone, even mice!
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Be gentle with an animal or insect today.
+
+**Pray:** Dear Jesus, help me love You like Martin de Porres. Amen.

@@ -4,15 +4,19 @@ saint_id: eligius
 age_group: "2-4"
 title: "Saint Eligius"
 feast_date: "12-01"
-one_liner: "Saint Eligius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Eligius made beautiful things out of gold."
+scripture_refs: ["Mt 6:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Eligius
+**Feast:** 1 December
 
-Saint Eligius loved God.
+Eligius made beautiful things out of gold.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Make something beautiful for God.
+
+**Pray:** Dear Jesus, help me love You like Eligius. Amen.

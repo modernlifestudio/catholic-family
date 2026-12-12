@@ -4,20 +4,21 @@ saint_id: presentation-mary
 age_group: "15-18"
 title: "Presentation of the Blessed Virgin Mary"
 feast_date: "11-21"
-one_liner: "Presentation of the Blessed Virgin Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Celebrated in the East since the sixth century, the feast is a day of prayer for contemplative nuns."
+scripture_refs: ["Ps 45:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Presentation of the Blessed Virgin Mary
+**Feast:** 21 November  
+**Lived:** —  
+**Place:** Jerusalem
 
-**Feast:** 11-21  
-**Role:** Memorial
+Celebrated in the East since the sixth century, the feast is a day of prayer for contemplative nuns.
 
-Presentation of the Blessed Virgin Mary. Patronage: Mary.
+**Try this:** Pray for an enclosed monastery and journal on your own self-offering.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Holy Mary, Mother of God, pray for us.

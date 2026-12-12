@@ -4,20 +4,21 @@ saint_id: lateran
 age_group: "15-18"
 title: "Dedication of the Lateran Basilica"
 feast_date: "11-09"
-one_liner: "Dedication of the Lateran Basilica"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The feast celebrates unity with the Church of Rome."
+scripture_refs: ["1 Cor 3:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Dedication of the Lateran Basilica
+**Feast:** 9 November  
+**Lived:** —  
+**Place:** Rome
 
-**Feast:** 11-09  
-**Role:** Feast
+The feast celebrates unity with the Church of Rome. Celebrating a building's dedication expresses that the Church is God's dwelling among us (CCC 1179-1186).
 
-Dedication of the Lateran Basilica. Patronage: Church of Rome.
+**Try this:** Read 1 Corinthians 3:9-17 and CCC 1180, and visit your own cathedral this year.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

@@ -4,20 +4,21 @@ saint_id: gemma-galgani
 age_group: "8-11"
 title: "Saint Gemma Galgani"
 feast_date: "04-11"
-one_liner: "Saint Gemma Galgani"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gemma Galgani lost her mother at seven and her father at nineteen."
+scripture_refs: ["Gal 2:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Gemma Galgani
+**Feast:** 11 April  
+**Lived:** 1878–1903  
+**Place:** Lucca, Italy
 
-**Feast:** 04-11  
-**Role:** Virgin
+Gemma Galgani lost her mother at seven and her father at nineteen. She wanted to be a nun but was too ill. She had mystical experiences, including the stigmata, the wounds of Christ. She offered her sufferings for sinners and died aged 25.
 
-The Church honors Saint Gemma Galgani. Traditional patronage: pharmacists, students.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Pray for someone who is suffering.
 
 **Pray:** Saint Gemma Galgani, pray for us.

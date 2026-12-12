@@ -4,19 +4,21 @@ saint_id: benedict-joseph-labre
 age_group: "5-7"
 title: "Saint Benedict Joseph Labre"
 feast_date: "04-16"
-one_liner: "Saint Benedict Joseph Labre"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Benedict Joseph lived on the streets of Rome."
+scripture_refs: ["Mt 8:20"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Benedict Joseph Labre
+**Feast:** 16 April  
+**Lived:** 1748–1783  
+**Place:** France and Rome
 
-**Feast:** 04-16
+Benedict Joseph lived on the streets of Rome. He was poor but spent his days praying in churches.
 
-Saint Benedict Joseph Labre is a friend of Jesus in heaven.
-
-**Patron ideas:** homeless, pilgrims
+**Try this:** Give to a homeless charity.
 
 **Pray:** Saint Benedict Joseph Labre, pray for us.
