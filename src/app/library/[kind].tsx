@@ -11,6 +11,7 @@ import { familyYear } from '../../logic/family';
 import { gameLineup } from '../../logic/lineup';
 import { displayFeastName, printableTitle, topicLabel } from '../../logic/present';
 import { packKind } from '../../logic/sheets';
+import { listForCycle, printableCycleKey, storyCycleKey } from '../../logic/plan';
 import { colors } from '../../theme/tokens';
 import {
   gameLocked,
@@ -64,7 +65,7 @@ export default function LibraryScreen() {
 
   const rows: ReactElement[] =
     kind === 'stories'
-      ? storyCards()
+      ? listForCycle(storyCards(), cycle, storyCycleKey)
             .filter((card) => itemMatchesAge({ ageGroup: card.ageGroup }, ageBand, access))
             .filter((card) => filter === 'all' || card.category === filter)
             .filter((card) => !needle || `${card.title} ${card.subtitle}`.toLowerCase().includes(needle))
@@ -186,6 +187,7 @@ export default function LibraryScreen() {
           activity={activity}
           setActivity={setActivity}
           isPremium={isPremium}
+          cycle={cycle}
         />
       ) : null}
 
@@ -248,7 +250,9 @@ function PrintableGrid({
   activity,
   setActivity,
   isPremium,
+  cycle,
 }: {
+  cycle: string;
   ageBand: AgeBand;
   access: ContentAccess;
   needle: string;
@@ -256,7 +260,7 @@ function PrintableGrid({
   setActivity: (value: string) => void;
   isPremium: boolean;
 }) {
-  const sheets = preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber)).filter(
+  const sheets = preferAgeItems(listForCycle(printables, cycle, printableCycleKey), ageBand, access, (item) => String(item.weekNumber)).filter(
     (item) => !needle || `${item.title} ${item.theme}`.toLowerCase().includes(needle),
   );
   const feasts = preferAgeItems(feastActivities, ageBand, access, (item) => item.feastId);
@@ -331,3 +335,4 @@ function openStory(kind: string, id: string) {
   else if (kind === 'saint') router.push({ pathname: '/saint/[id]', params: { id } });
   else router.push({ pathname: '/virtue/[id]', params: { id } });
 }
+

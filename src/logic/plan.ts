@@ -196,3 +196,23 @@ export function promptsForCycle<T extends { ageGroup: string }>(items: T[], age:
   const tagged = band.filter((item) => cycleOf(item) === cycle);
   return tagged.length ? tagged : band.filter((item) => !cycleOf(item));
 }
+
+/** Build 17: a browse list for the active cycle (Bible stories, printables). Items tagged for another cycle are hidden; an item tagged for this cycle replaces the shared (untagged) item with the same key; shared items with no cycle-specific match stay as the fallback (e.g. Cycle A). */
+export function listForCycle<T>(items: T[], cycle: string, key: (item: T) => string): T[] {
+  const cycleOf = (item: T) => (item as { yearCycle?: string | null }).yearCycle ?? null;
+  const own = items.filter((item) => cycleOf(item) === cycle);
+  const ownKeys = new Set(own.map(key));
+  return items.filter((item) => {
+    const c = cycleOf(item);
+    if (c) return c === cycle;
+    return !ownKeys.has(key(item));
+  });
+}
+
+/** Build 17: cycle keys for the browse lists. A Bible story is replaced week-for-week and band-for-band; saint and virtue cards are never cycle-specific. */
+export function storyCycleKey(card: { kind: string; key: string; weekNumber: number | null; ageGroup: string }): string {
+  return card.kind === 'bible' ? 'bible:' + card.weekNumber + ':' + card.ageGroup : card.key;
+}
+export function printableCycleKey(item: { weekNumber: number | null; ageGroup?: string | null; id: string }): string {
+  return item.weekNumber == null ? item.id : item.weekNumber + ':' + (item.ageGroup ?? '');
+}

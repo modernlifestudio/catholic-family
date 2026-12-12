@@ -178,6 +178,7 @@ export type StoryCard = {
   weekNumber: number | null;
   ageGroup: string;
   reviewStatus: string;
+  yearCycle?: string | null;
 };
 
 export function storyCards(): StoryCard[] {
@@ -194,6 +195,7 @@ export function storyCards(): StoryCard[] {
       weekNumber: story.weekNumber,
       ageGroup: story.ageGroup,
       reviewStatus: story.reviewStatus,
+      yearCycle: (story as { yearCycle?: string | null }).yearCycle ?? null,
     });
   }
   for (const saint of saints) {

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { saints, quizzes, familyActions, planSource } from '../content/catalog';
-import { pickForCycle, quizOrderForWeek, ageActionFor, buildDayPlan, promptsForCycle } from './plan';
+import { saints, quizzes, familyActions, planSource, storyCards, printables } from '../content/catalog';
+import { pickForCycle, quizOrderForWeek, ageActionFor, buildDayPlan, promptsForCycle, listForCycle, storyCycleKey, printableCycleKey } from './plan';
 
 const AGES = ['2-4', '5-7', '8-11', '12-14', '15-18'] as const;
 
@@ -213,4 +213,31 @@ test('Cycle C daily prayer prompts: 365 per band, all reflections distinct, 52+ 
   assert.equal(buildDayPlan(start, '8-11', planSource('C')).prompt?.id, 'prayer-c-8-11-day-001');
   const screen = fs.readFileSync(new URL('../app/(tabs)/prayers.tsx', import.meta.url), 'utf8');
   assert.match(screen, /promptsForCycle\(prompts, ageBand, cycle\)/);
+});
+
+test('Build 17: Bible story and printable browse lists follow the active cycle, with shared fallback', () => {
+  const cards = storyCards();
+  const bible = (list: typeof cards) => list.filter((c) => c.kind === 'bible');
+  const c = listForCycle(cards, 'C', storyCycleKey);
+  const cBible = bible(c);
+  assert.equal(cBible.filter((x) => x.yearCycle === 'C').length, 260, 'all 260 Cycle C Bible stories listed');
+  for (const a of AGES) for (let w = 1; w <= 52; w++) {
+    const hits = cBible.filter((x) => x.ageGroup === a && x.weekNumber === w);
+    assert.equal(hits.length, 1, 'one Bible story for week ' + w + ' band ' + a);
+    assert.equal(hits[0].yearCycle, 'C');
+  }
+  assert.equal(c.filter((x) => x.kind !== 'bible').length, cards.filter((x) => x.kind !== 'bible').length, 'saint and virtue cards untouched');
+  for (const cy of ['A', 'B']) {
+    const l = bible(listForCycle(cards, cy, storyCycleKey));
+    assert.ok(l.length >= 260 && l.every((x) => !x.yearCycle), 'Cycle ' + cy + ' falls back to shared Bible stories');
+  }
+  const pc = listForCycle(printables, 'C', printableCycleKey);
+  assert.ok(pc.filter((p) => p.yearCycle === 'C').length >= 312, 'Cycle C printables listed');
+  const keys = pc.map(printableCycleKey);
+  assert.equal(new Set(keys).size, keys.length, 'no week shown twice for one band');
+  const pa = listForCycle(printables, 'A', printableCycleKey);
+  assert.ok(pa.length > 0 && pa.every((p) => !p.yearCycle), 'Cycle A falls back to shared printables');
+  const screen = fs.readFileSync(new URL('../app/library/[kind].tsx', import.meta.url), 'utf8');
+  assert.match(screen, /listForCycle\(storyCards\(\), cycle, storyCycleKey\)/);
+  assert.match(screen, /listForCycle\(printables, cycle, printableCycleKey\)/);
 });
