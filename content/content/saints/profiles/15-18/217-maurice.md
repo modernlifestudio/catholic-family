@@ -4,20 +4,21 @@ saint_id: maurice
 age_group: "15-18"
 title: "Saint Maurice"
 feast_date: "09-22"
-one_liner: "Saint Maurice"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Maurice is patron of soldiers."
+scripture_refs: ["Mt 22:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Maurice
+**Feast:** 22 September  
+**Lived:** died c. 287  
+**Place:** Agaunum, Switzerland
 
-**Feast:** 09-22  
-**Role:** Martyr
+Maurice is patron of soldiers. His story raises questions about conscience in the military (CCC 2313).
 
-Saint Maurice. Patronage: infantry, weavers.
+**Try this:** Read CCC 2313 and pray for soldiers.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Maurice, pray for us.

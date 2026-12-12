@@ -4,20 +4,21 @@ saint_id: ethelreda
 age_group: "15-18"
 title: "Saint Etheldreda"
 feast_date: "06-23"
-one_liner: "Saint Etheldreda"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ely Place in London has a church dedicated to her, one of the oldest Catholic churches in England."
+scripture_refs: ["Ps 46:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Etheldreda
+**Feast:** 23 June  
+**Lived:** c. 636–679  
+**Place:** Ely, England
 
-**Feast:** 06-23  
-**Role:** Abbess
+Ely Place in London has a church dedicated to her, one of the oldest Catholic churches in England.
 
-Saint Etheldreda. Patronage: Cambridge, widows.
+**Try this:** Visit or read about Saint Etheldreda's, Ely Place.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Etheldreda, pray for us.

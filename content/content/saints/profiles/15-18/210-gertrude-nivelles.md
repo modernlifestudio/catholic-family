@@ -4,20 +4,21 @@ saint_id: gertrude-nivelles
 age_group: "15-18"
 title: "Saint Gertrude of Nivelles"
 feast_date: "03-17"
-one_liner: "Saint Gertrude of Nivelles"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gertrude's hospitality to Irish monks links her feast with Saint Patrick's."
+scripture_refs: ["Mt 25:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Gertrude of Nivelles
+**Feast:** 17 March  
+**Lived:** c. 626–659  
+**Place:** Nivelles, Belgium
 
-**Feast:** 03-17  
-**Role:** Abbess
+Gertrude's hospitality to Irish monks links her feast with Saint Patrick's.
 
-Saint Gertrude of Nivelles. Patronage: cats, gardeners.
+**Try this:** Read Matthew 25:35 and plan an act of welcome.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Gertrude of Nivelles, pray for us.

@@ -4,20 +4,21 @@ saint_id: dorothy
 age_group: "12-14"
 title: "Saint Dorothy"
 feast_date: "02-06"
-one_liner: "Saint Dorothy"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Dorothy's story shows how a faithful death can lead others to faith."
+scripture_refs: ["Song 2:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Dorothy
+**Feast:** 6 February  
+**Lived:** died c. 311  
+**Place:** Caesarea, Cappadocia
 
-**Feast:** 02-06  
-**Role:** Virgin and Martyr
+Dorothy's story shows how a faithful death can lead others to faith.
 
-Profile from General Roman / US calendar tradition. Patronage: florists, gardeners.
+**Try this:** Discuss how our witness affects others.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Dorothy, pray for us.

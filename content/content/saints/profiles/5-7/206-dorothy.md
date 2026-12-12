@@ -4,19 +4,21 @@ saint_id: dorothy
 age_group: "5-7"
 title: "Saint Dorothy"
 feast_date: "02-06"
-one_liner: "Saint Dorothy"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Dorothy was brave for Jesus."
+scripture_refs: ["Song 2:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Dorothy
+**Feast:** 6 February  
+**Lived:** died c. 311  
+**Place:** Caesarea, Cappadocia
 
-**Feast:** 02-06
+Dorothy was brave for Jesus. Before she died, a story says she sent roses and apples from heaven.
 
-Saint Dorothy is a friend of Jesus in heaven.
-
-**Patron ideas:** florists, gardeners
+**Try this:** Plant a flower seed.
 
 **Pray:** Saint Dorothy, pray for us.

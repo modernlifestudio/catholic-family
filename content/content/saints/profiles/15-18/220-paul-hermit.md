@@ -4,20 +4,21 @@ saint_id: paul-hermit
 age_group: "15-18"
 title: "Saint Paul the Hermit"
 feast_date: "01-15"
-one_liner: "Saint Paul the Hermit"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Saint Jerome wrote his life."
+scripture_refs: ["Ps 63:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Paul the Hermit
+**Feast:** 15 January  
+**Lived:** c. 227–342  
+**Place:** Egypt
 
-**Feast:** 01-15  
-**Role:** Hermit
+Saint Jerome wrote his life. Paul inspired the desert fathers.
 
-Saint Paul the Hermit. Patronage: weavers.
+**Try this:** Read Psalm 63 and spend ten minutes in silence.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Paul the Hermit, pray for us.

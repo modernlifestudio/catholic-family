@@ -4,20 +4,21 @@ saint_id: brendan
 age_group: "12-14"
 title: "Saint Brendan"
 feast_date: "05-16"
-one_liner: "Saint Brendan"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Brendan's voyage is a picture of the Christian life as a journey with God."
+scripture_refs: ["Ps 107:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Brendan
+**Feast:** 16 May  
+**Lived:** c. 484–577  
+**Place:** Ireland
 
-**Feast:** 05-16  
-**Role:** Abbot
+Brendan's voyage is a picture of the Christian life as a journey with God.
 
-Profile from General Roman / US calendar tradition. Patronage: sailors, voyagers.
+**Try this:** Discuss what kind of adventure following God might be.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Brendan, pray for us.

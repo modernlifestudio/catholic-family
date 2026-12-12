@@ -4,20 +4,21 @@ saint_id: frumentius
 age_group: "15-18"
 title: "Saint Frumentius"
 feast_date: "10-27"
-one_liner: "Saint Frumentius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Frumentius is honoured by the Ethiopian Church, one of the oldest Christian communities in the world."
+scripture_refs: ["Is 49:6"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Frumentius
+**Feast:** 27 October  
+**Lived:** died c. 383  
+**Place:** Ethiopia
 
-**Feast:** 10-27  
-**Role:** Bishop
+Frumentius is honoured by the Ethiopian Church, one of the oldest Christian communities in the world. His consecration by Athanasius links Ethiopia to Alexandria and the wider Church.
 
-Saint Frumentius. Patronage: Ethiopia.
+**Try this:** Read Isaiah 49:6 and pray for Christians in Ethiopia and Eritrea.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Frumentius, pray for us.

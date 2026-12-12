@@ -4,20 +4,21 @@ saint_id: joseph-arimathea
 age_group: "12-14"
 title: "Saint Joseph of Arimathea"
 feast_date: "03-17"
-one_liner: "Saint Joseph of Arimathea"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Joseph took a risk by coming out openly as a disciple when it was most dangerous."
+scripture_refs: ["Mk 15:43"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph of Arimathea
+**Feast:** 17 March  
+**Lived:** first century  
+**Place:** Jerusalem
 
-**Feast:** 03-17  
-**Role:** 
+Joseph took a risk by coming out openly as a disciple when it was most dangerous.
 
-Profile from General Roman / US calendar tradition. Patronage: funeral directors.
+**Try this:** Discuss a time when it took courage to show you are a Christian.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Joseph of Arimathea, pray for us.

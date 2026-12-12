@@ -4,20 +4,21 @@ saint_id: stanislaus-kostka
 age_group: "8-11"
 title: "Saint Stanislaus Kostka"
 feast_date: "11-13"
-one_liner: "Saint Stanislaus Kostka"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Stanislaus was from a noble Polish family."
+scripture_refs: ["1 Tim 4:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Stanislaus Kostka
+**Feast:** 13 November  
+**Lived:** 1550–1568  
+**Place:** Poland and Rome
 
-**Feast:** 11-13  
-**Role:** Religious
+Stanislaus was from a noble Polish family. At school in Vienna, his brother bullied him for his faith. He walked about 450 miles to join the Jesuits in Rome. He died aged eighteen.
 
-The Church honors Saint Stanislaus Kostka. Traditional patronage: youth, Poland.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Vienna and Rome on a map.
 
 **Pray:** Saint Stanislaus Kostka, pray for us.

@@ -4,19 +4,21 @@ saint_id: dismas
 age_group: "5-7"
 title: "Saint Dismas"
 feast_date: "03-25"
-one_liner: "Saint Dismas"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Dismas was crucified next to Jesus."
+scripture_refs: ["Lk 23:43"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Dismas
+**Feast:** 25 March  
+**Lived:** first century  
+**Place:** Calvary
 
-**Feast:** 03-25
+Dismas was crucified next to Jesus. He said sorry and asked Jesus to remember him, and Jesus promised him heaven.
 
-Saint Dismas is a friend of Jesus in heaven.
-
-**Patron ideas:** prisoners, repentant thieves
+**Try this:** Pray for people who are dying.
 
 **Pray:** Saint Dismas, pray for us.

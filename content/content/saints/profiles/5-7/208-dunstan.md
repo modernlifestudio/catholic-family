@@ -4,19 +4,21 @@ saint_id: dunstan
 age_group: "5-7"
 title: "Saint Dunstan"
 feast_date: "05-19"
-one_liner: "Saint Dunstan"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Dunstan was a monk at Glastonbury and later Archbishop of Canterbury."
+scripture_refs: ["Jas 4:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Dunstan
+**Feast:** 19 May  
+**Lived:** c. 909–988  
+**Place:** Glastonbury and Canterbury, England
 
-**Feast:** 05-19
+Dunstan was a monk at Glastonbury and later Archbishop of Canterbury. He was a metalworker and musician.
 
-Saint Dunstan is a friend of Jesus in heaven.
-
-**Patron ideas:** goldsmiths, blacksmiths
+**Try this:** Sing a song to God.
 
 **Pray:** Saint Dunstan, pray for us.

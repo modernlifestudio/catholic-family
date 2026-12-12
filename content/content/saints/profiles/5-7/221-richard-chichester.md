@@ -4,19 +4,21 @@ saint_id: richard-chichester
 age_group: "5-7"
 title: "Saint Richard of Chichester"
 feast_date: "04-03"
-one_liner: "Saint Richard of Chichester"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Richard was a bishop in England who wrote a famous prayer: \"Day by day, to see You more clearly, love You more dearly, follow You more nearly.\""
+scripture_refs: ["Mk 12:30"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Richard of Chichester
+**Feast:** 3 April  
+**Lived:** 1197–1253  
+**Place:** Chichester, England
 
-**Feast:** 04-03
+Richard was a bishop in England who wrote a famous prayer: "Day by day, to see You more clearly, love You more dearly, follow You more nearly."
 
-Saint Richard of Chichester is a friend of Jesus in heaven.
-
-**Patron ideas:** coachmen
+**Try this:** Learn Richard's prayer.
 
 **Pray:** Saint Richard of Chichester, pray for us.

@@ -4,20 +4,21 @@ saint_id: maurice
 age_group: "12-14"
 title: "Saint Maurice"
 feast_date: "09-22"
-one_liner: "Saint Maurice"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Maurice and his men were loyal soldiers, but they obeyed God over unjust orders."
+scripture_refs: ["Mt 22:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Maurice
+**Feast:** 22 September  
+**Lived:** died c. 287  
+**Place:** Agaunum, Switzerland
 
-**Feast:** 09-22  
-**Role:** Martyr
+Maurice and his men were loyal soldiers, but they obeyed God over unjust orders. Conscience is not a matter of taste; it means refusing to do evil even when commanded.
 
-Profile from General Roman / US calendar tradition. Patronage: infantry, weavers.
+**Try this:** Discuss when it is right to disobey an order, and why.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Maurice, pray for us.

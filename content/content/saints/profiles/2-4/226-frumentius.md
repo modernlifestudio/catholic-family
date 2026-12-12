@@ -4,15 +4,19 @@ saint_id: frumentius
 age_group: "2-4"
 title: "Saint Frumentius"
 feast_date: "10-27"
-one_liner: "Saint Frumentius"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Frumentius brought Jesus to Ethiopia."
+scripture_refs: ["Is 49:6"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Frumentius
+**Feast:** 27 October
 
-Saint Frumentius loved God.
+Frumentius brought Jesus to Ethiopia.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Pray for people in Ethiopia.
+
+**Pray:** Dear Jesus, help me love You like Frumentius. Amen.

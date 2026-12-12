@@ -4,19 +4,21 @@ saint_id: margaret-cortona
 age_group: "5-7"
 title: "Saint Margaret of Cortona"
 feast_date: "02-22"
-one_liner: "Saint Margaret of Cortona"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret made wrong choices when she was young."
+scripture_refs: ["Lk 15:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret of Cortona
+**Feast:** 22 February  
+**Lived:** 1247–1297  
+**Place:** Cortona, Italy
 
-**Feast:** 02-22
+Margaret made wrong choices when she was young. When she was sorry, she gave her life to Jesus and helped poor people.
 
-Saint Margaret of Cortona is a friend of Jesus in heaven.
-
-**Patron ideas:** single mothers, homeless
+**Try this:** Make up after a quarrel today.
 
 **Pray:** Saint Margaret of Cortona, pray for us.

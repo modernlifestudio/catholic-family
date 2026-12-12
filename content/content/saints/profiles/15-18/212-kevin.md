@@ -4,20 +4,21 @@ saint_id: kevin
 age_group: "15-18"
 title: "Saint Kevin"
 feast_date: "06-03"
-one_liner: "Saint Kevin"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Glendalough became a great centre of learning."
+scripture_refs: ["Ps 104:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Kevin
+**Feast:** 3 June  
+**Lived:** c. 498–618  
+**Place:** Glendalough, Ireland
 
-**Feast:** 06-03  
-**Role:** Abbot
+Glendalough became a great centre of learning. Kevin is patron of Dublin.
 
-Saint Kevin. Patronage: Ireland, Dublin.
+**Try this:** Visit or read about Glendalough and pray in silence.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Kevin, pray for us.

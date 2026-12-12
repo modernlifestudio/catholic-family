@@ -4,20 +4,20 @@ saint_id: julian-hospitaller
 age_group: "8-11"
 title: "Saint Julian the Hospitaller"
 feast_date: "02-12"
-one_liner: "Saint Julian the Hospitaller"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The legend of Julian says he killed his parents by mistake, believing them to be intruders."
+scripture_refs: ["Mt 25:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Julian the Hospitaller
+**Feast:** 12 February  
+**Lived:** legend
 
-**Feast:** 02-12  
-**Role:** 
+The legend of Julian says he killed his parents by mistake, believing them to be intruders. In sorrow he and his wife built a hospice by a river and carried travellers across. One night he carried a man with leprosy who revealed himself as Christ.
 
-The Church honors Saint Julian the Hospitaller. Traditional patronage: hotel keepers, travelers.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read Matthew 25:35-40 and think about welcoming strangers.
 
 **Pray:** Saint Julian the Hospitaller, pray for us.

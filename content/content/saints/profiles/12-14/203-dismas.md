@@ -4,20 +4,21 @@ saint_id: dismas
 age_group: "12-14"
 title: "Saint Dismas"
 feast_date: "03-25"
-one_liner: "Saint Dismas"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Dismas shows it is never too late to turn to Jesus."
+scripture_refs: ["Lk 23:43"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Dismas
+**Feast:** 25 March  
+**Lived:** first century  
+**Place:** Calvary
 
-**Feast:** 03-25  
-**Role:** Good Thief
+Dismas shows it is never too late to turn to Jesus. He was honest about his sins.
 
-Profile from General Roman / US calendar tradition. Patronage: prisoners, repentant thieves.
+**Try this:** Discuss what we learn about mercy from Dismas.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Dismas, pray for us.

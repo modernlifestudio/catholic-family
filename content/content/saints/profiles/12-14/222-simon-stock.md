@@ -4,20 +4,21 @@ saint_id: simon-stock
 age_group: "12-14"
 title: "Saint Simon Stock"
 feast_date: "05-16"
-one_liner: "Saint Simon Stock"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Simon's devotion helped spread love for Mary across Europe."
+scripture_refs: ["Lk 1:48"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Simon Stock
+**Feast:** 16 May  
+**Lived:** c. 1165–1265  
+**Place:** England
 
-**Feast:** 05-16  
-**Role:** Religious
+Simon's devotion helped spread love for Mary across Europe. The scapular is not a charm; it is a sign of a promise to live as Mary's child, praying and following her Son.
 
-Profile from General Roman / US calendar tradition. Patronage: scapular, Carmelites.
+**Try this:** Discuss how wearing a scapular is a promise and not a lucky charm.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Simon Stock, pray for us.

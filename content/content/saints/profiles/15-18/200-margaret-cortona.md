@@ -4,20 +4,21 @@ saint_id: margaret-cortona
 age_group: "15-18"
 title: "Saint Margaret of Cortona"
 feast_date: "02-22"
-one_liner: "Saint Margaret of Cortona"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret is patron of penitents and single mothers."
+scripture_refs: ["Lk 15:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret of Cortona
+**Feast:** 22 February  
+**Lived:** 1247–1297  
+**Place:** Cortona, Italy
 
-**Feast:** 02-22  
-**Role:** Penitent
+Margaret is patron of penitents and single mothers. Her story shows the sacrament of reconciliation restoring dignity (CCC 1468).
 
-Saint Margaret of Cortona. Patronage: single mothers, homeless.
+**Try this:** Read CCC 1468-1470 and plan to go to Confession.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Margaret of Cortona, pray for us.
