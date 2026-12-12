@@ -52,7 +52,7 @@ export default function ResourcesScreen() {
     { title: 'Feast-day activities', body: `${feastCount} celebrations for ${AGE_LABELS[ageBand]}`, tint: tiles.saint, icon: 'candle' as const, href: '/library/feasts' },
         { title: 'Games and quizzes', body: `${quizCount} quizzes for ${AGE_LABELS[ageBand]}`, tint: tiles.games, icon: 'gamepad-variant' as const, href: '/(tabs)/games' },
     { title: 'Bible stories', body: `${storyCount} stories for ${AGE_LABELS[ageBand]}`, tint: liturgical.green, icon: 'book-open-variant' as const, href: '/library/stories' },
-    { title: 'Saints', body: 'The household calendar of the saints', tint: tiles.saint, icon: 'church' as const, href: '/library/saints' },
+    { title: 'Saints', body: 'The household calendar of the saints', tint: tiles.saint, icon: 'church' as const, href: '/saints' },
     { title: 'Sunday Mass', body: `${massCount} companions · Sunday cycle ${cycle}`, tint: tiles.calendar, icon: 'cross' as const, href: '/library/mass' },
     { title: 'Why do we do that?', body: 'The Mass and the Rosary explained, moment by moment', tint: tiles.calendar, icon: 'help-circle-outline' as const, href: '/decoder' },
     ...(ageBand === '12-14' || ageBand === '15-18'

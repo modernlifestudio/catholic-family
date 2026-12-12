@@ -6,7 +6,7 @@ import { useFamily } from '../state/FamilyContext';
 import { colors } from '../theme/tokens';
 
 export default function Welcome() {
-  const { email, family } = useFamily();
+  const { email, family, startLocal } = useFamily();
   const t = useT();
   if (email && family?.onboarded) return <Redirect href="/(tabs)" />;
 
@@ -28,7 +28,13 @@ export default function Welcome() {
         ))}
       </View>
       <Button testID="welcome-begin" label={t('welcome_begin')} onPress={() => router.push('/onboarding')} />
-      <Button testID="welcome-sign-in" label={t('welcome_signin')} tone="secondary" onPress={() => router.push('/sign-in')} />
+      <Button
+        testID="welcome-start-now"
+        label="Start now, set up later"
+        tone="secondary"
+        onPress={() => void startLocal().then(() => router.replace('/(tabs)'))}
+      />
+      <Button testID="welcome-sign-in" label={t('welcome_signin')} tone="ghost" onPress={() => router.push('/sign-in')} />
     </Screen>
   );
 }

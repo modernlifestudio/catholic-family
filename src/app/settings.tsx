@@ -13,6 +13,7 @@ import { contactSupport, openExternal, reviewApp, shareApp } from '../logic/devi
 import { familyLanguage, type Appearance } from '../logic/family';
 import { ParentCheck, useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
+import { profileLabel } from '../logic/localProfile';
 
 export default function SettingsScreen() {
   const {
@@ -27,7 +28,12 @@ export default function SettingsScreen() {
     exportPayload,
     deleteAccount,
     restorePurchases,
+    isLocal,
+    linkAccount,
   } = useFamily();
+  const [acctName, setAcctName] = useState('');
+  const [acctEmail, setAcctEmail] = useState('');
+  const [acctPassword, setAcctPassword] = useState('');
   const t = useT();
   const [customDate, setCustomDate] = useState('');
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -47,13 +53,31 @@ export default function SettingsScreen() {
   const language = familyLanguage(family);
 
   return (
-    <Screen back title={t('settings')} kicker={email}>
+    <Screen back title={t('settings')} kicker={profileLabel(email)}>
       <Card>
         <AppText variant="heading">{family.parentName}</AppText>
         <AppText variant="small">
           {family.country} · {LANG_OPTIONS.find((item) => item.code === language)?.label} · {family.children.length}
         </AppText>
       </Card>
+      {isLocal ? (
+        <Card>
+          <AppText variant="heading">Family account (optional)</AppText>
+          <AppText variant="small">Your family is saved on this device. Add your name and an email if you want to sign in again after reinstalling. Nothing is sent anywhere.</AppText>
+          <Field label="Your name" value={acctName} onChangeText={setAcctName} placeholder={family.parentName} />
+          <Field label="Email" value={acctEmail} onChangeText={setAcctEmail} keyboard="email-address" placeholder="you@example.com" />
+          <Field label="Password" value={acctPassword} onChangeText={setAcctPassword} secure placeholder="At least 8 characters" />
+          <Button
+            testID="settings-link-account"
+            label="Save account details"
+            tone="secondary"
+            onPress={async () => {
+              const message = await linkAccount(acctName || family.parentName, acctEmail, acctPassword);
+              setNote(message ?? 'Saved. You can now sign in with this email.');
+            }}
+          />
+        </Card>
+      ) : null}
 
       <Button testID="settings-parental" label={t('pc_title')} onPress={() => router.push('/parental-controls')} />
       <Button testID="settings-invite" label={t('invite_title')} tone="secondary" onPress={() => router.push('/invite-family')} />
@@ -169,14 +193,14 @@ export default function SettingsScreen() {
       ) : (
         <Button testID="settings-delete" label={t('delete_button')} tone="danger" onPress={() => setConfirmDelete(true)} />
       )}
-      <Button
+      {isLocal ? null : <Button
         label={t('sign_out')}
         tone="ghost"
         onPress={async () => {
           await signOut();
           router.replace('/welcome');
         }}
-      />
+      />}
       {note ? <AppText>{note}</AppText> : null}
       <AppText variant="small">Catholic Family {Constants.expoConfig?.version ?? ''}</AppText>
     </Screen>

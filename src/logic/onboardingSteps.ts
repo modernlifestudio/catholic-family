@@ -1,4 +1,5 @@
-export const ONBOARDING_STEPS = 5;
+/** Wave 2: no account step. Children, hopes, country, time; the email is optional in Settings. */
+export const ONBOARDING_STEPS = 4;
 
 /** BUG_CF_001: remove one draft child, always keeping at least one row. */
 export function removeDraftChild<T>(children: T[], index: number): T[] {

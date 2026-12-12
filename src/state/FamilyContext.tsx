@@ -30,6 +30,8 @@ import { normalizeLang } from '../i18n/lang';
 import { localIso } from '../logic/dates';
 import { addTaskOnce, recordDate } from '../logic/uxWave1';
 import { minimalFamilyFor } from '../logic/accounts';
+import { defaultLocalFamily, isLocalProfile, linkLocalProfile, LOCAL_PROFILE_KEY, type LocalStart } from '../logic/localProfile';
+import { validateEmail, validatePassword } from '../logic/family';
 import {
   applyNewPurchase,
   applyStorePurchases,
@@ -80,6 +82,13 @@ type FamilyContextValue = {
   ageBand: AgeBand;
   childId: string;
   signUp: (input: SignUpInput) => Promise<string | null>;
+  /** Start straight away with a family profile saved on this device. No email or password. */
+  startLocal: (input?: LocalStart) => Promise<void>;
+  /** True while the family has not added an (optional) email. */
+  isLocal: boolean;
+  /** Optional, from Settings: add a name, email and password so the family can sign in after a reinstall. */
+  linkAccount: (parentName: string, email: string, password: string) => Promise<string | null>;
+  setParentName: (name: string) => void;
   signIn: (email: string, password: string) => Promise<string | null>;
   /** 'device' when this iPhone already holds an account for the email, including after a reinstall. */
   accountStatus: (email: string) => Promise<'none' | 'device'>;
@@ -197,7 +206,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
 
   // Keep a keychain copy of the signed-in household so it can be signed into after a reinstall (BUG_CF_012).
   useEffect(() => {
-    if (!ready || !email || !family || Platform.OS === 'web') return;
+    if (!ready || !email || !family || Platform.OS === 'web' || isLocalProfile(email)) return;
     const timer = setTimeout(() => {
       void saveAccountBackup(email, family).catch(() => undefined);
     }, 1200);
@@ -249,6 +258,35 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
           if (/timed out/i.test(detail)) return 'Saving took too long. Try again in a moment.';
           return 'Could not save this household on this phone. Try again.';
         }
+      },
+      startLocal: async (input) => {
+        const nextFamily = defaultLocalFamily(input ?? {});
+        const nextAccounts = { ...accounts, [LOCAL_PROFILE_KEY]: nextFamily };
+        await saveStore({ sessionEmail: LOCAL_PROFILE_KEY, accounts: nextAccounts }).catch(() => undefined);
+        setEmail(LOCAL_PROFILE_KEY);
+        setAccounts(nextAccounts);
+      },
+      isLocal: isLocalProfile(email),
+      linkAccount: async (parentName, rawEmail, password) => {
+        const normalised = rawEmail.trim().toLowerCase();
+        if (!validateEmail(normalised)) return 'Enter a valid email. It stays on this device.';
+        if (!validatePassword(password)) return 'Choose a password of at least 8 characters.';
+        if (accounts[normalised] || (await deviceAccountExists(normalised))) return ACCOUNT_EXISTS_MESSAGE;
+        const linked = linkLocalProfile(accounts, normalised, parentName);
+        if (!linked) return 'Could not add this email. Try again.';
+        try {
+          await setPasswordHash(normalised, await hashPassword(normalised, password));
+          await saveStore({ sessionEmail: linked.key, accounts: linked.accounts });
+          await saveAccountBackup(linked.key, linked.accounts[linked.key]).catch(() => false);
+        } catch {
+          return 'Could not save the account on this phone. Try again.';
+        }
+        persist(linked.key, linked.accounts);
+        return null;
+      },
+      setParentName: (name) => {
+        const clean = cleanDisplayName(name);
+        if (clean) updateFamily((current) => ({ ...current, parentName: clean }));
       },
       signIn: async (rawEmail, password) => {
         const normalised = rawEmail.trim().toLowerCase();

@@ -99,7 +99,7 @@ export default function ParentScreen() {
         <AppText variant="heading">{t('coach_title')}</AppText>
         <AppText variant="small">30-second words for tricky questions, for each age</AppText>
       </Card>
-      <Card onPress={() => router.push('/milestones')}>
+      <Card onPress={() => router.push('/sacrament-prep')}>
         <AppText variant="heading">{t('milestone_title')}</AppText>
         <AppText variant="small">First Reconciliation, First Communion and Confirmation at home</AppText>
       </Card>

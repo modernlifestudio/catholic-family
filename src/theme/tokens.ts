@@ -129,6 +129,7 @@ export const liturgical = {
   gold: '#7A5C2E',
   navy: '#2E4369',
   teal: '#3E6E73',
+  red: '#8C3A3A',
 } as const;
 
 /** Apple HIG minimum, and generous targets for the youngest bands. */

@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Switch, View } from 'react-native';
-import { AppText, Button, Card, Screen, WordChip } from '../../components/ui';
+import { AppText, Button, Card, ListGroup, ListRow, Screen, WordChip } from '../../components/ui';
 import { AGE_LABELS } from '../../logic/age';
 import { formatLong, localIso } from '../../logic/dates';
 import { listenFor } from '../../mass/listen';
@@ -62,6 +62,10 @@ export default function MassTab() {
         ) : null}
       </Card>
       <Button label="Start Mass mode" icon="book-outline" onPress={() => router.push('/mass-follow')} />
+      <ListGroup title="Get ready">
+        <ListRow icon="chatbubbles-outline" title="Sunday prep" body="What to listen for, and talk for the drive home" onPress={() => router.push('/sunday-prep')} />
+        {mode === 'full' ? null : <ListRow icon="eye-outline" title="I Spy at Mass" body="A silent picture checklist" onPress={() => router.push('/i-spy-mass')} />}
+      </ListGroup>
       <AppText variant="small">
         Set for {AGE_LABELS[ageBand]}.{' '}
         {mode === 'tracker'

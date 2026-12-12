@@ -84,6 +84,11 @@ export default function GamesScreen() {
               </Pressable>
             ))}
           </View>
+          {browse === '2-4' || browse === '5-7' ? (
+            <ListGroup title="For little ones">
+              <ListRow icon="images-outline" title="Picture play" body="Big pictures, few words" onPress={() => router.push('/picture-play')} />
+            </ListGroup>
+          ) : null}
           {browse === '12-14' || browse === '15-18' ? (
             <ListGroup title="For teens">
               <ListRow title="Faith sparring" body="A friend texts a tough question. How would you answer?" onPress={() => router.push('/sparring')} />
@@ -92,7 +97,7 @@ export default function GamesScreen() {
           ) : null}
           <ListGroup title="Learn">
             <ListRow title="Bible stories" body="Read together, or tap Listen" onPress={() => router.push('/library/stories')} />
-            <ListRow title="Saints" body="A saint for every day" onPress={() => router.push('/library/saints')} />
+            <ListRow title="Saints" body="By month, theme, and UK and Ireland" onPress={() => router.push('/saints')} />
           </ListGroup>
           <AppText variant="heading" accessibilityRole="header">Quizzes</AppText>
         </>

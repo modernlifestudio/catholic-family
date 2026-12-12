@@ -7,42 +7,37 @@ import { COUNTRIES, GOALS, SESSION_LENGTHS } from '../config/subscription';
 import { LANG_OPTIONS, type LangCode } from '../i18n/lang';
 import { translate } from '../i18n/strings';
 import { AGE_LABELS } from '../logic/age';
-import { passwordProblem } from '../features/logic';
-import { cleanDisplayName, validateEmail, validatePassword, type ReminderPref } from '../logic/family';
-import { previousStep, removeDraftChild } from '../logic/onboardingSteps';
-import { ACCOUNT_EXISTS_MESSAGE, useFamily } from '../state/FamilyContext';
+import { cleanDisplayName } from '../logic/family';
+import { ONBOARDING_STEPS, previousStep, removeDraftChild } from '../logic/onboardingSteps';
+import { useFamily } from '../state/FamilyContext';
 import { AppText, Banner, Button, Chip, Field, Screen } from '../components/ui';
 import { useTheme } from '../theme/ThemeContext';
 
-const ONBOARDING_ORDER = [2, 3, 1, 4, 0] as const;
+const ONBOARDING_ORDER = [2, 3, 1, 4] as const;
 
 type DraftChild = { displayName: string; ageBand: AgeBand };
 
+/** Wave 2: onboarding never asks for an email or password. Families start straight away. */
 export default function Onboarding() {
-  const { signUp, accountStatus } = useFamily();
+  const { startLocal } = useFamily();
   const { palette } = useTheme();
   const [step, setStep] = useState(0);
   const [parentName, setParentName] = useState('');
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
   const [country, setCountry] = useState('United Kingdom');
   const [language, setLanguage] = useState<LangCode>('en');
   const t = (key: string) => translate(language, key);
   const [children, setChildren] = useState<DraftChild[]>([{ displayName: '', ageBand: '5-7' }]);
   const [goals, setGoals] = useState<string[]>(['prayer']);
   const [session, setSession] = useState(10);
-  const reminder: ReminderPref = 'none';
   const [error, setError] = useState<string | null>(null);
-  const [existingEmail, setExistingEmail] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const last = ONBOARDING_STEPS - 1;
 
-  // Wave 1: children and hopes come first; the account is the last step.
   const stage = ONBOARDING_ORDER[step];
   const titles = [t('ob_account'), t('ob_country'), t('ob_children'), t('ob_hopes'), t('ob_time')];
 
   const goBack = () => {
     setError(null);
-    setExistingEmail(null);
     const target = previousStep(step);
     if (target !== 'exit') setStep(target);
     else if (router.canGoBack()) router.back();
@@ -51,59 +46,14 @@ export default function Onboarding() {
 
   const removeChild = (index: number) => setChildren((current) => removeDraftChild(current, index));
 
-  const next = async () => {
-    setError(null);
-    setExistingEmail(null);
-    if (stage === 0) {
-      if (cleanDisplayName(parentName).length < 2) return setError('Add the name you want the app to use for you.');
-      if (!validateEmail(email)) return setError('Enter a valid email. It stays on this device.');
-      if (!validatePassword(password)) return setError('Choose a password of at least 8 characters.');
-      const weak = passwordProblem(password);
-      if (weak) return setError(weak);
-      // BUG_CF_003 / BUG_CF_012: catch an existing account on step 1, including after a reinstall.
-      setBusy(true);
-      try {
-        if ((await accountStatus(email)) === 'device') {
-          setExistingEmail(email.trim().toLowerCase());
-          return setError(ACCOUNT_EXISTS_MESSAGE);
-        }
-      } catch {
-        // If the keychain cannot be read, signUp checks again on the last step.
-      } finally {
-        setBusy(false);
-      }
-    }
-    if (stage === 2) {
-      if (!children.some((child) => cleanDisplayName(child.displayName))) {
-        return setError('Add a display name for at least one child. A first name or nickname is enough.');
-      }
-    }
-    if (stage === 3 && goals.length === 0) return setError('Choose at least one hope. You can change this later.');
-    if (step < 4) {
-      setStep(step + 1);
-      return;
-    }
+  const finish = async (useDraft: boolean) => {
     setBusy(true);
     try {
-      const message = await signUp({
-        parentName,
-        email,
-        password,
-        country,
-        language,
-        goals,
-        reminder,
-        sessionLengthMin: session,
-        children: children.filter((child) => cleanDisplayName(child.displayName)),
-      });
-      if (message) {
-        if (message === ACCOUNT_EXISTS_MESSAGE) {
-          setExistingEmail(email.trim().toLowerCase());
-          setStep(ONBOARDING_ORDER.indexOf(0));
-        }
-        setError(message);
-        return;
-      }
+      await startLocal(
+        useDraft
+          ? { parentName, country, language, goals, sessionLengthMin: session, children: children.filter((child) => cleanDisplayName(child.displayName)) }
+          : {},
+      );
       router.replace('/(tabs)');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not finish setup. Try again.');
@@ -112,25 +62,19 @@ export default function Onboarding() {
     }
   };
 
+  const next = async () => {
+    setError(null);
+    if (stage === 3 && goals.length === 0) return setError('Choose at least one hope. You can change this later.');
+    if (step < last) {
+      setStep(step + 1);
+      return;
+    }
+    await finish(true);
+  };
+
   return (
-    <Screen back onBack={goBack} title={titles[stage]} kicker={`${t('ob_step')} ${step + 1} ${t('ob_of')} 5`}>
+    <Screen back onBack={goBack} title={titles[stage]} kicker={t('ob_step') + ' ' + (step + 1) + ' ' + t('ob_of') + ' ' + ONBOARDING_STEPS}>
       {error ? <Banner tone="danger" text={error} /> : null}
-      {existingEmail ? (
-        <Button
-          testID="onboarding-sign-in-instead"
-          label={t('welcome_signin')}
-          onPress={() => router.replace({ pathname: '/sign-in', params: { email: existingEmail } })}
-        />
-      ) : null}
-      {stage === 0 ? (
-        <View style={{ gap: 12 }}>
-          <AppText>{t('ob_intro')}</AppText>
-          <Field label={t('ob_name')} value={parentName} onChangeText={setParentName} placeholder={t('ob_name_ph')} />
-          <Field label={t('ob_email')} value={email} onChangeText={setEmail} keyboard="email-address" placeholder="you@example.com" />
-          <Field label={t('ob_password')} value={password} onChangeText={setPassword} secure placeholder={t('ob_password_ph')} />
-          <AppText variant="small">{t('ob_local')}</AppText>
-        </View>
-      ) : null}
       {stage === 1 ? (
         <View style={{ gap: 12 }}>
           <AppText>{t('ob_country_body')}</AppText>
@@ -217,6 +161,8 @@ export default function Onboarding() {
       ) : null}
       {stage === 4 ? (
         <View style={{ gap: 12 }}>
+          <Field label="Your name (optional)" value={parentName} onChangeText={setParentName} placeholder={t('ob_name_ph')} />
+          <AppText variant="small">Everything is saved on this device. You can add an email later in Settings if you want to sign in after reinstalling.</AppText>
           <AppText variant="label">{t('ob_session')}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
             {SESSION_LENGTHS.map((minutes) => (
@@ -225,7 +171,8 @@ export default function Onboarding() {
           </View>
         </View>
       ) : null}
-      <Button testID="onboarding-next" label={step === 4 ? (busy ? t('saving') : t('enter_house')) : t('continue')} onPress={next} disabled={busy} />
+      <Button testID="onboarding-next" label={step === last ? (busy ? t('saving') : t('enter_house')) : t('continue')} onPress={next} disabled={busy} />
+      {step === 0 ? <Button testID="onboarding-skip" label="Skip and start now" tone="ghost" onPress={() => void finish(false)} disabled={busy} /> : null}
       {step > 0 ? <Button label={t('back')} tone="ghost" onPress={goBack} /> : null}
     </Screen>
   );

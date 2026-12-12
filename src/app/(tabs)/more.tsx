@@ -29,6 +29,8 @@ const EXPLORE_ROWS: Row[] = [
 const GROWN_UP_ROWS: Row[] = [
   { title: 'Children and age groups', href: '/family', parent: true, icon: 'people-outline' },
   { title: 'Parent tips and guides', href: '/parent', parent: true, icon: 'chatbubbles-outline' },
+  { title: 'Parent coach', body: '60 questions parents ask', href: '/parent-coach', parent: true, icon: 'help-buoy-outline' },
+  { title: 'Sacrament preparation', body: 'Baptism, Reconciliation, Communion, Confirmation', href: '/sacrament-prep', parent: true, icon: 'water-outline' },
   { title: 'Progress and notes', href: '/progress', parent: true, icon: 'reader-outline' },
   { title: 'Prayer routines', href: '/routines', parent: true, icon: 'time-outline' },
   { title: 'Parental controls', href: '/parental-controls', parent: true, testID: 'more-parental', icon: 'lock-closed-outline' },

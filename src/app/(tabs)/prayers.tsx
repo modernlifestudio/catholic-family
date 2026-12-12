@@ -93,11 +93,18 @@ export default function PrayScreen() {
             onChange={setView}
           />
           {view === 'everyday' ? (
+            <>
+            <ListGroup title="Pray together">
+              <ListRow icon="ellipse-outline" title="Family Rosary" body="Today’s mysteries, bead by bead" onPress={() => router.push('/rosary')} />
+              <ListRow icon="calendar-number-outline" title="Novenas" body="Nine days of prayer, at your pace" onPress={() => router.push('/novenas')} />
+              <ListRow icon="sunny-outline" title="Morning, mealtime and bedtime" body="Short routines, step by step" onPress={() => router.push({ pathname: '/routine-player/[id]', params: { id: 'morning' } })} />
+            </ListGroup>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
               {FILTERS.map((item) => (
                 <Chip key={item} label={item} selected={filter === item} onPress={() => setFilter(item)} />
               ))}
             </View>
+            </>
           ) : (
             <>
               <ListGroup title={meta.source.title}>
@@ -116,7 +123,6 @@ export default function PrayScreen() {
               </ListGroup>
               <ListGroup title="Devotions">
                 <ListRow title="Novenas, litanies and saints" body="Nine-day prayers, litanies and the Stations" onPress={() => router.push('/devotions')} />
-                <ListRow title="Our prayer routines" body="Morning, mealtime and bedtime" onPress={() => router.push('/routines')} />
               </ListGroup>
             </>
           )}

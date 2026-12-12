@@ -22,7 +22,7 @@ export default function DiscoverScreen() {
   const cards = [
     { title: 'Sunday Mass', body: `A family companion for each Sunday of Year ${cycle}, written for this age.`, href: '/library/mass' as const, count: massCompanions.filter((item) => item.yearCycle === cycle && itemMatchesAge({ ageGroup: item.ageGroup }, ageBand, access)).length },
     { title: 'Stories', body: 'Bible stories, saint stories, and virtue lessons, by age.', href: '/library/stories' as const, count: bibleStories.filter((item) => item.kind === 'bible-story' && itemMatchesAge({ ageGroup: item.ageGroup }, ageBand, access)).length },
-    { title: 'Saints', body: 'Saints of the Church year, with a page for every age.', href: '/library/saints' as const, count: saints.length },
+    { title: 'Saints', body: 'Saints of the Church year, with a page for every age.', href: '/saints' as const, count: saints.length },
     { title: 'Prayers', body: 'Traditional prayers from the shared prayer library.', href: '/library/prayers' as const, count: prayers.length },
     { title: 'Games and quizzes', body: 'Quizzes, saint games and story order, made for this age.', href: '/library/games' as const, count: quizzes.filter((item) => itemMatchesAge({ ageGroup: item.ageGroup }, ageBand, access)).length },
     { title: 'Printables', body: 'One pack for each virtue week, made for this age: colouring and crafts for the youngest, puzzle sheets for 8–11, worksheets and journals for teens.', href: '/library/printables' as const, count: preferAgeItems(printables, ageBand, access, (item) => String(item.weekNumber)).length },
