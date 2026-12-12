@@ -8,7 +8,7 @@ import { useFamily } from '../../state/FamilyContext';
 export default function DiscussionScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const item = id ? getDiscussion(id) : null;
-  const { isPremium, markTask, markProgress, family } = useFamily();
+  const { isPremium, recordTask, markProgress } = useFamily();
   if (!item) {
     return (
       <Screen back title="Discussion">
@@ -30,7 +30,7 @@ export default function DiscussionScreen() {
           label="We talked about this"
           onPress={() => {
             markProgress('discussion', item.id, 'completed');
-            if (family?.previewDate) markTask(family.previewDate, 'discussion');
+            recordTask('discussion');
           }}
         />
       ) : null}

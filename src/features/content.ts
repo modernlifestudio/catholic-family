@@ -65,12 +65,12 @@ export const SPARRING: SparThread[] = [
   { id: 'mary', topic: 'Do Catholics worship Mary?', messages: ['catholics worship mary right', 'and statues??'], replies: [
     { text: 'No. Worship is for God alone. We honour Mary because God chose her to be Jesus’ mother, and we ask her to pray for us, like asking a friend to pray. Statues are like family photos: reminders, not idols.', best: true, feedback: 'Clear distinction between worship and honour, with an everyday comparison.' },
     { text: 'Yeah kind of.', best: false, feedback: 'This is not what the Church teaches. Worship belongs to God alone.' },
-    { text: 'Mary is more powerful than Jesus.', best: false, feedback: 'Wrong. Every honour given to Mary points to her Son.' },
+    { text: 'Mary is more powerful than Jesus.', best: false, feedback: 'Not quite. Every honour we give Mary points to her Son.' },
   ], takeaway: 'Catholics give Mary special honour, not the adoration owed to God alone. Honour given to an image passes to the person it shows.', roots: { scripture: ['Luke 1:48'], ccc: [971, 2132] } },
   { id: 'confession', topic: 'Why confess to a priest?', messages: ['why tell a priest ur sins', 'just tell god'], replies: [
     { text: 'You can and should tell God directly. But Jesus gave the apostles power to forgive sins in his name, so in Confession I hear out loud that I’m forgiven. And the priest can never repeat anything he hears.', best: true, feedback: 'You used the Gospel and mentioned the seal of confession. Strong answer.' },
     { text: 'The priest forgives with his own power.', best: false, feedback: 'Not quite. The priest acts in the person of Christ. God forgives.' },
-    { text: 'I don’t really go anyway.', best: false, feedback: 'Fair to be honest, but you missed the chance to explain the gift.' },
+    { text: 'I don’t really go anyway.', best: false, feedback: 'Honest, and that matters. Next time you could also share why Mass is a gift.' },
   ], takeaway: 'After the Resurrection Jesus breathed on the apostles and gave them authority to forgive sins. Priests are bound by the absolute seal of confession.', roots: { scripture: ['John 20:22-23'], ccc: [1461, 1467] } },
   { id: 'bible', topic: 'Isn’t the Bible just myths?', messages: ['the bible is just old stories', 'u cant take it literally'], replies: [
     { text: 'The Bible is a library of different kinds of writing: history, poetry, letters, parables. Catholics read each part the way it was meant. That’s not the same as saying it’s made up.', best: true, feedback: 'Good. You named literary forms, which is exactly how the Church reads Scripture.' },

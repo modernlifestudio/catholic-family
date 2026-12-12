@@ -1,7 +1,12 @@
 import * as Haptics from 'expo-haptics';
 import { router, useLocalSearchParams } from 'expo-router';
-import { useMemo, useState } from 'react';
-import { View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { useEffect, useMemo, useState } from 'react';
+import { Pressable, View } from 'react-native';
+import { ListenButton } from '../../components/Listen';
+import { isYoungBand } from '../../logic/uxWave1';
+import { useTheme } from '../../theme/ThemeContext';
+import { radius, touch } from '../../theme/tokens';
 import { AppText, Banner, Button, Card, EmptyState, Field, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getQuiz } from '../../content/catalog';
 import { formatLong } from '../../logic/dates';
@@ -34,6 +39,14 @@ export default function QuizScreen() {
   const [finished, setFinished] = useState(false);
   const [justMarked, setJustMarked] = useState(false);
   const [replaying, setReplaying] = useState(false);
+  const { palette, kid } = useTheme();
+  // Auto-save: a finished quiz is recorded straight away, with its score.
+  useEffect(() => {
+    if (!finished || justMarked || !quiz) return;
+    markProgress('quiz', quiz.id, 'completed', { score, total: quizTotal(quiz) });
+    setJustMarked(true);
+    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => undefined);
+  }, [finished, justMarked, quiz, score, markProgress]);
 
   if (!quiz) {
     return (
@@ -66,13 +79,6 @@ export default function QuizScreen() {
     setReplaying(true);
   };
 
-  // BUG_CF_009: record completion with the score and say so on screen.
-  const markComplete = () => {
-    markProgress('quiz', quiz.id, 'completed', { score, total });
-    setJustMarked(true);
-    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => undefined);
-  };
-
   // BUG_CF_010: reopening a finished quiz shows its saved result instead of silently starting over.
   if (completed && !replaying && !finished) {
     const day = saved?.updatedAt ? localDay(saved.updatedAt) : '';
@@ -81,9 +87,9 @@ export default function QuizScreen() {
         <Card>
           <AppText variant="label">Completed</AppText>
           <AppText variant="heading">
-            {saved?.score != null ? `You answered ${saved.score} of ${saved.total ?? total} like the library` : 'You finished this quiz'}
+            {saved?.score != null ? `You got ${saved.score} of ${saved.total ?? total}` : 'You finished this quiz'}
           </AppText>
-          {day ? <AppText variant="small">Marked complete on {formatLong(day)}.</AppText> : null}
+          {day ? <AppText variant="small">Finished on {formatLong(day)}.</AppText> : null}
           {saved?.attempts && saved.attempts.length > 0 ? (
             <AppText variant="small">
               {saved.attempts.length === 1 ? 'Played once' : 'Played ' + saved.attempts.length + ' times'}. Come back to it whenever you like.
@@ -117,20 +123,14 @@ export default function QuizScreen() {
       {finished ? (
         <Card>
           <AppText variant="heading">
-            You answered {score} of {total} like the library
+            You got {score} of {total}
           </AppText>
           <AppText variant="small">Take it at your own pace. Each explanation is there to talk about together.</AppText>
-          {justMarked ? (
-            <View style={{ gap: 8, marginTop: 8 }}>
-              <Banner text="Quiz marked complete. It is saved in your family’s progress." />
-              <Button label="Back to Games" onPress={backToGames} />
-              <Button label="Play again" tone="secondary" onPress={restart} />
-            </View>
-          ) : (
-            <View style={{ marginTop: 8 }}>
-              <Button testID="quiz-mark-complete" label="Mark quiz complete" icon="checkmark-circle-outline" onPress={markComplete} />
-            </View>
-          )}
+          <View style={{ gap: 8, marginTop: 8 }}>
+            {justMarked ? <Banner text="Saved in your family’s progress." /> : null}
+            <Button label="Back to Games" onPress={backToGames} />
+            <Button testID="quiz-play-again" label="Play again" tone="secondary" onPress={restart} />
+          </View>
         </Card>
       ) : null}
       {question && !finished ? (
@@ -139,6 +139,7 @@ export default function QuizScreen() {
             Question {index + 1} of {quiz.questions.length}
           </AppText>
           <AppText variant="heading">{question.prompt}</AppText>
+          {isYoungBand(quiz.ageGroup) ? <ListenButton id={'quiz-' + quiz.id + '-' + index} text={question.prompt + '. ' + (questionKind(question) === 'choice' ? question.choices.join('. ') : '')} /> : null}
           {questionKind(question) !== 'choice' ? (
             <ArrangeQuestion
               key={quiz.id + index}
@@ -154,15 +155,40 @@ export default function QuizScreen() {
           ) : null}
           {questionKind(question) !== 'choice' ? null : question.choices.map((choice, choiceIndex) => {
             const revealed = picked != null;
+            const isAnswer = revealed && choiceIndex === question.answerIndex;
+            const isWrongPick = revealed && choiceIndex === picked && !isAnswer;
             return (
-              <Button key={choice} label={choice} tone="secondary" onPress={() => choose(choiceIndex)} disabled={revealed} />
+              <Pressable
+                key={choice}
+                accessibilityRole="button"
+                accessibilityState={{ disabled: revealed, selected: choiceIndex === picked }}
+                accessibilityLabel={choice + (isAnswer ? ', the answer' : isWrongPick ? ', your choice' : '')}
+                disabled={revealed}
+                onPress={() => choose(choiceIndex)}
+                style={({ pressed }) => ({
+                  minHeight: kid ? touch.kid : touch.min + 4,
+                  borderRadius: radius.md,
+                  borderWidth: isAnswer || isWrongPick ? 2 : 1,
+                  borderColor: isAnswer ? palette.success : isWrongPick ? palette.tryAgain : palette.line,
+                  backgroundColor: isAnswer ? palette.successSoft : isWrongPick ? palette.tryAgainSoft : pressed ? palette.surfaceAlt : palette.surface,
+                  paddingHorizontal: 14,
+                  paddingVertical: 10,
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: 10,
+                })}
+              >
+                <AppText style={{ flex: 1 }} color={isAnswer ? palette.successInk : isWrongPick ? palette.tryAgainInk : palette.ink}>{choice}</AppText>
+                {isAnswer ? <Ionicons name="checkmark-circle" size={22} color={palette.success} /> : null}
+                {isWrongPick ? <Ionicons name="refresh-circle-outline" size={22} color={palette.tryAgain} /> : null}
+              </Pressable>
             );
           })}
           {picked != null ? (
             <View style={{ gap: 8 }}>
               {questionKind(question) === 'choice' ? (
-                <AppText>
-                  The library’s answer is “{question.choices[question.answerIndex]}”.
+                <AppText variant="heading">
+                  {picked === question.answerIndex ? 'Yes, well done.' : 'Good try. The answer is “' + question.choices[question.answerIndex] + '”.'}
                 </AppText>
               ) : null}
               {question.explanation ? <AppText>{question.explanation}</AppText> : null}
@@ -199,7 +225,7 @@ export default function QuizScreen() {
           />
           {puzzleDone ? (
             <>
-              <AppText>The answer is “{quiz.puzzle.answer}”.</AppText>
+              <AppText>{puzzle.trim().toLowerCase() === quiz.puzzle.answer.trim().toLowerCase() ? 'Yes, well done. ' : 'Good try. '}The answer is “{quiz.puzzle.answer}”.</AppText>
               <Button label="Finish" onPress={() => setFinished(true)} />
             </>
           ) : null}

@@ -3,15 +3,17 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { Markdown } from '../../components/Markdown';
 import { SaintMark } from '../../components/SaintMark';
+import { ListenButton } from '../../components/Listen';
 import { AppText, Button, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getSaint } from '../../content/catalog';
 import { formatFeastDate } from '../../logic/dates';
 import { saintBodyLocked } from '../../logic/premium';
 import { extractLabeled, extractQuotations, firstParagraph, plainInline, saintMoreMarkdown } from '../../logic/text';
 import { useFamily } from '../../state/FamilyContext';
-import { colors } from '../../theme/tokens';
+import { useTheme } from '../../theme/ThemeContext';
 
 export default function SaintScreen() {
+  const { palette } = useTheme();
   const { id, ofDay } = useLocalSearchParams<{ id: string; ofDay?: string }>();
   const saint = id ? getSaint(id) : null;
   const { ageBand, isPremium, saved, toggleSaved, markProgress } = useFamily();
@@ -19,7 +21,7 @@ export default function SaintScreen() {
   if (!saint) {
     return (
       <Screen back title="Saint">
-        <EmptyState title="Not in the calendar" body="This commemoration is not in the household roster." />
+        <EmptyState title="Not in the calendar" body="This saint is not in the app yet." />
       </Screen>
     );
   }
@@ -47,11 +49,12 @@ export default function SaintScreen() {
         <AppText variant="small">Asked especially for {saint.patronage.join(', ')}.</AppText>
       ) : null}
       {!locked && quotes[0] ? (
-        <View style={{ borderLeftWidth: 3, borderLeftColor: colors.gold, paddingLeft: 12 }}>
+        <View style={{ borderLeftWidth: 3, borderLeftColor: palette.gold, paddingLeft: 12 }}>
           <AppText style={{ fontStyle: 'italic', fontSize: 18, lineHeight: 28 }}>{quotes[0]}</AppText>
         </View>
       ) : null}
       {locked ? <PremiumPanel /> : <AppText>{plainInline(lead)}</AppText>}
+      {!locked ? <ListenButton id={'saint-' + saint.id} text={saint.name + '. ' + plainInline(lead) + (prayer ? ' ' + plainInline(prayer) : '')} /> : null}
       {!locked && prayer ? <AppText style={{ fontStyle: 'italic' }}>{plainInline(prayer)}</AppText> : null}
       {!locked && (more || body) ? (
         open ? (

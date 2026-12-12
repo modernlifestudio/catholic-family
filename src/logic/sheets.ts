@@ -155,7 +155,7 @@ export function packHtml(input: { title: string; theme: string; age: string; scr
     <p class="note">${escapeHtml(model.parentNote)}</p>
     ${art}
     ${lines}
-    <p class="note">Catholic Family. Original plate for this household library. Scripture is cited, not pasted.</p>
+    <p class="note">Catholic Family. Made for your family. Look up each Scripture reference together in your Bible.</p>
     </body></html>`;
 }
 

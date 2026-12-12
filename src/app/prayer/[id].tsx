@@ -3,6 +3,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { PrayerText } from '../../components/PrayerText';
+import { ListenButton } from '../../components/Listen';
 import { AppText, Banner, Button, Card, EmptyState, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getPrayer, prayerLibraryNote, prompts } from '../../content/catalog';
 import { langLabel, normalizeLang } from '../../i18n/lang';
@@ -61,6 +62,7 @@ export default function PrayerScreen() {
           {overlay ? <AppText variant="label">{`${t('prayer_lang_label')} ${langLabel(lang)}`}</AppText> : null}
           {!overlay && lang !== 'en' ? <AppText variant="small">{t('prayer_other_lang')}</AppText> : null}
           <PrayerText text={overlay ?? prayer.text} />
+          <ListenButton id={'prayer-' + prayer.id + (overlay ? '-' + lang : '')} text={prayer.title + '. ' + (overlay ?? prayer.text)} />
         </View>
       )}
       {!locked && promptItem ? (

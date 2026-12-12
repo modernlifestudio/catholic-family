@@ -1,7 +1,13 @@
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { AppText, Button, Card, Chip, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
+import { AppText, Banner, Button, Card, Chip, EmptyState, Field, PremiumPanel, Screen } from '../../components/ui';
+import { ListenButton } from '../../components/Listen';
+import { formatLong } from '../../logic/dates';
+import { isYoungBand, journalFor, placedInOrder, tapToPlace } from '../../logic/uxWave1';
+import { useJournal } from '../../state/journalStore';
+import { useTheme } from '../../theme/ThemeContext';
+import { radius, touch } from '../../theme/tokens';
 import { GAME_LEVELS, GAME_PACKS, LEVEL_LABELS, PACK_LABELS, matchCount, memoryPairs, orderCount, packSaints, type GameLevel, type GamePack } from '../../logic/gameDecks';
 import { bumpRotation, loadRotation } from '../../state/gameRotation';
 import { bibleStories, discussions, planSource, quizzes, resolveCycle, saints, virtueLessons } from '../../content/catalog';
@@ -34,11 +40,10 @@ import { gameLocked } from '../../logic/premium';
 import { localIso } from '../../logic/dates';
 import type { AgeBand } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
-import { colors, tiles } from '../../theme/tokens';
 
 export default function GameScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
-  const { ageBand, childId, isPremium, family, markTask } = useFamily();
+  const { ageBand, childId, isPremium, family, recordTask } = useFamily();
   const [round, setRound] = useState(0);
   const [rotation, setRotation] = useState(0);
   const [level, setLevel] = useState<GameLevel>('standard');
@@ -69,7 +74,7 @@ export default function GameScreen() {
 
   if (kind === 'who-am-i') return <Who key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
   if (kind === 'memory') return <Memory key={seed} rng={rng} age={ageBand} options={deckOptions} />;
-  if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title={kind === 'bible' ? 'Bible quiz' : 'Bible story order'} options={deckOptions} />;
+  if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title="Story order" options={deckOptions} />;
   if (kind === 'match') return <Match key={seed} rng={rng} age={ageBand} options={deckOptions} />;
   if (kind === 'puzzle') return <FaithPuzzle key={seed} rng={rng} onNext={() => setRound(round + 1)} />;
   if (kind === 'colouring') {
@@ -92,7 +97,7 @@ export default function GameScreen() {
     const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
     const lesson = plan.virtueLesson ?? virtueLessons.find((item) => item.ageGroup === ageBand && item.weekNumber === 1);
     const title = lesson?.title || plan.virtue?.title || 'this week’s virtue';
-    return <VirtuePlay age={ageBand} virtueTitle={title} onDone={() => family?.previewDate && markTask(family.previewDate, 'virtue')} />;
+    return <VirtuePlay age={ageBand} virtueTitle={title} onDone={() => recordTask('virtue')} />;
   }
   return (
     <Screen back title="Game">
@@ -113,29 +118,30 @@ type DeckOptions = {
 
 /** One card in an ordering game: number, title, and two quiet arrow controls. No boxy button rows. */
 function OrderRow({ index, title, detail, onUp, onDown, settled }: { index: number; title: string; detail?: string; onUp: () => void; onDown: () => void; settled?: boolean }) {
+  const { palette } = useTheme();
   const arrow = (label: string, glyph: string, onPress: () => void) => (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label + ': ' + title}
       onPress={onPress}
       hitSlop={8}
-      style={{ width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.line, backgroundColor: colors.surface }}
+      style={{ width: touch.min, height: touch.min, borderRadius: touch.min / 2, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: palette.line, backgroundColor: palette.surface }}
     >
-      <AppText color={colors.ink}>{glyph}</AppText>
+      <AppText color={palette.ink}>{glyph}</AppText>
     </Pressable>
   );
   return (
     <Card>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-        <View style={{ width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: tiles.saint }}>
-          <AppText color={tiles.saint}>{String(index + 1)}</AppText>
+        <View style={{ width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: palette.accent }}>
+          <AppText color={palette.accent}>{String(index + 1)}</AppText>
         </View>
         <View style={{ flex: 1, gap: 4 }}>
           <AppText variant="heading">{title}</AppText>
           {detail ? <AppText variant="small">{detail}</AppText> : null}
         </View>
         {settled ? null : (
-          <View style={{ gap: 6 }}>
+          <View style={{ flexDirection: 'row', gap: 8 }}>
             {arrow('Move up', '↑', onUp)}
             {arrow('Move down', '↓', onDown)}
           </View>
@@ -170,10 +176,10 @@ function Who({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: ()
   const round = useMemo(() => whoAmIRound(saints, age, rng), [rng, age]);
   const [shown, setShown] = useState(1);
   const [result, setResult] = useState<string | null>(null);
-  if (!round) return <EmptyState title="Not enough roster clues" body="The saints roster did not yield a round." />;
+  if (!round) return <EmptyState title="No saint for this round" body="Try another round in a moment." />;
   return (
     <Screen back title="Who am I?" kicker="Faith puzzles">
-      <AppText variant="small">The clues are the feast day, the role, and who asks this saint’s prayers. They are not a made-up biography.</AppText>
+      <AppText variant="small">Each clue tells you a little more: the saint’s feast day, who they were, and what people ask their help with.</AppText>
       {round.clues.slice(0, shown).map((clue) => (
         <Card key={clue}>
           <AppText>{clue}</AppText>
@@ -195,6 +201,7 @@ function Who({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: ()
 }
 
 function Memory({ rng, age, options }: { rng: () => number; age: AgeBand; options: DeckOptions }) {
+  const { palette } = useTheme();
   const pairs = memoryPairs(age, options.level);
   const deck = useMemo(() => memoryDeck(packSaints(saints, options.pack, options.month, pairs), pairs, rng), [rng, pairs, options.pack, options.month]);
   const [up, setUp] = useState<string[]>([]);
@@ -231,15 +238,15 @@ function Memory({ rng, age, options }: { rng: () => number; age: AgeBand; option
                 width: '47%',
                 minHeight: 72,
                 borderRadius: 14,
-                backgroundColor: open ? colors.surface : colors.ink,
+                backgroundColor: open ? palette.surface : palette.ink,
                 alignItems: 'center',
                 justifyContent: 'center',
                 padding: 8,
                 borderWidth: 1,
-                borderColor: colors.line,
+                borderColor: palette.line,
               }}
             >
-              <AppText color={open ? colors.ink : colors.gold} style={{ textAlign: 'center', fontSize: open ? undefined : 20 }}>
+              <AppText color={open ? palette.ink : palette.gold} style={{ textAlign: 'center', fontSize: open ? undefined : 20 }}>
                 {open ? card.face : '✝'}
               </AppText>
             </Pressable>
@@ -252,11 +259,13 @@ function Memory({ rng, age, options }: { rng: () => number; age: AgeBand; option
   );
 }
 
-function Order({ rng, age, title = 'Bible story order', options }: { rng: () => number; age: AgeBand; title?: string; options: DeckOptions }) {
+function Order({ rng, age, title = 'Story order', options }: { rng: () => number; age: AgeBand; title?: string; options: DeckOptions }) {
+  const { palette } = useTheme();
   const count = orderCount(age, options.level);
   const stories = bibleStories.filter((story) => story.kind === 'bible-story' && story.ageGroup === age);
   const round = useMemo(() => orderRound(stories, count, rng), [stories, count, rng]);
   const [items, setItems] = useState(round?.items ?? []);
+  const [picked, setPicked] = useState<string[]>([]);
   const [message, setMessage] = useState<string | null>(null);
   if (!round) {
     return (
@@ -265,6 +274,9 @@ function Order({ rng, age, title = 'Bible story order', options }: { rng: () => 
       </Screen>
     );
   }
+  const young = isYoungBand(age);
+  const correct = [...round.items].sort((a, b) => (a.weekNumber ?? 0) - (b.weekNumber ?? 0)).map((item) => item.id);
+  const titleOf = (id: string) => round.items.find((item) => item.id === id)?.title ?? '';
   const move = (index: number, delta: number) => {
     const next = [...items];
     const target = index + delta;
@@ -272,6 +284,52 @@ function Order({ rng, age, title = 'Bible story order', options }: { rng: () => 
     [next[index], next[target]] = [next[target], next[index]];
     setItems(next);
   };
+  if (young) {
+    const left = round.items.filter((item) => !picked.includes(item.id));
+    const done = picked.length === correct.length;
+    const right = done && placedInOrder(picked, correct);
+    return (
+      <Screen back title={title} kicker="Which story comes first?">
+        <AppText variant="heading">Tap the stories in order, first to last.</AppText>
+        <ListenButton text={'Tap the stories in order. ' + round.items.map((item) => item.title).join('. ')} label="Listen" />
+        <DeckBar options={options} packs={false} />
+        <View style={{ gap: 10 }}>
+          {correct.map((_, index) => {
+            const id = picked[index];
+            return (
+              <Pressable
+                key={'slot-' + index}
+                accessibilityRole="button"
+                accessibilityLabel={id ? 'Place ' + (index + 1) + ': ' + titleOf(id) + '. Tap to take it back.' : 'Empty place ' + (index + 1)}
+                disabled={!id}
+                onPress={() => { if (id) { setPicked(tapToPlace(picked, id)); setMessage(null); } }}
+                style={{ minHeight: touch.kid, borderRadius: radius.md, borderWidth: 1, borderStyle: id ? 'solid' : 'dashed', borderColor: id ? palette.accent : palette.line, backgroundColor: id ? palette.goldSoft : palette.surface, flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 14 }}
+              >
+                <AppText variant="heading" color={palette.gold}>{String(index + 1)}</AppText>
+                <AppText variant="heading" color={palette.ink} style={{ flex: 1 }}>{id ? titleOf(id) : ' '}</AppText>
+              </Pressable>
+            );
+          })}
+        </View>
+        {left.length > 0 ? <AppText variant="label">Stories to place</AppText> : null}
+        {left.map((item) => (
+          <Pressable
+            key={item.id}
+            accessibilityRole="button"
+            accessibilityLabel={'Place ' + item.title + ' next'}
+            onPress={() => { setPicked(tapToPlace(picked, item.id)); setMessage(null); }}
+            style={({ pressed }) => ({ minHeight: touch.toddler, borderRadius: radius.md, borderWidth: 1, borderColor: palette.line, backgroundColor: palette.surface, justifyContent: 'center', paddingHorizontal: 16, opacity: pressed ? 0.85 : 1 })}
+          >
+            <AppText variant="heading" color={palette.ink}>{item.title}</AppText>
+          </Pressable>
+        ))}
+        {done ? (
+          <Banner tone={right ? 'sage' : 'gold'} text={right ? 'Yes! That is the order these stories come in the year.' : 'Nearly. Tap a story to take it back and try again.'} />
+        ) : null}
+        <Button label="New stories" tone="secondary" onPress={() => { setPicked([]); options.onNewDeck(); }} />
+      </Screen>
+    );
+  }
   return (
     <Screen back title={title} kicker="From the Bible stories">
       <AppText>{round.prompt}</AppText>
@@ -284,18 +342,19 @@ function Order({ rng, age, title = 'Bible story order', options }: { rng: () => 
         onPress={() =>
           setMessage(
             orderIsCorrect(items)
-              ? 'Yes. That is the order these stories are told.'
+              ? 'Yes. That is the order these stories come in the year.'
               : 'Not yet. Move them until the earliest story is first.',
           )
         }
       />
-      {message ? <AppText>{message}</AppText> : null}
+      {message ? <Banner tone={orderIsCorrect(items) ? 'sage' : 'gold'} text={message} /> : null}
       <Button label="New stories" tone="secondary" onPress={options.onNewDeck} />
     </Screen>
   );
 }
 
 function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options: DeckOptions }) {
+  const { palette } = useTheme();
   const count = matchCount(age, options.level);
   const pairs = useMemo(() => matchRound(packSaints(saints, options.pack, options.month, count), count, rng), [rng, count, options.pack, options.month]);
   const patrons = useMemo(() => shuffle(pairs.map((pair) => pair.patronage), rng), [pairs, rng]);
@@ -332,12 +391,12 @@ function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options
                   borderRadius: 16,
                   padding: 10,
                   justifyContent: 'center',
-                  backgroundColor: matched ? '#E3EBE3' : selected ? tiles.games : colors.surface,
+                  backgroundColor: matched ? palette.successSoft : selected ? palette.selectedBg : palette.surface,
                   borderWidth: 1,
-                  borderColor: selected ? tiles.games : colors.line,
+                  borderColor: matched ? palette.success : selected ? palette.selectedBg : palette.line,
                 }}
               >
-                <AppText color={selected && !matched ? '#ffffff' : colors.ink} style={{ textAlign: 'center' }}>
+                <AppText color={matched ? palette.successInk : selected ? palette.selectedInk : palette.ink} style={{ textAlign: 'center' }}>{matched ? '✓ ' : ''}
                   {pair.name}
                 </AppText>
               </Pressable>
@@ -356,12 +415,12 @@ function Match({ rng, age, options }: { rng: () => number; age: AgeBand; options
                 borderRadius: 16,
                 padding: 10,
                 justifyContent: 'center',
-                backgroundColor: colors.surface,
+                backgroundColor: palette.surface,
                 borderWidth: 1,
-                borderColor: tiles.saint,
+                borderColor: palette.accent,
               }}
             >
-              <AppText color={colors.ink} style={{ textAlign: 'center' }}>
+              <AppText color={palette.ink} style={{ textAlign: 'center' }}>
                 {patronage}
               </AppText>
             </Pressable>
@@ -476,14 +535,14 @@ function Citation({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNex
     );
   }
   return (
-    <Screen back title="Citation quiz" kicker="The verse stays in the Bible">
+    <Screen back title="Citation quiz" kicker="Where does it come from?">
       <AppText variant="heading">{round.prompt}</AppText>
       {round.choices.map((choice) => (
         <Button
           key={choice}
           label={choice}
           tone="secondary"
-          onPress={() => setNote(choice === round.answer ? 'Yes. That is the citation on the quiz.' : `The library cites ${round.answer}.`)}
+          onPress={() => setNote(choice === round.answer ? 'Yes, well found.' : `Good try. It comes from ${round.answer}.`)}
         />
       ))}
       {note ? <AppText>{note}</AppText> : null}
@@ -581,7 +640,7 @@ function MassPrep({ rng, age }: { rng: () => number; age: AgeBand }) {
       ) : null}
       {gospel && refs.length > 1 ? (
         <Card>
-          <AppText variant="heading">Which citation is the Gospel this Sunday? The text is not here.</AppText>
+          <AppText variant="heading">Which of these is this Sunday’s Gospel?</AppText>
           {refs.map((ref) => (
             <Button
               key={ref}
@@ -600,20 +659,19 @@ function MassPrep({ rng, age }: { rng: () => number; age: AgeBand }) {
 }
 
 function Journal({ age }: { age: AgeBand }) {
-  const { family, markProgress } = useFamily();
+  const { family, markProgress, childId } = useFamily();
   const date = family?.previewDate ?? localIso();
   const plan = buildDayPlan(date, age, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
   const virtue = plan.virtue?.title || 'this week’s virtue';
+  const journal = useJournal();
   const [line, setLine] = useState('');
-  const [kept, setKept] = useState(false);
+  const [editing, setEditing] = useState<string | null>(null);
+  const [draft, setDraft] = useState('');
   const prompts =
     age === '15-18'
-      ? [
-          `Where does ${virtue} ask something of work, study, or friendship?`,
-          'What will you not post about this?',
-          'What question would you take to a priest?',
-        ]
-      : [`Where is ${virtue} costly this week?`, 'What private act will you choose?', 'What will you not announce?'];
+      ? ['Where does ' + virtue + ' ask something of work, study, or friendship?', 'What could you do quietly, without telling anyone?', 'What question would you take to a priest?']
+      : ['Where is ' + virtue + ' hard for you this week?', 'What small, hidden act will you choose?', 'Who could you pray for today?'];
+  const mine = journalFor(journal.entries, childId);
   return (
     <Screen back title="Prayer journal" kicker="Kept on this device">
       {prompts.map((prompt) => (
@@ -621,16 +679,49 @@ function Journal({ age }: { age: AgeBand }) {
           <AppText>{prompt}</AppText>
         </Card>
       ))}
-      <Field label="One honest line" value={line} onChangeText={setLine} placeholder="Write it here" />
+      <Field label="One honest line" value={line} onChangeText={setLine} placeholder="Write it here" multiline />
       <Button
-        label={kept ? 'Kept' : 'Keep this line'}
+        label="Keep this line"
+        disabled={!line.trim()}
         onPress={() => {
           if (!line.trim()) return;
-          markProgress('journal', `${date}:${virtue}`, 'completed');
-          setKept(true);
+          journal.add({ id: 'j-' + Date.now(), childId, date, prompt: virtue, text: line });
+          markProgress('journal', date + ':' + virtue, 'completed');
+          setLine('');
         }}
       />
-      {kept ? <AppText variant="small">Saved with your progress on this device. It is not sent anywhere.</AppText> : null}
+      <AppText variant="small">Your lines stay on this device. They are never sent anywhere.</AppText>
+      {mine.length > 0 ? <AppText variant="heading">Your journal</AppText> : null}
+      {mine.map((entry) => (
+        <Card key={entry.id}>
+          <AppText variant="label">{formatLong(entry.date)} · {entry.prompt}</AppText>
+          {editing === entry.id ? (
+            <>
+              <Field label="Edit line" value={draft} onChangeText={setDraft} multiline />
+              <View style={{ flexDirection: 'row', gap: 8 }}>
+                <View style={{ flex: 1 }}>
+                  <Button label="Save" onPress={() => { journal.edit(entry.id, draft); setEditing(null); }} />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <Button label="Cancel" tone="secondary" onPress={() => setEditing(null)} />
+                </View>
+              </View>
+            </>
+          ) : (
+            <>
+              <AppText>{entry.text}</AppText>
+              <View style={{ flexDirection: 'row', gap: 8 }}>
+                <View style={{ flex: 1 }}>
+                  <Button label="Edit" tone="secondary" onPress={() => { setEditing(entry.id); setDraft(entry.text); }} />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <Button label="Delete" tone="ghost" onPress={() => journal.remove(entry.id)} />
+                </View>
+              </View>
+            </>
+          )}
+        </Card>
+      ))}
     </Screen>
   );
 }

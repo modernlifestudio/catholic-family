@@ -1,4 +1,8 @@
+import { PAGES } from '../colouring/pages';
 import type { AgeBand } from '../content/types';
+
+/** The real number of Quiet Pages, so the copy never goes stale. */
+export const QUIET_PAGE_COUNT = PAGES.length;
 
 export type GameArt = 'saints' | 'bible' | 'puzzle' | 'colour';
 
@@ -10,7 +14,7 @@ export type GameFeature = {
 };
 
 const YOUNG: GameFeature[] = [
-  { kind: 'colouring', title: 'Quiet Pages', subtitle: '42 pages to colour, silent at Mass', art: 'colour' },
+  { kind: 'colouring', title: 'Quiet Pages', subtitle: QUIET_PAGE_COUNT + ' pages to colour, silent at Mass', art: 'colour' },
   { kind: 'match', title: 'Simple match', subtitle: 'Two saints and the care they are known for', art: 'saints' },
   { kind: 'who-am-i', title: 'Who is this?', subtitle: 'Two choices from the calendar', art: 'puzzle' },
   { kind: 'bible', title: 'Story order', subtitle: 'Three Bible stories, earliest first', art: 'bible' },
@@ -20,28 +24,28 @@ const CHILD: GameFeature[] = [
   { kind: 'match', title: 'Saints Match', subtitle: 'Pair a saint with a care they are known for', art: 'saints' },
   { kind: 'bible', title: 'Story order', subtitle: 'Put the Bible stories back in order', art: 'bible' },
   { kind: 'memory', title: 'Memory', subtitle: 'A small set of names and patronages', art: 'puzzle' },
-  { kind: 'colouring', title: 'Quiet Pages', subtitle: '42 pages to colour, silent at Mass', art: 'colour' },
+  { kind: 'colouring', title: 'Quiet Pages', subtitle: QUIET_PAGE_COUNT + ' pages to colour, silent at Mass', art: 'colour' },
 ];
 
 const MIDDLE: GameFeature[] = [
   { kind: 'memory', title: 'Memory', subtitle: 'Match a saint’s name to a patronage', art: 'saints' },
   { kind: 'bible', title: 'Story order', subtitle: 'The year’s Bible stories, in order', art: 'bible' },
   { kind: 'puzzle', title: 'Name puzzle', subtitle: 'Unscramble a saint from the calendar', art: 'puzzle' },
-  { kind: 'match', title: 'Saints Match', subtitle: 'Patronage, not a made-up fact', art: 'saints' },
-  { kind: 'colouring', title: 'Quiet Pages', subtitle: '42 detailed pages to colour, also at Mass', art: 'colour' },
+  { kind: 'match', title: 'Saints Match', subtitle: 'Pair each saint with what they are known for', art: 'saints' },
+  { kind: 'colouring', title: 'Quiet Pages', subtitle: QUIET_PAGE_COUNT + ' detailed pages to colour, also at Mass', art: 'colour' },
 ];
 
 const YOUNG_TEEN: GameFeature[] = [
   { kind: 'virtue', title: 'Virtue scenario', subtitle: 'Choose an act that fits this week’s virtue', art: 'puzzle' },
   { kind: 'who-am-i', title: 'Who am I?', subtitle: 'Feast day, role, and patronage', art: 'saints' },
-  { kind: 'citation', title: 'Citation quiz', subtitle: 'Which reference belongs to the theme', art: 'bible' },
+  { kind: 'citation', title: 'Citation quiz', subtitle: 'Find the Scripture passage for each theme', art: 'bible' },
   { kind: 'mass-prep', title: 'Mass prep', subtitle: 'Order the Mass, then find the Gospel citation', art: 'bible' },
 ];
 
 const OLDER: GameFeature[] = [
   { kind: 'reflection', title: 'Reflection cards', subtitle: 'A discussion from this week’s virtue', art: 'bible' },
   { kind: 'journal', title: 'Prayer journal', subtitle: 'One honest line, kept on this device', art: 'puzzle' },
-  { kind: 'citation', title: 'Citation quiz', subtitle: 'Name the reference. The verse stays in the Bible', art: 'saints' },
+  { kind: 'citation', title: 'Citation quiz', subtitle: 'Find where each teaching comes from in Scripture', art: 'saints' },
   { kind: 'mass-prep', title: 'Mass prep', subtitle: 'The shape of the Mass and today’s Gospel citation', art: 'bible' },
 ];
 

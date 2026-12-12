@@ -14,6 +14,8 @@ import { ACCOUNT_EXISTS_MESSAGE, useFamily } from '../state/FamilyContext';
 import { AppText, Banner, Button, Chip, Field, Screen } from '../components/ui';
 import { useTheme } from '../theme/ThemeContext';
 
+const ONBOARDING_ORDER = [2, 3, 1, 4, 0] as const;
+
 type DraftChild = { displayName: string; ageBand: AgeBand };
 
 export default function Onboarding() {
@@ -29,11 +31,13 @@ export default function Onboarding() {
   const [children, setChildren] = useState<DraftChild[]>([{ displayName: '', ageBand: '5-7' }]);
   const [goals, setGoals] = useState<string[]>(['prayer']);
   const [session, setSession] = useState(10);
-  const [reminder, setReminder] = useState<ReminderPref>('evening');
+  const reminder: ReminderPref = 'none';
   const [error, setError] = useState<string | null>(null);
   const [existingEmail, setExistingEmail] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
+  // Wave 1: children and hopes come first; the account is the last step.
+  const stage = ONBOARDING_ORDER[step];
   const titles = [t('ob_account'), t('ob_country'), t('ob_children'), t('ob_hopes'), t('ob_time')];
 
   const goBack = () => {
@@ -50,7 +54,7 @@ export default function Onboarding() {
   const next = async () => {
     setError(null);
     setExistingEmail(null);
-    if (step === 0) {
+    if (stage === 0) {
       if (cleanDisplayName(parentName).length < 2) return setError('Add the name you want the app to use for you.');
       if (!validateEmail(email)) return setError('Enter a valid email. It stays on this device.');
       if (!validatePassword(password)) return setError('Choose a password of at least 8 characters.');
@@ -69,12 +73,12 @@ export default function Onboarding() {
         setBusy(false);
       }
     }
-    if (step === 2) {
+    if (stage === 2) {
       if (!children.some((child) => cleanDisplayName(child.displayName))) {
         return setError('Add a display name for at least one child. A first name or nickname is enough.');
       }
     }
-    if (step === 3 && goals.length === 0) return setError('Choose at least one hope. You can change this later.');
+    if (stage === 3 && goals.length === 0) return setError('Choose at least one hope. You can change this later.');
     if (step < 4) {
       setStep(step + 1);
       return;
@@ -95,7 +99,7 @@ export default function Onboarding() {
       if (message) {
         if (message === ACCOUNT_EXISTS_MESSAGE) {
           setExistingEmail(email.trim().toLowerCase());
-          setStep(0);
+          setStep(ONBOARDING_ORDER.indexOf(0));
         }
         setError(message);
         return;
@@ -109,7 +113,7 @@ export default function Onboarding() {
   };
 
   return (
-    <Screen back onBack={goBack} title={titles[step]} kicker={`${t('ob_step')} ${step + 1} ${t('ob_of')} 5`}>
+    <Screen back onBack={goBack} title={titles[stage]} kicker={`${t('ob_step')} ${step + 1} ${t('ob_of')} 5`}>
       {error ? <Banner tone="danger" text={error} /> : null}
       {existingEmail ? (
         <Button
@@ -118,7 +122,7 @@ export default function Onboarding() {
           onPress={() => router.replace({ pathname: '/sign-in', params: { email: existingEmail } })}
         />
       ) : null}
-      {step === 0 ? (
+      {stage === 0 ? (
         <View style={{ gap: 12 }}>
           <AppText>{t('ob_intro')}</AppText>
           <Field label={t('ob_name')} value={parentName} onChangeText={setParentName} placeholder={t('ob_name_ph')} />
@@ -127,7 +131,7 @@ export default function Onboarding() {
           <AppText variant="small">{t('ob_local')}</AppText>
         </View>
       ) : null}
-      {step === 1 ? (
+      {stage === 1 ? (
         <View style={{ gap: 12 }}>
           <AppText>{t('ob_country_body')}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
@@ -149,7 +153,7 @@ export default function Onboarding() {
           </View>
         </View>
       ) : null}
-      {step === 2 ? (
+      {stage === 2 ? (
         <View style={{ gap: 14 }}>
           <AppText>{t('ob_children_body')}</AppText>
           {children.map((child, index) => (
@@ -159,9 +163,8 @@ export default function Onboarding() {
                   testID={`onboarding-remove-child-${index}`}
                   accessibilityRole="button"
                   accessibilityLabel={`${t('ob_remove_child')} ${t('ob_child')} ${index + 1}`}
-                  hitSlop={8}
                   onPress={() => removeChild(index)}
-                  style={{ flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-end', gap: 4, paddingVertical: 2 }}
+                  style={{ flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-end', gap: 4, minHeight: 44, paddingHorizontal: 8 }}
                 >
                   <Ionicons name="close-circle-outline" size={18} color={palette.muted} />
                   <AppText variant="small">{t('ob_remove_child')}</AppText>
@@ -196,7 +199,7 @@ export default function Onboarding() {
           />
         </View>
       ) : null}
-      {step === 3 ? (
+      {stage === 3 ? (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginHorizontal: -4 }}>
           {GOALS.map((goal) => (
             <View key={goal.id} style={{ width: '50%', padding: 4 }}>
@@ -212,26 +215,12 @@ export default function Onboarding() {
           ))}
         </View>
       ) : null}
-      {step === 4 ? (
+      {stage === 4 ? (
         <View style={{ gap: 12 }}>
           <AppText variant="label">{t('ob_session')}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
             {SESSION_LENGTHS.map((minutes) => (
               <Chip key={minutes} label={`${minutes} ${t('min')}`} selected={session === minutes} onPress={() => setSession(minutes)} />
-            ))}
-          </View>
-          <AppText variant="label">{t('ob_reminder')}</AppText>
-          <AppText variant="small">{t('ob_reminder_body')}</AppText>
-          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-            {(
-              [
-                ['none', t('rem_none')],
-                ['morning', t('rem_morning')],
-                ['evening', t('rem_evening')],
-                ['both', t('rem_both')],
-              ] as const
-            ).map(([id, label]) => (
-              <Chip key={id} label={label} selected={reminder === id} onPress={() => setReminder(id)} />
             ))}
           </View>
         </View>

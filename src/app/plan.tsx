@@ -85,13 +85,13 @@ export default function PlanScreen() {
       ) : null}
       {saint ? (
         <Card>
-          <AppText variant="label">Saints roster</AppText>
+          <AppText variant="label">Saint of the day</AppText>
           <AppText variant="heading">{saint.name}</AppText>
           <AppText variant="small">{saint.role}</AppText>
           <Button label="Open saint" tone="secondary" onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.id, ofDay: '1' } })} />
         </Card>
       ) : (
-        <AppText variant="small">No roster saint uses this month and day.</AppText>
+        <AppText variant="small">No saint is remembered on this day in the calendar.</AppText>
       )}
       {plan.quiz ? <Button label={plan.quiz.title} tone="secondary" onPress={() => router.push({ pathname: '/quiz/[id]', params: { id: plan.quiz!.id } })} /> : null}
       {plan.printableId ? (

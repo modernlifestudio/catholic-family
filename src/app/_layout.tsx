@@ -1,11 +1,7 @@
-import {
-  LibreBaskerville_400Regular,
-  LibreBaskerville_400Regular_Italic,
-  LibreBaskerville_700Bold,
-} from '@expo-google-fonts/libre-baskerville';
-import { GreatVibes_400Regular } from '@expo-google-fonts/great-vibes';
+import { LibreBaskerville_400Regular_Italic, LibreBaskerville_700Bold } from '@expo-google-fonts/libre-baskerville';
 import {
   SourceSans3_400Regular,
+  SourceSans3_400Regular_Italic,
   SourceSans3_600SemiBold,
   SourceSans3_700Bold,
 } from '@expo-google-fonts/source-sans-3';
@@ -27,19 +23,18 @@ SplashScreen.preventAutoHideAsync().catch(() => undefined);
 const loadedFonts = {
   display: 'LibreBaskerville_700Bold',
   italic: 'LibreBaskerville_400Regular_Italic',
-  script: 'GreatVibes_400Regular',
   body: 'SourceSans3_400Regular',
+  bodyItalic: 'SourceSans3_400Regular_Italic',
   medium: 'SourceSans3_600SemiBold',
   bold: 'SourceSans3_700Bold',
 };
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
-    LibreBaskerville_400Regular,
     LibreBaskerville_400Regular_Italic,
     LibreBaskerville_700Bold,
-    GreatVibes_400Regular,
     SourceSans3_400Regular,
+    SourceSans3_400Regular_Italic,
     SourceSans3_600SemiBold,
     SourceSans3_700Bold,
   });
@@ -96,7 +91,7 @@ class ErrorGuard extends Component<{ children: ReactNode; background: string }, 
       return (
         <View style={{ flex: 1, backgroundColor: this.props.background, padding: 28, justifyContent: 'center', gap: 10 }}>
           <AppText variant="title">This screen could not open</AppText>
-          <AppText>{this.state.message}</AppText>
+          <AppText>Something went wrong opening this screen.</AppText>
           <AppText variant="small">Go back and try another item. The library on this device is unchanged.</AppText>
         </View>
       );

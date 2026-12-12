@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Switch, View } from 'react-native';
-import { AppText, Button, Card, Screen } from '../../components/ui';
+import { AppText, Button, Card, Screen, WordChip } from '../../components/ui';
 import { AGE_LABELS } from '../../logic/age';
 import { formatLong, localIso } from '../../logic/dates';
 import { listenFor } from '../../mass/listen';
@@ -52,9 +52,7 @@ export default function MassTab() {
         <AppText variant="heading">{listen.theme}</AppText>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
           {listen.words.map((w) => (
-            <View key={w} style={{ paddingHorizontal: 12, paddingVertical: 4, borderRadius: 999, backgroundColor: '#F1E7D3' }}>
-              <AppText variant="small" color="#1B2A4A">{w}</AppText>
-            </View>
+            <WordChip key={w} label={w} />
           ))}
         </View>
         {listen.readings ? (

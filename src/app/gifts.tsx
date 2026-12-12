@@ -23,7 +23,7 @@ export default function GiftsScreen() {
   return (
     <Screen back title={t('gifts_title')} kicker={name}>
       <ChildSwitcher />
-      <AppText variant="small">Jesus praised the widow who gave two small coins (Mark 12:41-44). Tick the quiet gifts given today. No points, no league tables.</AppText>
+      <AppText variant="small">Jesus praised the widow who gave two small coins (Mark 12:41-44). Tick the quiet gifts given today.</AppText>
       <AppText variant="label">{formatLong(today)}</AppText>
       <View style={{ gap: 8 }}>
         {GIFT_KINDS.map((kind) => (
@@ -32,7 +32,6 @@ export default function GiftsScreen() {
       </View>
       <Card>
         <AppText variant="label">{season ? (season.season === 'advent' ? 'This Advent' : 'This Lent') : 'The last 30 days'}</AppText>
-        <AppText variant="title">{'●'.repeat(Math.min(count, 40)) || '○'}</AppText>
         <AppText>{giftEncouragement(count)}</AppText>
       </Card>
     </Screen>

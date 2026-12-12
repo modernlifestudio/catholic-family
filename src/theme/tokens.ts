@@ -18,6 +18,24 @@ export type Palette = {
   /** Antique liturgical gold, for accents and active states (not small text). */
   accent: string;
   shadow: string;
+  /** Correct-answer and matched states. */
+  success: string;
+  successSoft: string;
+  successInk: string;
+  /** Gentle not-quite state (never red alarm). */
+  tryAgain: string;
+  tryAgainSoft: string;
+  tryAgainInk: string;
+  /** Selected chips, tabs and cards. */
+  selectedBg: string;
+  selectedInk: string;
+  /** Small word chips (e.g. Listen for). */
+  chipBg: string;
+  chipInk: string;
+  /** Glyph colour on liturgical tiles. */
+  onTile: string;
+  /** Colouring and printable paper stays white in both modes. */
+  paper: string;
 };
 
 export const lightColors: Palette = {
@@ -39,6 +57,18 @@ export const lightColors: Palette = {
   locked: '#A48A62',
   accent: '#B08D57',
   shadow: '#1B2A4A',
+  success: '#3F6B4A',
+  successSoft: '#E4EEE5',
+  successInk: '#1F3B27',
+  tryAgain: '#8A6A3B',
+  tryAgainSoft: '#F6EEDD',
+  tryAgainInk: '#4A3718',
+  selectedBg: '#1B2A4A',
+  selectedInk: '#FAF7F2',
+  chipBg: '#F1E7D3',
+  chipInk: '#1B2A4A',
+  onTile: '#FFFFFF',
+  paper: '#FFFFFF',
 };
 
 export const darkColors: Palette = {
@@ -60,6 +90,18 @@ export const darkColors: Palette = {
   locked: '#E4C78A',
   accent: '#C9A66B',
   shadow: '#000000',
+  success: '#A9C6AA',
+  successSoft: '#22352A',
+  successInk: '#DDEBDD',
+  tryAgain: '#E4C78A',
+  tryAgainSoft: '#3A3122',
+  tryAgainInk: '#F3E3BF',
+  selectedBg: '#E4C78A',
+  selectedInk: '#12161E',
+  chipBg: '#3C3426',
+  chipInk: '#F6F1E8',
+  onTile: '#FFFFFF',
+  paper: '#FFFFFF',
 };
 
 /** Mutable palette. ThemeProvider copies light or dark into this object before children render. */
@@ -71,13 +113,50 @@ export function applyColors(next: Palette): void {
 
 /** Muted editorial accents (formerly bright tile colours). */
 export const tiles = {
-  games: '#3F5A86',
-  prayers: '#56705A',
-  printables: '#6A5A86',
-  saint: '#B08D57',
+  games: '#2E4369',
+  prayers: '#4F6B55',
+  printables: '#5B4A7A',
+  saint: '#7A5C2E',
   calendar: '#3E6E73',
   parent: '#8A4F5E',
 };
+
+/** Muted liturgical tones for icon tiles. Each keeps white glyphs at 4.5:1 or better. */
+export const liturgical = {
+  violet: '#5B4A7A',
+  rose: '#8A4F5E',
+  green: '#4F6B55',
+  gold: '#7A5C2E',
+  navy: '#2E4369',
+  teal: '#3E6E73',
+} as const;
+
+/** Apple HIG minimum, and generous targets for the youngest bands. */
+export const touch = { min: 44, kid: 56, toddler: 64 } as const;
+
+/** Type ramp. Body text never goes below 12pt; kid ramp is used for ages 2-4 and 5-7. */
+export const type = {
+  display: { fontSize: 34, lineHeight: 40 },
+  title: { fontSize: 27, lineHeight: 33 },
+  heading: { fontSize: 19, lineHeight: 25 },
+  body: { fontSize: 17, lineHeight: 26 },
+  small: { fontSize: 15, lineHeight: 21 },
+  label: { fontSize: 12.5, lineHeight: 17 },
+  caption: { fontSize: 13, lineHeight: 18 },
+} as const;
+
+export const kidType = {
+  display: { fontSize: 36, lineHeight: 42 },
+  title: { fontSize: 29, lineHeight: 35 },
+  heading: { fontSize: 22, lineHeight: 28 },
+  body: { fontSize: 20, lineHeight: 30 },
+  small: { fontSize: 17, lineHeight: 24 },
+  label: { fontSize: 13.5, lineHeight: 18 },
+  caption: { fontSize: 14, lineHeight: 19 },
+} as const;
+
+/** Large text never clips fixed controls; body copy may grow further. */
+export const fontScale = { control: 1.35, body: 1.6 } as const;
 
 export const elevation = {
   card: { shadowColor: '#1B2A4A', shadowOpacity: 0.06, shadowRadius: 14, shadowOffset: { width: 0, height: 4 }, elevation: 2 },

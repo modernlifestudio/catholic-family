@@ -27,6 +27,8 @@ import {
   type SubscriptionState,
 } from '../logic/family';
 import { normalizeLang } from '../i18n/lang';
+import { localIso } from '../logic/dates';
+import { addTaskOnce, recordDate } from '../logic/uxWave1';
 import { minimalFamilyFor } from '../logic/accounts';
 import {
   applyNewPurchase,
@@ -94,6 +96,8 @@ type FamilyContextValue = {
   markProgress: (kind: string, id: string, status: 'in_progress' | 'completed', detail?: ProgressDetail) => void;
   progressFor: (kind: string, id: string) => ProgressEntry | null;
   markTask: (date: string, task: PlanTask) => void;
+  /** Records a day task for the active child against the preview date or today. Never un-marks. */
+  recordTask: (task: PlanTask) => void;
   setPreviewDate: (date: string | null) => void;
   setLectionaryYear: (year: LectionaryYear) => void;
   setSubscription: (subscription: SubscriptionState) => void;
@@ -315,6 +319,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       },
       progressFor: (kind, id) => (family ? family.progress[progressKey(childId, kind, id)] ?? null : null),
       markTask: (date, task) => updateFamily((current) => toggleTask(current, childId, date, task)),
+      recordTask: (task) => updateFamily((current) => addTaskOnce(current, childId, recordDate(current.previewDate, localIso()), task)),
       setPreviewDate: (date) => updateFamily((current) => ({ ...current, previewDate: date })),
       setLectionaryYear: (lectionaryYear) => updateFamily((current) => ({ ...current, lectionaryYear })),
       setSubscription: (subscription) => updateFamily((current) => ({ ...current, subscription })),

@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { AppText, Button, Card, Chip, Screen, SectionHeader } from '../components/ui';
+import { AppText, Button, Card, CheckRow, Chip, Screen, SectionHeader } from '../components/ui';
 import { CONFESSION_STEPS, EXAMEN, EXAMEN_INTRO, EXAMEN_PRIVACY, type ExamenAudience } from '../features/examen';
 import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
@@ -23,7 +23,7 @@ export default function ExamenScreen() {
           <AppText variant="heading">{section.title}</AppText>
           <AppText variant="small">{section.ref}</AppText>
           {section.questions.map((q) => (
-            <Chip key={q} label={q} selected={ticked.includes(q)} onPress={() => setTicked(ticked.includes(q) ? ticked.filter((x) => x !== q) : [...ticked, q])} />
+            <CheckRow key={q} label={q} checked={ticked.includes(q)} onToggle={() => setTicked(ticked.includes(q) ? ticked.filter((x) => x !== q) : [...ticked, q])} />
           ))}
         </Card>
       ))}

@@ -114,7 +114,7 @@ export function answerQuestion(query: string, index: AssistantIndex): AssistantR
     const feast = index.feasts.find((item) => /joseph/i.test(item.title) || /joseph/i.test(item.excerpt));
     if (saint) {
       paragraphs.push(
-        `${saint.name} is in the saints roster. Feast date recorded there: ${saint.feastDate}. Role: ${saint.role || 'see the entry'}. Open the saint page for the age-band profile. This reply does not add biographical detail.`,
+        `${saint.name} is in the calendar of saints. Feast day: ${saint.feastDate}. Role: ${saint.role || 'see the entry'}. Open the saint page to read their story for each age.`,
       );
       matches.push({ kind: 'saint', id: saint.id, title: saint.name, detail: saint.role });
     } else {

@@ -16,7 +16,7 @@ export const RESPONSES: Record<string, string[]> = {
   creed: ['Say the Creed with everyone from the missalette.'],
   faithful: ['After each intention, join the parish response.'],
   offertory: ['If the prayers are said aloud, join the response from the missalette.'],
-  'eucharistic-prayer': ['Join the dialogue that begins “Lift up your hearts” (see Lamentations 3:41) from the missalette.', 'At the end, everyone sings the Great Amen.'],
+  'eucharistic-prayer': ['Join the short dialogue before the Preface, following your missalette (see Lamentations 3:41).', 'At the end, everyone sings the Great Amen.'],
   'our-father': ['Pray the Our Father together: “Our Father, who art in heaven, hallowed be thy name …” (Matthew 6:9-13)'],
   peace: ['Answer the priest’s wish of peace with the parish response, then offer peace to those near you.'],
   lamb: ['Sing the Lamb of God with everyone. It echoes John the Baptist: “Behold the Lamb of God, behold him who taketh away the sin of the world.” (John 1:29)'],

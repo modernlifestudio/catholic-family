@@ -1,6 +1,6 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { Reader } from '../../components/Reader';
-import { AppText, Banner, Button, Card, EmptyState, Screen } from '../../components/ui';
+import { AppText, Button, Card, EmptyState, Screen } from '../../components/ui';
 import { getMass } from '../../content/catalog';
 import { massLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
@@ -8,7 +8,7 @@ import { useFamily } from '../../state/FamilyContext';
 export default function GospelScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const mass = id ? getMass(id) : null;
-  const { isPremium, saved, toggleSaved, markProgress, markTask, family } = useFamily();
+  const { isPremium, saved, toggleSaved, markProgress, recordTask } = useFamily();
   if (!mass) {
     return (
       <Screen back title="Mass companion">
@@ -31,14 +31,14 @@ export default function GospelScreen() {
       onToggleSaved={() => toggleSaved({ kind: 'gospel', id: mass.id })}
       meta={{ scriptureRefs: mass.scriptureRefs, cccRefs: mass.cccRefs, sources: mass.sources, status: mass.reviewStatus }}
     >
-      <Banner text="References and a family summary from the library. This is not the full lectionary text, and it is not official Church commentary." />
+      <AppText variant="small">A family summary with the Scripture references for this Sunday. Read the readings themselves from your Bible or missalette.</AppText>
       {!locked ? (
         <Button
           label="Mark learning done"
           tone="secondary"
           onPress={() => {
             markProgress('gospel', mass.id, 'completed');
-            if (family?.previewDate) markTask(family.previewDate, 'learning');
+            recordTask('learning');
           }}
         />
       ) : null}

@@ -1,7 +1,8 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Share } from 'react-native';
-import { AppText, Button, Card, Chip, Field, Screen } from '../components/ui';
+import Constants from 'expo-constants';
+import { AppText, Button, Card, Chip, Field, Screen, Segmented } from '../components/ui';
 import { YearSwitcher } from '../components/YearSwitcher';
 import { DEVELOPER_WEBSITE, SUPPORT_EMAIL } from '../config/offers';
 import { PREVIEW_DATES, SESSION_LENGTHS } from '../config/subscription';
@@ -58,9 +59,7 @@ export default function SettingsScreen() {
       <Button testID="settings-invite" label={t('invite_title')} tone="secondary" onPress={() => router.push('/invite-family')} />
 
       <AppText variant="heading">{t('appearance')}</AppText>
-      <Chip testID="appearance-system" label={t('appearance_system')} selected={appearance === 'system'} onPress={() => setAppearance('system')} />
-      <Chip testID="appearance-light" label={t('appearance_light')} selected={appearance === 'light'} onPress={() => setAppearance('light')} />
-      <Chip testID="appearance-dark" label={t('appearance_dark')} selected={appearance === 'dark'} onPress={() => setAppearance('dark')} />
+      <Segmented options={[{ id: 'system', label: t('appearance_system') }, { id: 'light', label: t('appearance_light') }, { id: 'dark', label: t('appearance_dark') }]} value={appearance} onChange={setAppearance} />
 
       <AppText variant="heading">{t('language')}</AppText>
       {LANG_OPTIONS.map((item) => (
@@ -102,6 +101,8 @@ export default function SettingsScreen() {
       <AppText variant="small">{t('settings_lectionary_body')}</AppText>
       <YearSwitcher />
 
+      {__DEV__ ? (
+        <Card>
       <AppText variant="heading">{t('settings_preview')}</AppText>
       <AppText variant="small">{t('settings_preview_body')}</AppText>
       <Chip label={t('settings_device_date')} selected={!family.previewDate} onPress={() => setPreviewDate(null)} />
@@ -122,9 +123,10 @@ export default function SettingsScreen() {
         }}
       />
 
+        </Card>
+      ) : null}
       <AppText variant="heading">{t('content_access')}</AppText>
-      <Chip label={t('age_matched')} selected={family.contentAccess === 'age-matched'} onPress={() => setContentAccess('age-matched')} />
-      <Chip label={t('all_ages')} selected={family.contentAccess === 'all-ages'} onPress={() => setContentAccess('all-ages')} />
+      <Segmented options={[{ id: 'age-matched', label: t('age_matched') }, { id: 'all-ages', label: t('all_ages') }]} value={family.contentAccess} onChange={setContentAccess} />
 
       <AppText variant="heading">{t('session_length')}</AppText>
       {SESSION_LENGTHS.map((minutes) => (
@@ -136,12 +138,10 @@ export default function SettingsScreen() {
         />
       ))}
 
-      <Button label={t('notifications')} tone="secondary" onPress={() => router.push('/notifications')} />
       <Button label={t('subscription')} tone="secondary" onPress={() => router.push('/subscription')} />
       <Button label={t('shop')} tone="secondary" onPress={() => router.push('/shop')} />
       <Button label={t('privacy')} tone="secondary" onPress={() => router.push('/privacy')} />
       <Button label={t('about_library')} tone="secondary" onPress={() => router.push('/admin')} />
-      <Button label={t('more_family')} tone="secondary" onPress={() => router.push('/(tabs)/family')} />
 
       <Button
         label={t('export')}
@@ -178,7 +178,7 @@ export default function SettingsScreen() {
         }}
       />
       {note ? <AppText>{note}</AppText> : null}
-      <AppText variant="small">Catholic Family 1.0.0</AppText>
+      <AppText variant="small">Catholic Family {Constants.expoConfig?.version ?? ''}</AppText>
     </Screen>
   );
 }

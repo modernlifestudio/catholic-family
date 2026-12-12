@@ -1,5 +1,6 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type ReactElement } from 'react';
+import { ListScreen } from '../../components/ListScreen';
 import { Ionicons } from '@expo/vector-icons';
 import { View } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
@@ -61,8 +62,100 @@ export default function LibraryScreen() {
 
   const shelves = useMemo(() => ['All', ...new Set(prayers.map((prayer) => prayer.shelf))], []);
 
+  const rows: ReactElement[] =
+    kind === 'stories'
+      ? storyCards()
+            .filter((card) => itemMatchesAge({ ageGroup: card.ageGroup }, ageBand, access))
+            .filter((card) => filter === 'all' || card.category === filter)
+            .filter((card) => !needle || `${card.title} ${card.subtitle}`.toLowerCase().includes(needle))
+            .map((card) => {
+              const locked = card.kind === 'virtue' ? storyLocked(card.weekNumber, isPremium) : storyLocked(card.weekNumber, isPremium);
+              return (
+                <Card key={card.key} onPress={() => openStory(card.kind, card.id)}>
+                  <RowTitle title={card.title} locked={locked} />
+                  <AppText variant="small">
+                    {card.subtitle} · ages {card.ageGroup}
+                  </AppText>
+                </Card>
+              );
+            })
+      :     kind === 'saints'
+      ? saints
+            .filter((saint) => !needle || `${saint.name} ${saint.role} ${saint.patronage.join(' ')}`.toLowerCase().includes(needle))
+            .map((saint) => (
+              <Card key={saint.id} onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.id } })}>
+                <RowTitle title={saint.name} locked={saintBodyLocked({ weekNumber: saint.master?.weekNumber ?? null, isSaintOfDay: false, isPremium })} />
+                <AppText variant="small">
+                  {formatFeastDate(saint.feastDate)} · {saint.role || 'See the calendar entry'}
+                </AppText>
+              </Card>
+            ))
+      :     kind === 'prayers'
+      ? prayers
+            .filter((prayer) => itemMatchesAge({ ages: prayer.ages }, ageBand, access))
+            .filter((prayer) => shelf === 'All' || prayer.shelf === shelf)
+            .filter((prayer) => !needle || prayer.title.toLowerCase().includes(needle))
+            .map((prayer) => (
+              <Card key={prayer.id} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: prayer.id } })}>
+                <RowTitle title={prayer.title} locked={prayerLocked(prayer.id, isPremium)} />
+                <AppText variant="small">{prayer.shelf} · traditional prayer</AppText>
+              </Card>
+            ))
+      :     kind === 'feasts'
+      ? preferAgeItems(feastActivities, ageBand, access, (feast) => feast.feastId)
+            .filter((feast) => {
+              const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
+              return !needle || name.toLowerCase().includes(needle);
+            })
+            .map((feast) => {
+              const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
+              return (
+                <Card key={feast.id} onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}>
+                  <AppText variant="heading">{name}</AppText>
+                  <AppText variant="small">{formatLong(feast.feastDate)} · {AGE_LABELS[ageBand]}</AppText>
+                </Card>
+              );
+            })
+      :     kind === 'guides'
+      ? preferAgeItems(guides, ageBand, access, (guide) => String(guide.index))
+            .filter((guide) => !needle || `${guide.title} ${guide.topic}`.toLowerCase().includes(needle))
+            .map((guide) => (
+              <Card key={guide.id} onPress={() => router.push({ pathname: '/guide/[id]', params: { id: guide.id } })}>
+                <RowTitle title={guide.title.replace(/\s*\(Ages[^)]*\)\s*/i, '')} locked={guideLocked(guide.index, isPremium)} />
+                <AppText variant="small">{topicLabel(guide.topic)}</AppText>
+              </Card>
+            ))
+      :     kind === 'mass'
+      ? massCompanions
+            .filter((item) => item.yearCycle === cycle && itemMatchesAge({ ageGroup: item.ageGroup }, ageBand, access))
+            .filter((item) => !needle || `${item.title} ${item.scriptureRefs.join(' ')}`.toLowerCase().includes(needle))
+            .map((item) => (
+              <Card key={item.id} onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: item.id } })}>
+                <RowTitle title={item.title} locked={massLocked({ season: item.season, sundayId: item.sundayId, isPremium })} />
+                <AppText variant="small">
+                  {formatLong(item.date)} · {item.scriptureRefs.join(' · ')}
+                </AppText>
+              </Card>
+            ))
+      : kind === 'games'
+      ? quizzes
+            .filter((quiz) => itemMatchesAge({ ageGroup: quiz.ageGroup }, ageBand, access))
+            .filter((quiz) => !needle || `${quiz.title} ${quiz.theme}`.toLowerCase().includes(needle))
+            .map((quiz) => (
+              <Card key={quiz.id} onPress={() => router.push({ pathname: '/quiz/[id]', params: { id: quiz.id } })}>
+                <RowTitle title={quiz.title} locked={quizLocked(quiz.order, isPremium)} />
+                <AppText variant="small">{quiz.theme}</AppText>
+              </Card>
+            ))
+      : [];
+
   return (
-    <Screen back title={title} kicker={access === 'age-matched' ? `Ages ${ageBand}` : 'All ages'}>
+    <ListScreen
+      back
+      title={title}
+      kicker={access === 'age-matched' ? `Ages ${ageBand}` : 'All ages'}
+      header={
+        <>
       <SearchField value={query} onChangeText={setQuery} placeholder={`Search ${title.toLowerCase()}`} />
       {kind === 'stories' ? (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
@@ -79,49 +172,11 @@ export default function LibraryScreen() {
         </View>
       ) : null}
 
-      {kind === 'stories'
-        ? storyCards()
-            .filter((card) => itemMatchesAge({ ageGroup: card.ageGroup }, ageBand, access))
-            .filter((card) => filter === 'all' || card.category === filter)
-            .filter((card) => !needle || `${card.title} ${card.subtitle}`.toLowerCase().includes(needle))
-            .map((card) => {
-              const locked = card.kind === 'virtue' ? storyLocked(card.weekNumber, isPremium) : storyLocked(card.weekNumber, isPremium);
-              return (
-                <Card key={card.key} onPress={() => openStory(card.kind, card.id)}>
-                  <RowTitle title={card.title} locked={locked} />
-                  <AppText variant="small">
-                    {card.subtitle} · ages {card.ageGroup}
-                  </AppText>
-                </Card>
-              );
-            })
-        : null}
 
-      {kind === 'saints'
-        ? saints
-            .filter((saint) => !needle || `${saint.name} ${saint.role} ${saint.patronage.join(' ')}`.toLowerCase().includes(needle))
-            .map((saint) => (
-              <Card key={saint.id} onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.id } })}>
-                <RowTitle title={saint.name} locked={saintBodyLocked({ weekNumber: saint.master?.weekNumber ?? null, isSaintOfDay: false, isPremium })} />
-                <AppText variant="small">
-                  {formatFeastDate(saint.feastDate)} · {saint.role || 'See the calendar entry'}
-                </AppText>
-              </Card>
-            ))
-        : null}
 
-      {kind === 'prayers'
-        ? prayers
-            .filter((prayer) => itemMatchesAge({ ages: prayer.ages }, ageBand, access))
-            .filter((prayer) => shelf === 'All' || prayer.shelf === shelf)
-            .filter((prayer) => !needle || prayer.title.toLowerCase().includes(needle))
-            .map((prayer) => (
-              <Card key={prayer.id} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: prayer.id } })}>
-                <RowTitle title={prayer.title} locked={prayerLocked(prayer.id, isPremium)} />
-                <AppText variant="small">{prayer.shelf} · traditional prayer</AppText>
-              </Card>
-            ))
-        : null}
+
+
+
 
       {kind === 'printables' ? (
         <PrintableGrid
@@ -134,47 +189,11 @@ export default function LibraryScreen() {
         />
       ) : null}
 
-      {kind === 'feasts'
-        ? preferAgeItems(feastActivities, ageBand, access, (feast) => feast.feastId)
-            .filter((feast) => {
-              const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
-              return !needle || name.toLowerCase().includes(needle);
-            })
-            .map((feast) => {
-              const name = displayFeastName(feast.feastId, saints.find((saint) => saint.id === feast.feastId)?.name);
-              return (
-                <Card key={feast.id} onPress={() => router.push({ pathname: '/feast/[id]', params: { id: feast.id } })}>
-                  <AppText variant="heading">{name}</AppText>
-                  <AppText variant="small">{formatLong(feast.feastDate)} · {AGE_LABELS[ageBand]}</AppText>
-                </Card>
-              );
-            })
-        : null}
 
-      {kind === 'guides'
-        ? preferAgeItems(guides, ageBand, access, (guide) => String(guide.index))
-            .filter((guide) => !needle || `${guide.title} ${guide.topic}`.toLowerCase().includes(needle))
-            .map((guide) => (
-              <Card key={guide.id} onPress={() => router.push({ pathname: '/guide/[id]', params: { id: guide.id } })}>
-                <RowTitle title={guide.title.replace(/\s*\(Ages[^)]*\)\s*/i, '')} locked={guideLocked(guide.index, isPremium)} />
-                <AppText variant="small">{topicLabel(guide.topic)}</AppText>
-              </Card>
-            ))
-        : null}
 
-      {kind === 'mass'
-        ? massCompanions
-            .filter((item) => item.yearCycle === cycle && itemMatchesAge({ ageGroup: item.ageGroup }, ageBand, access))
-            .filter((item) => !needle || `${item.title} ${item.scriptureRefs.join(' ')}`.toLowerCase().includes(needle))
-            .map((item) => (
-              <Card key={item.id} onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: item.id } })}>
-                <RowTitle title={item.title} locked={massLocked({ season: item.season, sundayId: item.sundayId, isPremium })} />
-                <AppText variant="small">
-                  {formatLong(item.date)} · Lectionary {item.lectionary ?? '—'} · {item.scriptureRefs.join(' · ')}
-                </AppText>
-              </Card>
-            ))
-        : null}
+
+
+
 
       {kind === 'games' ? (
         <>
@@ -185,18 +204,15 @@ export default function LibraryScreen() {
             </Card>
           ))}
           <AppText variant="heading">Quizzes for ages {ageBand}</AppText>
-          {quizzes
-            .filter((quiz) => itemMatchesAge({ ageGroup: quiz.ageGroup }, ageBand, access))
-            .filter((quiz) => !needle || `${quiz.title} ${quiz.theme}`.toLowerCase().includes(needle))
-            .map((quiz) => (
-              <Card key={quiz.id} onPress={() => router.push({ pathname: '/quiz/[id]', params: { id: quiz.id } })}>
-                <RowTitle title={quiz.title} locked={quizLocked(quiz.order, isPremium)} />
-                <AppText variant="small">{quiz.theme}</AppText>
-              </Card>
-            ))}
         </>
       ) : null}
-    </Screen>
+        </>
+      }
+      data={rows}
+      keyOf={(row, index) => String(row.key ?? index)}
+      renderItem={(row) => row}
+      empty={kind === 'printables' || kind === 'games' ? undefined : <AppText>Nothing matches that search for this age.</AppText>}
+    />
   );
 }
 

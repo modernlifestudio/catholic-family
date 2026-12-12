@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { AppText, Banner, Button, Card, Screen } from '../components/ui';
+import { AppText, Banner, Button, Card, Screen, TextLink } from '../components/ui';
 import { TERMS_OF_USE_URL } from '../config/offers';
 import { PRIVACY_POLICY_URL } from '../config/offers';
 import { SUBSCRIPTION, priceLine } from '../config/subscription';
@@ -97,12 +97,8 @@ export default function Paywall() {
       </Card>
       <AppText variant="small">Manage or cancel in Settings, Apple ID, Subscriptions.</AppText>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 16 }}>
-        <Pressable accessibilityRole="link" onPress={() => void openExternal(TERMS_OF_USE_URL)}>
-          <AppText variant="small">Terms of Use</AppText>
-        </Pressable>
-        <Pressable accessibilityRole="link" onPress={() => void openExternal(PRIVACY_POLICY_URL)}>
-          <AppText variant="small">Privacy Policy</AppText>
-        </Pressable>
+        <TextLink label="Terms of Use" onPress={() => void openExternal(TERMS_OF_USE_URL)} />
+        <TextLink label="Privacy Policy" onPress={() => void openExternal(PRIVACY_POLICY_URL)} />
       </View>
       <Button label={t('paywall_seasons')} tone="secondary" onPress={() => router.push('/shop')} />
       <Button

@@ -1,8 +1,7 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { View } from 'react-native';
-import { AppText, Card, Chip, EmptyState, LockDot, Screen, SearchField } from '../../components/ui';
+import { ListScreen } from '../../components/ListScreen';
+import { AppText, Card, Chip, EmptyState, ListGroup, ListRow, LockDot, SearchField, Segmented } from '../../components/ui';
 import { getPrayer, planSource, prayers, prompts, resolveCycle } from '../../content/catalog';
 import { itemMatchesAge } from '../../logic/age';
 import { formatLong, localIso } from '../../logic/dates';
@@ -11,35 +10,31 @@ import { buildDayPlan } from '../../logic/plan';
 import { prayerLocked } from '../../logic/premium';
 import { prayerResults, type PrayerFilter } from '../../logic/present';
 import { previewText } from '../../logic/text';
+import { bookPrayerLocked, bookPrayersFor, prayerBookMeta, searchBook } from '../../prayerbook/library';
 import { useFamily } from '../../state/FamilyContext';
-import { colors, tiles } from '../../theme/tokens';
+import { View } from 'react-native';
 
 const FILTERS: PrayerFilter[] = ['All', 'Morning', 'Evening', 'Healing'];
 
-const SHELF_TINT: Record<string, string> = {
-  Morning: '#F0A04B',
-  Mealtimes: '#F0A04B',
-  Bedtime: '#3E4C68',
-  Forgiveness: '#E85A8C',
-  Marian: '#14A3A3',
-  Mass: '#7C5CDB',
-  Saints: tiles.saint,
-  Easter: tiles.prayers,
-  Lent: '#8C6A32',
-  Traditional: tiles.games,
-};
+type Row =
+  | { kind: 'core'; id: string; title: string; line: string; locked: boolean; prompt?: string }
+  | { kind: 'book'; id: string; title: string; line: string; locked: boolean };
 
-export default function PrayersScreen() {
+/** Pray: the everyday prayers and the whole Prayer Book in one place, with one search. */
+export default function PrayScreen() {
   const { family, ageBand, isPremium } = useFamily();
   const access = family?.contentAccess ?? 'age-matched';
+  const allAges = access === 'all-ages';
   const date = family?.previewDate ?? localIso();
   const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
   const plan = useMemo(() => buildDayPlan(date, ageBand, planSource(cycle)), [date, ageBand, cycle]);
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<PrayerFilter>('All');
+  const [view, setView] = useState<'everyday' | 'book'>('everyday');
+  const meta = prayerBookMeta();
   const todayPrayer = plan.prompt?.traditionalPrayer ? getPrayer(plan.prompt.traditionalPrayer) : getPrayer('sign-of-cross');
+  const searching = query.trim().length > 0;
 
-  // BUG_CF_005 / BUG_CF_006: search and category apply together to every row, prompt cards included.
   const results = useMemo(
     () =>
       prayerResults({
@@ -51,134 +46,111 @@ export default function PrayersScreen() {
       }),
     [ageBand, access, filter, query],
   );
-  const list = results.prayers;
-  const promptCards = results.prompts;
 
-  return (
-    <Screen title="Prayers" kicker="Traditional prayers for home">
-      <View style={{ flexDirection: 'row', gap: 10 }}>
-        <View style={{ flex: 1 }}>
-          <Card onPress={() => router.push('/prayer-book')}>
-            <AppText variant="heading">Prayer book</AppText>
-            <AppText variant="small">Prayers for every need</AppText>
-          </Card>
-        </View>
-        <View style={{ flex: 1 }}>
-          <Card onPress={() => router.push('/mass-follow')}>
-            <AppText variant="heading">Follow the Mass</AppText>
-            <AppText variant="small">Step by step, quietly</AppText>
-          </Card>
-        </View>
-      </View>
-      <SearchField testID="prayers-search" value={query} onChangeText={setQuery} placeholder="Search prayers" />
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-        {FILTERS.map((item) => (
-          <Chip key={item} label={item} selected={filter === item} onPress={() => setFilter(item)} />
-        ))}
-      </View>
+  const rows: Row[] = useMemo(() => {
+    if (searching) {
+      const core: Row[] = results.prayers.map((p) => ({ kind: 'core', id: p.id, title: p.title, line: p.shelf, locked: prayerLocked(p.id, isPremium) }));
+      const book: Row[] = searchBook(query, ageBand, allAges).map((p) => ({ kind: 'book', id: p.id, title: p.t, line: meta.chapters[p.c]?.title ?? 'Prayer Book', locked: bookPrayerLocked(p, isPremium) }));
+      return [...core, ...book];
+    }
+    if (view === 'everyday') {
+      return [
+        ...results.prayers.map((p): Row => ({ kind: 'core', id: p.id, title: p.title, line: previewText(p.text, 80), locked: prayerLocked(p.id, isPremium) })),
+        ...results.prompts.map((p): Row => ({ kind: 'core', id: p.traditionalPrayer || 'sign-of-cross', prompt: p.id, title: p.title.replace(/^Day\s+\d+:\s*/i, ''), line: previewText(p.intention, 80), locked: false })),
+      ];
+    }
+    return [];
+  }, [searching, view, results, query, ageBand, allAges, isPremium, meta.chapters]);
 
-      {results.empty ? (
-        <EmptyState
-          title="No results found"
-          body={
-            results.searching
-              ? `No prayer matches “${query.trim()}”${filter === 'All' ? '' : ` in ${filter}`}. Check the spelling or try another word.`
-              : `No prayer in ${filter} for this age yet.`
-          }
-          actionLabel={results.searching ? 'Clear search' : undefined}
-          onAction={results.searching ? () => setQuery('') : undefined}
-        />
-      ) : null}
+  const open = (row: Row) =>
+    row.kind === 'book'
+      ? router.push({ pathname: '/prayer-book/[id]', params: { id: row.id } })
+      : router.push({ pathname: '/prayer/[id]', params: row.kind === 'core' && row.prompt ? { id: row.id, prompt: row.prompt } : { id: row.id } });
 
-      {filter === 'All' && !results.searching && todayPrayer ? (
-        <Card
-          onPress={() =>
-            router.push({
-              pathname: '/prayer/[id]',
-              params: { id: todayPrayer.id, prompt: plan.prompt?.id },
-            })
-          }
-        >
-          <AppText variant="label">{formatLong(plan.date)}</AppText>
-          <AppText variant="heading">Today’s prayer · {todayPrayer.title}</AppText>
-          <AppText numberOfLines={2}>{previewText(plan.prompt?.prayerText || todayPrayer.text, 120)}</AppText>
-        </Card>
-      ) : null}
-
-      {list.map((prayer) => (
-        <PrayerRow
-          key={prayer.id}
-          title={prayer.title}
-          line={previewText(prayer.text, 90)}
-          tint={SHELF_TINT[prayer.shelf] ?? tiles.prayers}
-          icon={prayer.shelf === 'Bedtime' ? 'weather-night' : prayer.shelf === 'Forgiveness' ? 'heart' : 'hands-pray'}
-          locked={prayerLocked(prayer.id, isPremium)}
-          onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: prayer.id } })}
-        />
-      ))}
-
-      {promptCards.map((prompt) => (
-        <PrayerRow
-          key={prompt.id}
-          title={prompt.title.replace(/^Day\s+\d+:\s*/i, '')}
-          line={previewText(prompt.intention, 90)}
-          tint={filter === 'Healing' ? tiles.parent : filter === 'Evening' ? colors.ink : tiles.saint}
-          icon="hands-pray"
-          locked={false}
-          onPress={() =>
-            router.push({
-              pathname: '/prayer/[id]',
-              params: { id: prompt.traditionalPrayer || 'sign-of-cross', prompt: prompt.id },
-            })
-          }
-        />
-      ))}
-    </Screen>
+  const header = (
+    <>
+      <SearchField testID="prayers-search" value={query} onChangeText={setQuery} placeholder={'Search ' + (meta.prayers.length + prayers.length) + ' prayers'} />
+      {searching ? (
+        <AppText variant="small">{rows.length} prayers found</AppText>
+      ) : (
+        <>
+          {todayPrayer ? (
+            <Card
+              accessibilityLabel={'Today’s prayer, ' + todayPrayer.title}
+              onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: todayPrayer.id, prompt: plan.prompt?.id } })}
+            >
+              <AppText variant="label">Today · {formatLong(plan.date)}</AppText>
+              <AppText variant="heading">{todayPrayer.title}</AppText>
+              <AppText numberOfLines={2}>{previewText(plan.prompt?.prayerText || todayPrayer.text, 120)}</AppText>
+            </Card>
+          ) : null}
+          <Segmented
+            options={[
+              { id: 'everyday', label: 'Everyday prayers' },
+              { id: 'book', label: 'Prayer Book' },
+            ]}
+            value={view}
+            onChange={setView}
+          />
+          {view === 'everyday' ? (
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {FILTERS.map((item) => (
+                <Chip key={item} label={item} selected={filter === item} onPress={() => setFilter(item)} />
+              ))}
+            </View>
+          ) : (
+            <>
+              <ListGroup title={meta.source.title}>
+                {meta.chapters.map((chapter, index) => {
+                  const count = bookPrayersFor(index, ageBand, allAges).length;
+                  if (count === 0) return null;
+                  return (
+                    <ListRow
+                      key={chapter.id}
+                      title={chapter.title.replace(/\s+prayers$/i, '')}
+                      body={count + ' prayers'}
+                      onPress={() => router.push({ pathname: '/prayer-book/chapter/[id]', params: { id: chapter.id } })}
+                    />
+                  );
+                })}
+              </ListGroup>
+              <ListGroup title="Devotions">
+                <ListRow title="Novenas, litanies and saints" body="Nine-day prayers, litanies and the Stations" onPress={() => router.push('/devotions')} />
+                <ListRow title="Our prayer routines" body="Morning, mealtime and bedtime" onPress={() => router.push('/routines')} />
+              </ListGroup>
+            </>
+          )}
+        </>
+      )}
+    </>
   );
-}
 
-function PrayerRow({
-  title,
-  line,
-  tint,
-  icon,
-  locked,
-  onPress,
-}: {
-  title: string;
-  line: string;
-  tint: string;
-  icon: keyof typeof MaterialCommunityIcons.glyphMap;
-  locked: boolean;
-  onPress: () => void;
-}) {
   return (
-    <Card onPress={onPress}>
-      <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-        <View
-          style={{
-            width: 58,
-            height: 58,
-            borderRadius: 16,
-            backgroundColor: tint,
-            alignItems: 'center',
-            justifyContent: 'center',
-          }}
-        >
-          <MaterialCommunityIcons name={icon} size={26} color="#ffffff" />
-        </View>
-        <View style={{ flex: 1, gap: 2 }}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-            <AppText variant="heading" style={{ flex: 1, fontSize: 17 }}>
-              {title}
-            </AppText>
-            {locked ? <LockDot /> : null}
+    <ListScreen
+      title="Pray"
+      kicker="Prayers for every moment"
+      header={header}
+      data={rows}
+      keyOf={(row, index) => row.kind + '-' + row.id + '-' + index}
+      renderItem={(row) => (
+        <Card accessibilityLabel={row.title} onPress={() => open(row)}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <AppText variant="heading" style={{ flex: 1 }}>{row.title}</AppText>
+            {row.locked ? <LockDot /> : null}
           </View>
-          <AppText variant="small" numberOfLines={2}>
-            {line}
-          </AppText>
-        </View>
-      </View>
-    </Card>
+          <AppText variant="small" numberOfLines={2}>{row.line}</AppText>
+        </Card>
+      )}
+      empty={
+        searching || view === 'everyday' ? (
+          <EmptyState
+            title="No prayers found"
+            body={searching ? 'Check the spelling or try another word.' : 'No prayer in ' + filter + ' for this age yet.'}
+            actionLabel={searching ? 'Clear search' : undefined}
+            onAction={searching ? () => setQuery('') : undefined}
+          />
+        ) : null
+      }
+    />
   );
 }

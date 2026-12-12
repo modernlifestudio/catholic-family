@@ -62,7 +62,7 @@ test('Mass mode and Quiet Pages are silent', () => {
     assert.doesNotMatch(src, /expo-audio|expo-speech|expo-haptics|audio\/voice|Vibration|setInterval|autoPlay|shouldPlay/, f);
   }
   const mode = read('src/app/mass-follow.tsx');
-  assert.match(mode, /if \(prefs\.keepAwake\)/, 'keep-awake only when the parent turns it on');
+  assert.match(mode, /if \((prefs|loaded)\.keepAwake\)/, 'keep-awake only when the parent turns it on');
   assert.match(mode, /deactivateKeepAwake/);
   const pkg = JSON.parse(read('package.json')) as { dependencies: Record<string, string> };
   assert.ok(pkg.dependencies['expo-keep-awake'] && pkg.dependencies['react-native-svg']);
@@ -153,16 +153,21 @@ test('Quiz screen supports explanations, references, ordering and matching', () 
   assert.ok(screen.includes('question.explanation') && screen.includes('refsLine(question.refs)') && screen.includes('ArrangeQuestion'));
 });
 
-test('Tabs and More are organised: Home, Mass, Prayers, Games, More; grown-up rows gated', () => {
+test('Tabs are organised: Today, Pray, Mass, Play & Learn, Family; grown-up rows gated', () => {
   const layout = read('src/app/(tabs)/_layout.tsx');
-  const order = ['"index"', '"mass"', '"prayers"', '"games"', '"more"'].map((n) => layout.indexOf('name=' + n));
+  const order = ['"index"', '"prayers"', '"mass"', '"games"', '"more"'].map((n) => layout.indexOf('name=' + n));
   assert.ok(order.every((i, k) => i > 0 && (k === 0 || i > order[k - 1])), 'tab order');
-  assert.match(layout, /name="resources" options=\{\{[^}]*tabBarButton: \(\) => null/);
+  assert.doesNotMatch(layout, /tabBarButton: \(\) => null/, 'no hidden tabs: other screens are stack screens with Back');
+  for (const label of ["'Today'", "'Pray'", "'Mass'", "'Play & Learn'", "'Family'"]) assert.ok(layout.includes(label), label);
   const more = read('src/app/(tabs)/more.tsx');
-  for (const href of ['/parental-controls', '/settings', '/(tabs)/family', '/subscription', '/invite-family']) {
+  for (const href of ['/parental-controls', '/settings', '/family', '/subscription', '/invite-family']) {
     assert.match(more, new RegExp("href: '" + href.replace(/[()/]/g, '\\$&') + "', parent: true"), href);
   }
-  for (const href of ['/prayer-book', '/holy-days', '/personal-dates', '/devotions', '/capsule', '/acknowledgements']) assert.ok(more.includes("'" + href + "'"), href);
+  for (const href of ['/personal-dates', '/capsule', '/acknowledgements', '/resources', '/discover']) assert.ok(more.includes("'" + href + "'"), href);
+  const pray = read('src/app/(tabs)/prayers.tsx');
+  for (const piece of ['/prayer-book/chapter/[id]', '/prayer-book/[id]', "'/devotions'", 'searchBook']) assert.ok(pray.includes(piece), piece);
+  assert.ok(read('src/app/(tabs)/mass.tsx').includes('/holy-days'));
+  for (const dup of ["'/prayer-book'", "'/shop'", 'YearSwitcher', 'SessionTimer']) assert.ok(!more.includes(dup), 'Family hub has no duplicate ' + dup);
   const home = read('src/app/(tabs)/index.tsx');
   for (const piece of ['/mass-follow', '/faith-plan', 'SanctuaryArt', '/quiet-pages']) assert.ok(home.includes(piece), piece);
 });

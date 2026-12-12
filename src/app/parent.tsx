@@ -1,26 +1,25 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { ChildSwitcher } from '../../components/ChildSwitcher';
-import { useParentGate } from '../../features/ParentGate';
-import { previewNeedsParent } from '../../logic/ageScope';
-import { YearSwitcher } from '../../components/YearSwitcher';
-import { guides, massCompanions, resolveCycle, seasons, yearByCycle } from '../../content/catalog';
-import { AGE_LABELS, preferAgeItems } from '../../logic/age';
-import { localIso } from '../../logic/dates';
-import { activeChild, familyYear } from '../../logic/family';
-import { guideLocked } from '../../logic/premium';
-import { AGE_CARDS, parentStance, topicLabel } from '../../logic/present';
-import { sundayOnOrBefore } from '../../logic/plan';
-import { useT } from '../../i18n/useT';
-import { useFamily } from '../../state/FamilyContext';
-import { AppText, Banner, Card, LockDot, Screen, SearchField } from '../../components/ui';
-import type { AgeBand } from '../../content/types';
-import { colors } from '../../theme/tokens';
+import { useParentGate } from '../features/ParentGate';
+import { previewNeedsParent } from '../logic/ageScope';
+import { guides, massCompanions, resolveCycle, seasons, yearByCycle } from '../content/catalog';
+import { AGE_LABELS, preferAgeItems } from '../logic/age';
+import { localIso } from '../logic/dates';
+import { activeChild, familyYear } from '../logic/family';
+import { guideLocked } from '../logic/premium';
+import { AGE_CARDS, parentStance, topicLabel } from '../logic/present';
+import { sundayOnOrBefore } from '../logic/plan';
+import { useT } from '../i18n/useT';
+import { useFamily } from '../state/FamilyContext';
+import { AppText, Banner, Card, LockDot, Screen, SearchField } from '../components/ui';
+import type { AgeBand } from '../content/types';
+import { useTheme } from '../theme/ThemeContext';
 
 export default function ParentScreen() {
   const { isPremium, ageBand, family } = useFamily();
   const { requireParent } = useParentGate();
+  const { palette } = useTheme();
   const t = useT();
   const [query, setQuery] = useState('');
   const [browse, setBrowse] = useState<AgeBand>(ageBand);
@@ -55,7 +54,6 @@ export default function ParentScreen() {
 
   return (
     <Screen back title="Parent Tips" kicker={child ? `${child.displayName} · ${AGE_LABELS[browse]}` : AGE_LABELS[browse]}>
-      <ChildSwitcher />
       <Banner text="These pages are for parents. They do not replace a priest, a catechist, or another trusted adviser. The Church’s teaching stays the same. The coaching changes with the child’s age." />
       <AppText variant="heading">Choose an age</AppText>
       <View style={{ gap: 10 }}>
@@ -71,9 +69,9 @@ export default function ParentScreen() {
               style={{
                 minHeight: 76,
                 borderRadius: 22,
-                backgroundColor: selected ? colors.ink : colors.surface,
+                backgroundColor: selected ? palette.selectedBg : palette.surface,
                 borderWidth: 1,
-                borderColor: selected ? colors.ink : colors.line,
+                borderColor: selected ? palette.selectedBg : palette.line,
                 padding: 14,
                 flexDirection: 'row',
                 alignItems: 'center',
@@ -82,10 +80,10 @@ export default function ParentScreen() {
             >
               <View style={{ width: 18, height: 48, borderRadius: 9, backgroundColor: card.tint }} />
               <View style={{ flex: 1 }}>
-                <AppText variant="heading" color={selected ? '#F7F1E6' : colors.ink}>
+                <AppText variant="heading" color={selected ? palette.selectedInk : palette.ink}>
                   {card.title}
                 </AppText>
-                <AppText variant="small" color={selected ? '#E7D7B8' : colors.muted}>
+                <AppText variant="small" color={selected ? palette.selectedInk : palette.muted}>
                   {card.subtitle}
                 </AppText>
               </View>
@@ -113,11 +111,10 @@ export default function ParentScreen() {
         <AppText variant="heading">{t('parent_shop')}</AppText>
         <AppText variant="small">{t('shop_more_body')}</AppText>
       </Card>
-      <YearSwitcher />
       <Card onPress={() => router.push('/assistant')}>
         <AppText variant="label">Ask the library</AppText>
         <AppText variant="heading">Search what is already on this device</AppText>
-        <AppText variant="small">Answers come from the guides and prayers stored on this iPhone.</AppText>
+        <AppText variant="small">Answers come from the guides and prayers already in this app.</AppText>
       </Card>
       {mass ? (
         <Card onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: mass.id } })}>

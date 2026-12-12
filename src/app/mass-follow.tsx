@@ -2,7 +2,7 @@ import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
 import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { View } from 'react-native';
-import { AppText, Button, Card, Screen } from '../components/ui';
+import { AppText, Button, Card, Screen, WordChip } from '../components/ui';
 import { MASS_DECODER } from '../features/content';
 import { localIso } from '../logic/dates';
 import { SANCTUARY_COPY } from '../logic/sanctuary';
@@ -11,7 +11,7 @@ import { nextStepIndex, previousStepIndex } from '../mass/quiet';
 import { listenFor } from '../mass/listen';
 import { massForDate } from '../mass/today';
 import { afterMassQuestions, headerLine, modeFor, quietActivityFor, REFLECTION_PROMPTS, SEASON_MEANING, stepView } from '../mass/view';
-import { loadMassPrefs } from '../state/massPrefs';
+import { loadMassPrefs, saveMassPrefs, type MassPrefs } from '../state/massPrefs';
 import { lightCandle } from '../state/sanctuaryStore';
 import { useFamily } from '../state/FamilyContext';
 
@@ -27,14 +27,22 @@ export default function MassFollowScreen() {
   const [finished, setFinished] = useState(false);
   const [thanked, setThanked] = useState(false);
   const [reflect, setReflect] = useState(false);
+  const [prefs, setPrefs] = useState<MassPrefs>({ keepAwake: false });
+  const large = prefs.largeText === true || modeFor(ageBand) === 'tracker';
+  const toggleLarge = () => {
+    const nextPrefs = { ...prefs, largeText: !prefs.largeText };
+    setPrefs(nextPrefs);
+    void saveMassPrefs(nextPrefs);
+  };
   const mode = modeFor(ageBand);
   const step = stepView(mass.day, ageBand, index);
   const listen = useMemo(() => listenFor(mass.date, mass.day.season), [mass]);
 
   useEffect(() => {
     let on = false;
-    void loadMassPrefs().then((prefs) => {
-      if (prefs.keepAwake) {
+    void loadMassPrefs().then((loaded) => {
+      setPrefs(loaded);
+      if (loaded.keepAwake) {
         on = true;
         void activateKeepAwakeAsync(KEEP_AWAKE_TAG).catch(() => undefined);
       }
@@ -71,17 +79,34 @@ export default function MassFollowScreen() {
 
   const decoder = step.decoderIds.map((id) => MASS_DECODER.find((d) => d.id === id)).filter((d) => d != null);
   return (
-    <Screen back title="Mass mode" kicker={headerLine(mass.main, mass.day.season, mass.cycle)}>
+    <Screen
+      back
+      title="Mass mode"
+      kicker={headerLine(mass.main, mass.day.season, mass.cycle)}
+      footer={
+        <View style={{ flexDirection: 'row', gap: 10 }}>
+          <View style={{ flex: 1 }}>
+            <Button label="Back" tone="secondary" disabled={index === 0} onPress={() => setIndex(previousStepIndex(index))} />
+          </View>
+          <View style={{ flex: 2 }}>
+            <Button label={index === total - 1 ? 'Mass has ended' : 'Next'} onPress={() => (index === total - 1 ? setFinished(true) : setIndex(nextStepIndex(index, total)))} />
+          </View>
+        </View>
+      }
+    >
+      {modeFor(ageBand) === 'tracker' ? null : (
+        <Button label={prefs.largeText ? 'Standard text' : 'Larger text'} tone="ghost" icon="text-outline" onPress={toggleLarge} />
+      )}
       <AppText variant="label">{mode === 'tracker' ? 'What’s happening now' : step.part}</AppText>
       <Card>
-        <AppText variant="heading" style={mode === 'tracker' ? { fontSize: 26, lineHeight: 32 } : undefined}>
+        <AppText variant="heading" style={large ? { fontSize: 26, lineHeight: 32 } : undefined}>
           {step.title}
         </AppText>
-        <AppText style={mode === 'tracker' ? { fontSize: 20, lineHeight: 28 } : undefined}>{step.text}</AppText>
+        <AppText style={large ? { fontSize: 21, lineHeight: 30 } : undefined}>{step.text}</AppText>
         {step.responses.length > 0 ? (
           <View style={{ marginTop: 8, gap: 2 }}>
             {step.responses.map((line) => (
-              <AppText key={line} variant="small">
+              <AppText key={line} variant={large ? 'body' : 'small'} style={large ? { fontSize: 20, lineHeight: 28 } : undefined}>
                 {line}
               </AppText>
             ))}
@@ -94,9 +119,7 @@ export default function MassFollowScreen() {
           <AppText variant="label">Listen for these words</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
             {listen.words.map((w) => (
-              <View key={w} style={{ paddingHorizontal: 14, paddingVertical: 6, borderRadius: 999, backgroundColor: '#F1E7D3' }}>
-                <AppText style={mode === 'tracker' ? { fontSize: 20, lineHeight: 26 } : undefined}>{w}</AppText>
-              </View>
+              <WordChip key={w} label={w} large={large} />
             ))}
           </View>
           <AppText variant="small" style={{ marginTop: 6 }}>{listen.fromGospel ? 'Today’s Gospel: ' + listen.theme : listen.theme}</AppText>
@@ -123,14 +146,6 @@ export default function MassFollowScreen() {
       ) : null}
       {step.showGirm ? <AppText variant="small">General Instruction of the Roman Missal, no. {step.girm}</AppText> : null}
       {step.next ? <AppText variant="small">Next: {step.next}</AppText> : null}
-      <View style={{ flexDirection: 'row', gap: 10 }}>
-        <View style={{ flex: 1 }}>
-          <Button label="Back" tone="secondary" disabled={index === 0} onPress={() => setIndex(previousStepIndex(index))} />
-        </View>
-        <View style={{ flex: 2 }}>
-          <Button label={index === total - 1 ? 'Mass has ended' : 'Next'} onPress={() => (index === total - 1 ? setFinished(true) : setIndex(nextStepIndex(index, total)))} />
-        </View>
-      </View>
       {quietActivityFor(ageBand) === 'colouring' ? (
         <Button label="Quiet Pages" tone="ghost" onPress={() => router.push({ pathname: '/quiet-pages', params: { mass: '1' } })} />
       ) : (

@@ -3,13 +3,13 @@ import { Tabs } from 'expo-router';
 import type { ReactNode } from 'react';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useT } from '../../i18n/useT';
 import { useTheme } from '../../theme/ThemeContext';
+import { fontScale } from '../../theme/tokens';
 
+/** Five tabs, one clear job each: Today · Pray · Mass · Play & Learn · Family. */
 export default function TabLayout() {
   const insets = useSafeAreaInsets();
   const { palette } = useTheme();
-  const t = useT();
   const tint = (color: unknown) => (typeof color === 'string' ? color : palette.ink);
   return (
     <Tabs
@@ -17,61 +17,60 @@ export default function TabLayout() {
         headerShown: false,
         tabBarActiveTintColor: palette.ink,
         tabBarInactiveTintColor: palette.muted,
+        tabBarAllowFontScaling: true,
         tabBarStyle: {
           backgroundColor: palette.surface,
           borderTopColor: palette.line,
           borderTopWidth: 1,
-          height: 66 + insets.bottom,
+          minHeight: 64 + insets.bottom,
           paddingBottom: Math.max(insets.bottom, 8),
-          paddingTop: 8,
-          shadowColor: palette.shadow,
-          shadowOpacity: 0.05,
-          shadowRadius: 12,
-          shadowOffset: { width: 0, height: -2 },
+          paddingTop: 6,
         },
-        tabBarLabelStyle: { fontSize: 11, fontWeight: '600', letterSpacing: 0.2 },
+        tabBarLabelStyle: { fontSize: 12, fontFamily: 'SourceSans3_600SemiBold', letterSpacing: 0.1 },
+        tabBarLabelPosition: 'below-icon',
+        tabBarItemStyle: { minHeight: 48 },
       }}
     >
       <Tabs.Screen
         name="index"
         options={{
-          title: t('tab_home'),
-          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="home" color={tint(color)} size={size - 2} /></TabIcon>,
+          title: 'Today',
+          tabBarAccessibilityLabel: 'Today',
+          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="sunny-outline" color={tint(color)} size={size - 2} /></TabIcon>,
+        }}
+      />
+      <Tabs.Screen
+        name="prayers"
+        options={{
+          title: 'Pray',
+          tabBarAccessibilityLabel: 'Pray',
+          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><MaterialCommunityIcons name="hands-pray" color={tint(color)} size={size - 2} /></TabIcon>,
         }}
       />
       <Tabs.Screen
         name="mass"
         options={{
           title: 'Mass',
+          tabBarAccessibilityLabel: 'Mass',
           tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><MaterialCommunityIcons name="church" color={tint(color)} size={size - 2} /></TabIcon>,
-        }}
-      />
-      <Tabs.Screen
-        name="prayers"
-        options={{
-          title: t('tab_prayers'),
-          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><MaterialCommunityIcons name="hands-pray" color={tint(color)} size={size - 2} /></TabIcon>,
         }}
       />
       <Tabs.Screen
         name="games"
         options={{
-          title: t('tab_games'),
-          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="game-controller" color={tint(color)} size={size - 2} /></TabIcon>,
+          title: 'Play & Learn',
+          tabBarAccessibilityLabel: 'Play and Learn',
+          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="extension-puzzle-outline" color={tint(color)} size={size - 2} /></TabIcon>,
         }}
       />
       <Tabs.Screen
         name="more"
         options={{
-          title: t('tab_more'),
-          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="ellipsis-horizontal" color={tint(color)} size={size - 2} /></TabIcon>,
+          title: 'Family',
+          tabBarAccessibilityLabel: 'Family',
+          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="people-outline" color={tint(color)} size={size - 2} /></TabIcon>,
         }}
       />
-      <Tabs.Screen name="resources" options={{ title: 'Resources', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
-      <Tabs.Screen name="discover" options={{ title: 'Search', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
-      <Tabs.Screen name="calendar" options={{ title: 'Calendar', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
-      <Tabs.Screen name="family" options={{ title: 'Family', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
-      <Tabs.Screen name="parent" options={{ title: 'Parent Tips', tabBarButton: () => null, tabBarItemStyle: { display: 'none' } }} />
     </Tabs>
   );
 }
@@ -80,8 +79,10 @@ export default function TabLayout() {
 function TabIcon({ focused, accent, children }: { focused: boolean; accent: string; children: ReactNode }) {
   return (
     <View style={{ alignItems: 'center', gap: 3 }}>
-      <View style={{ width: 18, height: 2.5, borderRadius: 2, backgroundColor: focused ? accent : 'transparent', marginTop: -6, marginBottom: 2 }} />
+      <View style={{ width: 18, height: 3, borderRadius: 2, backgroundColor: focused ? accent : 'transparent', marginBottom: 1 }} />
       {children}
     </View>
   );
 }
+
+export const TAB_LABEL_SCALE = fontScale.control;

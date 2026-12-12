@@ -4,7 +4,7 @@ import { answerQuestion, type AssistantIndex } from '../logic/assistant';
 import { feastActivities, guides, massCompanions, prayers, quizzes, saints, searchIndex } from '../content/catalog';
 import { displayFeastName } from '../logic/present';
 import { firstParagraph } from '../logic/text';
-import { AppText, Banner, Button, Card, Field, Screen } from '../components/ui';
+import { AppText, Button, Card, Field, Screen } from '../components/ui';
 
 const PROMPTS = [
   'How can I explain the Trinity to a four-year-old?',
@@ -42,7 +42,7 @@ export default function AssistantScreen() {
 
   return (
     <Screen back title="Ask the library" kicker="Search what is on this device">
-      <Banner text="No API key is required. If you later add a model, do not send children’s names, and do not let it invent prayers or citations. This screen will keep using the library until that work is done." />
+      <AppText variant="small">Answers come from the guides, prayers and saints already in this app.</AppText>
       <Field label="Question" value={query} onChangeText={setQuery} placeholder="Ask about prayer, Mass, a saint…" />
       <Button label="Search the library" onPress={() => setAsked(query.trim())} />
       {PROMPTS.map((prompt) => (

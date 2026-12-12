@@ -7,7 +7,7 @@ import { useFamily } from '../../state/FamilyContext';
 
 export default function VirtueScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { ageBand, isPremium, saved, toggleSaved, markProgress, markTask, family } = useFamily();
+  const { ageBand, isPremium, saved, toggleSaved, markProgress, recordTask } = useFamily();
   const lesson =
     (id ? getVirtueLesson(id) : null) ??
     virtueLessons.find((item) => item.virtueId === id && item.ageGroup === ageBand) ??
@@ -44,7 +44,7 @@ export default function VirtueScreen() {
           label="We practised this"
           onPress={() => {
             markProgress('virtue', itemId, 'completed');
-            if (family?.previewDate) markTask(family.previewDate, 'virtue');
+            recordTask('virtue');
           }}
         />
       ) : null}

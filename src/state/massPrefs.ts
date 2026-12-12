@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 export const MASS_PREFS_KEY = 'catholic-family-mass-prefs-v1';
-export type MassPrefs = { keepAwake: boolean };
+export type MassPrefs = { keepAwake: boolean; largeText?: boolean };
 
 export async function loadMassPrefs(): Promise<MassPrefs> {
   try {

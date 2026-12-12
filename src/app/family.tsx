@@ -1,16 +1,16 @@
-import { ParentOnlyScreen } from '../../components/AgeGuard';
+import { ParentOnlyScreen } from '../components/AgeGuard';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
-import { ChildSwitcher } from '../../components/ChildSwitcher';
-import { AppText, Button, Card, Chip, Field, Screen, SectionHeader } from '../../components/ui';
-import { getPrayer } from '../../content/catalog';
-import { AGE_BANDS, type AgeBand } from '../../content/types';
-import { useT } from '../../i18n/useT';
-import { AGE_LABELS } from '../../logic/age';
-import { activeChild, childNote, type HouseholdRole } from '../../logic/family';
-import { useParentGate } from '../../features/ParentGate';
-import { useFamily } from '../../state/FamilyContext';
+import { ChildSwitcher } from '../components/ChildSwitcher';
+import { AppText, Button, Card, Chip, Field, Screen, SectionHeader } from '../components/ui';
+import { getPrayer } from '../content/catalog';
+import { AGE_BANDS, type AgeBand } from '../content/types';
+import { useT } from '../i18n/useT';
+import { AGE_LABELS } from '../logic/age';
+import { activeChild, childNote, type HouseholdRole } from '../logic/family';
+import { useParentGate } from '../features/ParentGate';
+import { useFamily } from '../state/FamilyContext';
 
 export default function FamilyScreen() {
   return (
@@ -35,7 +35,7 @@ function FamilyScreenInner() {
   const started = Object.values(family.progress).length;
 
   return (
-    <Screen title={t('more_family')} kicker={family.parentName}>
+    <Screen back title={t('more_family')} kicker={family.parentName}>
       <ChildSwitcher />
       <Card>
         <AppText variant="label">{t('family_progress')}</AppText>

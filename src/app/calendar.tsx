@@ -1,20 +1,36 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { YearSwitcher } from '../../components/YearSwitcher';
-import { AppText, Banner, Button, Card, Screen } from '../../components/ui';
-import { feastActivities, getSaint, majorFeasts, monthlyChallenges, planSource, resolveCycle, saints, seasons, sundays, yearByCycle } from '../../content/catalog';
-import { preferAgeItems } from '../../logic/age';
-import { daysInMonth, formatLong, formatShort, localIso, monthLabel, weekdayIndex } from '../../logic/dates';
-import { familyYear } from '../../logic/family';
-import { buildDayPlan } from '../../logic/plan';
-import { monthlyLocked, seasonLocked } from '../../logic/premium';
-import { displayFeastName } from '../../logic/present';
-import { useFamily } from '../../state/FamilyContext';
-import { colors, tiles } from '../../theme/tokens';
+import { Ionicons } from '@expo/vector-icons';
+import { AppText, Banner, Button, Card, Screen, Segmented } from '../components/ui';
+import { feastActivities, getSaint, majorFeasts, monthlyChallenges, planSource, resolveCycle, saints, seasons, sundays, yearByCycle } from '../content/catalog';
+import { preferAgeItems } from '../logic/age';
+import { daysInMonth, formatLong, formatShort, localIso, monthLabel, weekdayIndex } from '../logic/dates';
+import { familyYear } from '../logic/family';
+import { buildDayPlan } from '../logic/plan';
+import { monthlyLocked, seasonLocked } from '../logic/premium';
+import { displayFeastName } from '../logic/present';
+import { useFamily } from '../state/FamilyContext';
+import { calendarNote } from '../logic/uxWave1';
+import { useTheme } from '../theme/ThemeContext';
+import { touch } from '../theme/tokens';
+
+type CalTab = 'day' | 'month' | 'season';
+
+function IconButton({ icon, label, onPress }: { icon: keyof typeof Ionicons.glyphMap; label: string; onPress: () => void }) {
+  const { palette } = useTheme();
+  return (
+    <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress} style={{ width: touch.min, height: touch.min, borderRadius: touch.min / 2, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: palette.line }}>
+      <Ionicons name={icon} size={22} color={palette.ink} />
+    </Pressable>
+  );
+}
 
 export default function CalendarScreen() {
   const { isPremium, family, ageBand } = useFamily();
+  const { palette } = useTheme();
+  const params = useLocalSearchParams<{ tab?: string }>();
+  const [tab, setTab] = useState<CalTab>(params.tab === 'month' || params.tab === 'season' ? params.tab : 'day');
   const today = family?.previewDate ?? localIso();
   const cycle = resolveCycle(family ? familyYear(family) : 'auto', today);
   const year = yearByCycle(cycle);
@@ -58,9 +74,26 @@ export default function CalendarScreen() {
   };
 
   return (
-    <Screen back title="Liturgical Calendar" kicker={`Sunday cycle ${cycle}`}>
-      <YearSwitcher />
-      <Banner text="Movable feasts follow the USCCB calendar for this Sunday cycle. England and Wales can differ. Most of the United States celebrates the Ascension on Sunday. Boston, Hartford, New York, Omaha, and Philadelphia keep Thursday." />
+    <Screen back title="Liturgical Calendar" kicker={'Sunday cycle ' + cycle}>
+      <Banner text={calendarNote(family?.country)} />
+      <Segmented
+        options={[
+          { id: 'day', label: 'Day' },
+          { id: 'month', label: 'Month' },
+          { id: 'season', label: 'Season' },
+        ]}
+        value={tab}
+        onChange={setTab}
+      />
+      {tab === 'season' ? null : (
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <IconButton icon="chevron-back" label="Earlier month" onPress={() => shift(-1)} />
+        <AppText variant="heading">{monthLabel(cursor.year, cursor.month)}</AppText>
+        <IconButton icon="chevron-forward" label="Later month" onPress={() => shift(1)} />
+      </View>
+      )}
+      {tab === 'day' ? (
+      <>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
         <Button label="Earlier" tone="ghost" onPress={() => shift(-1)} />
         <AppText variant="heading">{monthLabel(cursor.year, cursor.month)}</AppText>
@@ -94,14 +127,14 @@ export default function CalendarScreen() {
                   borderRadius: 18,
                   alignItems: 'center',
                   justifyContent: 'center',
-                  backgroundColor: on ? tiles.calendar : 'transparent',
+                  backgroundColor: on ? palette.selectedBg : 'transparent',
                 }}
               >
-                <AppText variant="small" color={on ? '#F7F1E6' : colors.ink}>
+                <AppText variant="small" color={on ? palette.selectedInk : palette.ink}>
                   {cell.day || ''}
                 </AppText>
               </View>
-              {marked ? <View style={{ width: 5, height: 5, borderRadius: 3, backgroundColor: colors.gold, marginTop: 2 }} /> : <View style={{ height: 7 }} />}
+              {marked ? <View style={{ width: 5, height: 5, borderRadius: 3, backgroundColor: palette.gold, marginTop: 2 }} /> : <View style={{ height: 7 }} />}
             </Pressable>
           );
         })}
@@ -134,12 +167,15 @@ export default function CalendarScreen() {
             onPress={() => router.push({ pathname: '/saint/[id]', params: { id: daySaint.id, ofDay: '1' } })}
           />
         ) : (
-          <AppText variant="small">No saint in the roster uses this month and day.</AppText>
+          <AppText variant="small">No saint is remembered on this day in the calendar.</AppText>
         )}
         {detail.virtue ? <AppText variant="small">Reflection · {detail.virtue.title}</AppText> : null}
         <Button label="Read the reflection" onPress={() => router.push({ pathname: '/plan', params: { date: selected } })} />
       </Card>
-
+      </>
+      ) : null}
+      {tab === 'season' ? (
+      <>
       <AppText variant="heading">Seasons in cycle {cycle}</AppText>
       {dateSeasons.map((season) => (
         <Card key={season.id} onPress={() => router.push({ pathname: '/programme/[id]', params: { id: season.id } })}>
@@ -157,7 +193,10 @@ export default function CalendarScreen() {
           <AppText variant="small">{season.theme}</AppText>
         </Card>
       ))}
-
+      </>
+      ) : null}
+      {tab === 'month' ? (
+      <>
       <AppText variant="heading">Sundays this month</AppText>
       {monthSundays.map((sunday) => (
         <Card key={sunday.id} onPress={() => setSelected(sunday.date)}>
@@ -206,6 +245,8 @@ export default function CalendarScreen() {
           </AppText>
         </Card>
       ))}
+      </>
+      ) : null}
     </Screen>
   );
 }

@@ -15,7 +15,7 @@ export default function HolyDaysScreen() {
       {years.map((y) => (
         <Section key={y} title={String(y)} items={holyDaysIn(y, meta, general)} />
       ))}
-      <Card onPress={() => router.push('/(tabs)/calendar')}>
+      <Card onPress={() => router.push('/calendar')}>
         <AppText variant="heading">Open the full calendar</AppText>
       </Card>
       <Card onPress={() => router.push('/personal-dates')}>

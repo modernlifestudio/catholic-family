@@ -57,7 +57,7 @@ export function ParentOnlyScreen({ title, children }: { title: string; children:
   const [open, setOpen] = useState(isOpen());
   if (open) return <>{children}</>;
   return (
-    <Screen title={title}>
+    <Screen back title={title}>
       <EmptyState
         title="For parents"
         body="Adding children, renaming them and changing age groups need the Parent Gate."

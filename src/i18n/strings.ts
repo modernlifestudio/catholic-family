@@ -465,7 +465,7 @@ const table: Record<string, [string, string, string, string, string]> = {
   ],
   privacy_faith: ['The library', 'La biblioteca', 'A biblioteca', 'La biblioteca', 'Bibliotheca'],
   privacy_faith_body: [
-    'The app does not invent saint quotations. Where a prayer points you to the Roman Missal, use the Missal. Scripture is cited, not pasted.',
+    'Saint quotations come from their writings. Where a prayer belongs to the Mass, follow your missal. Scripture references point you to your family Bible.',
     'La aplicación no inventa citas de santos. Si una oración te remite al Misal Romano, usa el Misal. La Escritura se cita, no se pega.',
     'A aplicação não inventa citações de santos. Se uma oração te remete ao Missal Romano, usa o Missal. A Escritura é citada, não colada.',
     'L’app non inventa citazioni di santi. Se una preghiera ti rimanda al Messale Romano, usa il Messale. La Scrittura è citata, non incollata.',

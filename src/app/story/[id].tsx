@@ -1,7 +1,10 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useEffect } from 'react';
 import { Reader } from '../../components/Reader';
+import { ListenButton } from '../../components/Listen';
 import { Button } from '../../components/ui';
+
+const plainStory = (s: string) => s.replace(/[#*_>\[\]()`]/g, ' ').replace(/\s+/g, ' ').trim();
 import { getBibleStory } from '../../content/catalog';
 import { storyLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
@@ -38,6 +41,7 @@ export default function StoryScreen() {
       onToggleSaved={() => toggleSaved({ kind: 'story', id: story.id })}
       meta={{ scriptureRefs: story.scriptureRefs, cccRefs: story.cccRefs, sources: story.sources, status: story.reviewStatus }}
     >
+      {!locked ? <ListenButton id={'story-' + story.id} text={story.title + '. ' + plainStory(story.body)} /> : null}
       {!locked ? (
         <Button label="Mark as read" tone="secondary" onPress={() => markProgress('story', story.id, 'completed')} />
       ) : null}
