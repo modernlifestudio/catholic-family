@@ -4,20 +4,21 @@ saint_id: rose-lima
 age_group: "15-18"
 title: "Saint Rose of Lima"
 feast_date: "08-23"
-one_liner: "Saint Rose of Lima"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Rose was the first canonised saint of the Americas (1671)."
+scripture_refs: ["2 Cor 4:17"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Rose of Lima
+**Feast:** 23 August  
+**Lived:** 1586–1617  
+**Place:** Lima, Peru
 
-**Feast:** 08-23  
-**Role:** Virgin
+Rose was the first canonised saint of the Americas (1671). Her spirituality reflects Saint Catherine of Siena, whom she took as a model.
 
-Saint Rose of Lima. Patronage: Latin America, florists.
+**Try this:** Read 2 Corinthians 4:16-18 and journal on suffering offered in love.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Rose of Lima, pray for us.

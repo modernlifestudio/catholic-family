@@ -4,20 +4,21 @@ saint_id: bartholomew
 age_group: "12-14"
 title: "Saint Bartholomew"
 feast_date: "08-24"
-one_liner: "Saint Bartholomew"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Nathanael was honest enough to doubt out loud and humble enough to change his mind when he met Jesus."
+scripture_refs: ["Jn 1:47"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bartholomew
+**Feast:** 24 August  
+**Lived:** first century  
+**Place:** Cana, Galilee
 
-**Feast:** 08-24  
-**Role:** Apostle
+Nathanael was honest enough to doubt out loud and humble enough to change his mind when he met Jesus.
 
-Profile from General Roman / US calendar tradition. Patronage: Armenia, tanners.
+**Try this:** Discuss a time you changed your mind about someone.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Bartholomew, pray for us.

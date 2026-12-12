@@ -4,20 +4,21 @@ saint_id: wenceslaus
 age_group: "8-11"
 title: "Saint Wenceslaus"
 feast_date: "09-28"
-one_liner: "Saint Wenceslaus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Wenceslaus was Duke of Bohemia, raised in the faith by his grandmother, Saint Ludmila."
+scripture_refs: ["Lk 6:38"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Wenceslaus
+**Feast:** 28 September  
+**Lived:** c. 907–935  
+**Place:** Bohemia (Czech Republic)
 
-**Feast:** 09-28  
-**Role:** Martyr
+Wenceslaus was Duke of Bohemia, raised in the faith by his grandmother, Saint Ludmila. He ruled fairly, helped the poor and built churches. His brother Boleslaus, jealous of his power, had him murdered on his way to Mass in 935.
 
-The Church honors Saint Wenceslaus. Traditional patronage: Bohemia, Czech Republic.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Learn the words of Good King Wenceslas.
 
 **Pray:** Saint Wenceslaus, pray for us.

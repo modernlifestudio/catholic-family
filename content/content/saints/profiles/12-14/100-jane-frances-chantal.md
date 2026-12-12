@@ -4,20 +4,21 @@ saint_id: jane-frances-chantal
 age_group: "12-14"
 title: "Saint Jane Frances de Chantal"
 feast_date: "08-12"
-one_liner: "Saint Jane Frances de Chantal"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jane struggled with grief and dryness in prayer for years, yet kept going in faith."
+scripture_refs: ["Col 3:13"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Jane Frances de Chantal
+**Feast:** 12 August  
+**Lived:** 1572–1641  
+**Place:** Dijon and Annecy, France
 
-**Feast:** 08-12  
-**Role:** Religious
+Jane struggled with grief and dryness in prayer for years, yet kept going in faith. Her friendship with Francis de Sales shows how holy friendships help us grow.
 
-Profile from General Roman / US calendar tradition. Patronage: widows.
+**Try this:** Discuss what makes a friendship holy.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Jane Frances de Chantal, pray for us.

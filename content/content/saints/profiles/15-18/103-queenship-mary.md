@@ -4,20 +4,20 @@ saint_id: queenship-mary
 age_group: "15-18"
 title: "Queenship of the Blessed Virgin Mary"
 feast_date: "08-22"
-one_liner: "Queenship of the Blessed Virgin Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Mary reigns through her union with Christ and her intercession for the Church (CCC 966)."
+scripture_refs: ["Rev 12:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Queenship of the Blessed Virgin Mary
+**Feast:** 22 August  
+**Lived:** —
 
-**Feast:** 08-22  
-**Role:** Memorial
+Mary reigns through her union with Christ and her intercession for the Church (CCC 966). Her queenship anticipates the glory promised to all the faithful.
 
-Queenship of the Blessed Virgin Mary. Patronage: Mary.
+**Try this:** Pray the Salve Regina and read Revelation 12:1-6.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Holy Mary, Queen of Heaven, pray for us.

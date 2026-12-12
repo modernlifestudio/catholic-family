@@ -4,20 +4,21 @@ saint_id: sharbel
 age_group: "12-14"
 title: "Saint Sharbel Makhlūf"
 feast_date: "07-24"
-one_liner: "Saint Sharbel Makhlūf"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Sharbel never wrote a book or gave a famous speech."
+scripture_refs: ["Ps 46:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Sharbel Makhlūf
+**Feast:** 24 July  
+**Lived:** 1828–1898  
+**Place:** Lebanon
 
-**Feast:** 07-24  
-**Role:** Priest
+Sharbel never wrote a book or gave a famous speech. His holiness was silence and prayer, yet millions of Christians and Muslims visit his shrine.
 
-Profile from General Roman / US calendar tradition. Patronage: Lebanon, hermits.
+**Try this:** Discuss why silence is so hard and so valuable today.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Sharbel Makhlūf, pray for us.

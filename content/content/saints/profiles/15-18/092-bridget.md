@@ -4,20 +4,21 @@ saint_id: bridget
 age_group: "15-18"
 title: "Saint Bridget"
 feast_date: "07-23"
-one_liner: "Saint Bridget"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "In 1999 John Paul II named Bridget co-patroness of Europe."
+scripture_refs: ["Lk 2:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bridget
+**Feast:** 23 July  
+**Lived:** 1303–1373  
+**Place:** Sweden and Rome
 
-**Feast:** 07-23  
-**Role:** Religious
+In 1999 John Paul II named Bridget co-patroness of Europe. England's Syon Abbey, founded by Henry V, was a Bridgettine house, and its community survived exile after the Reformation.
 
-Saint Bridget. Patronage: Europe, Sweden, widows.
+**Try this:** Pray for Europe and journal on how faith can renew a culture.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Bridget, pray for us.

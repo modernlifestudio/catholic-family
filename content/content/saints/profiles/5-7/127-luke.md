@@ -4,19 +4,21 @@ saint_id: luke
 age_group: "5-7"
 title: "Saint Luke"
 feast_date: "10-18"
-one_liner: "Saint Luke"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Luke was a doctor and a friend of Saint Paul."
+scripture_refs: ["Lk 1:3"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Luke
+**Feast:** 18 October  
+**Lived:** first century  
+**Place:** Antioch
 
-**Feast:** 10-18
+Luke was a doctor and a friend of Saint Paul. He wrote about the Christmas story and Jesus' kindness to everyone.
 
-Saint Luke is a friend of Jesus in heaven.
-
-**Patron ideas:** physicians, artists
+**Try this:** Read the Christmas story in Luke 2.
 
 **Pray:** Saint Luke, pray for us.

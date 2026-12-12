@@ -4,20 +4,21 @@ saint_id: visitation
 age_group: "8-11"
 title: "The Visitation of the Blessed Virgin Mary"
 feast_date: "05-31"
-one_liner: "The Visitation of the Blessed Virgin Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "After the angel's message, Mary travelled into the hill country to stay with her cousin Elizabeth."
+scripture_refs: ["Lk 1:42"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Visitation of the Blessed Virgin Mary
+**Feast:** 31 May  
+**Lived:** —  
+**Place:** Ein Karem, Judaea
 
-**Feast:** 05-31  
-**Role:** Feast
+After the angel's message, Mary travelled into the hill country to stay with her cousin Elizabeth. As soon as Elizabeth heard Mary's greeting, the baby John leapt in her womb and Elizabeth cried out, "Blessed are you among women!" Mary answered with the Magnificat, her song of praise.
 
-The Church honors The Visitation of the Blessed Virgin Mary. Traditional patronage: Mary, visiting sick.
+**Try this:** Read Luke 1:39-56 and pray the Hail Mary slowly.
 
-**Try:** Learn one fact; imitate one virtue.
-
-**Pray:** The Visitation of the Blessed Virgin Mary, pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

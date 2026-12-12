@@ -4,15 +4,19 @@ saint_id: hildegard
 age_group: "2-4"
 title: "Saint Hildegard of Bingen"
 feast_date: "09-17"
-one_liner: "Saint Hildegard of Bingen"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Hildegard loved music and God's wonderful creation."
+scripture_refs: ["Ps 104:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Hildegard of Bingen
+**Feast:** 17 September
 
-Saint Hildegard of Bingen loved God.
+Hildegard loved music and God's wonderful creation.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Sing a song to God.
+
+**Pray:** Dear Jesus, help me love You like Hildegard of Bingen. Amen.

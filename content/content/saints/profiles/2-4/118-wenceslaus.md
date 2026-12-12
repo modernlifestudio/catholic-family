@@ -4,15 +4,19 @@ saint_id: wenceslaus
 age_group: "2-4"
 title: "Saint Wenceslaus"
 feast_date: "09-28"
-one_liner: "Saint Wenceslaus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Wenceslaus was a kind king who helped poor people in the snow."
+scripture_refs: ["Lk 6:38"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Wenceslaus
+**Feast:** 28 September
 
-Saint Wenceslaus loved God.
+Wenceslaus was a kind king who helped poor people in the snow.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Sing Good King Wenceslas.
+
+**Pray:** Dear Jesus, help me love You like Wenceslaus. Amen.

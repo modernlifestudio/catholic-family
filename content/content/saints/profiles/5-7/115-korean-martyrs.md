@@ -4,19 +4,21 @@ saint_id: korean-martyrs
 age_group: "5-7"
 title: "Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions"
 feast_date: "09-20"
-one_liner: "Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The faith came to Korea when people read Christian books."
+scripture_refs: ["Rom 8:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions
+**Feast:** 20 September  
+**Lived:** died 1839–1867  
+**Place:** Korea
 
-**Feast:** 09-20
+The faith came to Korea when people read Christian books. Andrew Kim became the first Korean priest, and he and many friends died for Jesus.
 
-Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions is a friend of Jesus in heaven.
+**Try this:** Find Korea on a map.
 
-**Patron ideas:** Korea
-
-**Pray:** Saints Andrew Kim Tae-gon, pray for us.
+**Pray:** Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions, pray for us.

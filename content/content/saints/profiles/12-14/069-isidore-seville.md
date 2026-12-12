@@ -4,20 +4,21 @@ saint_id: isidore-seville
 age_group: "12-14"
 title: "Saint Isidore of Seville"
 feast_date: "04-04"
-one_liner: "Saint Isidore of Seville"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Isidore believed that learning should lead to wisdom and to God, not just to cleverness."
+scripture_refs: ["Prov 4:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Isidore of Seville
+**Feast:** 4 April  
+**Lived:** c. 560–636  
+**Place:** Seville, Spain
 
-**Feast:** 04-04  
-**Role:** Bishop and Doctor
+Isidore believed that learning should lead to wisdom and to God, not just to cleverness. He led the Fourth Council of Toledo in 633, which made schools in every diocese.
 
-Profile from General Roman / US calendar tradition. Patronage: internet, computers.
+**Try this:** Discuss the difference between knowing lots of facts and being wise.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Isidore of Seville, pray for us.

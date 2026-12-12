@@ -4,20 +4,20 @@ saint_id: mary-mother-church
 age_group: "15-18"
 title: "Blessed Virgin Mary, Mother of the Church"
 feast_date: "movable"
-one_liner: "Blessed Virgin Mary, Mother of the Church"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pope Francis added this memorial to the calendar in 2018."
+scripture_refs: ["Jn 19:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Blessed Virgin Mary, Mother of the Church
+**Feast:** moveable feast  
+**Lived:** —
 
-**Feast:** movable  
-**Role:** Memorial (Mon after Pentecost)
+Pope Francis added this memorial to the calendar in 2018. Mary's motherhood in the order of grace continues until all the elect are home (CCC 968-969).
 
-Blessed Virgin Mary, Mother of the Church. Patronage: Church, Mary.
+**Try this:** Read CCC 963-970 and consecrate your day to Mary.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Mary, Mother of the Church, pray for us.

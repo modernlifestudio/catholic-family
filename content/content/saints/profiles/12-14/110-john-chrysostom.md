@@ -4,20 +4,21 @@ saint_id: john-chrysostom
 age_group: "12-14"
 title: "Saint John Chrysostom"
 feast_date: "09-13"
-one_liner: "Saint John Chrysostom"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John said: if you cannot find Christ in the beggar at the church door, you will not find Him in the chalice."
+scripture_refs: ["Lk 16:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Chrysostom
+**Feast:** 13 September  
+**Lived:** c. 347–407  
+**Place:** Antioch and Constantinople
 
-**Feast:** 09-13  
-**Role:** Bishop and Doctor
+John said: if you cannot find Christ in the beggar at the church door, you will not find Him in the chalice. Worship and charity belong together.
 
-Profile from General Roman / US calendar tradition. Patronage: preachers.
+**Try this:** Discuss this saying and what it asks of your family.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint John Chrysostom, pray for us.

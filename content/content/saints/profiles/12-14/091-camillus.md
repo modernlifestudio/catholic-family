@@ -4,20 +4,21 @@ saint_id: camillus
 age_group: "12-14"
 title: "Saint Camillus de Lellis"
 feast_date: "07-18"
-one_liner: "Saint Camillus de Lellis"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Camillus told his brothers to care for patients like a mother caring for her only sick child."
+scripture_refs: ["Mt 25:40"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Camillus de Lellis
+**Feast:** 18 July  
+**Lived:** 1550–1614  
+**Place:** Italy
 
-**Feast:** 07-18  
-**Role:** Priest (US)
+Camillus told his brothers to care for patients like a mother caring for her only sick child. He changed hospital care with fresh air, clean beds and attention to the dying.
 
-Profile from General Roman / US calendar tradition. Patronage: hospitals, nurses, sick.
+**Try this:** Discuss what makes someone feel cared for when they are ill.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Camillus de Lellis, pray for us.

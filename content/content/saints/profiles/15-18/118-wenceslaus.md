@@ -4,20 +4,21 @@ saint_id: wenceslaus
 age_group: "15-18"
 title: "Saint Wenceslaus"
 feast_date: "09-28"
-one_liner: "Saint Wenceslaus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Wenceslaus is the patron of the Czech Republic and is honoured as a martyr."
+scripture_refs: ["Lk 6:38"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Wenceslaus
+**Feast:** 28 September  
+**Lived:** c. 907–935  
+**Place:** Bohemia (Czech Republic)
 
-**Feast:** 09-28  
-**Role:** Martyr
+Wenceslaus is the patron of the Czech Republic and is honoured as a martyr. His story shows leaders called to serve the poor.
 
-Saint Wenceslaus. Patronage: Bohemia, Czech Republic.
+**Try this:** Read Luke 6:38 and plan a winter act of charity.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Wenceslaus, pray for us.

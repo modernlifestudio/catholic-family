@@ -4,20 +4,21 @@ saint_id: damien-veuster
 age_group: "12-14"
 title: "Saint Damien de Veuster"
 feast_date: "05-10"
-one_liner: "Saint Damien de Veuster"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Damien did not just help from a distance; he chose to share everything with the people he served."
+scripture_refs: ["Jn 15:13"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Damien de Veuster
+**Feast:** 10 May  
+**Lived:** 1840–1889  
+**Place:** Molokai, Hawaii
 
-**Feast:** 05-10  
-**Role:** Priest (US)
+Damien did not just help from a distance; he chose to share everything with the people he served. Even Gandhi admired his courage.
 
-Profile from General Roman / US calendar tradition. Patronage: leprosy sufferers, outcasts.
+**Try this:** Discuss what it means to stand with people rather than just help them.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Damien de Veuster, pray for us.

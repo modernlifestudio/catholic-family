@@ -4,20 +4,21 @@ saint_id: teresa-benedicta
 age_group: "8-11"
 title: "Saint Teresa Benedicta of the Cross"
 feast_date: "08-09"
-one_liner: "Saint Teresa Benedicta of the Cross"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Edith Stein was born into a devout Jewish family and became a brilliant philosopher."
+scripture_refs: ["Jn 8:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Teresa Benedicta of the Cross
+**Feast:** 9 August  
+**Lived:** 1891–1942  
+**Place:** Breslau, Cologne and Auschwitz
 
-**Feast:** 08-09  
-**Role:** Virgin and Martyr
+Edith Stein was born into a devout Jewish family and became a brilliant philosopher. One night in 1921 she read the life of Saint Teresa of Ávila and said, "This is the truth." She was baptised, later became a Carmelite nun named Teresa Benedicta of the Cross, and was murdered at Auschwitz in 1942 with her sister Rosa.
 
-The Church honors Saint Teresa Benedicta of the Cross. Traditional patronage: Europe, converts.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Germany and the Netherlands on a map.
 
 **Pray:** Saint Teresa Benedicta of the Cross, pray for us.

@@ -4,20 +4,21 @@ saint_id: john-baptist-de-la-salle
 age_group: "12-14"
 title: "Saint John Baptist de la Salle"
 feast_date: "04-07"
-one_liner: "Saint John Baptist de la Salle"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "De la Salle was mocked by his own family for living with rough, uneducated teachers."
+scripture_refs: ["Mt 19:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Baptist de la Salle
+**Feast:** 7 April  
+**Lived:** 1651–1719  
+**Place:** Reims, France
 
-**Feast:** 04-07  
-**Role:** Priest
+De la Salle was mocked by his own family for living with rough, uneducated teachers. He believed teaching was a holy ministry: each child was someone Christ loved.
 
-Profile from General Roman / US calendar tradition. Patronage: teachers, educators.
+**Try this:** Discuss what makes a good teacher, and pray for your teachers by name.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint John Baptist de la Salle, pray for us.

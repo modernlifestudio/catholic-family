@@ -4,20 +4,21 @@ saint_id: matthias
 age_group: "12-14"
 title: "Saint Matthias"
 feast_date: "05-14"
-one_liner: "Saint Matthias"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Matthias is the apostle who was not chosen at first."
+scripture_refs: ["Acts 1:26"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Matthias
+**Feast:** 14 May  
+**Lived:** first century  
+**Place:** Judaea
 
-**Feast:** 05-14  
-**Role:** Apostle
+Matthias is the apostle who was not chosen at first. He followed Jesus faithfully for years without being one of the Twelve. God noticed.
 
-Profile from General Roman / US calendar tradition. Patronage: alcoholics, tailors.
+**Try this:** Discuss how to stay faithful even when we are not picked first.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Matthias, pray for us.

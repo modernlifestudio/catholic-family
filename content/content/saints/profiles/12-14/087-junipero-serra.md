@@ -4,20 +4,21 @@ saint_id: junipero-serra
 age_group: "12-14"
 title: "Saint Junípero Serra"
 feast_date: "07-01"
-one_liner: "Saint Junípero Serra"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Serra's story is debated today because the mission system harmed many Native peoples."
+scripture_refs: ["Mk 16:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Junípero Serra
+**Feast:** 1 July  
+**Lived:** 1713–1784  
+**Place:** Majorca and California
 
-**Feast:** 07-01  
-**Role:** Priest (US)
+Serra's story is debated today because the mission system harmed many Native peoples. He also wrote to the Spanish authorities defending Native people against soldiers' abuse. Saints are holy, not flawless, and history is complicated.
 
-Profile from General Roman / US calendar tradition. Patronage: California missions.
+**Try this:** Discuss how we can honour holiness honestly while admitting past wrongs.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Junípero Serra, pray for us.

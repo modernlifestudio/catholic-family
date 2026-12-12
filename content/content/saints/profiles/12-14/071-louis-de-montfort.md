@@ -4,20 +4,21 @@ saint_id: louis-de-montfort
 age_group: "12-14"
 title: "Saint Louis Grignion de Montfort"
 feast_date: "04-28"
-one_liner: "Saint Louis Grignion de Montfort"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Louis spent months with villagers building a huge Calvary at Pontchâteau, only to have authorities order it pulled down."
+scripture_refs: ["Jn 19:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Louis Grignion de Montfort
+**Feast:** 28 April  
+**Lived:** 1673–1716  
+**Place:** Brittany, France
 
-**Feast:** 04-28  
-**Role:** Priest
+Louis spent months with villagers building a huge Calvary at Pontchâteau, only to have authorities order it pulled down. He accepted it calmly. Real devotion includes humility when plans fail.
 
-Profile from General Roman / US calendar tradition. Patronage: Marian devotion.
+**Try this:** Discuss a time a plan of yours fell apart and how you handled it.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Louis Grignion de Montfort, pray for us.

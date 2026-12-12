@@ -4,15 +4,19 @@ saint_id: louis-de-montfort
 age_group: "2-4"
 title: "Saint Louis Grignion de Montfort"
 feast_date: "04-28"
-one_liner: "Saint Louis Grignion de Montfort"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Louis loved Mary, the Mother of Jesus, very much."
+scripture_refs: ["Jn 19:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Louis Grignion de Montfort
+**Feast:** 28 April
 
-Saint Louis Grignion de Montfort loved God.
+Louis loved Mary, the Mother of Jesus, very much.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say a Hail Mary with a grown-up.
+
+**Pray:** Dear Jesus, help me love You like Louis Grignion de Montfort. Amen.

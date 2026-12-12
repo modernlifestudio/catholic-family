@@ -4,19 +4,21 @@ saint_id: nativity-bvm
 age_group: "5-7"
 title: "Nativity of the Blessed Virgin Mary"
 feast_date: "09-08"
-one_liner: "Nativity of the Blessed Virgin Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "We celebrate the day Mary was born to Saint Joachim and Saint Anne."
+scripture_refs: ["Mic 5:2"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Nativity of the Blessed Virgin Mary
+**Feast:** 8 September  
+**Lived:** —  
+**Place:** Jerusalem or Nazareth
 
-**Feast:** 09-08
+We celebrate the day Mary was born to Saint Joachim and Saint Anne. God was getting ready to send Jesus.
 
-Nativity of the Blessed Virgin Mary is a friend of Jesus in heaven.
+**Try this:** Make a birthday card for Mary.
 
-**Patron ideas:** Mary
-
-**Pray:** Nativity of the Blessed Virgin Mary, pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

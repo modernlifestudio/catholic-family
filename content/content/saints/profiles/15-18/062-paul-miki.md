@@ -4,20 +4,21 @@ saint_id: paul-miki
 age_group: "15-18"
 title: "Saint Paul Miki and Companions"
 feast_date: "02-06"
-one_liner: "Saint Paul Miki and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Twenty-Six Martyrs of Japan were canonised in 1862."
+scripture_refs: ["Lk 23:34"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Paul Miki and Companions
+**Feast:** 6 February  
+**Lived:** died 1597  
+**Place:** Nagasaki, Japan
 
-**Feast:** 02-06  
-**Role:** Martyrs
+The Twenty-Six Martyrs of Japan were canonised in 1862. Paul Miki said, "My religion teaches me to pardon my enemies and all who have hurt me." Forgiveness from the cross is the clearest imitation of Christ (Luke 23:34).
 
-Saint Paul Miki and Companions. Patronage: Japan.
+**Try this:** Journal on someone you find it hard to forgive, and pray for them by name.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Paul Miki and Companions, pray for us.

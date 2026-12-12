@@ -4,20 +4,21 @@ saint_id: john-xxiii
 age_group: "8-11"
 title: "Saint John XXIII"
 feast_date: "10-11"
-one_liner: "Saint John XXIII"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Angelo Roncalli was one of thirteen children of farmers."
+scripture_refs: ["Jn 17:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John XXIII
+**Feast:** 11 October  
+**Lived:** 1881–1963  
+**Place:** Bergamo and Rome, Italy
 
-**Feast:** 10-11  
-**Role:** Pope
+Angelo Roncalli was one of thirteen children of farmers. As a diplomat in Bulgaria, Turkey and France he helped Jewish refugees escape the Nazis. Elected Pope in 1958 at 76, he surprised everyone by calling the Second Vatican Council.
 
-The Church honors Saint John XXIII. Traditional patronage: Vatican II, peace.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Ask a grown-up what they know about Good Pope John.
 
 **Pray:** Saint John XXIII, pray for us.

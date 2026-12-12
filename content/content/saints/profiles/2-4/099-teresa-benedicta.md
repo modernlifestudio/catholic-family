@@ -4,15 +4,19 @@ saint_id: teresa-benedicta
 age_group: "2-4"
 title: "Saint Teresa Benedicta of the Cross"
 feast_date: "08-09"
-one_liner: "Saint Teresa Benedicta of the Cross"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Edith loved finding out what is true, and she found Jesus."
+scripture_refs: ["Jn 8:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Teresa Benedicta of the Cross
+**Feast:** 9 August
 
-Saint Teresa Benedicta of the Cross loved God.
+Edith loved finding out what is true, and she found Jesus.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say: Jesus, You are the truth.
+
+**Pray:** Dear Jesus, help me love You like Teresa Benedicta of the Cross. Amen.

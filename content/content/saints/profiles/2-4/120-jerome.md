@@ -4,15 +4,19 @@ saint_id: jerome
 age_group: "2-4"
 title: "Saint Jerome"
 feast_date: "09-30"
-one_liner: "Saint Jerome"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jerome loved God's book, the Bible."
+scripture_refs: ["2 Tim 3:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Jerome
+**Feast:** 30 September
 
-Saint Jerome loved God.
+Jerome loved God's book, the Bible.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Kiss a Bible and say thank you, God.
+
+**Pray:** Dear Jesus, help me love You like Jerome. Amen.

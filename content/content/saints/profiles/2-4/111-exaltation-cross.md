@@ -4,15 +4,19 @@ saint_id: exaltation-cross
 age_group: "2-4"
 title: "Exaltation of the Holy Cross"
 feast_date: "09-14"
-one_liner: "Exaltation of the Holy Cross"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Cross shows how much Jesus loves us."
+scripture_refs: ["Jn 3:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Exaltation of the Holy Cross
+**Feast:** 14 September
 
-Exaltation of the Holy Cross loved God.
+The Cross shows how much Jesus loves us.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Make the Sign of the Cross slowly.
+
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

@@ -4,19 +4,21 @@ saint_id: peter-claver
 age_group: "5-7"
 title: "Saint Peter Claver"
 feast_date: "09-09"
-one_liner: "Saint Peter Claver"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter Claver met ships full of enslaved Africans and gave them food, water and medicine."
+scripture_refs: ["Is 61:1"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Claver
+**Feast:** 9 September  
+**Lived:** 1580–1654  
+**Place:** Cartagena, Colombia
 
-**Feast:** 09-09
+Peter Claver met ships full of enslaved Africans and gave them food, water and medicine. He told them God loved them.
 
-Saint Peter Claver is a friend of Jesus in heaven.
-
-**Patron ideas:** African Americans, interracial justice
+**Try this:** Pray for people who are not free.
 
 **Pray:** Saint Peter Claver, pray for us.

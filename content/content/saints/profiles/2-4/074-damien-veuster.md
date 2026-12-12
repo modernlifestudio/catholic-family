@@ -4,15 +4,19 @@ saint_id: damien-veuster
 age_group: "2-4"
 title: "Saint Damien de Veuster"
 feast_date: "05-10"
-one_liner: "Saint Damien de Veuster"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Damien looked after very sick people who were lonely."
+scripture_refs: ["Jn 15:13"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Damien de Veuster
+**Feast:** 10 May
 
-Saint Damien de Veuster loved God.
+Damien looked after very sick people who were lonely.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Smile at someone who looks lonely.
+
+**Pray:** Dear Jesus, help me love You like Damien de Veuster. Amen.

@@ -4,20 +4,21 @@ saint_id: cosmas-damian
 age_group: "12-14"
 title: "Saints Cosmas and Damian"
 feast_date: "09-26"
-one_liner: "Saints Cosmas and Damian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jesus said, \"You received without paying; give without pay.\" The twins used their skills as a gift, not just a job."
+scripture_refs: ["Mt 10:8"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Cosmas and Damian
+**Feast:** 26 September  
+**Lived:** died c. 287  
+**Place:** Syria
 
-**Feast:** 09-26  
-**Role:** Martyrs
+Jesus said, "You received without paying; give without pay." The twins used their skills as a gift, not just a job.
 
-Profile from General Roman / US calendar tradition. Patronage: physicians, pharmacists.
+**Try this:** Discuss how you could use a talent to serve someone for free.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saints Cosmas and Damian, pray for us.

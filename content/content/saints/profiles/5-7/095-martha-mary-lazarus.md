@@ -4,19 +4,21 @@ saint_id: martha-mary-lazarus
 age_group: "5-7"
 title: "Saints Martha, Mary and Lazarus"
 feast_date: "07-29"
-one_liner: "Saints Martha, Mary and Lazarus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jesus loved to visit His friends in Bethany."
+scripture_refs: ["Jn 11:5"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Martha, Mary and Lazarus
+**Feast:** 29 July  
+**Lived:** first century  
+**Place:** Bethany, Judaea
 
-**Feast:** 07-29
+Jesus loved to visit His friends in Bethany. Martha cooked, Mary listened, and Lazarus was raised from the dead by Jesus!
 
-Saints Martha, Mary and Lazarus is a friend of Jesus in heaven.
+**Try this:** Help get ready for a guest at home.
 
-**Patron ideas:** hospitality, siblings
-
-**Pray:** Saints Martha, pray for us.
+**Pray:** Saints Martha, Mary and Lazarus, pray for us.

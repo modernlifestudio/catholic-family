@@ -4,19 +4,21 @@ saint_id: joseph-worker
 age_group: "5-7"
 title: "Saint Joseph the Worker"
 feast_date: "05-01"
-one_liner: "Saint Joseph the Worker"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Joseph was a carpenter in Nazareth and taught Jesus how to work with wood."
+scripture_refs: ["Col 3:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph the Worker
+**Feast:** 1 May  
+**Lived:** —  
+**Place:** Nazareth
 
-**Feast:** 05-01
+Joseph was a carpenter in Nazareth and taught Jesus how to work with wood. Work is a way of loving God and our family.
 
-Saint Joseph the Worker is a friend of Jesus in heaven.
+**Try this:** Do one job at home without being asked.
 
-**Patron ideas:** workers, labor
-
-**Pray:** Saint Joseph the Worker, pray for us.
+**Pray:** Saint Joseph, pray for us.

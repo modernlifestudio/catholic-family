@@ -4,20 +4,21 @@ saint_id: bernard-clairvaux
 age_group: "12-14"
 title: "Saint Bernard"
 feast_date: "08-20"
-one_liner: "Saint Bernard"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Bernard was powerful in the world but always returned to prayer."
+scripture_refs: ["Song 2:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bernard
+**Feast:** 20 August  
+**Lived:** 1090–1153  
+**Place:** Burgundy, France
 
-**Feast:** 08-20  
-**Role:** Abbot and Doctor
+Bernard was powerful in the world but always returned to prayer. He also preached the Second Crusade, which failed badly, a reminder that saints can be mistaken.
 
-Profile from General Roman / US calendar tradition. Patronage: beekeepers, Cistercians.
+**Try this:** Discuss how prayer helped Bernard stay humble in power.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Bernard, pray for us.

@@ -4,15 +4,19 @@ saint_id: john-chrysostom
 age_group: "2-4"
 title: "Saint John Chrysostom"
 feast_date: "09-13"
-one_liner: "Saint John Chrysostom"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John told everyone about Jesus with beautiful words."
+scripture_refs: ["Lk 16:19"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Chrysostom
+**Feast:** 13 September
 
-Saint John Chrysostom loved God.
+John told everyone about Jesus with beautiful words.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Tell someone a Bible story.
+
+**Pray:** Dear Jesus, help me love You like John Chrysostom. Amen.

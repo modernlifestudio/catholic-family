@@ -4,20 +4,21 @@ saint_id: robert-bellarmine
 age_group: "8-11"
 title: "Saint Robert Bellarmine"
 feast_date: "09-17"
-one_liner: "Saint Robert Bellarmine"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Robert Bellarmine was a Jesuit professor and cardinal who explained Catholic teaching clearly during the Reformation."
+scripture_refs: ["1 Pet 3:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Robert Bellarmine
+**Feast:** 17 September  
+**Lived:** 1542–1621  
+**Place:** Italy
 
-**Feast:** 09-17  
-**Role:** Bishop and Doctor
+Robert Bellarmine was a Jesuit professor and cardinal who explained Catholic teaching clearly during the Reformation. His small catechism was used for centuries. Even as a cardinal he gave away his money and his own bed curtains to clothe the poor.
 
-The Church honors Saint Robert Bellarmine. Traditional patronage: catechists.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Write down a question about faith you would like answered.
 
 **Pray:** Saint Robert Bellarmine, pray for us.

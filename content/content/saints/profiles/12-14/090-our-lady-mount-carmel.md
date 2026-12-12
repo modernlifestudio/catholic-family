@@ -4,20 +4,21 @@ saint_id: our-lady-mount-carmel
 age_group: "12-14"
 title: "Our Lady of Mount Carmel"
 feast_date: "07-16"
-one_liner: "Our Lady of Mount Carmel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The scapular is not a lucky charm; it is a promise to live like Mary, prayerful and faithful."
+scripture_refs: ["1 Kgs 18:44"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Our Lady of Mount Carmel
+**Feast:** 16 July  
+**Lived:** —  
+**Place:** Mount Carmel, Holy Land
 
-**Feast:** 07-16  
-**Role:** Optional Memorial
+The scapular is not a lucky charm; it is a promise to live like Mary, prayerful and faithful. At Fatima in 1917, Lucia saw Mary as Our Lady of Mount Carmel.
 
-Profile from General Roman / US calendar tradition. Patronage: Carmelites, scapular.
+**Try this:** Discuss the difference between a sacramental and a superstition.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Our Lady of Mount Carmel, pray for us.

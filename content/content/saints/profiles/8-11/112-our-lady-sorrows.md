@@ -4,20 +4,20 @@ saint_id: our-lady-sorrows
 age_group: "8-11"
 title: "Our Lady of Sorrows"
 feast_date: "09-15"
-one_liner: "Our Lady of Sorrows"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The day after the Exaltation of the Cross we remember Mary's sorrows."
+scripture_refs: ["Lk 2:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Our Lady of Sorrows
+**Feast:** 15 September  
+**Lived:** —
 
-**Feast:** 09-15  
-**Role:** Memorial
+The day after the Exaltation of the Cross we remember Mary's sorrows. Simeon told her a sword would pierce her soul. The Seven Sorrows are Simeon's prophecy, the flight into Egypt, losing Jesus in the Temple, meeting Jesus carrying the Cross, the Crucifixion, receiving His body and His burial.
 
-The Church honors Our Lady of Sorrows. Traditional patronage: compassion, grief.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Learn the Seven Sorrows using your fingers.
 
 **Pray:** Our Lady of Sorrows, pray for us.

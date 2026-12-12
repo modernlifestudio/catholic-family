@@ -4,19 +4,21 @@ saint_id: damien-veuster
 age_group: "5-7"
 title: "Saint Damien de Veuster"
 feast_date: "05-10"
-one_liner: "Saint Damien de Veuster"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Damien was a priest from Belgium who went to live with people with leprosy on an island."
+scripture_refs: ["Jn 15:13"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Damien de Veuster
+**Feast:** 10 May  
+**Lived:** 1840–1889  
+**Place:** Molokai, Hawaii
 
-**Feast:** 05-10
+Damien was a priest from Belgium who went to live with people with leprosy on an island. He built houses, played music and became their friend.
 
-Saint Damien de Veuster is a friend of Jesus in heaven.
-
-**Patron ideas:** leprosy sufferers, outcasts
+**Try this:** Make a card for someone who cannot leave their home.
 
 **Pray:** Saint Damien de Veuster, pray for us.

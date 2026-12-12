@@ -4,15 +4,19 @@ saint_id: john-xxiii
 age_group: "2-4"
 title: "Saint John XXIII"
 feast_date: "10-11"
-one_liner: "Saint John XXIII"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pope John was a happy, kind Pope."
+scripture_refs: ["Jn 17:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John XXIII
+**Feast:** 11 October
 
-Saint John XXIII loved God.
+Pope John was a happy, kind Pope.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Give someone your best smile.
+
+**Pray:** Dear Jesus, help me love You like John XXIII. Amen.

@@ -4,20 +4,21 @@ saint_id: transfiguration
 age_group: "12-14"
 title: "The Transfiguration of the Lord"
 feast_date: "08-06"
-one_liner: "The Transfiguration of the Lord"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jesus showed His glory to prepare the apostles for the Cross."
+scripture_refs: ["Mt 17:5"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Transfiguration of the Lord
+**Feast:** 6 August  
+**Lived:** —  
+**Place:** Mount Tabor
 
-**Feast:** 08-06  
-**Role:** Feast
+Jesus showed His glory to prepare the apostles for the Cross. Peter wanted to stay up there, but they had to go back down.
 
-Profile from General Roman / US calendar tradition. Patronage: glory of Christ.
+**Try this:** Discuss how good moments with God help us through hard ones.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

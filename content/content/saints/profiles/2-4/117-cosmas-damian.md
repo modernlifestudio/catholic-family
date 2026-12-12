@@ -4,15 +4,19 @@ saint_id: cosmas-damian
 age_group: "2-4"
 title: "Saints Cosmas and Damian"
 feast_date: "09-26"
-one_liner: "Saints Cosmas and Damian"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Cosmas and Damian were twin brothers who were doctors."
+scripture_refs: ["Mt 10:8"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Cosmas and Damian
+**Feast:** 26 September
 
-Saints Cosmas and Damian loved God.
+Cosmas and Damian were twin brothers who were doctors.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Play doctors and care for a teddy.
+
+**Pray:** Dear Jesus, help me love You like Cosmas and Damian. Amen.

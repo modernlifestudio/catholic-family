@@ -4,20 +4,21 @@ saint_id: hildegard
 age_group: "12-14"
 title: "Saint Hildegard of Bingen"
 feast_date: "09-17"
-one_liner: "Saint Hildegard of Bingen"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Hildegard used the word viriditas, \"greenness\", for God's life making everything grow."
+scripture_refs: ["Ps 104:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Hildegard of Bingen
+**Feast:** 17 September  
+**Lived:** 1098–1179  
+**Place:** Bingen, Germany
 
-**Feast:** 09-17  
-**Role:** Virgin and Doctor
+Hildegard used the word viriditas, "greenness", for God's life making everything grow. She saw creation, music and the soul as connected.
 
-Profile from General Roman / US calendar tradition. Patronage: music, Germany.
+**Try this:** Discuss ways to care for creation as a gift.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Hildegard of Bingen, pray for us.

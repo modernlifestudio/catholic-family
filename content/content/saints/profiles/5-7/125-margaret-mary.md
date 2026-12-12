@@ -4,19 +4,21 @@ saint_id: margaret-mary
 age_group: "5-7"
 title: "Saint Margaret Mary Alacoque"
 feast_date: "10-16"
-one_liner: "Saint Margaret Mary Alacoque"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jesus showed Margaret Mary His Sacred Heart, burning with love, and asked people to love Him back."
+scripture_refs: ["Mt 11:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret Mary Alacoque
+**Feast:** 16 October  
+**Lived:** 1647–1690  
+**Place:** Paray-le-Monial, France
 
-**Feast:** 10-16
+Jesus showed Margaret Mary His Sacred Heart, burning with love, and asked people to love Him back.
 
-Saint Margaret Mary Alacoque is a friend of Jesus in heaven.
-
-**Patron ideas:** Sacred Heart
+**Try this:** Look at a picture of the Sacred Heart.
 
 **Pray:** Saint Margaret Mary Alacoque, pray for us.

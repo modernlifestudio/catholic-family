@@ -4,19 +4,21 @@ saint_id: katharine-drexel
 age_group: "5-7"
 title: "Saint Katharine Drexel"
 feast_date: "03-03"
-one_liner: "Saint Katharine Drexel"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Katharine was born into a very rich family."
+scripture_refs: ["Mt 19:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Katharine Drexel
+**Feast:** 3 March  
+**Lived:** 1858–1955  
+**Place:** Philadelphia, USA
 
-**Feast:** 03-03
+Katharine was born into a very rich family. Instead of keeping the money, she used it to build schools for children who were treated unfairly.
 
-Saint Katharine Drexel is a friend of Jesus in heaven.
-
-**Patron ideas:** racial justice, Native Americans, African Americans
+**Try this:** Put a coin in the poor box at church.
 
 **Pray:** Saint Katharine Drexel, pray for us.

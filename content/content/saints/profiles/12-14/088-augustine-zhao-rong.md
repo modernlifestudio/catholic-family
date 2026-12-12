@@ -4,20 +4,21 @@ saint_id: augustine-zhao-rong
 age_group: "12-14"
 title: "Saint Augustine Zhao Rong and Companions"
 feast_date: "07-09"
-one_liner: "Saint Augustine Zhao Rong and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The 120 martyrs span almost three hundred years and include Chinese lay people, catechists and foreign missionaries."
+scripture_refs: ["Rev 7:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Augustine Zhao Rong and Companions
+**Feast:** 9 July  
+**Lived:** died 1648–1930  
+**Place:** China
 
-**Feast:** 07-09  
-**Role:** Martyrs
+The 120 martyrs span almost three hundred years and include Chinese lay people, catechists and foreign missionaries. Many were killed during the Boxer Rising of 1900.
 
-Profile from General Roman / US calendar tradition. Patronage: China.
+**Try this:** Discuss how one person's faithful witness can change someone else's life.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Augustine Zhao Rong and Companions, pray for us.

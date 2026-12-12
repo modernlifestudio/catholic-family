@@ -4,15 +4,19 @@ saint_id: margaret-mary
 age_group: "2-4"
 title: "Saint Margaret Mary Alacoque"
 feast_date: "10-16"
-one_liner: "Saint Margaret Mary Alacoque"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Margaret Mary saw that Jesus' heart is full of love for us."
+scripture_refs: ["Mt 11:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret Mary Alacoque
+**Feast:** 16 October
 
-Saint Margaret Mary Alacoque loved God.
+Margaret Mary saw that Jesus' heart is full of love for us.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Put your hand on your heart and say: Jesus, I love You.
+
+**Pray:** Dear Jesus, help me love You like Margaret Mary Alacoque. Amen.

@@ -4,20 +4,21 @@ saint_id: lorenzo-ruiz
 age_group: "12-14"
 title: "Saint Lawrence Ruiz and Companions"
 feast_date: "09-28"
-one_liner: "Saint Lawrence Ruiz and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Lorenzo was not a priest or a hero type."
+scripture_refs: ["Mt 10:32"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Lawrence Ruiz and Companions
+**Feast:** 28 September  
+**Lived:** died 1633–1637  
+**Place:** Manila and Nagasaki
 
-**Feast:** 09-28  
-**Role:** Martyrs
+Lorenzo was not a priest or a hero type. He was an ordinary man who chose Christ at the hardest moment.
 
-Profile from General Roman / US calendar tradition. Patronage: Filipino people.
+**Try this:** Discuss when it is hard to say you are a Christian.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Lawrence Ruiz and Companions, pray for us.

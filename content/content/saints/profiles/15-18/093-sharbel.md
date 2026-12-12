@@ -4,20 +4,21 @@ saint_id: sharbel
 age_group: "15-18"
 title: "Saint Sharbel Makhlūf"
 feast_date: "07-24"
-one_liner: "Saint Sharbel Makhlūf"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Canonised in 1977, Sharbel belongs to the Maronite Church, an Eastern Catholic Church in full communion with Rome."
+scripture_refs: ["Ps 46:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Sharbel Makhlūf
+**Feast:** 24 July  
+**Lived:** 1828–1898  
+**Place:** Lebanon
 
-**Feast:** 07-24  
-**Role:** Priest
+Canonised in 1977, Sharbel belongs to the Maronite Church, an Eastern Catholic Church in full communion with Rome. His life reminds Latin Catholics of the riches of the Eastern tradition.
 
-Saint Sharbel Makhlūf. Patronage: Lebanon, hermits.
+**Try this:** Read Psalm 46:10 and try ten minutes of silent prayer.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Sharbel Makhlūf, pray for us.

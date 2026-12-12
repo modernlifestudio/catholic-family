@@ -4,20 +4,21 @@ saint_id: visitation
 age_group: "12-14"
 title: "The Visitation of the Blessed Virgin Mary"
 feast_date: "05-31"
-one_liner: "The Visitation of the Blessed Virgin Mary"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Even before He was born, Jesus was bringing joy, and the unborn John recognised Him."
+scripture_refs: ["Lk 1:42"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Visitation of the Blessed Virgin Mary
+**Feast:** 31 May  
+**Lived:** —  
+**Place:** Ein Karem, Judaea
 
-**Feast:** 05-31  
-**Role:** Feast
+Even before He was born, Jesus was bringing joy, and the unborn John recognised Him. Mary did not stay home with her own news; she went to serve.
 
-Profile from General Roman / US calendar tradition. Patronage: Mary, visiting sick.
+**Try this:** Discuss how we can bring Jesus to others by helping them.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

@@ -4,20 +4,21 @@ saint_id: marianne-cope
 age_group: "15-18"
 title: "Saint Marianne Cope"
 feast_date: "01-23"
-one_liner: "Saint Marianne Cope"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Marianne was canonised in 2012."
+scripture_refs: ["Mt 25:36"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Marianne Cope
+**Feast:** 23 January  
+**Lived:** 1838–1918  
+**Place:** Utica, New York, and Molokai, Hawaii
 
-**Feast:** 01-23  
-**Role:** Virgin (US)
+Marianne was canonised in 2012. Her care at Kalaupapa joined modern hygiene with the corporal works of mercy, and she never wavered in treating each patient as Christ. Her life challenges any idea that holiness and practical competence are rivals.
 
-Saint Marianne Cope. Patronage: leprosy sufferers, outcasts.
+**Try this:** Read Matthew 25:31-46 and journal on which work of mercy you find hardest.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Marianne Cope, pray for us.

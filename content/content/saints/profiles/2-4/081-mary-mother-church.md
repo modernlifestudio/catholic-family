@@ -4,15 +4,19 @@ saint_id: mary-mother-church
 age_group: "2-4"
 title: "Blessed Virgin Mary, Mother of the Church"
 feast_date: "movable"
-one_liner: "Blessed Virgin Mary, Mother of the Church"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jesus gave us His Mother Mary to be our Mother too."
+scripture_refs: ["Jn 19:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Blessed Virgin Mary, Mother of the Church
+**Feast:** moveable feast
 
-Blessed Virgin Mary, Mother of the Church loved God.
+Jesus gave us His Mother Mary to be our Mother too.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say: Mary, my Mother, pray for me.
+
+**Pray:** Mary, Mother of the Church, pray for us.

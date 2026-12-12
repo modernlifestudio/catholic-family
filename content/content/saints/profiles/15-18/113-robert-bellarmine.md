@@ -4,20 +4,21 @@ saint_id: robert-bellarmine
 age_group: "15-18"
 title: "Saint Robert Bellarmine"
 feast_date: "09-17"
-one_liner: "Saint Robert Bellarmine"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "A Doctor of the Church, Bellarmine defended the faith with charity and scholarship."
+scripture_refs: ["1 Pet 3:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Robert Bellarmine
+**Feast:** 17 September  
+**Lived:** 1542–1621  
+**Place:** Italy
 
-**Feast:** 09-17  
-**Role:** Bishop and Doctor
+A Doctor of the Church, Bellarmine defended the faith with charity and scholarship. Saint Aloysius Gonzaga was his spiritual son, and Robert asked to be buried beside him.
 
-Saint Robert Bellarmine. Patronage: catechists.
+**Try this:** Read 1 Peter 3:15-16 and practise explaining one teaching gently.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Robert Bellarmine, pray for us.

@@ -4,20 +4,21 @@ saint_id: irenaeus
 age_group: "12-14"
 title: "Saint Irenaeus"
 feast_date: "06-28"
-one_liner: "Saint Irenaeus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Irenaeus wrote, \"The glory of God is a human being fully alive.\" Being faithful to Jesus does not shrink us; it makes us more fully ourselves."
+scripture_refs: ["2 Tim 1:13"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Irenaeus
+**Feast:** 28 June  
+**Lived:** c. 130–c. 202  
+**Place:** Smyrna and Lyon
 
-**Feast:** 06-28  
-**Role:** Bishop, Martyr, Doctor
+Irenaeus wrote, "The glory of God is a human being fully alive." Being faithful to Jesus does not shrink us; it makes us more fully ourselves.
 
-Profile from General Roman / US calendar tradition. Patronage: against heresy.
+**Try this:** Discuss what "fully alive" might look like for you.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Irenaeus, pray for us.

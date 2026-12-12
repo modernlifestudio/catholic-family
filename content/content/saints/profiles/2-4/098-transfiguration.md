@@ -4,15 +4,19 @@ saint_id: transfiguration
 age_group: "2-4"
 title: "The Transfiguration of the Lord"
 feast_date: "08-06"
-one_liner: "The Transfiguration of the Lord"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Jesus shone bright like the sun on a mountain."
+scripture_refs: ["Mt 17:5"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # The Transfiguration of the Lord
+**Feast:** 6 August
 
-The Transfiguration of the Lord loved God.
+Jesus shone bright like the sun on a mountain.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Shine a torch and say: Jesus is the light!
+
+**Pray:** Glory be to the Father, and to the Son, and to the Holy Spirit. Amen.

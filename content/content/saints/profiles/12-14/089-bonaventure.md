@@ -4,20 +4,21 @@ saint_id: bonaventure
 age_group: "12-14"
 title: "Saint Bonaventure"
 feast_date: "07-15"
-one_liner: "Saint Bonaventure"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Bonaventure's book The Journey of the Mind into God shows how we can climb from creation, to our own soul, to God himself."
+scripture_refs: ["Ps 34:8"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bonaventure
+**Feast:** 15 July  
+**Lived:** c. 1217–1274  
+**Place:** Bagnoregio, Italy
 
-**Feast:** 07-15  
-**Role:** Bishop and Doctor
+Bonaventure's book The Journey of the Mind into God shows how we can climb from creation, to our own soul, to God himself. For him, knowledge without love was empty.
 
-Profile from General Roman / US calendar tradition. Patronage: Franciscans.
+**Try this:** Discuss how studying can be a way to grow closer to God.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Bonaventure, pray for us.

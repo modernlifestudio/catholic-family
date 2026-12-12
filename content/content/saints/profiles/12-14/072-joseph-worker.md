@@ -4,20 +4,21 @@ saint_id: joseph-worker
 age_group: "12-14"
 title: "Saint Joseph the Worker"
 feast_date: "05-01"
-one_liner: "Saint Joseph the Worker"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Church teaches that work has dignity because it lets us share in God's creating and support our families."
+scripture_refs: ["Col 3:23"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Joseph the Worker
+**Feast:** 1 May  
+**Lived:** —  
+**Place:** Nazareth
 
-**Feast:** 05-01  
-**Role:** Optional Memorial
+The Church teaches that work has dignity because it lets us share in God's creating and support our families. Joseph shows that hidden, ordinary work done with love is holy.
 
-Profile from General Roman / US calendar tradition. Patronage: workers, labor.
+**Try this:** Discuss what makes any job, even washing up, a gift to God.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Joseph, pray for us.

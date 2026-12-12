@@ -4,20 +4,21 @@ saint_id: barnabas
 age_group: "15-18"
 title: "Saint Barnabas"
 feast_date: "06-11"
-one_liner: "Saint Barnabas"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Scripture calls Barnabas \"a good man, full of the Holy Spirit and of faith\" (Acts 11:24)."
+scripture_refs: ["Acts 11:24"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Barnabas
+**Feast:** 11 June  
+**Lived:** first century  
+**Place:** Cyprus and Antioch
 
-**Feast:** 06-11  
-**Role:** Apostle
+Scripture calls Barnabas "a good man, full of the Holy Spirit and of faith" (Acts 11:24). Though not one of the Twelve, he is honoured as an apostle, and tradition says he was martyred in Cyprus.
 
-Saint Barnabas. Patronage: Cyprus, peacemakers.
+**Try this:** Write a message of encouragement to someone who is struggling.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Barnabas, pray for us.

@@ -4,20 +4,21 @@ saint_id: james-apostle
 age_group: "12-14"
 title: "Saint James"
 feast_date: "07-25"
-one_liner: "Saint James"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "James and John once asked for the best seats in Jesus' kingdom."
+scripture_refs: ["Mt 20:22"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint James
+**Feast:** 25 July  
+**Lived:** died c. 44  
+**Place:** Galilee, Jerusalem and Santiago de Compostela
 
-**Feast:** 07-25  
-**Role:** Apostle
+James and John once asked for the best seats in Jesus' kingdom. Jesus asked if they could drink His cup, and James did, by dying for Him.
 
-Profile from General Roman / US calendar tradition. Patronage: Spain, pilgrims, laborers.
+**Try this:** Discuss what true greatness looks like according to Jesus.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint James, pray for us.

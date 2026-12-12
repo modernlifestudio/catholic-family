@@ -4,20 +4,21 @@ saint_id: martha-mary-lazarus
 age_group: "15-18"
 title: "Saints Martha, Mary and Lazarus"
 feast_date: "07-29"
-one_liner: "Saints Martha, Mary and Lazarus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "\"Jesus loved Martha and her sister and Lazarus\" (John 11:5)."
+scripture_refs: ["Jn 11:5"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Martha, Mary and Lazarus
+**Feast:** 29 July  
+**Lived:** first century  
+**Place:** Bethany, Judaea
 
-**Feast:** 07-29  
-**Role:** Memorial
+"Jesus loved Martha and her sister and Lazarus" (John 11:5). Martha's confession, "You are the Christ, the Son of God", stands beside Peter's.
 
-Saints Martha, Mary and Lazarus. Patronage: hospitality, siblings.
+**Try this:** Journal on how hospitality in your home could become a place of encounter with Christ.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saints Martha, Mary and Lazarus, pray for us.

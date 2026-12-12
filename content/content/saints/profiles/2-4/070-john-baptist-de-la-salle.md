@@ -4,15 +4,19 @@ saint_id: john-baptist-de-la-salle
 age_group: "2-4"
 title: "Saint John Baptist de la Salle"
 feast_date: "04-07"
-one_liner: "Saint John Baptist de la Salle"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John Baptist made schools where poor children could learn."
+scripture_refs: ["Mt 19:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Baptist de la Salle
+**Feast:** 7 April
 
-Saint John Baptist de la Salle loved God.
+John Baptist made schools where poor children could learn.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say thank you to your teacher today.
+
+**Pray:** Dear Jesus, help me love You like John Baptist de la Salle. Amen.

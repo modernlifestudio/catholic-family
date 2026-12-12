@@ -4,20 +4,21 @@ saint_id: ignatius-antioch
 age_group: "15-18"
 title: "Saint Ignatius of Antioch"
 feast_date: "10-17"
-one_liner: "Saint Ignatius of Antioch"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "His letters are among the earliest Christian writings after the New Testament, witnessing to bishops, priests and deacons and to the Real Presence."
+scripture_refs: ["Phil 1:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ignatius of Antioch
+**Feast:** 17 October  
+**Lived:** died c. 107  
+**Place:** Antioch, Syria, and Rome
 
-**Feast:** 10-17  
-**Role:** Bishop and Martyr
+His letters are among the earliest Christian writings after the New Testament, witnessing to bishops, priests and deacons and to the Real Presence.
 
-Saint Ignatius of Antioch. Patronage: early Church.
+**Try this:** Read Ignatius's Letter to the Smyrnaeans 8 and journal on the Church's unity.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Ignatius of Antioch, pray for us.

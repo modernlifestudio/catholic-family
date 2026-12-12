@@ -4,20 +4,20 @@ saint_id: mary-mother-church
 age_group: "12-14"
 title: "Blessed Virgin Mary, Mother of the Church"
 feast_date: "movable"
-one_liner: "Blessed Virgin Mary, Mother of the Church"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Mary cares for the Church like a mother cares for her children: praying, encouraging and pointing to Jesus."
+scripture_refs: ["Jn 19:27"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Blessed Virgin Mary, Mother of the Church
+**Feast:** moveable feast  
+**Lived:** —
 
-**Feast:** movable  
-**Role:** Memorial (Mon after Pentecost)
+Mary cares for the Church like a mother cares for her children: praying, encouraging and pointing to Jesus. Pope Saint Paul VI gave her the title Mother of the Church in 1964.
 
-Profile from General Roman / US calendar tradition. Patronage: Church, Mary.
+**Try this:** Discuss how a mother's love helps a family stay together.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Mary, Mother of the Church, pray for us.

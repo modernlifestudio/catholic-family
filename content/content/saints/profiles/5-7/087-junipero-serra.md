@@ -4,19 +4,21 @@ saint_id: junipero-serra
 age_group: "5-7"
 title: "Saint Junípero Serra"
 feast_date: "07-01"
-one_liner: "Saint Junípero Serra"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Junípero left his island of Majorca to share Jesus in Mexico and California."
+scripture_refs: ["Mk 16:15"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Junípero Serra
+**Feast:** 1 July  
+**Lived:** 1713–1784  
+**Place:** Majorca and California
 
-**Feast:** 07-01
+Junípero left his island of Majorca to share Jesus in Mexico and California. He walked thousands of miles even with a sore leg.
 
-Saint Junípero Serra is a friend of Jesus in heaven.
-
-**Patron ideas:** California missions
+**Try this:** Learn his motto: Always go forward!
 
 **Pray:** Saint Junípero Serra, pray for us.

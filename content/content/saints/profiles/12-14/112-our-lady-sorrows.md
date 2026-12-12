@@ -4,20 +4,20 @@ saint_id: our-lady-sorrows
 age_group: "12-14"
 title: "Our Lady of Sorrows"
 feast_date: "09-15"
-one_liner: "Our Lady of Sorrows"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Mary did not run away from suffering; she stood by the Cross."
+scripture_refs: ["Lk 2:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Our Lady of Sorrows
+**Feast:** 15 September  
+**Lived:** —
 
-**Feast:** 09-15  
-**Role:** Memorial
+Mary did not run away from suffering; she stood by the Cross. Being with someone in pain is a powerful kind of love.
 
-Profile from General Roman / US calendar tradition. Patronage: compassion, grief.
+**Try this:** Discuss how to support a friend who is grieving.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Our Lady of Sorrows, pray for us.

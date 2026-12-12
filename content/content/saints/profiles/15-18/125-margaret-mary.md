@@ -4,20 +4,21 @@ saint_id: margaret-mary
 age_group: "15-18"
 title: "Saint Margaret Mary Alacoque"
 feast_date: "10-16"
-one_liner: "Saint Margaret Mary Alacoque"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "The Sacred Heart devotion spread worldwide and the feast was extended to the whole Church in 1856."
+scripture_refs: ["Mt 11:29"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Margaret Mary Alacoque
+**Feast:** 16 October  
+**Lived:** 1647–1690  
+**Place:** Paray-le-Monial, France
 
-**Feast:** 10-16  
-**Role:** Virgin
+The Sacred Heart devotion spread worldwide and the feast was extended to the whole Church in 1856. It focuses on Christ's human and divine love (CCC 478).
 
-Saint Margaret Mary Alacoque. Patronage: Sacred Heart.
+**Try this:** Read Matthew 11:28-30 and make an act of consecration to the Sacred Heart.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Margaret Mary Alacoque, pray for us.

@@ -4,20 +4,21 @@ saint_id: ignatius-antioch
 age_group: "12-14"
 title: "Saint Ignatius of Antioch"
 feast_date: "10-17"
-one_liner: "Saint Ignatius of Antioch"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ignatius wrote, \"I am the wheat of God, and I am ground by the teeth of wild beasts, that I may be found the pure bread of Christ.\" He saw his death as an offering."
+scripture_refs: ["Phil 1:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ignatius of Antioch
+**Feast:** 17 October  
+**Lived:** died c. 107  
+**Place:** Antioch, Syria, and Rome
 
-**Feast:** 10-17  
-**Role:** Bishop and Martyr
+Ignatius wrote, "I am the wheat of God, and I am ground by the teeth of wild beasts, that I may be found the pure bread of Christ." He saw his death as an offering.
 
-Profile from General Roman / US calendar tradition. Patronage: early Church.
+**Try this:** Discuss what Ignatius meant.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Ignatius of Antioch, pray for us.

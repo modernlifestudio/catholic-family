@@ -4,15 +4,19 @@ saint_id: marianne-cope
 age_group: "2-4"
 title: "Saint Marianne Cope"
 feast_date: "01-23"
-one_liner: "Saint Marianne Cope"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Marianne was a sister who looked after very poorly people on an island far away."
+scripture_refs: ["Mt 25:36"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Marianne Cope
+**Feast:** 23 January
 
-Saint Marianne Cope loved God.
+Marianne was a sister who looked after very poorly people on an island far away.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Give someone who feels poorly a gentle hug or a drawing.
+
+**Pray:** Dear Jesus, help me love You like Marianne Cope. Amen.

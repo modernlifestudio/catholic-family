@@ -4,20 +4,21 @@ saint_id: korean-martyrs
 age_group: "15-18"
 title: "Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions"
 feast_date: "09-20"
-one_liner: "Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "John Paul II canonised the 103 martyrs in Seoul, the first canonisation outside Rome in modern times."
+scripture_refs: ["Rom 8:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions
+**Feast:** 20 September  
+**Lived:** died 1839–1867  
+**Place:** Korea
 
-**Feast:** 09-20  
-**Role:** Martyrs
+John Paul II canonised the 103 martyrs in Seoul, the first canonisation outside Rome in modern times. Their witness shows the faith spreads through families and readers as well as missionaries.
 
-Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions. Patronage: Korea.
+**Try this:** Journal on what you would risk for your faith.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and Companions, pray for us.

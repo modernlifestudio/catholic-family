@@ -4,15 +4,19 @@ saint_id: bernard-clairvaux
 age_group: "2-4"
 title: "Saint Bernard"
 feast_date: "08-20"
-one_liner: "Saint Bernard"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Bernard loved Jesus and Mary with all his heart."
+scripture_refs: ["Song 2:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bernard
+**Feast:** 20 August
 
-Saint Bernard loved God.
+Bernard loved Jesus and Mary with all his heart.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Say the Memorare with a grown-up.
+
+**Pray:** Dear Jesus, help me love You like Bernard. Amen.

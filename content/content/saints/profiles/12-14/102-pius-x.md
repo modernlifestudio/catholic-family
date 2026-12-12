@@ -4,20 +4,21 @@ saint_id: pius-x
 age_group: "12-14"
 title: "Saint Pius X"
 feast_date: "08-21"
-one_liner: "Saint Pius X"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pius X said, \"I was born poor, I lived poor, I will die poor.\" He stood firmly against ideas that would empty the faith of its truth, while staying humble and kind."
+scripture_refs: ["Lk 18:16"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Pius X
+**Feast:** 21 August  
+**Lived:** 1835–1914  
+**Place:** Riese and Rome, Italy
 
-**Feast:** 08-21  
-**Role:** Pope
+Pius X said, "I was born poor, I lived poor, I will die poor." He stood firmly against ideas that would empty the faith of its truth, while staying humble and kind.
 
-Profile from General Roman / US calendar tradition. Patronage: First Communicants.
+**Try this:** Discuss why receiving Jesus often matters.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Pius X, pray for us.

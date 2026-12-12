@@ -4,20 +4,21 @@ saint_id: john-baptist-de-la-salle
 age_group: "15-18"
 title: "Saint John Baptist de la Salle"
 feast_date: "04-07"
-one_liner: "Saint John Baptist de la Salle"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Pope Pius XII named him patron of all teachers in 1950."
+scripture_refs: ["Mt 19:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint John Baptist de la Salle
+**Feast:** 7 April  
+**Lived:** 1651–1719  
+**Place:** Reims, France
 
-**Feast:** 04-07  
-**Role:** Priest
+Pope Pius XII named him patron of all teachers in 1950. His Brothers now serve in around eighty countries, and his reminder to teachers to recall that they are in the holy presence of God still opens their classes.
 
-Saint John Baptist de la Salle. Patronage: teachers, educators.
+**Try this:** Journal on a teacher who shaped you and write them a thank-you note.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint John Baptist de la Salle, pray for us.

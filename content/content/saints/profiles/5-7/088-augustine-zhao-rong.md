@@ -4,19 +4,21 @@ saint_id: augustine-zhao-rong
 age_group: "5-7"
 title: "Saint Augustine Zhao Rong and Companions"
 feast_date: "07-09"
-one_liner: "Saint Augustine Zhao Rong and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Augustine was a Chinese soldier who saw a bishop die bravely for Jesus."
+scripture_refs: ["Rev 7:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Augustine Zhao Rong and Companions
+**Feast:** 9 July  
+**Lived:** died 1648–1930  
+**Place:** China
 
-**Feast:** 07-09
+Augustine was a Chinese soldier who saw a bishop die bravely for Jesus. He became a Christian, then a priest, and gave his life for Jesus too.
 
-Saint Augustine Zhao Rong and Companions is a friend of Jesus in heaven.
-
-**Patron ideas:** China
+**Try this:** Find China on a map and say a prayer.
 
 **Pray:** Saint Augustine Zhao Rong and Companions, pray for us.
