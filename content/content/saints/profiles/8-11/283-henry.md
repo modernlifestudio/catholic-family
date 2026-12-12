@@ -4,20 +4,21 @@ saint_id: henry
 age_group: "8-11"
 title: "Saint Henry"
 feast_date: "07-13"
-one_liner: "Saint Henry"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Henry II was Duke of Bavaria and then Holy Roman Emperor."
+scripture_refs: ["Prov 21:3"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Henry
+**Feast:** 13 July  
+**Lived:** 973–1024  
+**Place:** Bavaria and Germany
 
-**Feast:** 07-13  
-**Role:** 
+Henry II was Duke of Bavaria and then Holy Roman Emperor. With his wife Saint Cunigunde he founded the diocese of Bamberg and built churches. He supported Church reform and wished to become a monk, but an abbot told him to serve God as emperor.
 
-The Church honors Saint Henry. Traditional patronage: disabled, kings.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Find Bamberg in Germany on a map.
 
 **Pray:** Saint Henry, pray for us.

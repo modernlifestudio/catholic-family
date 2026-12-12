@@ -4,15 +4,19 @@ saint_id: norbert
 age_group: "2-4"
 title: "Saint Norbert"
 feast_date: "06-06"
-one_liner: "Saint Norbert"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Norbert loved Jesus in Holy Communion."
+scripture_refs: ["Jn 6:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Norbert
+**Feast:** 6 June
 
-Saint Norbert loved God.
+Norbert loved Jesus in Holy Communion.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Bow to Jesus in the tabernacle.
+
+**Pray:** Dear Jesus, help me love You like Norbert. Amen.

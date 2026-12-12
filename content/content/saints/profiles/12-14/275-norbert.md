@@ -4,20 +4,21 @@ saint_id: norbert
 age_group: "12-14"
 title: "Saint Norbert"
 feast_date: "06-06"
-one_liner: "Saint Norbert"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Norbert's conversion was dramatic, but what made it real was what came after: years of penance, preaching barefoot and building a community."
+scripture_refs: ["Jn 6:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Norbert
+**Feast:** 6 June  
+**Lived:** c. 1080–1134  
+**Place:** Germany and France
 
-**Feast:** 06-06  
-**Role:** Bishop
+Norbert's conversion was dramatic, but what made it real was what came after: years of penance, preaching barefoot and building a community. A single moment can start a change; daily faithfulness completes it.
 
-Profile from General Roman / US calendar tradition. Patronage: Premonstratensians.
+**Try this:** Discuss what makes a conversion real and lasting.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Norbert, pray for us.

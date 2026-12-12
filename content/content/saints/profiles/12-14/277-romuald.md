@@ -4,20 +4,21 @@ saint_id: romuald
 age_group: "12-14"
 title: "Saint Romuald"
 feast_date: "06-19"
-one_liner: "Saint Romuald"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Romuald taught monks to watch their thoughts and wait on God."
+scripture_refs: ["Ps 46:10"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Romuald
+**Feast:** 19 June  
+**Lived:** c. 951–1027  
+**Place:** Ravenna, Italy
 
-**Feast:** 06-19  
-**Role:** Abbot
+Romuald taught monks to watch their thoughts and wait on God.
 
-Profile from General Roman / US calendar tradition. Patronage: Camaldolese.
+**Try this:** Discuss how to make time for silence.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Romuald, pray for us.

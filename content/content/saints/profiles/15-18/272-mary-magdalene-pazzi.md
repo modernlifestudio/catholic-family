@@ -4,20 +4,21 @@ saint_id: mary-magdalene-pazzi
 age_group: "15-18"
 title: "Saint Mary Magdalene de' Pazzi"
 feast_date: "05-25"
-one_liner: "Saint Mary Magdalene de' Pazzi"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Canonised in 1669, she is a model of contemplative prayer for the Church's renewal."
+scripture_refs: ["Lk 7:47"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Mary Magdalene de' Pazzi
+**Feast:** 25 May  
+**Lived:** 1566–1607  
+**Place:** Florence, Italy
 
-**Feast:** 05-25  
-**Role:** Virgin
+Canonised in 1669, she is a model of contemplative prayer for the Church's renewal.
 
-Saint Mary Magdalene de' Pazzi. Patronage: —.
+**Try this:** Read Luke 7:36-50 and journal on love and forgiveness.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Mary Magdalene de' Pazzi, pray for us.

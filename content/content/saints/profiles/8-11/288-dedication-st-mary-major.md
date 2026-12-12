@@ -4,20 +4,21 @@ saint_id: dedication-st-mary-major
 age_group: "8-11"
 title: "Dedication of Basilica of Saint Mary Major"
 feast_date: "08-05"
-one_liner: "Dedication of Basilica of Saint Mary Major"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Saint Mary Major is the oldest Marian church in the West."
+scripture_refs: ["Lk 1:48"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Dedication of Basilica of Saint Mary Major
+**Feast:** 5 August  
+**Lived:** —  
+**Place:** Rome
 
-**Feast:** 08-05  
-**Role:** Optional Memorial
+Saint Mary Major is the oldest Marian church in the West. Pope Sixtus III rebuilt it after the Council of Ephesus in 431 declared Mary Mother of God. A legend says snow fell on the Esquiline Hill in August to show where to build it. It houses relics said to be from Jesus' crib.
 
-The Church honors Dedication of Basilica of Saint Mary Major. Traditional patronage: Mary.
+**Try this:** Look up pictures of Saint Mary Major.
 
-**Try:** Learn one fact; imitate one virtue.
-
-**Pray:** Dedication of Basilica of Saint Mary Major, pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

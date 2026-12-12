@@ -4,19 +4,21 @@ saint_id: dedication-st-mary-major
 age_group: "5-7"
 title: "Dedication of Basilica of Saint Mary Major"
 feast_date: "08-05"
-one_liner: "Dedication of Basilica of Saint Mary Major"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "A beautiful church in Rome is called Saint Mary Major."
+scripture_refs: ["Lk 1:48"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Dedication of Basilica of Saint Mary Major
+**Feast:** 5 August  
+**Lived:** —  
+**Place:** Rome
 
-**Feast:** 08-05
+A beautiful church in Rome is called Saint Mary Major. A legend says snow fell there in summer.
 
-Dedication of Basilica of Saint Mary Major is a friend of Jesus in heaven.
+**Try this:** Make paper snowflakes.
 
-**Patron ideas:** Mary
-
-**Pray:** Dedication of Basilica of Saint Mary Major, pray for us.
+**Pray:** Holy Mary, Mother of God, pray for us.

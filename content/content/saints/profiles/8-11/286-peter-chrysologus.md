@@ -4,20 +4,21 @@ saint_id: peter-chrysologus
 age_group: "8-11"
 title: "Saint Peter Chrysologus"
 feast_date: "07-30"
-one_liner: "Saint Peter Chrysologus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter was Bishop of Ravenna and was known for short, powerful sermons."
+scripture_refs: ["Mt 6:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Chrysologus
+**Feast:** 30 July  
+**Lived:** c. 380–450  
+**Place:** Ravenna, Italy
 
-**Feast:** 07-30  
-**Role:** Bishop and Doctor
+Peter was Bishop of Ravenna and was known for short, powerful sermons. He preached about the Incarnation, the Lord's Prayer and the Eucharist, and he encouraged people to receive Holy Communion often.
 
-The Church honors Saint Peter Chrysologus. Traditional patronage: homilists.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Read Matthew 6:9-13 and pray it slowly.
 
 **Pray:** Saint Peter Chrysologus, pray for us.

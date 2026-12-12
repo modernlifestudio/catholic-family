@@ -4,20 +4,21 @@ saint_id: elizabeth-portugal
 age_group: "15-18"
 title: "Saint Elizabeth of Portugal"
 feast_date: "07-05"
-one_liner: "Saint Elizabeth of Portugal"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Elizabeth is patron of peacemakers."
+scripture_refs: ["Mt 5:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Elizabeth of Portugal
+**Feast:** 5 July  
+**Lived:** 1271–1336  
+**Place:** Aragon and Portugal
 
-**Feast:** 07-05  
-**Role:** (US)
+Elizabeth is patron of peacemakers. She also founded hospitals and a Poor Clare convent at Coimbra, where she is buried.
 
-Saint Elizabeth of Portugal. Patronage: peace, queens.
+**Try this:** Read Matthew 5:9 and pray for peace in places of war.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Elizabeth of Portugal, pray for us.

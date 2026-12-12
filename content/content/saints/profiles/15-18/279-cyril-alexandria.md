@@ -4,20 +4,21 @@ saint_id: cyril-alexandria
 age_group: "15-18"
 title: "Saint Cyril of Alexandria"
 feast_date: "06-27"
-one_liner: "Saint Cyril of Alexandria"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "A Doctor of the Church, Cyril's teaching shaped Christology (CCC 466)."
+scripture_refs: ["Lk 1:43"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Cyril of Alexandria
+**Feast:** 27 June  
+**Lived:** c. 376–444  
+**Place:** Alexandria, Egypt
 
-**Feast:** 06-27  
-**Role:** Bishop and Doctor
+A Doctor of the Church, Cyril's teaching shaped Christology (CCC 466).
 
-Saint Cyril of Alexandria. Patronage: doctors.
+**Try this:** Read CCC 466 and journal on the Incarnation.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Cyril of Alexandria, pray for us.

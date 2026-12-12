@@ -4,20 +4,21 @@ saint_id: cajetan
 age_group: "8-11"
 title: "Saint Cajetan"
 feast_date: "08-07"
-one_liner: "Saint Cajetan"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Cajetan founded the Theatines, priests who owned nothing and relied on God's providence."
+scripture_refs: ["Mt 6:33"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Cajetan
+**Feast:** 7 August  
+**Lived:** 1480–1547  
+**Place:** Vicenza and Naples, Italy
 
-**Feast:** 08-07  
-**Role:** Priest
+Cajetan founded the Theatines, priests who owned nothing and relied on God's providence. He opened hospitals and founded pawnshops to protect the poor from moneylenders. He is patron of job seekers.
 
-The Church honors Saint Cajetan. Traditional patronage: unemployed.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Pray for people looking for work.
 
 **Pray:** Saint Cajetan, pray for us.

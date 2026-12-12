@@ -4,20 +4,21 @@ saint_id: first-martyrs-rome
 age_group: "12-14"
 title: "First Martyrs of the Holy Roman Church"
 feast_date: "06-30"
-one_liner: "First Martyrs of the Holy Roman Church"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "These martyrs have no names in history, but God knows them all."
+scripture_refs: ["Rev 7:14"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # First Martyrs of the Holy Roman Church
+**Feast:** 30 June  
+**Lived:** died 64  
+**Place:** Rome
 
-**Feast:** 06-30  
-**Role:** Martyrs
+These martyrs have no names in history, but God knows them all.
 
-Profile from General Roman / US calendar tradition. Patronage: early Church.
+**Try this:** Discuss why unknown people can be saints.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Holy Martyrs of Rome, pray for us.

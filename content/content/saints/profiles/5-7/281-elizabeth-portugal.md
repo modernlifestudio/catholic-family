@@ -4,19 +4,21 @@ saint_id: elizabeth-portugal
 age_group: "5-7"
 title: "Saint Elizabeth of Portugal"
 feast_date: "07-05"
-one_liner: "Saint Elizabeth of Portugal"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Elizabeth was a queen who made peace between her husband and son when they were fighting."
+scripture_refs: ["Mt 5:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Elizabeth of Portugal
+**Feast:** 5 July  
+**Lived:** 1271–1336  
+**Place:** Aragon and Portugal
 
-**Feast:** 07-05
+Elizabeth was a queen who made peace between her husband and son when they were fighting.
 
-Saint Elizabeth of Portugal is a friend of Jesus in heaven.
-
-**Patron ideas:** peace, queens
+**Try this:** Say sorry or help others say sorry.
 
 **Pray:** Saint Elizabeth of Portugal, pray for us.

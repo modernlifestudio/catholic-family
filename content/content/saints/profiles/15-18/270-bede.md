@@ -4,20 +4,21 @@ saint_id: bede
 age_group: "15-18"
 title: "Saint Bede the Venerable"
 feast_date: "05-25"
-one_liner: "Saint Bede the Venerable"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Bede is the only English Doctor of the Church, named in 1899."
+scripture_refs: ["Ps 119:97"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Bede the Venerable
+**Feast:** 25 May  
+**Lived:** c. 673–735  
+**Place:** Jarrow, Northumbria, England
 
-**Feast:** 05-25  
-**Role:** Priest and Doctor
+Bede is the only English Doctor of the Church, named in 1899. His history remains a primary source for early English Christianity, and his shrine is in Durham Cathedral.
 
-Saint Bede the Venerable. Patronage: historians.
+**Try this:** Read a chapter of Bede's History and journal on your Christian heritage.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Bede the Venerable, pray for us.

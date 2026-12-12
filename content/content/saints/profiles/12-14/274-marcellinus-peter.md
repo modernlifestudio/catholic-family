@@ -4,20 +4,21 @@ saint_id: marcellinus-peter
 age_group: "12-14"
 title: "Saints Marcellinus and Peter"
 feast_date: "06-02"
-one_liner: "Saints Marcellinus and Peter"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Their executioner was converted by their courage and calm."
+scripture_refs: ["Rom 8:37"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Marcellinus and Peter
+**Feast:** 2 June  
+**Lived:** died 304  
+**Place:** Rome
 
-**Feast:** 06-02  
-**Role:** Martyrs
+Their executioner was converted by their courage and calm. Witness can change even our enemies.
 
-Profile from General Roman / US calendar tradition. Patronage: —.
+**Try this:** Discuss how a person's calm faith can affect others.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saints Marcellinus and Peter, pray for us.

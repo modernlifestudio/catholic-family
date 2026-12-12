@@ -4,20 +4,21 @@ saint_id: marcellinus-peter
 age_group: "15-18"
 title: "Saints Marcellinus and Peter"
 feast_date: "06-02"
-one_liner: "Saints Marcellinus and Peter"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Constantine built a basilica over their tomb."
+scripture_refs: ["Rom 8:37"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saints Marcellinus and Peter
+**Feast:** 2 June  
+**Lived:** died 304  
+**Place:** Rome
 
-**Feast:** 06-02  
-**Role:** Martyrs
+Constantine built a basilica over their tomb. They show the early Church's reverence for martyrs.
 
-Saints Marcellinus and Peter. Patronage: —.
+**Try this:** Read Romans 8:35-39 and pray for persecuted Christians.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saints Marcellinus and Peter, pray for us.

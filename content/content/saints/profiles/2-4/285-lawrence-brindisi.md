@@ -4,15 +4,19 @@ saint_id: lawrence-brindisi
 age_group: "2-4"
 title: "Saint Lawrence of Brindisi"
 feast_date: "07-21"
-one_liner: "Saint Lawrence of Brindisi"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Lawrence loved God's word."
+scripture_refs: ["Ps 119:103"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Lawrence of Brindisi
+**Feast:** 21 July
 
-Saint Lawrence of Brindisi loved God.
+Lawrence loved God's word.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Read a short Bible verse.
+
+**Pray:** Dear Jesus, help me love You like Lawrence of Brindisi. Amen.

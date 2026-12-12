@@ -4,20 +4,21 @@ saint_id: ephrem
 age_group: "12-14"
 title: "Saint Ephrem"
 feast_date: "06-09"
-one_liner: "Saint Ephrem"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ephrem used music and poetry to teach doctrine."
+scripture_refs: ["Ps 150:6"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ephrem
+**Feast:** 9 June  
+**Lived:** c. 306–373  
+**Place:** Nisibis and Edessa, Syria
 
-**Feast:** 06-09  
-**Role:** Deacon and Doctor
+Ephrem used music and poetry to teach doctrine. Beauty can carry truth.
 
-Profile from General Roman / US calendar tradition. Patronage: Syria.
+**Try this:** Discuss how music helps you learn about faith.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Ephrem, pray for us.

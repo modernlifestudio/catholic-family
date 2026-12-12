@@ -4,20 +4,21 @@ saint_id: sixtus-ii
 age_group: "15-18"
 title: "Saint Sixtus II and Companions"
 feast_date: "08-07"
-one_liner: "Saint Sixtus II and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Sixtus was buried in the catacomb of Callistus in the Crypt of the Popes."
+scripture_refs: ["Rom 14:8"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Sixtus II and Companions
+**Feast:** 7 August  
+**Lived:** died 258  
+**Place:** Rome
 
-**Feast:** 08-07  
-**Role:** Martyrs
+Sixtus was buried in the catacomb of Callistus in the Crypt of the Popes. His martyrdom during the Eucharist shows how central the Mass was to the early Church.
 
-Saint Sixtus II and Companions. Patronage: —.
+**Try this:** Read Romans 14:7-8 and pray for persecuted Christians.
 
-For study: consult a reliable Catholic source (Butler/modern hagiography, diocesan materials). CCC 946–962 on the communion of saints.
-
-**Status note:** approved_draft
+**Pray:** Saint Sixtus II and Companions, pray for us.

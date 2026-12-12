@@ -4,20 +4,21 @@ saint_id: sixtus-ii
 age_group: "12-14"
 title: "Saint Sixtus II and Companions"
 feast_date: "08-07"
-one_liner: "Saint Sixtus II and Companions"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Sixtus and his deacons died together, faithful to the end."
+scripture_refs: ["Rom 14:8"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Sixtus II and Companions
+**Feast:** 7 August  
+**Lived:** died 258  
+**Place:** Rome
 
-**Feast:** 08-07  
-**Role:** Martyrs
+Sixtus and his deacons died together, faithful to the end. Saint Lawrence wept that he could not die with his bishop, and followed him days later.
 
-Profile from General Roman / US calendar tradition. Patronage: —.
+**Try this:** Discuss what loyalty means in faith and friendship.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Sixtus II and Companions, pray for us.

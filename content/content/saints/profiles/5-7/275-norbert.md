@@ -4,19 +4,21 @@ saint_id: norbert
 age_group: "5-7"
 title: "Saint Norbert"
 feast_date: "06-06"
-one_liner: "Saint Norbert"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Norbert was a rich man who almost died in a storm."
+scripture_refs: ["Jn 6:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Norbert
+**Feast:** 6 June  
+**Lived:** c. 1080–1134  
+**Place:** Germany and France
 
-**Feast:** 06-06
+Norbert was a rich man who almost died in a storm. He changed his life and started a group of priests.
 
-Saint Norbert is a friend of Jesus in heaven.
-
-**Patron ideas:** Premonstratensians
+**Try this:** Thank God for keeping you safe.
 
 **Pray:** Saint Norbert, pray for us.

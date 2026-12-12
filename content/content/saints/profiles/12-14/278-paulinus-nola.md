@@ -4,20 +4,21 @@ saint_id: paulinus-nola
 age_group: "12-14"
 title: "Saint Paulinus of Nola"
 feast_date: "06-22"
-one_liner: "Saint Paulinus of Nola"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Paulinus and his wife Therasia made big choices together after grief, turning their sorrow into service."
+scripture_refs: ["Mt 19:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Paulinus of Nola
+**Feast:** 22 June  
+**Lived:** c. 354–431  
+**Place:** Bordeaux and Nola, Italy
 
-**Feast:** 06-22  
-**Role:** Bishop
+Paulinus and his wife Therasia made big choices together after grief, turning their sorrow into service. They shared everything and supported each other's faith.
 
-Profile from General Roman / US calendar tradition. Patronage: —.
+**Try this:** Discuss how a married couple or a family can grow in faith together.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Paulinus of Nola, pray for us.

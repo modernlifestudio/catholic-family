@@ -4,19 +4,21 @@ saint_id: ephrem
 age_group: "5-7"
 title: "Saint Ephrem"
 feast_date: "06-09"
-one_liner: "Saint Ephrem"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Ephrem was a deacon in Syria who wrote hymns."
+scripture_refs: ["Ps 150:6"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Ephrem
+**Feast:** 9 June  
+**Lived:** c. 306–373  
+**Place:** Nisibis and Edessa, Syria
 
-**Feast:** 06-09
+Ephrem was a deacon in Syria who wrote hymns. He is called the "Harp of the Holy Spirit".
 
-Saint Ephrem is a friend of Jesus in heaven.
-
-**Patron ideas:** Syria
+**Try this:** Make up a song to God.
 
 **Pray:** Saint Ephrem, pray for us.

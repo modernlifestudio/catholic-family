@@ -4,19 +4,21 @@ saint_id: peter-chrysologus
 age_group: "5-7"
 title: "Saint Peter Chrysologus"
 feast_date: "07-30"
-one_liner: "Saint Peter Chrysologus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter was a bishop who gave short and beautiful sermons."
+scripture_refs: ["Mt 6:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Chrysologus
+**Feast:** 30 July  
+**Lived:** c. 380–450  
+**Place:** Ravenna, Italy
 
-**Feast:** 07-30
+Peter was a bishop who gave short and beautiful sermons. His name means "golden word".
 
-Saint Peter Chrysologus is a friend of Jesus in heaven.
-
-**Patron ideas:** homilists
+**Try this:** Tell someone something short about Jesus.
 
 **Pray:** Saint Peter Chrysologus, pray for us.

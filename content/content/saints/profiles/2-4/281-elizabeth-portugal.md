@@ -4,15 +4,19 @@ saint_id: elizabeth-portugal
 age_group: "2-4"
 title: "Saint Elizabeth of Portugal"
 feast_date: "07-05"
-one_liner: "Saint Elizabeth of Portugal"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Elizabeth was a queen who helped people make peace."
+scripture_refs: ["Mt 5:9"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Elizabeth of Portugal
+**Feast:** 5 July
 
-Saint Elizabeth of Portugal loved God.
+Elizabeth was a queen who helped people make peace.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Help two friends make up.
+
+**Pray:** Dear Jesus, help me love You like Elizabeth of Portugal. Amen.

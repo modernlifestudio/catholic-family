@@ -4,19 +4,21 @@ saint_id: cyril-alexandria
 age_group: "5-7"
 title: "Saint Cyril of Alexandria"
 feast_date: "06-27"
-one_liner: "Saint Cyril of Alexandria"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Cyril was a bishop who taught that Jesus is God, so Mary is truly the Mother of God."
+scripture_refs: ["Lk 1:43"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Cyril of Alexandria
+**Feast:** 27 June  
+**Lived:** c. 376–444  
+**Place:** Alexandria, Egypt
 
-**Feast:** 06-27
+Cyril was a bishop who taught that Jesus is God, so Mary is truly the Mother of God.
 
-Saint Cyril of Alexandria is a friend of Jesus in heaven.
-
-**Patron ideas:** doctors
+**Try this:** Pray a Hail Mary.
 
 **Pray:** Saint Cyril of Alexandria, pray for us.

@@ -4,20 +4,21 @@ saint_id: norbert
 age_group: "8-11"
 title: "Saint Norbert"
 feast_date: "06-06"
-one_liner: "Saint Norbert"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Norbert was a worldly courtier until a lightning strike threw him from his horse."
+scripture_refs: ["Jn 6:35"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Norbert
+**Feast:** 6 June  
+**Lived:** c. 1080–1134  
+**Place:** Germany and France
 
-**Feast:** 06-06  
-**Role:** Bishop
+Norbert was a worldly courtier until a lightning strike threw him from his horse. He changed his life, gave away his wealth and became a travelling preacher. He founded the Premonstratensians, or Norbertines, at Prémontré, and later became Archbishop of Magdeburg. He promoted devotion to the Eucharist.
 
-The Church honors Saint Norbert. Traditional patronage: Premonstratensians.
-
-**Try:** Learn one fact; imitate one virtue.
+**Try this:** Draw Norbert with a monstrance.
 
 **Pray:** Saint Norbert, pray for us.

@@ -4,20 +4,21 @@ saint_id: peter-chrysologus
 age_group: "12-14"
 title: "Saint Peter Chrysologus"
 feast_date: "07-30"
-one_liner: "Saint Peter Chrysologus"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Peter shows that clear, short words can be powerful."
+scripture_refs: ["Mt 6:12"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Peter Chrysologus
+**Feast:** 30 July  
+**Lived:** c. 380–450  
+**Place:** Ravenna, Italy
 
-**Feast:** 07-30  
-**Role:** Bishop and Doctor
+Peter shows that clear, short words can be powerful. He worried that long sermons bored people, so he kept his brief and memorable.
 
-Profile from General Roman / US calendar tradition. Patronage: homilists.
+**Try this:** Discuss why short, heartfelt prayers matter.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Peter Chrysologus, pray for us.

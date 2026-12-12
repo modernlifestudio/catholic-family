@@ -4,19 +4,21 @@ saint_id: lawrence-brindisi
 age_group: "5-7"
 title: "Saint Lawrence of Brindisi"
 feast_date: "07-21"
-one_liner: "Saint Lawrence of Brindisi"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Lawrence was a Capuchin who could speak many languages and preached about Jesus."
+scripture_refs: ["Ps 119:103"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Lawrence of Brindisi
+**Feast:** 21 July  
+**Lived:** 1559–1619  
+**Place:** Brindisi, Italy
 
-**Feast:** 07-21
+Lawrence was a Capuchin who could speak many languages and preached about Jesus.
 
-Saint Lawrence of Brindisi is a friend of Jesus in heaven.
-
-**Patron ideas:** —
+**Try this:** Learn a word in another language.
 
 **Pray:** Saint Lawrence of Brindisi, pray for us.

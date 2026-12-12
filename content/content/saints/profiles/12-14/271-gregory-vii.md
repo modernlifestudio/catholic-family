@@ -4,20 +4,21 @@ saint_id: gregory-vii
 age_group: "12-14"
 title: "Saint Gregory VII"
 feast_date: "05-25"
-one_liner: "Saint Gregory VII"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Gregory's last words were, \"I have loved justice and hated iniquity; therefore I die in exile.\" Reform can be costly."
+scripture_refs: ["Ps 45:7"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Gregory VII
+**Feast:** 25 May  
+**Lived:** c. 1015–1085  
+**Place:** Tuscany and Rome
 
-**Feast:** 05-25  
-**Role:** Pope
+Gregory's last words were, "I have loved justice and hated iniquity; therefore I die in exile." Reform can be costly.
 
-Profile from General Roman / US calendar tradition. Patronage: Church reform.
+**Try this:** Discuss why the Church must be free from political control.
 
-Verify feast observance against the year's liturgical calendar when it conflicts with Sundays/solemnities.
-
-**Pray:** Saint(s), pray for us.
+**Pray:** Saint Gregory VII, pray for us.

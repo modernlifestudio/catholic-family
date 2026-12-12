@@ -4,15 +4,19 @@ saint_id: paulinus-nola
 age_group: "2-4"
 title: "Saint Paulinus of Nola"
 feast_date: "06-22"
-one_liner: "Saint Paulinus of Nola"
-scripture_refs: ["Heb 12:1"]
-ccc_refs: ["946-948"]
-sources: ["shared/saints-roster.json","General Roman Calendar / US Proper"]
+one_liner: "Paulinus gave his riches to the poor."
+scripture_refs: ["Mt 19:21"]
+ccc_refs: ["946-962"]
+sources: ["Roman Martyrology (2004)", "General Roman Calendar and national calendars of England and Wales, Scotland and Ireland"]
 review_status: approved_draft
+rewritten_in: build17
 ---
 
 # Saint Paulinus of Nola
+**Feast:** 22 June
 
-Saint Paulinus of Nola loved God.
+Paulinus gave his riches to the poor.
 
-**Pray:** Jesus, I love You. Amen.
+**Try this:** Give a toy to someone who needs it.
+
+**Pray:** Dear Jesus, help me love You like Paulinus of Nola. Amen.
