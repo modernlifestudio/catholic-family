@@ -31,8 +31,8 @@ export type PlanSource = {
   feastActivities: FeastActivity[];
   saints: { id: string; feastDate: string; priority: boolean; name: string }[];
   saintWeeks: { id: string; weekNumber: number | null }[];
-  bibleWeekIds: { ageGroup: string; weekNumber: number | null; id: string }[];
-  printableWeeks: { weekNumber: number | null; id: string; ageGroup?: string | null }[];
+  bibleWeekIds: { ageGroup: string; weekNumber: number | null; id: string; yearCycle?: string | null }[];
+  printableWeeks: { weekNumber: number | null; id: string; ageGroup?: string | null; yearCycle?: string | null }[];
   yearLabel?: string;
   weekdayNote?: string;
   allYears?: { cycle: string; start: string; end: string; label?: string }[];
@@ -81,6 +81,20 @@ export function sundayOnOrBefore(sundays: SundayCelebration[], date: string): Su
   return previous[0] ?? null;
 }
 
+/** Build 17: Cycle A/B/C rotation. Items tagged with a yearCycle win for that cycle; untagged items are the shared fallback. */
+export function pickForCycle<T>(items: T[], cycle: string, match: (item: T) => boolean): T | null {
+  const hits = items.filter(match);
+  const cycleOf = (item: T) => (item as { yearCycle?: string | null }).yearCycle ?? null;
+  return hits.find((item) => cycleOf(item) === cycle) ?? hits.find((item) => !cycleOf(item)) ?? null;
+}
+
+/** Quiz order for a week. Cycle B (2026-27) keeps orders 1-52; Cycle C uses the second bank, orders 53-104; Cycle A uses 1-52 offset by half a year so the same quiz never lands in the same week. */
+export function quizOrderForWeek(week: number, cycle: string): number {
+  if (cycle === 'C') return week + 52;
+  if (cycle === 'A') return ((week + 25) % 52) + 1;
+  return week;
+}
+
 export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): DayPlan {
   const inLibrary = date >= source.start && date <= source.end;
   const season = seasonForDate(source.seasons, date);
@@ -94,21 +108,23 @@ export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): Da
   const weekSaintId = weekNumber ? source.saintWeeks.find((saint) => saint.weekNumber === weekNumber)?.id ?? null : null;
   const promptIndex = daily?.prayerDay ?? dayIndex;
   const prompt =
-    (promptIndex ? source.prompts.find((item) => item.ageGroup === age && item.dayIndex === promptIndex) : null) ??
+    (promptIndex ? pickForCycle(source.prompts, source.sundayCycle, (item) => item.ageGroup === age && item.dayIndex === promptIndex) : null) ??
     source.prompts.find((item) => item.ageGroup === age && item.date === date) ??
     null;
   const virtue = weekNumber ? source.virtues.find((item) => item.weekNumber === weekNumber) ?? null : null;
   const virtueLesson =
-    source.virtueLessons.find((item) => item.ageGroup === age && item.weekNumber === weekNumber) ?? null;
+    pickForCycle(source.virtueLessons, source.sundayCycle, (item) => item.ageGroup === age && item.weekNumber === weekNumber);
   const bibleStoryId =
-    source.bibleWeekIds.find((item) => item.ageGroup === age && item.weekNumber === weekNumber)?.id ?? null;
+    pickForCycle(source.bibleWeekIds, source.sundayCycle, (item) => item.ageGroup === age && item.weekNumber === weekNumber)?.id ?? null;
   const discussion =
-    source.discussions.find((item) => item.ageGroup === age && item.weekNumber === weekNumber) ?? null;
+    pickForCycle(source.discussions, source.sundayCycle, (item) => item.ageGroup === age && item.weekNumber === weekNumber);
   const quiz = weekNumber
-    ? source.quizzes.find((item) => item.ageGroup === age && item.order === weekNumber) ?? null
+    ? source.quizzes.find((item) => item.ageGroup === age && item.order === quizOrderForWeek(weekNumber, source.sundayCycle)) ??
+      source.quizzes.find((item) => item.ageGroup === age && item.order === weekNumber) ??
+      null
     : null;
   const printableId =
-    source.printableWeeks.find((item) => item.weekNumber === weekNumber && item.ageGroup === age)?.id ??
+    pickForCycle(source.printableWeeks, source.sundayCycle, (item) => item.weekNumber === weekNumber && item.ageGroup === age)?.id ??
     source.printableWeeks.find((item) => item.weekNumber === weekNumber && !item.ageGroup)?.id ??
     null;
   const sunday = inLibrary ? sundayOnOrBefore(source.sundays, date) : null;

@@ -1,5 +1,5 @@
 {
-  "count": 313,
+  "count": 436,
   "selection_rules": "Saints roster selection rules (313 entries):\n1. Prefer General Roman Calendar (obligatory memorials, feasts, solemnities) and US Proper Calendar.\n2. Include widely loved family/devotional saints even if optional memorials.\n3. Include Apostles, Evangelists, Doctors of the Church, and major Marian titles celebrated as feast/solemnity.\n4. Include several US saints/blesseds from the US Proper Calendar.\n5. Feast dates follow General Roman Calendar / Roman Missal 3rd ed. / USCCB calendar unless noted.\n6. When a date conflicts with movable feasts in a given year, the liturgical calendar takes precedence for Mass; the roster feast_date is the fixed calendar date.\n7. Blessed persons included only if commonly commemorated in US dioceses (e.g., Seelos, Pro).\n8. Do NOT invent feast dates; flag DRAFT_NEEDS_REVIEW if uncertain.\nPopular devotion saints removed from the General Roman Calendar in 1969 (e.g., Christopher, Valentine, Barbara) are included with review_status DRAFT_NEEDS_REVIEW and a note.",
   "sources": [
     "General Roman Calendar (Roman Missal, Third Edition)",
@@ -3695,6 +3695,1727 @@
       ],
       "priority_for_weekly_stories": false,
       "review_status": "approved_draft"
+    },
+    {
+      "id": "severinus-noricum",
+      "name": "Saint Severinus of Noricum",
+      "feast_date": "01-08",
+      "role": "Abbot",
+      "patronage": [
+        "refugees",
+        "the hungry"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 482",
+      "place": "Noricum (modern Austria)",
+      "added_in": "build17"
+    },
+    {
+      "id": "adrian-canterbury",
+      "name": "Saint Adrian of Canterbury",
+      "feast_date": "01-09",
+      "role": "Abbot",
+      "patronage": [
+        "teachers",
+        "students"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 710",
+      "place": "Canterbury, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "gregory-nyssa",
+      "name": "Saint Gregory of Nyssa",
+      "feast_date": "01-10",
+      "role": "Bishop",
+      "patronage": [
+        "theologians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 335–c. 395",
+      "place": "Nyssa (modern Turkey)",
+      "added_in": "build17"
+    },
+    {
+      "id": "theodosius-cenobiarch",
+      "name": "Saint Theodosius the Cenobiarch",
+      "feast_date": "01-11",
+      "role": "Abbot",
+      "patronage": [
+        "monks",
+        "hospitality"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 423–529",
+      "place": "Judaean desert",
+      "added_in": "build17"
+    },
+    {
+      "id": "aelred-rievaulx",
+      "name": "Saint Aelred of Rievaulx",
+      "feast_date": "01-12",
+      "role": "Abbot",
+      "patronage": [
+        "friendship"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1110–1167",
+      "place": "Rievaulx, Yorkshire",
+      "added_in": "build17"
+    },
+    {
+      "id": "felix-nola",
+      "name": "Saint Felix of Nola",
+      "feast_date": "01-14",
+      "role": "Priest",
+      "patronage": [
+        "people in hiding"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 260",
+      "place": "Nola, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "berard-companions",
+      "name": "Saint Berard and Companions",
+      "feast_date": "01-16",
+      "role": "Martyrs",
+      "patronage": [
+        "missionaries"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 1220",
+      "place": "Marrakesh, Morocco",
+      "added_in": "build17"
+    },
+    {
+      "id": "margaret-hungary",
+      "name": "Saint Margaret of Hungary",
+      "feast_date": "01-18",
+      "role": "Virgin",
+      "patronage": [
+        "peace"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1242–1270",
+      "place": "Budapest, Hungary",
+      "added_in": "build17"
+    },
+    {
+      "id": "wulfstan",
+      "name": "Saint Wulfstan of Worcester",
+      "feast_date": "01-19",
+      "role": "Bishop",
+      "patronage": [
+        "the oppressed"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 1008–1095",
+      "place": "Worcester, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "gildas",
+      "name": "Saint Gildas the Wise",
+      "feast_date": "01-29",
+      "role": "Abbot",
+      "patronage": [
+        "Welsh historians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 500–570",
+      "place": "Britain and Brittany",
+      "added_in": "build17"
+    },
+    {
+      "id": "bathild",
+      "name": "Saint Bathild",
+      "feast_date": "01-30",
+      "role": "Queen",
+      "patronage": [
+        "orphans",
+        "those freed from slavery"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 626–680",
+      "place": "Chelles, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-de-brito",
+      "name": "Saint John de Brito",
+      "feast_date": "02-04",
+      "role": "Priest and Martyr",
+      "patronage": [
+        "missionaries"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1647–1693",
+      "place": "India",
+      "added_in": "build17"
+    },
+    {
+      "id": "richard-pilgrim",
+      "name": "Saint Richard the Pilgrim",
+      "feast_date": "02-07",
+      "role": "Pilgrim",
+      "patronage": [
+        "families on pilgrimage"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 722",
+      "place": "Wessex and Lucca, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "catherine-ricci",
+      "name": "Saint Catherine de' Ricci",
+      "feast_date": "02-13",
+      "role": "Virgin",
+      "patronage": [
+        "the sick"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1522–1590",
+      "place": "Prato, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "claude-colombiere",
+      "name": "Saint Claude de la Colombière",
+      "feast_date": "02-15",
+      "role": "Priest",
+      "patronage": [
+        "trust in God"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1641–1682",
+      "place": "France and England",
+      "added_in": "build17"
+    },
+    {
+      "id": "joseph-allamano",
+      "name": "Saint Joseph Allamano",
+      "feast_date": "02-16",
+      "role": "Priest",
+      "patronage": [
+        "missionaries"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1851–1926",
+      "place": "Turin, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "fra-angelico",
+      "name": "Blessed Fra Angelico",
+      "feast_date": "02-18",
+      "role": "Religious",
+      "patronage": [
+        "artists"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 1395–1455",
+      "place": "Florence, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "conrad-piacenza",
+      "name": "Saint Conrad of Piacenza",
+      "feast_date": "02-19",
+      "role": "Hermit",
+      "patronage": [
+        "hernia sufferers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1290–1351",
+      "place": "Italy and Sicily",
+      "added_in": "build17"
+    },
+    {
+      "id": "francisco-jacinta-marto",
+      "name": "Saints Francisco and Jacinta Marto",
+      "feast_date": "02-20",
+      "role": "Children",
+      "patronage": [
+        "children"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1908–1919, 1910–1920",
+      "place": "Fátima, Portugal",
+      "added_in": "build17"
+    },
+    {
+      "id": "ethelbert-kent",
+      "name": "Saint Ethelbert of Kent",
+      "feast_date": "02-24",
+      "role": "King",
+      "patronage": [
+        "converts"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 560–616",
+      "place": "Kent, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "porphyry-gaza",
+      "name": "Saint Porphyry of Gaza",
+      "feast_date": "02-26",
+      "role": "Bishop",
+      "patronage": [
+        "peace in Gaza"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 347–420",
+      "place": "Gaza",
+      "added_in": "build17"
+    },
+    {
+      "id": "romanus-lupicinus",
+      "name": "Saints Romanus and Lupicinus",
+      "feast_date": "02-28",
+      "role": "Abbots",
+      "patronage": [
+        "brothers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "5th century",
+      "place": "Jura Mountains",
+      "added_in": "build17"
+    },
+    {
+      "id": "oswald-worcester",
+      "name": "Saint Oswald of Worcester",
+      "feast_date": "02-29",
+      "role": "Bishop",
+      "patronage": [
+        "monks"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 992",
+      "place": "Worcester and York, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "chad",
+      "name": "Saint Chad",
+      "feast_date": "03-02",
+      "role": "Bishop",
+      "patronage": [
+        "Mercia"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 672",
+      "place": "Lichfield, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "piran",
+      "name": "Saint Piran",
+      "feast_date": "03-05",
+      "role": "Abbot",
+      "patronage": [
+        "Cornwall",
+        "tin miners"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "5th–6th century",
+      "place": "Cornwall, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "colette",
+      "name": "Saint Colette",
+      "feast_date": "03-06",
+      "role": "Virgin",
+      "patronage": [
+        "mothers-to-be"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1381–1447",
+      "place": "Corbie, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-ogilvie",
+      "name": "Saint John Ogilvie",
+      "feast_date": "03-10",
+      "role": "Priest and Martyr",
+      "patronage": [
+        "Scotland"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1579–1615",
+      "place": "Glasgow, Scotland",
+      "added_in": "build17"
+    },
+    {
+      "id": "eulogius-cordoba",
+      "name": "Saint Eulogius of Córdoba",
+      "feast_date": "03-11",
+      "role": "Priest and Martyr",
+      "patronage": [
+        "Spain"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 859",
+      "place": "Córdoba, Spain",
+      "added_in": "build17"
+    },
+    {
+      "id": "luigi-orione",
+      "name": "Saint Luigi Orione",
+      "feast_date": "03-12",
+      "role": "Priest",
+      "patronage": [
+        "the poor"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1872–1940",
+      "place": "Tortona, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "euphrasia",
+      "name": "Saint Euphrasia",
+      "feast_date": "03-13",
+      "role": "Virgin",
+      "patronage": [
+        "humility"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 380–410",
+      "place": "Egypt",
+      "added_in": "build17"
+    },
+    {
+      "id": "matilda",
+      "name": "Saint Matilda",
+      "feast_date": "03-14",
+      "role": "Queen",
+      "patronage": [
+        "large families"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 895–968",
+      "place": "Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "louise-marillac",
+      "name": "Saint Louise de Marillac",
+      "feast_date": "03-15",
+      "role": "Religious",
+      "patronage": [
+        "social workers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1591–1660",
+      "place": "Paris, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "heribert-cologne",
+      "name": "Saint Heribert of Cologne",
+      "feast_date": "03-16",
+      "role": "Bishop",
+      "patronage": [
+        "rain"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 970–1021",
+      "place": "Cologne, Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "nicholas-flue",
+      "name": "Saint Nicholas of Flüe",
+      "feast_date": "03-21",
+      "role": "Hermit",
+      "patronage": [
+        "Switzerland",
+        "peace"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1417–1487",
+      "place": "Switzerland",
+      "added_in": "build17"
+    },
+    {
+      "id": "lea",
+      "name": "Saint Lea",
+      "feast_date": "03-22",
+      "role": "Widow",
+      "patronage": [
+        "widows"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 384",
+      "place": "Rome",
+      "added_in": "build17"
+    },
+    {
+      "id": "catherine-sweden",
+      "name": "Saint Catherine of Sweden",
+      "feast_date": "03-24",
+      "role": "Religious",
+      "patronage": [
+        "protection from miscarriage"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 1331–1381",
+      "place": "Vadstena, Sweden",
+      "added_in": "build17"
+    },
+    {
+      "id": "ludger",
+      "name": "Saint Ludger",
+      "feast_date": "03-26",
+      "role": "Bishop",
+      "patronage": [
+        "Münster"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 742–809",
+      "place": "Münster, Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "rupert-salzburg",
+      "name": "Saint Rupert of Salzburg",
+      "feast_date": "03-27",
+      "role": "Bishop",
+      "patronage": [
+        "Salzburg",
+        "salt miners"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 710",
+      "place": "Salzburg, Austria",
+      "added_in": "build17"
+    },
+    {
+      "id": "guntram",
+      "name": "Saint Guntram",
+      "feast_date": "03-28",
+      "role": "King",
+      "patronage": [
+        "the repentant"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 532–592",
+      "place": "Burgundy, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "eustasius",
+      "name": "Saint Eustasius",
+      "feast_date": "03-29",
+      "role": "Abbot",
+      "patronage": [
+        "monks"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 629",
+      "place": "Luxeuil, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-climacus",
+      "name": "Saint John Climacus",
+      "feast_date": "03-30",
+      "role": "Abbot",
+      "patronage": [
+        "spiritual writers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 579–649",
+      "place": "Mount Sinai",
+      "added_in": "build17"
+    },
+    {
+      "id": "benjamin-deacon",
+      "name": "Saint Benjamin",
+      "feast_date": "03-31",
+      "role": "Deacon and Martyr",
+      "patronage": [
+        "deacons"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 424",
+      "place": "Persia",
+      "added_in": "build17"
+    },
+    {
+      "id": "julie-billiart",
+      "name": "Saint Julie Billiart",
+      "feast_date": "04-08",
+      "role": "Religious",
+      "patronage": [
+        "teachers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1751–1816",
+      "place": "Amiens, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "waldetrudis",
+      "name": "Saint Waldetrudis (Waudru)",
+      "feast_date": "04-09",
+      "role": "Religious",
+      "patronage": [
+        "Mons"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 688",
+      "place": "Mons, Belgium",
+      "added_in": "build17"
+    },
+    {
+      "id": "fulbert-chartres",
+      "name": "Saint Fulbert of Chartres",
+      "feast_date": "04-10",
+      "role": "Bishop",
+      "patronage": [
+        "scholars"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 960–1028",
+      "place": "Chartres, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "zeno-verona",
+      "name": "Saint Zeno of Verona",
+      "feast_date": "04-12",
+      "role": "Bishop",
+      "patronage": [
+        "fishermen"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 371",
+      "place": "Verona, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "cesar-de-bus",
+      "name": "Saint César de Bus",
+      "feast_date": "04-15",
+      "role": "Priest",
+      "patronage": [
+        "catechists"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1544–1607",
+      "place": "France",
+      "added_in": "build17"
+    },
+    {
+      "id": "anicetus",
+      "name": "Saint Anicetus",
+      "feast_date": "04-17",
+      "role": "Pope and Martyr",
+      "patronage": [
+        "unity"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 168",
+      "place": "Rome",
+      "added_in": "build17"
+    },
+    {
+      "id": "marie-incarnation-acarie",
+      "name": "Blessed Marie of the Incarnation (Madame Acarie)",
+      "feast_date": "04-18",
+      "role": "Religious",
+      "patronage": [
+        "parents"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1566–1618",
+      "place": "Paris, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "agnes-montepulciano",
+      "name": "Saint Agnes of Montepulciano",
+      "feast_date": "04-20",
+      "role": "Virgin",
+      "patronage": [
+        "Montepulciano"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1268–1317",
+      "place": "Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "theodore-sykeon",
+      "name": "Saint Theodore of Sykeon",
+      "feast_date": "04-22",
+      "role": "Bishop",
+      "patronage": [
+        "the sick"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 613",
+      "place": "Galatia (Turkey)",
+      "added_in": "build17"
+    },
+    {
+      "id": "our-lady-good-counsel",
+      "name": "Our Lady of Good Counsel",
+      "feast_date": "04-26",
+      "role": "Marian Title",
+      "patronage": [
+        "people seeking advice"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "—",
+      "place": "Genazzano, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "hilary-arles",
+      "name": "Saint Hilary of Arles",
+      "feast_date": "05-05",
+      "role": "Bishop",
+      "patronage": [
+        "preachers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 403–449",
+      "place": "Arles, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "francois-laval",
+      "name": "Saint François de Laval",
+      "feast_date": "05-06",
+      "role": "Bishop",
+      "patronage": [
+        "Canada"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1623–1708",
+      "place": "Québec, Canada",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-beverley",
+      "name": "Saint John of Beverley",
+      "feast_date": "05-07",
+      "role": "Bishop",
+      "patronage": [
+        "the deaf"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 721",
+      "place": "Yorkshire, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "peter-tarentaise",
+      "name": "Saint Peter of Tarentaise",
+      "feast_date": "05-08",
+      "role": "Bishop",
+      "patronage": [
+        "the hungry"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1102–1174",
+      "place": "Savoy",
+      "added_in": "build17"
+    },
+    {
+      "id": "pachomius",
+      "name": "Saint Pachomius",
+      "feast_date": "05-09",
+      "role": "Abbot",
+      "patronage": [
+        "monks"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 292–348",
+      "place": "Egypt",
+      "added_in": "build17"
+    },
+    {
+      "id": "ignatius-laconi",
+      "name": "Saint Ignatius of Laconi",
+      "feast_date": "05-11",
+      "role": "Religious",
+      "patronage": [
+        "beggars"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1701–1781",
+      "place": "Sardinia",
+      "added_in": "build17"
+    },
+    {
+      "id": "paschal-baylon",
+      "name": "Saint Paschal Baylon",
+      "feast_date": "05-17",
+      "role": "Religious",
+      "patronage": [
+        "Eucharistic congresses"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1540–1592",
+      "place": "Spain",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-baptist-rossi",
+      "name": "Saint John Baptist de Rossi",
+      "feast_date": "05-23",
+      "role": "Priest",
+      "patronage": [
+        "the homeless"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1698–1764",
+      "place": "Rome",
+      "added_in": "build17"
+    },
+    {
+      "id": "mary-help-christians",
+      "name": "Mary, Help of Christians",
+      "feast_date": "05-24",
+      "role": "Marian Title",
+      "patronage": [
+        "Australia",
+        "Salesians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "—",
+      "place": "—",
+      "added_in": "build17"
+    },
+    {
+      "id": "margaret-pole",
+      "name": "Blessed Margaret Pole",
+      "feast_date": "05-28",
+      "role": "Martyr",
+      "patronage": [
+        "England"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1473–1541",
+      "place": "England",
+      "added_in": "build17"
+    },
+    {
+      "id": "petroc",
+      "name": "Saint Petroc",
+      "feast_date": "06-04",
+      "role": "Abbot",
+      "patronage": [
+        "Cornwall",
+        "Devon"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "6th century",
+      "place": "Cornwall, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "robert-newminster",
+      "name": "Saint Robert of Newminster",
+      "feast_date": "06-07",
+      "role": "Abbot",
+      "patronage": [
+        "monks"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 1100–1159",
+      "place": "Northumberland, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "william-york",
+      "name": "Saint William of York",
+      "feast_date": "06-08",
+      "role": "Bishop",
+      "patronage": [
+        "York"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 1154",
+      "place": "York, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "landericus",
+      "name": "Saint Landericus (Landry) of Paris",
+      "feast_date": "06-10",
+      "role": "Bishop",
+      "patronage": [
+        "hospitals"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 661",
+      "place": "Paris, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-sahagun",
+      "name": "Saint John of Sahagún",
+      "feast_date": "06-12",
+      "role": "Priest",
+      "patronage": [
+        "peace"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1430–1479",
+      "place": "Salamanca, Spain",
+      "added_in": "build17"
+    },
+    {
+      "id": "elisha-prophet",
+      "name": "Saint Elisha the Prophet",
+      "feast_date": "06-14",
+      "role": "Prophet",
+      "patronage": [
+        "prophets"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "9th century BC",
+      "place": "Israel",
+      "added_in": "build17"
+    },
+    {
+      "id": "lutgardis",
+      "name": "Saint Lutgardis",
+      "feast_date": "06-16",
+      "role": "Virgin",
+      "patronage": [
+        "the blind"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1182–1246",
+      "place": "Belgium",
+      "added_in": "build17"
+    },
+    {
+      "id": "albert-chmielowski",
+      "name": "Saint Albert Chmielowski",
+      "feast_date": "06-17",
+      "role": "Religious",
+      "patronage": [
+        "artists",
+        "the homeless"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1845–1916",
+      "place": "Kraków, Poland",
+      "added_in": "build17"
+    },
+    {
+      "id": "gregory-barbarigo",
+      "name": "Saint Gregory Barbarigo",
+      "feast_date": "06-18",
+      "role": "Bishop",
+      "patronage": [
+        "unity"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1625–1697",
+      "place": "Padua, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "alban",
+      "name": "Saint Alban",
+      "feast_date": "06-20",
+      "role": "Martyr",
+      "patronage": [
+        "England",
+        "converts"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 304",
+      "place": "Verulamium (St Albans), England",
+      "added_in": "build17"
+    },
+    {
+      "id": "william-vercelli",
+      "name": "Saint William of Vercelli",
+      "feast_date": "06-25",
+      "role": "Abbot",
+      "patronage": [
+        "Irpinia"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1085–1142",
+      "place": "Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "josemaria-escriva",
+      "name": "Saint Josemaría Escrivá",
+      "feast_date": "06-26",
+      "role": "Priest",
+      "patronage": [
+        "ordinary work"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1902–1975",
+      "place": "Spain and Rome",
+      "added_in": "build17"
+    },
+    {
+      "id": "bernardino-realino",
+      "name": "Saint Bernardino Realino",
+      "feast_date": "07-02",
+      "role": "Priest",
+      "patronage": [
+        "Lecce"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1530–1616",
+      "place": "Lecce, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "pier-giorgio-frassati",
+      "name": "Saint Pier Giorgio Frassati",
+      "feast_date": "07-04",
+      "role": "Layman",
+      "patronage": [
+        "young people",
+        "mountaineers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1901–1925",
+      "place": "Turin, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "willibald",
+      "name": "Saint Willibald",
+      "feast_date": "07-07",
+      "role": "Bishop",
+      "patronage": [
+        "Eichstätt"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 700–787",
+      "place": "Eichstätt, Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "aquila-priscilla",
+      "name": "Saints Aquila and Priscilla",
+      "feast_date": "07-08",
+      "role": "Married Couple",
+      "patronage": [
+        "married couples"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1st century",
+      "place": "Corinth, Ephesus, Rome",
+      "added_in": "build17"
+    },
+    {
+      "id": "rufina-secunda",
+      "name": "Saints Rufina and Secunda",
+      "feast_date": "07-10",
+      "role": "Virgin Martyrs",
+      "patronage": [
+        "sisters"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 257",
+      "place": "Rome",
+      "added_in": "build17"
+    },
+    {
+      "id": "compiegne-martyrs",
+      "name": "Blessed Martyrs of Compiègne",
+      "feast_date": "07-17",
+      "role": "Martyrs",
+      "patronage": [
+        "France"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 1794",
+      "place": "Paris, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "macrina-younger",
+      "name": "Saint Macrina the Younger",
+      "feast_date": "07-19",
+      "role": "Virgin",
+      "patronage": [
+        "family"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 330–379",
+      "place": "Cappadocia",
+      "added_in": "build17"
+    },
+    {
+      "id": "pantaleon",
+      "name": "Saint Pantaleon",
+      "feast_date": "07-27",
+      "role": "Martyr",
+      "patronage": [
+        "doctors"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 305",
+      "place": "Nicomedia",
+      "added_in": "build17"
+    },
+    {
+      "id": "alphonsa",
+      "name": "Saint Alphonsa",
+      "feast_date": "07-28",
+      "role": "Virgin",
+      "patronage": [
+        "the sick"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1910–1946",
+      "place": "Kerala, India",
+      "added_in": "build17"
+    },
+    {
+      "id": "lydia",
+      "name": "Saint Lydia",
+      "feast_date": "08-03",
+      "role": "Disciple",
+      "patronage": [
+        "hospitality"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1st century",
+      "place": "Philippi",
+      "added_in": "build17"
+    },
+    {
+      "id": "hyacinth",
+      "name": "Saint Hyacinth",
+      "feast_date": "08-17",
+      "role": "Priest",
+      "patronage": [
+        "Poland"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1185–1257",
+      "place": "Poland",
+      "added_in": "build17"
+    },
+    {
+      "id": "our-lady-czestochowa",
+      "name": "Our Lady of Częstochowa",
+      "feast_date": "08-26",
+      "role": "Marian Title",
+      "patronage": [
+        "Poland"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "—",
+      "place": "Poland",
+      "added_in": "build17"
+    },
+    {
+      "id": "martyrs-september-1792",
+      "name": "Blessed Martyrs of September 1792",
+      "feast_date": "09-02",
+      "role": "Martyrs",
+      "patronage": [
+        "priests",
+        "freedom of conscience"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 1792",
+      "place": "Paris, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "rose-viterbo",
+      "name": "Saint Rose of Viterbo",
+      "feast_date": "09-04",
+      "role": "Virgin",
+      "patronage": [
+        "exiles"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1233–1251",
+      "place": "Viterbo, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "zechariah-prophet",
+      "name": "Saint Zechariah the Prophet",
+      "feast_date": "09-06",
+      "role": "Prophet",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "6th century BC",
+      "place": "Jerusalem",
+      "added_in": "build17"
+    },
+    {
+      "id": "cloud",
+      "name": "Saint Cloud (Clodoald)",
+      "feast_date": "09-07",
+      "role": "Priest",
+      "patronage": [
+        "nail makers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 522–560",
+      "place": "France",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-gabriel-perboyre",
+      "name": "Saint John Gabriel Perboyre",
+      "feast_date": "09-11",
+      "role": "Priest and Martyr",
+      "patronage": [
+        "China",
+        "missionaries"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1802–1840",
+      "place": "China",
+      "added_in": "build17"
+    },
+    {
+      "id": "our-lady-walsingham",
+      "name": "Our Lady of Walsingham",
+      "feast_date": "09-24",
+      "role": "Marian Title",
+      "patronage": [
+        "England"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1061",
+      "place": "Walsingham, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "cleopas",
+      "name": "Saint Cleopas",
+      "feast_date": "09-25",
+      "role": "Disciple",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1st century",
+      "place": "Emmaus",
+      "added_in": "build17"
+    },
+    {
+      "id": "theodore-guerin",
+      "name": "Saint Théodore Guérin",
+      "feast_date": "10-03",
+      "role": "Religious",
+      "patronage": [
+        "teachers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1798–1856",
+      "place": "Indiana, USA",
+      "added_in": "build17"
+    },
+    {
+      "id": "simeon",
+      "name": "Saint Simeon",
+      "feast_date": "10-08",
+      "role": "Righteous",
+      "patronage": [
+        "the elderly"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1st century",
+      "place": "Jerusalem",
+      "added_in": "build17"
+    },
+    {
+      "id": "paulinus-york",
+      "name": "Saint Paulinus of York",
+      "feast_date": "10-10",
+      "role": "Bishop",
+      "patronage": [
+        "York"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 644",
+      "place": "York, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "wilfrid",
+      "name": "Saint Wilfrid",
+      "feast_date": "10-12",
+      "role": "Bishop",
+      "patronage": [
+        "Sussex"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 633–709",
+      "place": "Northumbria and Sussex",
+      "added_in": "build17"
+    },
+    {
+      "id": "cedd",
+      "name": "Saint Cedd",
+      "feast_date": "10-26",
+      "role": "Bishop",
+      "patronage": [
+        "Essex"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 664",
+      "place": "Essex, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "narcissus-jerusalem",
+      "name": "Saint Narcissus of Jerusalem",
+      "feast_date": "10-29",
+      "role": "Bishop",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 215",
+      "place": "Jerusalem",
+      "added_in": "build17"
+    },
+    {
+      "id": "marcellus-centurion",
+      "name": "Saint Marcellus the Centurion",
+      "feast_date": "10-30",
+      "role": "Martyr",
+      "patronage": [
+        "conscientious objectors"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 298",
+      "place": "Tangier, North Africa",
+      "added_in": "build17"
+    },
+    {
+      "id": "wolfgang-regensburg",
+      "name": "Saint Wolfgang of Regensburg",
+      "feast_date": "10-31",
+      "role": "Bishop",
+      "patronage": [
+        "woodcutters",
+        "carpenters"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 934–994",
+      "place": "Regensburg, Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "willibrord",
+      "name": "Saint Willibrord",
+      "feast_date": "11-07",
+      "role": "Bishop",
+      "patronage": [
+        "Netherlands",
+        "Luxembourg"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "658–739",
+      "place": "Utrecht, Netherlands",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-duns-scotus",
+      "name": "Blessed John Duns Scotus",
+      "feast_date": "11-08",
+      "role": "Priest",
+      "patronage": [
+        "theologians"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 1266–1308",
+      "place": "Scotland, Oxford, Paris, Cologne",
+      "added_in": "build17"
+    },
+    {
+      "id": "laurence-otoole",
+      "name": "Saint Laurence O'Toole",
+      "feast_date": "11-14",
+      "role": "Bishop",
+      "patronage": [
+        "Dublin"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1128–1180",
+      "place": "Dublin, Ireland",
+      "added_in": "build17"
+    },
+    {
+      "id": "mechtilde-hackeborn",
+      "name": "Saint Mechtilde of Hackeborn",
+      "feast_date": "11-19",
+      "role": "Virgin",
+      "patronage": [
+        "singers"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1241–1298",
+      "place": "Helfta, Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "edmund-martyr",
+      "name": "Saint Edmund the Martyr",
+      "feast_date": "11-20",
+      "role": "King and Martyr",
+      "patronage": [
+        "East Anglia"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 869",
+      "place": "East Anglia, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "leonard-port-maurice",
+      "name": "Saint Leonard of Port Maurice",
+      "feast_date": "11-26",
+      "role": "Priest",
+      "patronage": [
+        "parish missions"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1676–1751",
+      "place": "Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "our-lady-miraculous-medal",
+      "name": "Our Lady of the Miraculous Medal",
+      "feast_date": "11-27",
+      "role": "Marian Title",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1830",
+      "place": "Paris, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "catherine-laboure",
+      "name": "Saint Catherine Labouré",
+      "feast_date": "11-28",
+      "role": "Virgin",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1806–1876",
+      "place": "Paris, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "saturninus",
+      "name": "Saint Saturninus of Toulouse",
+      "feast_date": "11-29",
+      "role": "Bishop and Martyr",
+      "patronage": [
+        "Toulouse"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. c. 257",
+      "place": "Toulouse, France",
+      "added_in": "build17"
+    },
+    {
+      "id": "chromatius",
+      "name": "Saint Chromatius of Aquileia",
+      "feast_date": "12-02",
+      "role": "Bishop",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 407",
+      "place": "Aquileia, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "sabbas",
+      "name": "Saint Sabbas",
+      "feast_date": "12-05",
+      "role": "Abbot",
+      "patronage": [
+        "monks"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "439–532",
+      "place": "Judaean desert",
+      "added_in": "build17"
+    },
+    {
+      "id": "mary-di-rosa",
+      "name": "Saint Mary Di Rosa",
+      "feast_date": "12-15",
+      "role": "Religious",
+      "patronage": [
+        "nurses"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1813–1855",
+      "place": "Brescia, Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "adelaide",
+      "name": "Saint Adelaide",
+      "feast_date": "12-16",
+      "role": "Empress",
+      "patronage": [
+        "second marriages",
+        "parents"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "931–999",
+      "place": "Germany and Italy",
+      "added_in": "build17"
+    },
+    {
+      "id": "olympias",
+      "name": "Saint Olympias",
+      "feast_date": "12-17",
+      "role": "Widow",
+      "patronage": [
+        "widows"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 361–408",
+      "place": "Constantinople",
+      "added_in": "build17"
+    },
+    {
+      "id": "winnebald",
+      "name": "Saint Winnebald",
+      "feast_date": "12-18",
+      "role": "Abbot",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 761",
+      "place": "Heidenheim, Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "urban-v",
+      "name": "Blessed Urban V",
+      "feast_date": "12-19",
+      "role": "Pope",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1310–1370",
+      "place": "Avignon and Rome",
+      "added_in": "build17"
+    },
+    {
+      "id": "dominic-silos",
+      "name": "Saint Dominic of Silos",
+      "feast_date": "12-20",
+      "role": "Abbot",
+      "patronage": [
+        "expectant mothers",
+        "captives"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "c. 1000–1073",
+      "place": "Silos, Spain",
+      "added_in": "build17"
+    },
+    {
+      "id": "jutta-sponheim",
+      "name": "Blessed Jutta of Sponheim",
+      "feast_date": "12-22",
+      "role": "Religious",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1091–1136",
+      "place": "Disibodenberg, Germany",
+      "added_in": "build17"
+    },
+    {
+      "id": "john-kanty",
+      "name": "Saint John of Kanty",
+      "feast_date": "12-23",
+      "role": "Priest",
+      "patronage": [
+        "teachers",
+        "students"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "1390–1473",
+      "place": "Kraków, Poland",
+      "added_in": "build17"
+    },
+    {
+      "id": "holy-ancestors-jesus",
+      "name": "The Holy Ancestors of Jesus",
+      "feast_date": "12-24",
+      "role": "Commemoration",
+      "patronage": [
+        "families"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "—",
+      "place": "—",
+      "added_in": "build17"
+    },
+    {
+      "id": "egwin-worcester",
+      "name": "Saint Egwin of Worcester",
+      "feast_date": "12-30",
+      "role": "Bishop",
+      "patronage": [
+        "Evesham"
+      ],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 717",
+      "place": "Evesham, England",
+      "added_in": "build17"
+    },
+    {
+      "id": "sylvester-i",
+      "name": "Saint Sylvester I",
+      "feast_date": "12-31",
+      "role": "Pope",
+      "patronage": [],
+      "priority_for_weekly_stories": false,
+      "review_status": "approved_draft",
+      "lived": "d. 335",
+      "place": "Rome",
+      "added_in": "build17"
     }
   ]
 }

@@ -149,8 +149,8 @@ export function planSource(cycle: CycleId): PlanSource {
       .map((saint) => ({ id: saint.id, weekNumber: saint.master?.weekNumber ?? null })),
     bibleWeekIds: bibleStories
       .filter((story) => story.kind === 'bible-story')
-      .map((story) => ({ ageGroup: story.ageGroup, weekNumber: story.weekNumber, id: story.id })),
-    printableWeeks: printables.map((item) => ({ weekNumber: item.weekNumber, id: item.id, ageGroup: item.ageGroup ?? null })),
+      .map((story) => ({ ageGroup: story.ageGroup, weekNumber: story.weekNumber, id: story.id, yearCycle: (story as { yearCycle?: string | null }).yearCycle ?? null })),
+    printableWeeks: printables.map((item) => ({ weekNumber: item.weekNumber, id: item.id, ageGroup: item.ageGroup ?? null, yearCycle: (item as { yearCycle?: string | null }).yearCycle ?? null })),
   };
 }
 
