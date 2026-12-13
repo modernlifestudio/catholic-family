@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-fulfil-the-law-5-7-12",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Fulfils the Law",
+  "theme": "Year A Sunday Gospel: Jesus Fulfils the Law",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Fulfils the Law” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 5:17-37"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says He came to fulfil the Law",
+        "He says anger also matters, not only killing",
+        "He says make peace before bringing a gift",
+        "He says let your yes mean yes"
+      ]
+    },
+    {
+      "prompt": "Did Jesus come to get rid of God’s law?",
+      "choices": [
+        "To make it harder for children",
+        "Yes, to throw it away",
+        "No, to fulfil it"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus completed the law with love.",
+      "refs": [
+        "Mt 5:17-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says anger in our hearts…",
+      "choices": [
+        "Is always good",
+        "Does not matter",
+        "Matters to God too"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus cares about our hearts, not only actions.",
+      "refs": [
+        "Mt 5:17-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Fulfils the Law” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 5:17-37"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Law and the Prophets",
+          "Jesus came to fulfil, not abolish"
+        ],
+        [
+          "A gift at the altar",
+          "wait until you make peace with your brother"
+        ],
+        [
+          "Yes and No",
+          "should be honest and simple"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Fulfils the Law” in Year A?",
+      "choices": [
+        "Matthew",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 5:17-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:17-37"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 12 (Mt 5:17-37), ages 5-7."
+}

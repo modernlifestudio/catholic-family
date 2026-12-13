@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-where-two-or-three-8-11-42",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Where Two or Three Are Gathered",
+  "theme": "Year A Sunday Gospel: Where Two or Three Are Gathered",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Where Two or Three Are Gathered”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 18:15-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Alone",
+          "the first step of correcting a brother"
+        ],
+        [
+          "Two or three witnesses",
+          "the second step"
+        ],
+        [
+          "The Church",
+          "the final step in seeking peace"
+        ]
+      ]
+    },
+    {
+      "prompt": "If the person will not listen, what is the next step?",
+      "choices": [
+        "Leave town",
+        "Give up straight away",
+        "Take one or two others with you",
+        "Shout at them"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Witnesses help resolve things fairly.",
+      "refs": [
+        "Mt 18:15-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say about what the Church binds on earth?",
+      "choices": [
+        "It lasts one year",
+        "It must be written down",
+        "It will be bound in heaven",
+        "It does not matter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church shares Christ’s authority.",
+      "refs": [
+        "Mt 18:15-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Where Two or Three Are Gathered”?",
+      "choices": [
+        "John",
+        "Matthew",
+        "Luke",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 18:15-20.",
+      "refs": [
+        "Mt 18:15-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Where Two or Three Are Gathered”?",
+      "choices": [
+        "Mt 3:1-12",
+        "Mt 18:15-20",
+        "Mt 11:2-11",
+        "Mt 10:37-42"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 18:15-20. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 18:15-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 18:15-20"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 42 (Mt 18:15-20), ages 8-11."
+}

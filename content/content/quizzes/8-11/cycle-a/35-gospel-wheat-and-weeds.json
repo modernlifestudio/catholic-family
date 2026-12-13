@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-wheat-and-weeds-8-11-35",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Wheat and the Weeds",
+  "theme": "Year A Sunday Gospel: The Wheat and the Weeds",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “The Wheat and the Weeds”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The wheat",
+          "children of the Kingdom"
+        ],
+        [
+          "The weeds",
+          "sown by the enemy"
+        ],
+        [
+          "The harvest",
+          "the end of the age"
+        ]
+      ]
+    },
+    {
+      "prompt": "When did the enemy sow the weeds?",
+      "choices": [
+        "In the harvest",
+        "At noon",
+        "While everyone was asleep",
+        "On market day"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Evil often works unseen.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Who are the reapers at the harvest?",
+      "choices": [
+        "The neighbours",
+        "The children",
+        "The angels",
+        "The servants"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God will sort good from evil.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “The Wheat and the Weeds”?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Mark",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 13:24-43.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “The Wheat and the Weeds”?",
+      "choices": [
+        "Mt 13:24-43",
+        "Mt 5:38-48",
+        "Mt 25:1-13",
+        "Mt 3:1-12"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 13:24-43. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 13:24-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 35 (Mt 13:24-43), ages 8-11."
+}

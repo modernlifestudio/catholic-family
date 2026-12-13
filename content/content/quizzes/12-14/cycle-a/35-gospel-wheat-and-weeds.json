@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-a-wheat-and-weeds-12-14-35",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Wheat and the Weeds",
+  "theme": "Year A Sunday Gospel: The Wheat and the Weeds",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the parable teach about evil in the world?",
+      "choices": [
+        "We should destroy all sinners now",
+        "God permits good and evil to grow together until final judgement",
+        "Evil is God’s fault",
+        "Evil does not exist"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Patience leaves room for conversion.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why compare the Kingdom to a mustard seed?",
+      "choices": [
+        "It is spicy",
+        "It is hidden for ever",
+        "It begins small and grows great",
+        "It is a rare plant"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s work grows from small beginnings.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Wheat and the Weeds”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The wheat",
+          "children of the Kingdom"
+        ],
+        [
+          "The weeds",
+          "sown by the enemy"
+        ],
+        [
+          "The harvest",
+          "the end of the age"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Wheat and the Weeds”?",
+      "choices": [
+        "Mt 5:38-48",
+        "Mt 13:24-43",
+        "Mt 25:1-13",
+        "Mt 3:1-12"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 13:24-43.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 13:24-43 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 13:24-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A farmer sows good wheat",
+        "An enemy sows weeds at night",
+        "The servants want to pull the weeds up",
+        "The farmer says wait until the harvest"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 13:24-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 35 (Mt 13:24-43), ages 12-14."
+}

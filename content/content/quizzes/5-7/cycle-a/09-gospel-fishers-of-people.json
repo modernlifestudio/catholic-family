@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-fishers-of-people-5-7-9",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Come, Follow Me",
+  "theme": "Year A Sunday Gospel: Come, Follow Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Come, Follow Me” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 4:12-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus goes to live in Capernaum",
+        "He calls Peter and Andrew from their nets",
+        "He calls James and John from their boat",
+        "He teaches and heals all over Galilee"
+      ]
+    },
+    {
+      "prompt": "How quickly did the fishermen follow Jesus?",
+      "choices": [
+        "After ten years",
+        "Never",
+        "At once"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They followed Jesus straight away.",
+      "refs": [
+        "Mt 4:12-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who was in the boat with James and John?",
+      "choices": [
+        "Their teacher",
+        "A lion",
+        "Their father Zebedee"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They left their father to follow Jesus.",
+      "refs": [
+        "Mt 4:12-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Come, Follow Me” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 4:12-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peter and Andrew",
+          "left their nets to follow Jesus"
+        ],
+        [
+          "James and John",
+          "left their father Zebedee in the boat"
+        ],
+        [
+          "Galilee",
+          "where Jesus began to preach"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Come, Follow Me” in Year A?",
+      "choices": [
+        "John",
+        "Luke",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 4:12-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 4:12-23"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 9 (Mt 4:12-23), ages 5-7."
+}

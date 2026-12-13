@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-receive-the-spirit-2-4-28",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Receive the Holy Spirit",
+  "theme": "Year A Sunday Gospel: Receive the Holy Spirit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Receive the Holy Spirit",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "The disciples hide behind locked doors",
+        "Jesus stands among them and says, Peace",
+        "He sends them as the Father sent Him"
+      ]
+    },
+    {
+      "prompt": "On Pentecost we celebrate the coming of the Holy…",
+      "choices": [
+        "Sun",
+        "Snow",
+        "Spirit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Spirit came to the disciples.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus breathed on His friends and gave them…",
+      "choices": [
+        "A cold",
+        "Bread",
+        "The Holy Spirit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus shared His Spirit.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The friends were behind a locked…",
+      "choices": [
+        "Gate in a field",
+        "Car",
+        "Door"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They were afraid, but Jesus came in.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When the friends saw Jesus they were…",
+      "choices": [
+        "Glad",
+        "Asleep",
+        "Grumpy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Seeing Jesus filled them with joy.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-23"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 28 (Jn 20:19-23), ages 2-4."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-the-canaanite-woman-5-7-39",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Faith of the Canaanite Woman",
+  "theme": "Year A Sunday Gospel: The Faith of the Canaanite Woman",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Faith of the Canaanite Woman” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A Canaanite woman cries out for her daughter",
+        "The disciples want to send her away",
+        "Jesus speaks about food for the children",
+        "She answers with great faith and her daughter is healed"
+      ]
+    },
+    {
+      "prompt": "Was the woman from Israel?",
+      "choices": [
+        "Yes, from Jerusalem",
+        "No, she was a Canaanite",
+        "She was from Rome"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ mercy reaches everyone.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the disciples want Jesus to do?",
+      "choices": [
+        "Make her a disciple",
+        "Send her away",
+        "Give her money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus listened to her instead.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Faith of the Canaanite Woman” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The mother",
+          "kept asking Jesus to help her daughter"
+        ],
+        [
+          "The disciples",
+          "wanted to send her away"
+        ],
+        [
+          "The crumbs",
+          "even the dogs eat what falls from the table"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Faith of the Canaanite Woman” in Year A?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 15:21-28"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 39 (Mt 15:21-28), ages 5-7."
+}

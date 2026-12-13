@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-take-up-your-cross-15-18-41",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Take Up Your Cross",
+  "theme": "Year A Sunday Gospel: Take Up Your Cross",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel present the Paschal Mystery?",
+      "choices": [
+        "Jesus avoided suffering",
+        "Resurrection makes suffering unreal",
+        "The Cross is a defeat",
+        "Suffering, death and resurrection belong together in God’s plan"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Paschal Mystery saves us.",
+      "refs": [
+        "Mt 16:21-27",
+        "CCC 571"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What is redemptive suffering?",
+      "choices": [
+        "Ignoring the suffering of others",
+        "Seeking pain for its own sake",
+        "Uniting our sufferings with Christ’s for the good of others",
+        "Suffering as punishment"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Suffering can share in Christ’s offering.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “what can a man give in exchange for his life?” ask?",
+      "choices": [
+        "How to make a profit",
+        "How much a life costs",
+        "Whether to trade possessions",
+        "Whether any gain is worth losing our true self before God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Eternal life outweighs all goods.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Take Up Your Cross”: which reference is it?",
+      "choices": [
+        "Mt 16:21-27",
+        "Mt 10:26-33",
+        "Mt 13:1-23",
+        "Mt 11:2-11"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 16:21-27; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 16:21-27 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says He must suffer, die and rise",
+        "Peter says, This must never happen to you",
+        "Jesus says, Get behind me, Satan",
+        "He says, Take up your cross and follow me"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 16:21-27"
+  ],
+  "ccc_refs": [
+    "571"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 41 (Mt 16:21-27), ages 15-18."
+}

@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-joseph-dreams-12-14-4",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Joseph's Dream: God Is With Us",
+  "theme": "Year A Sunday Gospel: Joseph's Dream: God Is With Us",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why is Joseph called a “just man”?",
+      "choices": [
+        "He was a judge",
+        "He was faithful to God’s law and merciful to Mary",
+        "He was very rich",
+        "He never spoke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Justice and mercy meet in Joseph’s response.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Mary’s conception by the Holy Spirit teach?",
+      "choices": [
+        "The Spirit was born as a baby",
+        "Joseph was not real",
+        "Jesus was only a good man",
+        "Jesus is truly the Son of God, born of the Virgin Mary"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The virginal conception shows God’s initiative in the Incarnation.",
+      "refs": [
+        "Mt 1:18-24",
+        "CCC 494"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Joseph's Dream: God Is With Us”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Joseph",
+          "took Mary into his home"
+        ],
+        [
+          "The angel",
+          "spoke to Joseph in a dream"
+        ],
+        [
+          "Emmanuel",
+          "means God is with us"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Joseph's Dream: God Is With Us”?",
+      "choices": [
+        "Mt 1:18-24",
+        "Mt 4:12-23",
+        "Mt 13:24-43",
+        "Mt 22:1-14"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 1:18-24.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 1:18-24 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Mary is going to have a baby by the Holy Spirit",
+        "Joseph plans to send Mary away quietly",
+        "An angel speaks to Joseph in a dream",
+        "Joseph takes Mary into his home"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 1:18-24"
+  ],
+  "ccc_refs": [
+    "494"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 4 (Mt 1:18-24), ages 12-14."
+}

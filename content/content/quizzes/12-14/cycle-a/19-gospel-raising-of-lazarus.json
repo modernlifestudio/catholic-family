@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-raising-of-lazarus-12-14-19",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Lazarus, Come Out!",
+  "theme": "Year A Sunday Gospel: Lazarus, Come Out!",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why did Jesus weep if He knew He would raise Lazarus?",
+      "choices": [
+        "He was afraid",
+        "He truly shares our grief and loves His friends",
+        "He was confused",
+        "He had changed His mind"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is fully human and fully divine.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Martha’s faith grow in this story?",
+      "choices": [
+        "From belief to doubt",
+        "She never believes",
+        "She believes only in Lazarus",
+        "From hope in a last-day resurrection to faith in Jesus as the Resurrection"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "She confesses Jesus as the Christ.",
+      "refs": [
+        "Jn 11:1-45",
+        "CCC 1814"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Lazarus, Come Out!”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Martha",
+          "said, I believe You are the Christ"
+        ],
+        [
+          "Mary",
+          "fell at Jesus’ feet weeping"
+        ],
+        [
+          "Lazarus",
+          "came out of the tomb alive"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Lazarus, Come Out!”?",
+      "choices": [
+        "Jn 6:51-58",
+        "Jn 20:1-9",
+        "Jn 14:1-12",
+        "Jn 11:1-45"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 11:1-45.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 11:1-45 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Lazarus is ill and dies",
+        "Jesus comes to Bethany and weeps",
+        "Jesus says, I am the resurrection and the life",
+        "Jesus calls, Lazarus, come out!"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 11:1-45"
+  ],
+  "ccc_refs": [
+    "1814"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 19 (Jn 11:1-45), ages 12-14."
+}

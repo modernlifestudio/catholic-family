@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-man-born-blind-15-18-18",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Heals the Man Born Blind",
+  "theme": "Year A Sunday Gospel: Jesus Heals the Man Born Blind",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why was Baptism once called “enlightenment”?",
+      "choices": [
+        "Candles were lit",
+        "The baptised receive the light of Christ and see by faith",
+        "It was a joke",
+        "Baptisms happened at sunrise"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Gospel shows Christ giving sight.",
+      "refs": [
+        "Jn 9:1-41",
+        "CCC 1213"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the healing on the Sabbath provoke?",
+      "choices": [
+        "A celebration by all",
+        "Silence",
+        "A debate about whether Jesus is from God",
+        "A storm"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Signs call for a decision of faith.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel challenge assumptions about suffering?",
+      "choices": [
+        "Suffering means God is absent",
+        "God ignores the sick",
+        "All illness is caused by sin",
+        "Suffering is not simply punishment; God’s works can be revealed in it"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus rejects a simple blame for disability.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Jesus Heals the Man Born Blind”: which reference is it?",
+      "choices": [
+        "Jn 9:1-41",
+        "Jn 1:29-34",
+        "Jn 4:5-42",
+        "Jn 20:19-31"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 9:1-41; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 9:1-41 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus sees a man blind from birth",
+        "He makes mud and puts it on his eyes",
+        "The man washes in the pool of Siloam and can see",
+        "The man says, Lord, I believe, and worships Jesus"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 9:1-41"
+  ],
+  "ccc_refs": [
+    "1213"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 18 (Jn 9:1-41), ages 15-18."
+}

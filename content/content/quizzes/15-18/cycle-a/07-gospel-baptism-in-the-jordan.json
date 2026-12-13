@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-baptism-in-the-jordan-15-18-7",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Is Baptised in the Jordan",
+  "theme": "Year A Sunday Gospel: Jesus Is Baptised in the Jordan",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus’ baptism anticipate Christian Baptism?",
+      "choices": [
+        "It replaced every sacrament",
+        "Water and the Spirit open the way to new life as children of God",
+        "It means Baptism is optional",
+        "It was only symbolic for Jesus"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our Baptism shares in what was revealed at the Jordan.",
+      "refs": [
+        "Mt 3:13-17",
+        "CCC 1265"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is the Baptism of the Lord a Trinitarian revelation?",
+      "choices": [
+        "It shows three rivers",
+        "It names three prophets",
+        "It is about three disciples",
+        "The Father speaks, the Son is baptised and the Spirit descends"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The one God is revealed as Father, Son and Holy Spirit.",
+      "refs": [
+        "Mt 3:13-17",
+        "CCC 234"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “fulfil all righteousness” suggest about Jesus’ mission?",
+      "choices": [
+        "He rejects John’s ministry",
+        "He wants to be seen by the crowd",
+        "He embraces God’s saving plan completely, including solidarity with sinners",
+        "He keeps every rule to earn heaven"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "His obedience opens salvation to us.",
+      "refs": [
+        "Mt 3:13-17"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Jesus Is Baptised in the Jordan”: which reference is it?",
+      "choices": [
+        "Mt 11:25-30",
+        "Mt 13:1-23",
+        "Mt 3:13-17",
+        "Mt 18:21-35"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 3:13-17; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 3:13-17"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 3:13-17 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 3:13-17"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus comes to John at the Jordan",
+        "John says Jesus should baptise him",
+        "Jesus is baptised in the water",
+        "The Spirit comes like a dove and the Father speaks"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 3:13-17"
+  ],
+  "ccc_refs": [
+    "1265",
+    "234"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 7 (Mt 3:13-17), ages 15-18."
+}

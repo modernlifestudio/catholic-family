@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-two-sons-2-4-45",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Two Sons",
+  "theme": "Year A Sunday Gospel: The Two Sons",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The two sons",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "A father asks his two sons to work in the vineyard",
+        "The first says no but later goes",
+        "The second says yes but does not go"
+      ]
+    },
+    {
+      "prompt": "The father asked his sons to work in the…",
+      "choices": [
+        "Vineyard",
+        "Swimming pool",
+        "Kitchen"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He needed help with the grapes.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Which son did what his father wanted?",
+      "choices": [
+        "Neither",
+        "The one who stayed home",
+        "The one who went"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Doing matters more than saying.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The first son changed his…",
+      "choices": [
+        "Name",
+        "Mind",
+        "Coat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He was sorry and went.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We show love by what we…",
+      "choices": [
+        "Do",
+        "Wear",
+        "Eat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love shows in actions.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 21:28-32"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 45 (Mt 21:28-32), ages 2-4."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-bread-from-heaven-8-11-30",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus, the Living Bread",
+  "theme": "Year A Sunday Gospel: Jesus, the Living Bread",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Jesus, the Living Bread”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The living bread",
+          "Jesus, come down from heaven"
+        ],
+        [
+          "The manna",
+          "eaten by the ancestors who died"
+        ],
+        [
+          "Eternal life",
+          "promised to those who eat this bread"
+        ]
+      ]
+    },
+    {
+      "prompt": "How did the people react to Jesus’ words?",
+      "choices": [
+        "They went fishing",
+        "They argued: How can this man give us His flesh to eat?",
+        "They clapped",
+        "They fell asleep"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus did not soften His words.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say about those who eat His flesh and drink His blood?",
+      "choices": [
+        "They will never be sad",
+        "They become priests",
+        "They will be rich",
+        "They remain in Him and He in them"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Communion unites us with Christ.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Jesus, the Living Bread”?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Mark",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 6:51-58.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Jesus, the Living Bread”?",
+      "choices": [
+        "Jn 10:1-10",
+        "Jn 14:1-12",
+        "Jn 4:5-42",
+        "Jn 6:51-58"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 6:51-58. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 6:51-58"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 30 (Jn 6:51-58), ages 8-11."
+}

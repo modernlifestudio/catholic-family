@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-gate-of-the-sheepfold-5-7-24",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Is the Gate",
+  "theme": "Year A Sunday Gospel: Jesus Is the Gate",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Is the Gate” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus talks about sheep and a sheepfold",
+        "He says the shepherd enters by the gate",
+        "He says the sheep follow the voice they know",
+        "He says I am the gate, I came that they may have life"
+      ]
+    },
+    {
+      "prompt": "How do the sheep know their shepherd?",
+      "choices": [
+        "They know his voice",
+        "He has a bell",
+        "He wears a hat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We learn Jesus’ voice in prayer.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus give His sheep?",
+      "choices": [
+        "A fence",
+        "Wool",
+        "Life to the full"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants us fully alive.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Is the Gate” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The gate",
+          "Jesus, the way into safety"
+        ],
+        [
+          "The thief",
+          "comes to steal and destroy"
+        ],
+        [
+          "The sheep",
+          "know the shepherd’s voice"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Is the Gate” in Year A?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 10:1-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 24 (Jn 10:1-10), ages 5-7."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-keys-of-the-kingdom-5-7-40",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: You Are Peter, the Rock",
+  "theme": "Year A Sunday Gospel: You Are Peter, the Rock",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “You Are Peter, the Rock” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus asks, Who do people say I am?",
+        "Then He asks, Who do you say I am?",
+        "Peter says, You are the Christ, the Son of the living God",
+        "Jesus says, You are Peter, and on this rock I will build my Church"
+      ]
+    },
+    {
+      "prompt": "Who is Peter’s successor today?",
+      "choices": [
+        "The Pope",
+        "The headteacher",
+        "The Queen"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Pope leads the Church in Peter’s place.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus say He would build on Peter?",
+      "choices": [
+        "A boat",
+        "His Church",
+        "A wall"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus builds His Church.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “You Are Peter, the Rock” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peter",
+          "the rock on which Christ builds His Church"
+        ],
+        [
+          "The keys",
+          "given to Peter for the Kingdom"
+        ],
+        [
+          "Caesarea Philippi",
+          "where Jesus asked His question"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “You Are Peter, the Rock” in Year A?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "Mark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 16:13-20"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 40 (Mt 16:13-20), ages 5-7."
+}

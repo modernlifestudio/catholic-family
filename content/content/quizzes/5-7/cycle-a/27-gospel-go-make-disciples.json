@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-go-make-disciples-5-7-27",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Go and Make Disciples",
+  "theme": "Year A Sunday Gospel: Go and Make Disciples",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Go and Make Disciples” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 28:16-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The eleven go to the mountain in Galilee",
+        "They see Jesus and worship Him",
+        "Jesus says all authority is His",
+        "He sends them to baptise all nations and promises to stay always"
+      ]
+    },
+    {
+      "prompt": "What did Jesus ask His friends to do?",
+      "choices": [
+        "Go fishing",
+        "Make disciples and baptise",
+        "Build a tower"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We share Jesus with others too.",
+      "refs": [
+        "Mt 28:16-20"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What feast do we celebrate with this Gospel?",
+      "choices": [
+        "Christmas",
+        "All Saints",
+        "The Ascension"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus returns to the Father.",
+      "refs": [
+        "Mt 28:16-20"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Go and Make Disciples” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 28:16-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "All nations",
+          "the disciples are sent to"
+        ],
+        [
+          "Baptism",
+          "in the name of the Father, Son and Holy Spirit"
+        ],
+        [
+          "Always",
+          "how long Jesus will stay with us"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Go and Make Disciples” in Year A?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 28:16-20"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 28:16-20"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 27 (Mt 28:16-20), ages 5-7."
+}

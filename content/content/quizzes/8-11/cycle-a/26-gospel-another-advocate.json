@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-another-advocate-8-11-26",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Promises the Holy Spirit",
+  "theme": "Year A Sunday Gospel: Jesus Promises the Holy Spirit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Jesus Promises the Holy Spirit”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Advocate",
+          "the Spirit of truth who stays with us"
+        ],
+        [
+          "Orphans",
+          "what Jesus will not leave us as"
+        ],
+        [
+          "The commandments",
+          "kept by those who love Jesus"
+        ]
+      ]
+    },
+    {
+      "prompt": "Why can the world not receive the Spirit of truth?",
+      "choices": [
+        "It neither sees nor knows Him",
+        "He speaks a foreign language",
+        "He only visits on Sundays",
+        "He is too far away"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith opens us to the Spirit.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say will happen “on that day”?",
+      "choices": [
+        "You will know I am in the Father and you in me",
+        "He will marry",
+        "The disciples will be rich",
+        "The Temple will fall"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus promises deep communion.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Jesus Promises the Holy Spirit”?",
+      "choices": [
+        "Luke",
+        "John",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 14:15-21.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Jesus Promises the Holy Spirit”?",
+      "choices": [
+        "Jn 14:15-21",
+        "Jn 14:1-12",
+        "Jn 11:1-45",
+        "Jn 20:1-9"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 14:15-21. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:15-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 26 (Jn 14:15-21), ages 8-11."
+}

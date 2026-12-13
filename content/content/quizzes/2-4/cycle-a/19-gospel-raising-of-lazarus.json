@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-raising-of-lazarus-2-4-19",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Lazarus, Come Out!",
+  "theme": "Year A Sunday Gospel: Lazarus, Come Out!",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Lazarus comes out",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Lazarus is ill and dies",
+        "Jesus comes to Bethany and weeps",
+        "Jesus says, I am the resurrection and the life"
+      ]
+    },
+    {
+      "prompt": "Jesus called Lazarus out of the…",
+      "choices": [
+        "Tomb",
+        "Shed",
+        "Bath"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus brought Lazarus back to life.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Lazarus had two sisters, Martha and…",
+      "choices": [
+        "Ruth",
+        "Esther",
+        "Mary"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Martha and Mary were Jesus’ friends.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How did Jesus feel when His friend died?",
+      "choices": [
+        "Bored",
+        "Sad, and He cried",
+        "Cross"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus wept because He loved Lazarus.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Lazarus do when Jesus called?",
+      "choices": [
+        "Ran away",
+        "Came out alive",
+        "Stayed asleep"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is stronger than death.",
+      "refs": [
+        "Jn 11:1-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 11:1-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 19 (Jn 11:1-45), ages 2-4."
+}

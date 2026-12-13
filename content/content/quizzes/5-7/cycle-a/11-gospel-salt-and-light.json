@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-salt-and-light-5-7-11",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: You Are Salt and Light",
+  "theme": "Year A Sunday Gospel: You Are Salt and Light",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “You Are Salt and Light” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, You are the salt of the earth",
+        "He says, You are the light of the world",
+        "He says a lamp is not put under a basket",
+        "He says let your good deeds shine so people praise God"
+      ]
+    },
+    {
+      "prompt": "Why should our good deeds shine?",
+      "choices": [
+        "So people give glory to God",
+        "So we look important",
+        "So we get prizes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Our kindness points people to God.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What cannot be hidden, Jesus says?",
+      "choices": [
+        "A mouse",
+        "A city on a hill",
+        "A sock"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Faith lived out is seen by others.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “You Are Salt and Light” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Salt",
+          "gives flavour and keeps food good"
+        ],
+        [
+          "A lamp",
+          "is put on a stand to light the house"
+        ],
+        [
+          "A city on a hill",
+          "cannot be hidden"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “You Are Salt and Light” in Year A?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:13-16"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 11 (Mt 5:13-16), ages 5-7."
+}

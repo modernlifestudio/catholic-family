@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-come-to-me-5-7-33",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Come to Me and Rest",
+  "theme": "Year A Sunday Gospel: Come to Me and Rest",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Come to Me and Rest” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus thanks His Father",
+        "He says the Father has shown things to little ones",
+        "He says, Come to me, all who are weary",
+        "He says His yoke is easy and His burden light"
+      ]
+    },
+    {
+      "prompt": "What does Jesus give to people who are tired and worried?",
+      "choices": [
+        "More work",
+        "A telling-off",
+        "Rest"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus refreshes us.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What is a yoke?",
+      "choices": [
+        "A wooden frame that helps animals pull together",
+        "An egg yolk",
+        "A joke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus shares our load.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Come to Me and Rest” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The little ones",
+          "to whom the Father reveals His ways"
+        ],
+        [
+          "The yoke",
+          "Jesus’ gentle way of life"
+        ],
+        [
+          "Rest",
+          "what Jesus gives to the weary"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Come to Me and Rest” in Year A?",
+      "choices": [
+        "Matthew",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 11:25-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 33 (Mt 11:25-30), ages 5-7."
+}

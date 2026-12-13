@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-woman-at-the-well-5-7-17",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Woman at the Well",
+  "theme": "Year A Sunday Gospel: The Woman at the Well",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Woman at the Well” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 4:5-42"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus sits tired at Jacob’s well",
+        "He asks a Samaritan woman for a drink",
+        "He offers her living water",
+        "She runs to tell her town about Jesus"
+      ]
+    },
+    {
+      "prompt": "Why was the woman surprised Jesus spoke to her?",
+      "choices": [
+        "Jesus was a stranger from Rome",
+        "Jews and Samaritans did not usually mix",
+        "She did not like water"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus welcomes everyone.",
+      "refs": [
+        "Jn 4:5-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the woman leave behind when she ran to town?",
+      "choices": [
+        "Her baby",
+        "Her water jar",
+        "Her shoes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "She forgot the jar in her joy.",
+      "refs": [
+        "Jn 4:5-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Woman at the Well” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 4:5-42"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Jacob’s well",
+          "where Jesus met the woman"
+        ],
+        [
+          "Living water",
+          "the gift Jesus offers"
+        ],
+        [
+          "The townspeople",
+          "came to believe in Jesus"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Woman at the Well” in Year A?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 4:5-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 4:5-42"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 17 (Jn 4:5-42), ages 5-7."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-another-advocate-5-7-26",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Promises the Holy Spirit",
+  "theme": "Year A Sunday Gospel: Jesus Promises the Holy Spirit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Promises the Holy Spirit” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, If you love me, keep my commandments",
+        "He promises another Advocate",
+        "He says, I will not leave you orphans",
+        "He says whoever loves Him will be loved by the Father"
+      ]
+    },
+    {
+      "prompt": "What is another name for the Holy Spirit in this Gospel?",
+      "choices": [
+        "The Advocate",
+        "The Messenger boy",
+        "The Gardener"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "An advocate stands by us and helps us.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How long will the Spirit stay with us?",
+      "choices": [
+        "One day",
+        "Until bedtime",
+        "For ever"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s Spirit is always with us.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Promises the Holy Spirit” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Advocate",
+          "the Spirit of truth who stays with us"
+        ],
+        [
+          "Orphans",
+          "what Jesus will not leave us as"
+        ],
+        [
+          "The commandments",
+          "kept by those who love Jesus"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Promises the Holy Spirit” in Year A?",
+      "choices": [
+        "John",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 14:15-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:15-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 26 (Jn 14:15-21), ages 5-7."
+}

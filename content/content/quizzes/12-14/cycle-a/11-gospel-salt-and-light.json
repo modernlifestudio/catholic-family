@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-a-salt-and-light-12-14-11",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: You Are Salt and Light",
+  "theme": "Year A Sunday Gospel: You Are Salt and Light",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does being “salt of the earth” ask of Christians?",
+      "choices": [
+        "To become cooks",
+        "To avoid other people",
+        "To bring goodness and faith into everyday society",
+        "To be harsh with others"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christians are meant to make a difference in the world.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Whose glory should our good deeds point to?",
+      "choices": [
+        "Our school",
+        "Our own",
+        "Our friends’",
+        "Our Father in heaven"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Good works reveal the Father, not our pride.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “You Are Salt and Light”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Salt",
+          "gives flavour and keeps food good"
+        ],
+        [
+          "A lamp",
+          "is put on a stand to light the house"
+        ],
+        [
+          "A city on a hill",
+          "cannot be hidden"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “You Are Salt and Light”?",
+      "choices": [
+        "Mt 5:13-16",
+        "Mt 22:15-21",
+        "Mt 21:33-43",
+        "Mt 13:24-43"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 5:13-16.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 5:13-16 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, You are the salt of the earth",
+        "He says, You are the light of the world",
+        "He says a lamp is not put under a basket",
+        "He says let your good deeds shine so people praise God"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:13-16"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 11 (Mt 5:13-16), ages 12-14."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-two-sons-5-7-45",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Two Sons",
+  "theme": "Year A Sunday Gospel: The Two Sons",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Two Sons” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A father asks his two sons to work in the vineyard",
+        "The first says no but later goes",
+        "The second says yes but does not go",
+        "Jesus asks which did the father’s will"
+      ]
+    },
+    {
+      "prompt": "What did the second son say?",
+      "choices": [
+        "Yes, I will go",
+        "No",
+        "Maybe"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "But he did not go.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who believed John and changed their lives?",
+      "choices": [
+        "The soldiers",
+        "The chief priests",
+        "Tax collectors"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God welcomes those who turn back.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Two Sons” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The first son",
+          "said no but then went"
+        ],
+        [
+          "The second son",
+          "said yes but did not go"
+        ],
+        [
+          "Tax collectors",
+          "believed John and changed their lives"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Two Sons” in Year A?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 21:28-32"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 45 (Mt 21:28-32), ages 5-7."
+}

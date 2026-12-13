@@ -1,0 +1,122 @@
+{
+  "id": "quiz-gospel-a-tempted-in-the-desert-12-14-15",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Is Tempted in the Desert",
+  "theme": "Year A Sunday Gospel: Jesus Is Tempted in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why was Jesus tempted if He never sinned?",
+      "choices": [
+        "Because He was weak",
+        "By accident",
+        "To test the devil",
+        "To share our human condition and overcome the tempter for us"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ conquers temptation as the new Adam.",
+      "refs": [
+        "Mt 4:1-11",
+        "CCC 540"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What do the three temptations have in common?",
+      "choices": [
+        "They all happen in Galilee",
+        "They all involve angels",
+        "They are all about food",
+        "Each invites Jesus to use His power for Himself rather than trust the Father"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus refuses a self-serving messiahship.",
+      "refs": [
+        "Mt 4:1-11",
+        "CCC 540"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Jesus Is Tempted in the Desert”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Stones into bread",
+          "the first temptation"
+        ],
+        [
+          "The Temple roof",
+          "where the devil said, Throw yourself down"
+        ],
+        [
+          "All the kingdoms",
+          "offered if Jesus would worship the devil"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Jesus Is Tempted in the Desert”?",
+      "choices": [
+        "Mt 11:25-30",
+        "Mt 22:15-21",
+        "Mt 4:1-11",
+        "Mt 23:1-12"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 4:1-11.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 4:1-11 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The Spirit leads Jesus into the desert",
+        "Jesus fasts for forty days",
+        "The devil tempts Him three times",
+        "Angels come and look after Jesus"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 4:1-11"
+  ],
+  "ccc_refs": [
+    "540"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 15 (Mt 4:1-11), ages 12-14."
+}

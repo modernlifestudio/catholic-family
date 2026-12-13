@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-stay-awake-15-18-1",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Stay Awake and Be Ready",
+  "theme": "Year A Sunday Gospel: Stay Awake and Be Ready",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What attitude does “stay awake” describe in Christian life?",
+      "choices": [
+        "Anxious checking for signs of the end",
+        "Watchful faithfulness that lives each day for God",
+        "Calculating the date of the Last Day",
+        "Avoiding sleep as a penance"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Vigilance means living now as people who expect the Lord.",
+      "refs": [
+        "Mt 24:37-44",
+        "CCC 2846"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus point to the generation of Noah?",
+      "choices": [
+        "Ordinary distractions can blind us to what matters most",
+        "Noah was punished for building a boat",
+        "Marriage is a distraction from faith",
+        "Floods will be the sign of the end"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The danger is not daily life itself, but living it without God.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does the Church connect this Gospel with the Last Judgement?",
+      "choices": [
+        "Christ will come to judge the living and the dead, so we live ready",
+        "Christ will not return in glory",
+        "Judgement happens only at death",
+        "The Last Judgement is only a story"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Creed professes that Christ will come again in glory to judge.",
+      "refs": [
+        "Mt 24:37-44",
+        "CCC 1022"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Stay Awake and Be Ready”: which reference is it?",
+      "choices": [
+        "Mt 28:16-20",
+        "Mt 24:37-44",
+        "Mt 20:1-16a",
+        "Mt 11:25-30"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 24:37-44; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 24:37-44 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus talks with His friends",
+        "He says no one knows the day He will come",
+        "He tells them to stay awake and ready",
+        "He says the Son of Man will come at an unexpected hour"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 24:37-44"
+  ],
+  "ccc_refs": [
+    "2846",
+    "1022"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 1 (Mt 24:37-44), ages 15-18."
+}

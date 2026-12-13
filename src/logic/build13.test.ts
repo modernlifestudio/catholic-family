@@ -28,9 +28,9 @@ test('Build 13: every Sunday Gospel has listen-for words', () => {
 
 test('Build 14: every quiz stands on its own questions, with no cross-quiz pooling', () => {
   for (const band of ['2-4', '5-7', '8-11', '12-14', '15-18']) {
-    const list = quizzes.filter((x) => x.ageGroup === band);
+    const list = quizzes.filter((x) => x.ageGroup === band && !(x as { yearCycle?: string }).yearCycle);
     assert.equal(list.length, 104, band);
-    for (const q of list) {
+    for (const q of quizzes.filter((x) => x.ageGroup === band)) {
       assert.ok(q.questions.length >= MIN_SESSION_QUESTIONS, q.id + ' has ' + q.questions.length);
       assert.equal(new Set(q.questions.map((x) => x.prompt)).size, q.questions.length, 'repeated prompt in ' + q.id);
     }

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-voice-in-the-desert-5-7-2",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: John Cries Out in the Desert",
+  "theme": "Year A Sunday Gospel: John Cries Out in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “John Cries Out in the Desert” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "John the Baptist preaches in the desert",
+        "He tells people to turn back to God",
+        "People are baptised in the River Jordan",
+        "John says someone greater is coming"
+      ]
+    },
+    {
+      "prompt": "What did John ask people to do?",
+      "choices": [
+        "Turn back to God and say sorry",
+        "Go to sleep",
+        "Buy new clothes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John asked people to change their hearts and turn to God.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did John eat in the desert?",
+      "choices": [
+        "Bread and jam",
+        "Locusts and wild honey",
+        "Pizza and chips"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John lived very simply so he could listen to God.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “John Cries Out in the Desert” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "John the Baptist",
+          "called people to turn back to God"
+        ],
+        [
+          "River Jordan",
+          "where people were baptised"
+        ],
+        [
+          "Locusts and wild honey",
+          "John’s food in the desert"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “John Cries Out in the Desert” in Year A?",
+      "choices": [
+        "John",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 3:1-12"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 2 (Mt 3:1-12), ages 5-7."
+}

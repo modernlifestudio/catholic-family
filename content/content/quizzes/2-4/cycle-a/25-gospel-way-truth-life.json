@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-way-truth-life-2-4-25",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Way, the Truth and the Life",
+  "theme": "Year A Sunday Gospel: The Way, the Truth and the Life",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The way, the truth and the life",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says, Do not let your hearts be troubled",
+        "He says there are many rooms in His Father’s house",
+        "Thomas asks how they can know the way"
+      ]
+    },
+    {
+      "prompt": "Jesus says, I am the way, the truth and the…",
+      "choices": [
+        "Lunch",
+        "Light bulb",
+        "Life"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus leads us to the Father.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "In the Father’s house there are many…",
+      "choices": [
+        "Puddles",
+        "Rooms",
+        "Cars"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "There is room for everyone in heaven.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus goes to get a place ready for…",
+      "choices": [
+        "Nobody",
+        "Animals only",
+        "Us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus prepares heaven for us.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus tells us not to be…",
+      "choices": [
+        "Kind",
+        "Happy",
+        "Troubled"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants us to trust Him.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:1-12"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 25 (Jn 14:1-12), ages 2-4."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-birds-of-the-air-15-18-14",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Look at the Birds and the Flowers",
+  "theme": "Year A Sunday Gospel: Look at the Birds and the Flowers",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel challenge consumer culture?",
+      "choices": [
+        "It ignores money",
+        "It relativises possessions and puts God’s Kingdom first",
+        "It praises shopping",
+        "It forbids owning anything"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Detachment frees the heart.",
+      "refs": [
+        "Mt 6:24-34",
+        "CCC 2547"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What is the difference between prudent planning and anxious worry?",
+      "choices": [
+        "There is none",
+        "Worry shows responsibility",
+        "Planning shows lack of faith",
+        "Planning acts responsibly; worry distrusts God’s care"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Prudence and trust go together.",
+      "refs": [
+        "Mt 6:24-34",
+        "CCC 1806"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “seek first the Kingdom and His righteousness” imply for priorities?",
+      "choices": [
+        "Earthly goods are evil",
+        "God’s will orders all other goods",
+        "Only religious activities matter",
+        "Righteousness is earned"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Right priorities bring freedom.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Look at the Birds and the Flowers”: which reference is it?",
+      "choices": [
+        "Mt 20:1-16a",
+        "Mt 22:15-21",
+        "Mt 6:24-34",
+        "Mt 28:16-20"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 6:24-34; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 6:24-34 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says no one can serve two masters",
+        "He says do not worry about food or clothes",
+        "He points to the birds and the lilies",
+        "He says seek first God’s Kingdom"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 6:24-34"
+  ],
+  "ccc_refs": [
+    "2547",
+    "1806"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 14 (Mt 6:24-34), ages 15-18."
+}

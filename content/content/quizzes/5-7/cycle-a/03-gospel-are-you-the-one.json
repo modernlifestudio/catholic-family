@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-are-you-the-one-5-7-3",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Are You the One Who Is to Come?",
+  "theme": "Year A Sunday Gospel: Are You the One Who Is to Come?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Are You the One Who Is to Come?” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "John is in prison",
+        "He sends friends to ask Jesus a question",
+        "Jesus tells them what they have seen and heard",
+        "Jesus praises John"
+      ]
+    },
+    {
+      "prompt": "What question did John’s friends ask Jesus?",
+      "choices": [
+        "Where do you live?",
+        "What is your favourite food?",
+        "Are you the one who is to come?"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John wanted to be sure Jesus was the promised one.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus tell John’s friends to do?",
+      "choices": [
+        "Tell John what they saw and heard",
+        "Bring John a cake",
+        "Go home and forget it"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ works showed who He is.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Are You the One Who Is to Come?” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "John’s friends",
+          "carried his question to Jesus"
+        ],
+        [
+          "The blind",
+          "received their sight"
+        ],
+        [
+          "The poor",
+          "heard the good news"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Are You the One Who Is to Come?” in Year A?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 11:2-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 3 (Mt 11:2-11), ages 5-7."
+}

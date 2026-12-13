@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-give-to-god-5-7-48",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Give to God What Belongs to God",
+  "theme": "Year A Sunday Gospel: Give to God What Belongs to God",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Give to God What Belongs to God” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 22:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The Pharisees try to trap Jesus",
+        "They ask if it is right to pay taxes to Caesar",
+        "Jesus asks for a coin and whose image is on it",
+        "He says give to Caesar what is Caesar’s and to God what is God’s"
+      ]
+    },
+    {
+      "prompt": "What did Jesus say to give God?",
+      "choices": [
+        "Only money",
+        "What belongs to God",
+        "Nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our whole life belongs to God.",
+      "refs": [
+        "Mt 22:15-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Whose image are we made in?",
+      "choices": [
+        "A king’s",
+        "God’s",
+        "Caesar’s"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Every person bears God’s image.",
+      "refs": [
+        "Mt 22:15-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Give to God What Belongs to God” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 22:15-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The coin",
+          "bore Caesar’s image"
+        ],
+        [
+          "Caesar",
+          "the Roman emperor"
+        ],
+        [
+          "God",
+          "to whom we belong, made in His image"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Give to God What Belongs to God” in Year A?",
+      "choices": [
+        "Luke",
+        "Acts of the Apostles",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 22:15-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 22:15-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 48 (Mt 22:15-21), ages 5-7."
+}

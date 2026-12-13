@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-the-beatitudes-5-7-10",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Teaches the Beatitudes",
+  "theme": "Year A Sunday Gospel: Jesus Teaches the Beatitudes",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Teaches the Beatitudes” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus sees the crowds",
+        "He goes up the mountain and sits down",
+        "His disciples come to Him",
+        "He teaches the Beatitudes"
+      ]
+    },
+    {
+      "prompt": "What are the special sayings of Jesus that start with Blessed called?",
+      "choices": [
+        "The Commandments",
+        "The Psalms",
+        "The Beatitudes"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Beatitudes show the way to true happiness.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says the pure in heart will…",
+      "choices": [
+        "Win a race",
+        "See God",
+        "Never be hungry"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A clean, loving heart sees God.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Teaches the Beatitudes” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The poor in spirit",
+          "theirs is the kingdom of heaven"
+        ],
+        [
+          "The meek",
+          "will inherit the earth"
+        ],
+        [
+          "The peacemakers",
+          "will be called children of God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Teaches the Beatitudes” in Year A?",
+      "choices": [
+        "Luke",
+        "John",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:1-12a"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 10 (Mt 5:1-12a), ages 5-7."
+}

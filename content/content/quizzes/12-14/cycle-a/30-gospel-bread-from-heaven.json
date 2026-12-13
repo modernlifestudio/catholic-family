@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-bread-from-heaven-12-14-30",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus, the Living Bread",
+  "theme": "Year A Sunday Gospel: Jesus, the Living Bread",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the Church mean by the Real Presence?",
+      "choices": [
+        "Christ is truly present, Body, Blood, soul and divinity, in the Eucharist",
+        "Christ is present only in memory",
+        "Bread is a symbol only",
+        "The priest becomes Christ"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Real Presence is a central belief.",
+      "refs": [
+        "Jn 6:51-58",
+        "CCC 1374"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus contrast Himself with the manna?",
+      "choices": [
+        "The manna fed the body for a time; He gives eternal life",
+        "Manna tasted worse",
+        "Moses made the manna",
+        "Manna was fake"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ is the fulfilment of the manna.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Jesus, the Living Bread”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The living bread",
+          "Jesus, come down from heaven"
+        ],
+        [
+          "The manna",
+          "eaten by the ancestors who died"
+        ],
+        [
+          "Eternal life",
+          "promised to those who eat this bread"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Jesus, the Living Bread”?",
+      "choices": [
+        "Jn 6:51-58",
+        "Jn 4:5-42",
+        "Jn 10:1-10",
+        "Jn 14:1-12"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 6:51-58.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 6:51-58 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 6:51-58"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, I am the living bread from heaven",
+        "The people argue about His words",
+        "Jesus says, Whoever eats my flesh has eternal life",
+        "He says His flesh is true food and His blood true drink"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 6:51-58"
+  ],
+  "ccc_refs": [
+    "1374"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 30 (Jn 6:51-58), ages 12-14."
+}

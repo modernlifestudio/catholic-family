@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-do-not-be-afraid-2-4-31",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Do Not Be Afraid",
+  "theme": "Year A Sunday Gospel: Do Not Be Afraid",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Do not be afraid",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus tells His disciples not to be afraid",
+        "He says nothing hidden will stay secret",
+        "He says God cares for every sparrow"
+      ]
+    },
+    {
+      "prompt": "Jesus said, Do not be…",
+      "choices": [
+        "Kind",
+        "Quiet",
+        "Afraid"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus helps us be brave.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God knows how many hairs are on your…",
+      "choices": [
+        "Coat",
+        "Head",
+        "Dog"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God knows and loves every bit of you.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God takes care of little birds called…",
+      "choices": [
+        "Penguins",
+        "Sparrows",
+        "Parrots"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God cares for small things.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says we are worth more than many…",
+      "choices": [
+        "Sparrows",
+        "Pencils",
+        "Pebbles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You are precious to God.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 10:26-33"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 31 (Mt 10:26-33), ages 2-4."
+}

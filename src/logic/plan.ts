@@ -99,6 +99,19 @@ export function quizOrderForWeek(week: number, cycle: string): number {
   return week;
 }
 
+/** Build 17: the weekly quiz for a cycle. A quiz tagged for the cycle (the dedicated Sunday Gospel quizzes for Cycle A and Cycle C, order = week) wins; otherwise the shared bank is used: Cycle B orders 1-52, Cycle C 53-104, Cycle A 1-52 offset by 26 weeks. */
+export function quizForWeek<T extends { ageGroup: string; order: number; yearCycle?: string | null }>(quizzes: T[], age: string, week: number, cycle: string): T | null {
+  const tagged = quizzes.find((item) => item.ageGroup === age && item.yearCycle === cycle && item.order === week);
+  if (tagged) return tagged;
+  const shared = quizzes.filter((item) => item.ageGroup === age && !item.yearCycle);
+  return shared.find((item) => item.order === quizOrderForWeek(week, cycle)) ?? shared.find((item) => item.order === week) ?? null;
+}
+
+/** Build 17: the quiz browse list for the active cycle. Quizzes tagged for another cycle are hidden; shared quizzes stay listed. */
+export function quizzesForCycle<T extends { yearCycle?: string | null }>(quizzes: T[], cycle: string): T[] {
+  return quizzes.filter((item) => !item.yearCycle || item.yearCycle === cycle);
+}
+
 export function ageActionFor(
   ageActions: PlanSource['ageActions'],
   week: number | null,
@@ -132,11 +145,7 @@ export function buildDayPlan(date: string, age: AgeBand, source: PlanSource): Da
     pickForCycle(source.bibleWeekIds, source.sundayCycle, (item) => item.ageGroup === age && item.weekNumber === weekNumber)?.id ?? null;
   const discussion =
     pickForCycle(source.discussions, source.sundayCycle, (item) => item.ageGroup === age && item.weekNumber === weekNumber);
-  const quiz = weekNumber
-    ? source.quizzes.find((item) => item.ageGroup === age && item.order === quizOrderForWeek(weekNumber, source.sundayCycle)) ??
-      source.quizzes.find((item) => item.ageGroup === age && item.order === weekNumber) ??
-      null
-    : null;
+  const quiz = weekNumber ? quizForWeek(source.quizzes, age, weekNumber, source.sundayCycle) : null;
   const printableId =
     pickForCycle(source.printableWeeks, source.sundayCycle, (item) => item.weekNumber === weekNumber && item.ageGroup === age)?.id ??
     source.printableWeeks.find((item) => item.weekNumber === weekNumber && !item.ageGroup)?.id ??

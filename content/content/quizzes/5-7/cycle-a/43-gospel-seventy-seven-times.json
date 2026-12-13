@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-seventy-seven-times-5-7-43",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Forgive Seventy-Seven Times",
+  "theme": "Year A Sunday Gospel: Forgive Seventy-Seven Times",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Forgive Seventy-Seven Times” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Peter asks how often he must forgive",
+        "Jesus says seventy-seven times",
+        "He tells of a servant forgiven a huge debt",
+        "That servant will not forgive a small debt and is punished"
+      ]
+    },
+    {
+      "prompt": "Who asked Jesus how many times to forgive?",
+      "choices": [
+        "Peter",
+        "Thomas",
+        "Judas"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter wanted a number.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "In the prayer Jesus taught, we ask to be forgiven just as we…",
+      "choices": [
+        "Forgive others",
+        "Go to bed",
+        "Eat dinner"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We forgive because we are forgiven.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Forgive Seventy-Seven Times” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The king",
+          "forgave a huge debt"
+        ],
+        [
+          "The first servant",
+          "would not forgive a small debt"
+        ],
+        [
+          "Seventy-seven times",
+          "how often Jesus asks us to forgive"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Forgive Seventy-Seven Times” in Year A?",
+      "choices": [
+        "Luke",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 18:21-35"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 43 (Mt 18:21-35), ages 5-7."
+}

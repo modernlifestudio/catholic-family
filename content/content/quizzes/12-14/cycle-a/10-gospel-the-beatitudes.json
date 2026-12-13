@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-the-beatitudes-12-14-10",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Teaches the Beatitudes",
+  "theme": "Year A Sunday Gospel: Jesus Teaches the Beatitudes",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How do the Beatitudes relate to happiness?",
+      "choices": [
+        "They promise wealth on earth",
+        "They are only for monks",
+        "They describe the way to the true happiness God promises",
+        "They are rules to avoid punishment"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Beatitudes answer our desire for happiness.",
+      "refs": [
+        "Mt 5:1-12a",
+        "CCC 1716"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Matthew place this teaching on a mountain?",
+      "choices": [
+        "Mountains were cooler",
+        "The crowd was too big for a house",
+        "It recalls Moses on Sinai, with Jesus as the new lawgiver",
+        "It was a holiday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives the new law of the Kingdom.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Jesus Teaches the Beatitudes”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The poor in spirit",
+          "theirs is the kingdom of heaven"
+        ],
+        [
+          "The meek",
+          "will inherit the earth"
+        ],
+        [
+          "The peacemakers",
+          "will be called children of God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Jesus Teaches the Beatitudes”?",
+      "choices": [
+        "Mt 16:13-20",
+        "Mt 5:1-12a",
+        "Mt 17:1-9",
+        "Mt 14:13-21"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 5:1-12a.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 5:1-12a (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus sees the crowds",
+        "He goes up the mountain and sits down",
+        "His disciples come to Him",
+        "He teaches the Beatitudes"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:1-12a"
+  ],
+  "ccc_refs": [
+    "1716"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 10 (Mt 5:1-12a), ages 12-14."
+}

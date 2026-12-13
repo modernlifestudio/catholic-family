@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-man-born-blind-5-7-18",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Heals the Man Born Blind",
+  "theme": "Year A Sunday Gospel: Jesus Heals the Man Born Blind",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Heals the Man Born Blind” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus sees a man blind from birth",
+        "He makes mud and puts it on his eyes",
+        "The man washes in the pool of Siloam and can see",
+        "The man says, Lord, I believe, and worships Jesus"
+      ]
+    },
+    {
+      "prompt": "Had the man ever been able to see before?",
+      "choices": [
+        "Only at night",
+        "Yes, last week",
+        "No, he was born blind"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus did something never done before.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the man say to Jesus at the end?",
+      "choices": [
+        "Lord, I believe",
+        "I am busy",
+        "Go away"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He believed and worshipped Jesus.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Heals the Man Born Blind” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The pool of Siloam",
+          "where the man washed"
+        ],
+        [
+          "The Pharisees",
+          "questioned the healed man"
+        ],
+        [
+          "The man’s parents",
+          "said, Ask him, he is of age"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Heals the Man Born Blind” in Year A?",
+      "choices": [
+        "Matthew",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 9:1-41"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 18 (Jn 9:1-41), ages 5-7."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-the-sower-5-7-34",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Parable of the Sower",
+  "theme": "Year A Sunday Gospel: The Parable of the Sower",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Parable of the Sower” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus sits in a boat to teach the crowd",
+        "He tells of a sower scattering seed",
+        "Some seed falls on path, rock and thorns",
+        "Some falls on good soil and gives a great harvest"
+      ]
+    },
+    {
+      "prompt": "Where did Jesus sit to teach the crowd?",
+      "choices": [
+        "On a camel",
+        "In a boat",
+        "In a tree"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The crowd listened from the shore.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What do the seeds stand for?",
+      "choices": [
+        "God’s word",
+        "Rain",
+        "Money"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God’s word grows in listening hearts.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Parable of the Sower” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The path",
+          "birds ate the seed"
+        ],
+        [
+          "Rocky ground",
+          "plants sprang up and withered"
+        ],
+        [
+          "Good soil",
+          "gave thirty, sixty and a hundredfold"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Parable of the Sower” in Year A?",
+      "choices": [
+        "Acts of the Apostles",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 13:1-23"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 34 (Mt 13:1-23), ages 5-7."
+}

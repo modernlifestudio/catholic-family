@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-voice-in-the-desert-15-18-2",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: John Cries Out in the Desert",
+  "theme": "Year A Sunday Gospel: John Cries Out in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does the Church describe John the Baptist’s role?",
+      "choices": [
+        "The founder of a separate religion",
+        "The forerunner who prepares the way for the Messiah",
+        "The first Pope",
+        "A rival to Jesus"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John stands between the prophets and Christ, pointing to Him.",
+      "refs": [
+        "Mt 3:1-12",
+        "CCC 524"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does John’s image of the axe at the root of the tree express?",
+      "choices": [
+        "A threat to the Temple",
+        "The urgency of conversion now",
+        "A command to cut down forests",
+        "A farming tip"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The image presses for a decision today, not someday.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does John contrast his water baptism with baptism in the Spirit?",
+      "choices": [
+        "Water is unimportant",
+        "Fire baptism replaced water",
+        "His baptism prepared for the one that gives new life in Christ",
+        "He wanted to stop baptising"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John’s baptism of repentance points to Christian Baptism in the Spirit.",
+      "refs": [
+        "Mt 3:1-12",
+        "CCC 1265"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “John Cries Out in the Desert”: which reference is it?",
+      "choices": [
+        "Mt 3:1-12",
+        "Mt 5:1-12a",
+        "Mt 21:28-32",
+        "Mt 11:2-11"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 3:1-12; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 3:1-12 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "John the Baptist preaches in the desert",
+        "He tells people to turn back to God",
+        "People are baptised in the River Jordan",
+        "John says someone greater is coming"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 3:1-12"
+  ],
+  "ccc_refs": [
+    "524",
+    "1265"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 2 (Mt 3:1-12), ages 15-18."
+}

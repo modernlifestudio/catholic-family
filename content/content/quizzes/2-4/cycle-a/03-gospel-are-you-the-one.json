@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-are-you-the-one-2-4-3",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Are You the One Who Is to Come?",
+  "theme": "Year A Sunday Gospel: Are You the One Who Is to Come?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: John asks about Jesus",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "John is in prison",
+        "He sends friends to ask Jesus a question",
+        "Jesus tells them what they have seen and heard"
+      ]
+    },
+    {
+      "prompt": "Where was John when he sent his friends?",
+      "choices": [
+        "At school",
+        "In prison",
+        "At the beach"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John was in prison, but he still wanted to know about Jesus.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus helped blind people to…",
+      "choices": [
+        "Sing",
+        "See",
+        "Sleep"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus healed people who could not see.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus helped people who could not walk to…",
+      "choices": [
+        "Hide",
+        "Walk",
+        "Cry"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus made lame people walk again.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "This Sunday is called Gaudete. It means…",
+      "choices": [
+        "Sleep",
+        "Rejoice",
+        "Run"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We rejoice because Jesus is near.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 11:2-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 3 (Mt 11:2-11), ages 2-4."
+}

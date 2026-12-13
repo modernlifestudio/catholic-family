@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-road-to-emmaus-5-7-23",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Road to Emmaus",
+  "theme": "Year A Sunday Gospel: The Road to Emmaus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Road to Emmaus” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Two disciples walk sadly to Emmaus",
+        "Jesus walks with them, but they do not know Him",
+        "He explains the Scriptures on the way",
+        "They know Him when He breaks the bread"
+      ]
+    },
+    {
+      "prompt": "Why were the two disciples sad at first?",
+      "choices": [
+        "They had lost their sandals",
+        "They thought everything ended when Jesus died",
+        "It was raining"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They did not yet know He had risen.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Where do we meet Jesus in the breaking of bread today?",
+      "choices": [
+        "At Mass",
+        "At the park",
+        "At the cinema"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives Himself in the Eucharist.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Road to Emmaus” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Cleopas",
+          "one of the two disciples walking"
+        ],
+        [
+          "Emmaus",
+          "the village they walked to"
+        ],
+        [
+          "The breaking of bread",
+          "when they recognised Jesus"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Road to Emmaus” in Year A?",
+      "choices": [
+        "Mark",
+        "Luke",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 24:13-35"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 23 (Lk 24:13-35), ages 5-7."
+}

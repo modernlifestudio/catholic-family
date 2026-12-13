@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-a-easter-morning-12-14-21",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Tomb Is Empty",
+  "theme": "Year A Sunday Gospel: The Tomb Is Empty",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why is the empty tomb important but not the whole proof of the Resurrection?",
+      "choices": [
+        "It proves nothing",
+        "It is a sign; faith rests on the witness of those who met the Risen Lord",
+        "It alone forces belief",
+        "It was invented later"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The empty tomb points to the Resurrection.",
+      "refs": [
+        "Jn 20:1-9",
+        "CCC 639"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is Easter the greatest feast of the year?",
+      "choices": [
+        "Christ’s Resurrection is the heart of our faith",
+        "It falls in spring",
+        "It is the oldest holiday",
+        "It has the most chocolate"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Without the Resurrection our faith would be empty.",
+      "refs": [
+        "Jn 20:1-9",
+        "CCC 1169"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Tomb Is Empty”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Mary Magdalene",
+          "came to the tomb while it was still dark"
+        ],
+        [
+          "Peter",
+          "went into the tomb first"
+        ],
+        [
+          "The burial cloths",
+          "were lying there, folded"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Tomb Is Empty”?",
+      "choices": [
+        "Jn 14:1-12",
+        "Jn 14:15-21",
+        "Jn 20:1-9",
+        "Jn 11:1-45"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 20:1-9 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Mary Magdalene finds the stone rolled away",
+        "She runs to tell Peter and John",
+        "The two disciples run to the tomb",
+        "John sees the cloths and believes"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:1-9"
+  ],
+  "ccc_refs": [
+    "639",
+    "1169"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 21 (Jn 20:1-9), ages 12-14."
+}

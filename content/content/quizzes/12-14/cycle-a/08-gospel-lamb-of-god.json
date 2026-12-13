@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-a-lamb-of-god-12-14-8",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Look, There Is the Lamb of God",
+  "theme": "Year A Sunday Gospel: Look, There Is the Lamb of God",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why is “Lamb of God” a fitting title for Jesus?",
+      "choices": [
+        "Lambs are gentle animals only",
+        "It recalls the Passover lamb and points to His sacrifice",
+        "He was born in spring",
+        "Jesus was a shepherd"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The title connects Jesus with the lamb of the Exodus.",
+      "refs": [
+        "Jn 1:29-34",
+        "CCC 571"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does John mean by “He ranks ahead of me because He existed before me”?",
+      "choices": [
+        "John was confused",
+        "Jesus is the eternal Son, though born after John",
+        "Jesus is older in years",
+        "Jesus was a priest"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John confesses Jesus’ pre-existence as Son of God.",
+      "refs": [
+        "Jn 1:29-34",
+        "CCC 461"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Look, There Is the Lamb of God”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Lamb of God",
+          "takes away the sin of the world"
+        ],
+        [
+          "The Spirit",
+          "came down and stayed on Jesus"
+        ],
+        [
+          "John",
+          "told everyone who Jesus is"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Look, There Is the Lamb of God”?",
+      "choices": [
+        "Jn 3:16-18",
+        "Jn 9:1-41",
+        "Jn 1:29-34",
+        "Jn 10:1-10"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 1:29-34.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 1:29-34 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "John sees Jesus coming towards him",
+        "He says, Look, the Lamb of God",
+        "John tells how the Spirit came down on Jesus",
+        "John says Jesus is the Son of God"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 1:29-34"
+  ],
+  "ccc_refs": [
+    "571",
+    "461"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 8 (Jn 1:29-34), ages 12-14."
+}

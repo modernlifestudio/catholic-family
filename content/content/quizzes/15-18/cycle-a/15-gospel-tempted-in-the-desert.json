@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-tempted-in-the-desert-15-18-15",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Is Tempted in the Desert",
+  "theme": "Year A Sunday Gospel: Jesus Is Tempted in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus’ fast connect with Israel’s forty years in the wilderness?",
+      "choices": [
+        "He wanted to repeat their punishment",
+        "It has no connection",
+        "He was lost",
+        "He remains faithful where Israel was tested and failed"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus relives and heals Israel’s story.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the devil’s misuse of Scripture warn us about?",
+      "choices": [
+        "The Bible is unreliable",
+        "Only angels may quote Scripture",
+        "Quoting Scripture is wrong",
+        "Scripture can be twisted, so it must be read in the Church’s faith"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Faithful interpretation matters.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How do Lenten practices relate to this Gospel?",
+      "choices": [
+        "They are rules to earn God’s love",
+        "Prayer, fasting and almsgiving unite us to Christ’s victory over temptation",
+        "They replace Easter",
+        "They are only for monks"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Lent joins us to Jesus in the desert.",
+      "refs": [
+        "Mt 4:1-11",
+        "CCC 540"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Jesus Is Tempted in the Desert”: which reference is it?",
+      "choices": [
+        "Mt 4:1-11",
+        "Mt 11:25-30",
+        "Mt 22:15-21",
+        "Mt 23:1-12"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 4:1-11; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 4:1-11 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "The Spirit leads Jesus into the desert",
+        "Jesus fasts for forty days",
+        "The devil tempts Him three times",
+        "Angels come and look after Jesus"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 4:1-11"
+  ],
+  "ccc_refs": [
+    "540"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 15 (Mt 4:1-11), ages 15-18."
+}

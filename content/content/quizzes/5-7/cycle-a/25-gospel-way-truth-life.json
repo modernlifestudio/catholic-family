@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-way-truth-life-5-7-25",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Way, the Truth and the Life",
+  "theme": "Year A Sunday Gospel: The Way, the Truth and the Life",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Way, the Truth and the Life” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, Do not let your hearts be troubled",
+        "He says there are many rooms in His Father’s house",
+        "Thomas asks how they can know the way",
+        "Jesus says, I am the way, the truth and the life"
+      ]
+    },
+    {
+      "prompt": "Who asked Jesus to show them the Father?",
+      "choices": [
+        "Thomas",
+        "Peter",
+        "Philip"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, Whoever sees me sees the Father.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Where is Jesus preparing a place for us?",
+      "choices": [
+        "In the Temple",
+        "In a hotel",
+        "In His Father’s house"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Heaven is our true home.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Way, the Truth and the Life” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Many rooms",
+          "in the Father’s house"
+        ],
+        [
+          "Thomas",
+          "asked, How can we know the way?"
+        ],
+        [
+          "Philip",
+          "asked, Show us the Father"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Way, the Truth and the Life” in Year A?",
+      "choices": [
+        "John",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 14:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:1-12"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 25 (Jn 14:1-12), ages 5-7."
+}

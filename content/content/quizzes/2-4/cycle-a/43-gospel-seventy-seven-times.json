@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-seventy-seven-times-2-4-43",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Forgive Seventy-Seven Times",
+  "theme": "Year A Sunday Gospel: Forgive Seventy-Seven Times",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Forgive again and again",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Peter asks how often he must forgive",
+        "Jesus says seventy-seven times",
+        "He tells of a servant forgiven a huge debt"
+      ]
+    },
+    {
+      "prompt": "Jesus says we should forgive…",
+      "choices": [
+        "Again and again",
+        "Only once",
+        "Never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God forgives us, so we forgive.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The king forgave the servant a big…",
+      "choices": [
+        "Cake",
+        "Song",
+        "Debt"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The king was very kind.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When someone says sorry we can say…",
+      "choices": [
+        "I forgive you",
+        "Go away",
+        "Never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Forgiving brings peace.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The servant was not kind to his…",
+      "choices": [
+        "Dog",
+        "Teacher",
+        "Friend"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He forgot how much he was forgiven.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 18:21-35"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 43 (Mt 18:21-35), ages 2-4."
+}

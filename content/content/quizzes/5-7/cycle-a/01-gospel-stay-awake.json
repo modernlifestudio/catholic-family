@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-stay-awake-5-7-1",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Stay Awake and Be Ready",
+  "theme": "Year A Sunday Gospel: Stay Awake and Be Ready",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Stay Awake and Be Ready” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus talks with His friends",
+        "He says no one knows the day He will come",
+        "He tells them to stay awake and ready",
+        "He says the Son of Man will come at an unexpected hour"
+      ]
+    },
+    {
+      "prompt": "Does anyone know the day when Jesus will come back?",
+      "choices": [
+        "No, only the Father knows",
+        "Yes, it is on the calendar",
+        "Only the shopkeepers know"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus said nobody knows the day or the hour, so we keep ready.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What season begins with this Gospel?",
+      "choices": [
+        "Advent",
+        "Lent",
+        "Summer holidays"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The First Sunday of Advent starts the new Church year.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Stay Awake and Be Ready” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Noah",
+          "built the ark before the flood"
+        ],
+        [
+          "The house owner",
+          "would stay awake if he knew a thief was coming"
+        ],
+        [
+          "The Son of Man",
+          "will come at an hour we do not expect"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Stay Awake and Be Ready” in Year A?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 24:37-44"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 1 (Mt 24:37-44), ages 5-7."
+}

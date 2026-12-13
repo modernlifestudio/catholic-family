@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-road-to-emmaus-15-18-23",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Road to Emmaus",
+  "theme": "Year A Sunday Gospel: The Road to Emmaus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does Emmaus teach about discouragement in faith?",
+      "choices": [
+        "Disappointed disciples are lost",
+        "Faith never feels dark",
+        "We must walk alone",
+        "Christ walks with us even when we fail to recognise Him"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lord accompanies us patiently.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is “Were not our hearts burning?” significant for reading Scripture?",
+      "choices": [
+        "It means they were angry",
+        "It describes hunger",
+        "Christ Himself opens Scripture’s meaning to us",
+        "It is about heat"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Scripture read with Christ sets hearts alight.",
+      "refs": [
+        "Lk 24:13-35",
+        "CCC 106"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What mission follows their recognition?",
+      "choices": [
+        "They write a book",
+        "They keep it secret",
+        "They return at once to Jerusalem to witness",
+        "They stay in Emmaus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Encounter becomes mission.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Road to Emmaus”: which reference is it?",
+      "choices": [
+        "Mt 15:21-28",
+        "Lk 24:13-35",
+        "Mt 28:16-20",
+        "Jn 1:29-34"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 24:13-35; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 24:13-35 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 24:13-35"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Two disciples walk sadly to Emmaus",
+        "Jesus walks with them, but they do not know Him",
+        "He explains the Scriptures on the way",
+        "They know Him when He breaks the bread"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 24:13-35"
+  ],
+  "ccc_refs": [
+    "106"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 23 (Lk 24:13-35), ages 15-18."
+}

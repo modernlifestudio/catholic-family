@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-tenants-in-the-vineyard-8-11-46",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Tenants in the Vineyard",
+  "theme": "Year A Sunday Gospel: The Tenants in the Vineyard",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “The Tenants in the Vineyard”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The vineyard",
+          "God’s people"
+        ],
+        [
+          "The servants",
+          "the prophets God sent"
+        ],
+        [
+          "The son",
+          "Jesus, sent last of all"
+        ]
+      ]
+    },
+    {
+      "prompt": "What psalm did Jesus quote about a stone?",
+      "choices": [
+        "The stone the builders rejected has become the cornerstone",
+        "Out of the depths I cry",
+        "The Lord is my shepherd",
+        "Praise the Lord, all nations"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Rejected Jesus becomes the foundation.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What will be given to a people that produce its fruit?",
+      "choices": [
+        "A feast day",
+        "A new vineyard tower",
+        "The Kingdom of God",
+        "Silver coins"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s Kingdom bears fruit.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “The Tenants in the Vineyard”?",
+      "choices": [
+        "John",
+        "Luke",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 21:33-43.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “The Tenants in the Vineyard”?",
+      "choices": [
+        "Mt 20:1-16a",
+        "Mt 10:37-42",
+        "Mt 21:33-43",
+        "Mt 22:1-14"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 21:33-43. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 21:33-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 46 (Mt 21:33-43), ages 8-11."
+}

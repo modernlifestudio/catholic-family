@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-a-come-to-me-12-14-33",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Come to Me and Rest",
+  "theme": "Year A Sunday Gospel: Come to Me and Rest",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why are “little ones” able to receive what the wise miss?",
+      "choices": [
+        "They do not need God",
+        "Humility and trust open us to God’s revelation",
+        "They know more facts",
+        "They are never wrong"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Childlike faith receives.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus mean by His yoke being easy?",
+      "choices": [
+        "He removes all suffering",
+        "Following Him with His help is lighter than carrying life alone",
+        "He will carry everything while we do nothing",
+        "The Christian life has no demands"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "His grace makes the burden light.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Come to Me and Rest”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The little ones",
+          "to whom the Father reveals His ways"
+        ],
+        [
+          "The yoke",
+          "Jesus’ gentle way of life"
+        ],
+        [
+          "Rest",
+          "what Jesus gives to the weary"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Come to Me and Rest”?",
+      "choices": [
+        "Mt 25:1-13",
+        "Mt 10:37-42",
+        "Mt 11:25-30",
+        "Mt 26:14 – 27:66"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 11:25-30.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 11:25-30 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus thanks His Father",
+        "He says the Father has shown things to little ones",
+        "He says, Come to me, all who are weary",
+        "He says His yoke is easy and His burden light"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 11:25-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 33 (Mt 11:25-30), ages 12-14."
+}

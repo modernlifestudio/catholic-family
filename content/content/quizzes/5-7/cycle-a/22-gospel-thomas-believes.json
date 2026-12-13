@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-thomas-believes-5-7-22",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Thomas Meets the Risen Jesus",
+  "theme": "Year A Sunday Gospel: Thomas Meets the Risen Jesus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Thomas Meets the Risen Jesus” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The disciples are behind locked doors",
+        "Jesus comes and says, Peace be with you",
+        "Thomas says he will not believe without seeing",
+        "A week later Thomas says, My Lord and my God"
+      ]
+    },
+    {
+      "prompt": "What did Jesus breathe on His friends?",
+      "choices": [
+        "The Holy Spirit",
+        "Cold air",
+        "A song"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave them the Spirit.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How long after Easter did Jesus come back for Thomas?",
+      "choices": [
+        "A week",
+        "An hour",
+        "A year"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus came again eight days later.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Thomas Meets the Risen Jesus” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Thomas",
+          "said, My Lord and my God"
+        ],
+        [
+          "The wounds",
+          "Jesus showed in His hands and side"
+        ],
+        [
+          "The locked doors",
+          "Jesus came through to bring peace"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Thomas Meets the Risen Jesus” in Year A?",
+      "choices": [
+        "Mark",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 22 (Jn 20:19-31), ages 5-7."
+}

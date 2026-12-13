@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-love-your-enemies-a-15-18-13",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Love Your Enemies",
+  "theme": "Year A Sunday Gospel: Love Your Enemies",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “be perfect as your heavenly Father is perfect” call us to?",
+      "choices": [
+        "Strict rule-keeping",
+        "Being better than others",
+        "Growing in complete, generous love like God’s",
+        "Never making mistakes"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Perfection here means wholehearted love.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How is love of enemies different from approval of wrongdoing?",
+      "choices": [
+        "We will their good and conversion while rejecting the wrong",
+        "We secretly resent them",
+        "We avoid them for ever",
+        "We agree with everything they do"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Charity wills the good of the other.",
+      "refs": [
+        "Mt 5:38-48",
+        "CCC 1822"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does this teaching show God’s character?",
+      "choices": [
+        "God rewards only the good",
+        "God ignores sin",
+        "God is generous to all, the just and the unjust",
+        "God is distant"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s kindness shows universal love.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Love Your Enemies”: which reference is it?",
+      "choices": [
+        "Mt 5:38-48",
+        "Mt 28:16-20",
+        "Mt 24:37-44",
+        "Mt 5:13-16"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 5:38-48; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 5:38-48 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says do not take revenge",
+        "He says turn the other cheek and go the extra mile",
+        "He says love your enemies and pray for them",
+        "He says be perfect as your Father is perfect"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:38-48"
+  ],
+  "ccc_refs": [
+    "1822"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 13 (Mt 5:38-48), ages 15-18."
+}

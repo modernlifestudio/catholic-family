@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-are-you-the-one-15-18-3",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Are You the One Who Is to Come?",
+  "theme": "Year A Sunday Gospel: Are You the One Who Is to Come?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What question of faith does John’s message raise for us?",
+      "choices": [
+        "Whether we recognise Jesus as the One promised by God",
+        "Whether prison is fair",
+        "Whether miracles still happen today",
+        "Whether prophets ever doubt"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith looks at Jesus’ words and deeds and responds.",
+      "refs": [
+        "Mt 11:2-11",
+        "CCC 1814"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is the Third Sunday of Advent marked by joy?",
+      "choices": [
+        "The Lord is near and His saving works are already visible",
+        "It is the shortest Sunday",
+        "It celebrates John’s birthday",
+        "Advent is almost over so fasting stops"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Gaudete joy springs from the nearness of the Saviour.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “the poor have the good news preached to them” reveal?",
+      "choices": [
+        "Money is evil",
+        "Preaching is only for the poor",
+        "Only poor people can be saved",
+        "God’s special care for the poor and lowly"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Gospel shows God’s preferential love for the poor.",
+      "refs": [
+        "Mt 11:2-11",
+        "CCC 2448"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Are You the One Who Is to Come?”: which reference is it?",
+      "choices": [
+        "Mt 11:2-11",
+        "Mt 3:13-17",
+        "Mt 25:1-13",
+        "Mt 21:33-43"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 11:2-11; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 11:2-11 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "John is in prison",
+        "He sends friends to ask Jesus a question",
+        "Jesus tells them what they have seen and heard",
+        "Jesus praises John"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 11:2-11"
+  ],
+  "ccc_refs": [
+    "1814",
+    "2448"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 3 (Mt 11:2-11), ages 15-18."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-stay-awake-2-4-1",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Stay Awake and Be Ready",
+  "theme": "Year A Sunday Gospel: Stay Awake and Be Ready",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Stay awake for Jesus",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus talks with His friends",
+        "He says no one knows the day He will come",
+        "He tells them to stay awake and ready"
+      ]
+    },
+    {
+      "prompt": "Jesus says we should stay awake and be…",
+      "choices": [
+        "Hungry",
+        "Ready",
+        "Grumpy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants our hearts ready for Him every day.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who will come back one day?",
+      "choices": [
+        "A lion",
+        "The postman",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus promised He will come again in glory.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Which man built a big boat in Jesus’ story?",
+      "choices": [
+        "Peter",
+        "Noah",
+        "David"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus remembers Noah, who was ready when the flood came.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How can we get ready for Jesus?",
+      "choices": [
+        "By praying and being kind",
+        "By hiding",
+        "By shouting"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Prayer and kindness keep our hearts awake for Jesus.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 24:37-44"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 1 (Mt 24:37-44), ages 2-4."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-sheep-and-goats-5-7-52",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Christ the King and the Least of These",
+  "theme": "Year A Sunday Gospel: Christ the King and the Least of These",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Christ the King and the Least of These” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The Son of Man comes in glory with His angels",
+        "He separates people like sheep from goats",
+        "He welcomes those who cared for the hungry, thirsty and sick",
+        "He says, Whatever you did for the least, you did for me"
+      ]
+    },
+    {
+      "prompt": "What did the good people do for the King?",
+      "choices": [
+        "Sang for Him",
+        "Fed Him, gave Him drink and visited Him",
+        "Built Him a castle"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They served Jesus in others.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who are “the least”?",
+      "choices": [
+        "People in need",
+        "The smallest animals",
+        "Babies only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus is in people who need help.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Christ the King and the Least of These” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The sheep",
+          "those who served the least"
+        ],
+        [
+          "The goats",
+          "those who ignored the needy"
+        ],
+        [
+          "The least of these",
+          "in whom we meet Christ"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Christ the King and the Least of These” in Year A?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 25:31-46"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 52 (Mt 25:31-46), ages 5-7."
+}

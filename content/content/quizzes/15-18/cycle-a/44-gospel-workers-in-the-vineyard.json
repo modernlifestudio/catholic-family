@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-a-workers-in-the-vineyard-15-18-44",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Workers in the Vineyard",
+  "theme": "Year A Sunday Gospel: The Workers in the Vineyard",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this parable relate to late conversions such as the good thief?",
+      "choices": [
+        "Only lifelong believers are saved",
+        "Late conversions do not count",
+        "Conversion has a deadline we know",
+        "God welcomes those who turn to Him at any hour"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mercy is offered to the end.",
+      "refs": [
+        "Mt 20:1-16a"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Is the landowner unjust?",
+      "choices": [
+        "Yes: he broke the contract",
+        "He paid nobody",
+        "No: he gives the agreed wage to some and generosity to others",
+        "Yes: everyone deserved more"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Generosity is not injustice.",
+      "refs": [
+        "Mt 20:1-16a"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What attitude does this Gospel ask of long-time believers?",
+      "choices": [
+        "Superiority",
+        "Joy in God’s mercy towards newcomers",
+        "Resentment",
+        "Indifference"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We rejoice when others are welcomed.",
+      "refs": [
+        "Mt 20:1-16a"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Workers in the Vineyard”: which reference is it?",
+      "choices": [
+        "Mt 5:17-37",
+        "Mt 26:14 – 27:66",
+        "Mt 20:1-16a",
+        "Mt 16:13-20"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 20:1-16a; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 20:1-16a"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 20:1-16a in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 20:1-16a"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A landowner hires workers early in the morning",
+        "He hires more throughout the day",
+        "Workers hired last get a full day’s pay",
+        "The early workers grumble, and the owner says he is generous"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 20:1-16a"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 44 (Mt 20:1-16a), ages 15-18."
+}

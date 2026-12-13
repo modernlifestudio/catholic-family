@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-easter-morning-5-7-21",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Tomb Is Empty",
+  "theme": "Year A Sunday Gospel: The Tomb Is Empty",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Tomb Is Empty” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Mary Magdalene finds the stone rolled away",
+        "She runs to tell Peter and John",
+        "The two disciples run to the tomb",
+        "John sees the cloths and believes"
+      ]
+    },
+    {
+      "prompt": "What had happened to the stone at the tomb?",
+      "choices": [
+        "It was rolled away",
+        "It was bigger",
+        "It was painted"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The stone was moved and the tomb was open.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who ran faster to the tomb?",
+      "choices": [
+        "Peter",
+        "Mary",
+        "The other disciple, John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John got there first but let Peter go in.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Tomb Is Empty” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Mary Magdalene",
+          "came to the tomb while it was still dark"
+        ],
+        [
+          "Peter",
+          "went into the tomb first"
+        ],
+        [
+          "The burial cloths",
+          "were lying there, folded"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Tomb Is Empty” in Year A?",
+      "choices": [
+        "John",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 21 (Jn 20:1-9), ages 5-7."
+}

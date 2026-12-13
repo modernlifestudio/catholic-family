@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-flight-into-egypt-15-18-5",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Holy Family Escapes to Egypt",
+  "theme": "Year A Sunday Gospel: The Holy Family Escapes to Egypt",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does the Feast of the Holy Family speak to families today?",
+      "choices": [
+        "It presents a family guided by faith, prayer and care for each other",
+        "It is only about Joseph",
+        "It celebrates perfect homes",
+        "It shows families never struggle"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Holy Family faced danger and exile yet stayed united in God.",
+      "refs": [
+        "Mt 2:13-15, 19-23",
+        "CCC 2218"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel relate to people forced to flee their homes?",
+      "choices": [
+        "It has nothing to say about migrants",
+        "It says to stay away from strangers",
+        "It calls us to welcome and care for migrants and refugees",
+        "It shows Egypt was a holy land"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ who was a refugee is present in the stranger.",
+      "refs": [
+        "Mt 2:13-15, 19-23",
+        "CCC 2241"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Joseph’s repeated obedience in dreams reveal?",
+      "choices": [
+        "Doubt about God",
+        "Fear of Herod only",
+        "A life of listening to God and acting promptly",
+        "A habit of sleeping a lot"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph listens and acts: a model of discernment.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Holy Family Escapes to Egypt”: which reference is it?",
+      "choices": [
+        "Mt 5:38-48",
+        "Mt 17:1-9",
+        "Mt 2:13-15, 19-23",
+        "Mt 21:28-32"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 2:13-15, 19-23; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 2:13-15, 19-23 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "An angel warns Joseph in a dream",
+        "Joseph takes Mary and Jesus to Egypt by night",
+        "Herod dies",
+        "The family settles in Nazareth"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:13-15, 19-23"
+  ],
+  "ccc_refs": [
+    "2218",
+    "2241"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 5 (Mt 2:13-15, 19-23), ages 15-18."
+}

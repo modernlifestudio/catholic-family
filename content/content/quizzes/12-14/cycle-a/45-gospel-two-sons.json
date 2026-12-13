@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-two-sons-12-14-45",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Two Sons",
+  "theme": "Year A Sunday Gospel: The Two Sons",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the first son’s change of mind show?",
+      "choices": [
+        "Words do not matter",
+        "Changing one’s mind is weakness",
+        "Repentance turns a wrong choice into obedience",
+        "Saying no is fine"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Conversion is always possible.",
+      "refs": [
+        "Mt 21:28-32",
+        "CCC 1451"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is the second son a warning?",
+      "choices": [
+        "Religious words without action are empty",
+        "He was busy",
+        "He worked too hard",
+        "He was too polite"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith must become deeds.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Two Sons”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The first son",
+          "said no but then went"
+        ],
+        [
+          "The second son",
+          "said yes but did not go"
+        ],
+        [
+          "Tax collectors",
+          "believed John and changed their lives"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Two Sons”?",
+      "choices": [
+        "Mt 5:17-37",
+        "Mt 21:28-32",
+        "Mt 4:1-11",
+        "Mt 1:18-24"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 21:28-32.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 21:28-32 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 21:28-32"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A father asks his two sons to work in the vineyard",
+        "The first says no but later goes",
+        "The second says yes but does not go",
+        "Jesus asks which did the father’s will"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 21:28-32"
+  ],
+  "ccc_refs": [
+    "1451"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 45 (Mt 21:28-32), ages 12-14."
+}

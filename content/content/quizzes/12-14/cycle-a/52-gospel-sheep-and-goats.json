@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-a-sheep-and-goats-12-14-52",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Christ the King and the Least of These",
+  "theme": "Year A Sunday Gospel: Christ the King and the Least of These",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Which works of mercy appear in this Gospel?",
+      "choices": [
+        "Going on pilgrimage",
+        "Feeding the hungry, giving drink, welcoming strangers, clothing, visiting the sick and prisoners",
+        "Praying the Rosary",
+        "Fasting"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "These are corporal works of mercy.",
+      "refs": [
+        "Mt 25:31-46",
+        "CCC 2447"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "On what are people judged in this parable?",
+      "choices": [
+        "Their love shown to Christ in the least",
+        "Their fame",
+        "Their knowledge",
+        "Their wealth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Charity is the measure.",
+      "refs": [
+        "Mt 25:31-46",
+        "CCC 1033"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Christ the King and the Least of These”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The sheep",
+          "those who served the least"
+        ],
+        [
+          "The goats",
+          "those who ignored the needy"
+        ],
+        [
+          "The least of these",
+          "in whom we meet Christ"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Christ the King and the Least of These”?",
+      "choices": [
+        "Mt 14:22-33",
+        "Mt 13:24-43",
+        "Mt 25:31-46",
+        "Mt 5:17-37"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 25:31-46.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 25:31-46 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The Son of Man comes in glory with His angels",
+        "He separates people like sheep from goats",
+        "He welcomes those who cared for the hungry, thirsty and sick",
+        "He says, Whatever you did for the least, you did for me"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 25:31-46"
+  ],
+  "ccc_refs": [
+    "2447",
+    "1033"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 52 (Mt 25:31-46), ages 12-14."
+}

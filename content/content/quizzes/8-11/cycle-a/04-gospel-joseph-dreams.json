@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-joseph-dreams-8-11-4",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Joseph's Dream: God Is With Us",
+  "theme": "Year A Sunday Gospel: Joseph's Dream: God Is With Us",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Joseph's Dream: God Is With Us”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Joseph",
+          "took Mary into his home"
+        ],
+        [
+          "The angel",
+          "spoke to Joseph in a dream"
+        ],
+        [
+          "Emmanuel",
+          "means God is with us"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did Joseph first plan to do before the dream?",
+      "choices": [
+        "Send Mary away quietly to spare her shame",
+        "Build a new house",
+        "Tell the whole town",
+        "Move to Egypt"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Joseph was a just man who wanted to protect Mary.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which prophet foretold that a virgin would bear a son called Emmanuel?",
+      "choices": [
+        "Elijah",
+        "Isaiah",
+        "Amos",
+        "Jeremiah"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Matthew sees Isaiah’s promise fulfilled in Jesus.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Joseph's Dream: God Is With Us”?",
+      "choices": [
+        "Luke",
+        "Mark",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 1:18-24.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Joseph's Dream: God Is With Us”?",
+      "choices": [
+        "Mt 13:24-43",
+        "Mt 1:18-24",
+        "Mt 4:12-23",
+        "Mt 22:1-14"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 1:18-24. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 1:18-24"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 4 (Mt 1:18-24), ages 8-11."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-a-tenants-in-the-vineyard-12-14-46",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Tenants in the Vineyard",
+  "theme": "Year A Sunday Gospel: The Tenants in the Vineyard",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Who do the servants in the parable represent?",
+      "choices": [
+        "The apostles only",
+        "Roman officials",
+        "The prophets sent to Israel",
+        "Angels"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God sent messengers again and again.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is this parable a warning for believers today?",
+      "choices": [
+        "God has no expectations",
+        "God expects the fruit of faith from those entrusted with His gifts",
+        "It only concerned the ancient Temple",
+        "Fruit means money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Responsibility comes with gifts.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Tenants in the Vineyard”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The vineyard",
+          "God’s people"
+        ],
+        [
+          "The servants",
+          "the prophets God sent"
+        ],
+        [
+          "The son",
+          "Jesus, sent last of all"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Tenants in the Vineyard”?",
+      "choices": [
+        "Mt 21:33-43",
+        "Mt 22:1-14",
+        "Mt 20:1-16a",
+        "Mt 10:37-42"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 21:33-43.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 21:33-43 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 21:33-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A landowner plants a vineyard and leases it",
+        "He sends servants to collect the fruit",
+        "The tenants beat and kill the servants",
+        "They kill the owner’s son too"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 21:33-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 46 (Mt 21:33-43), ages 12-14."
+}

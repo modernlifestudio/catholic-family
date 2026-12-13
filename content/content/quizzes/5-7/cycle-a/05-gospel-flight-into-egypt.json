@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-flight-into-egypt-5-7-5",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Holy Family Escapes to Egypt",
+  "theme": "Year A Sunday Gospel: The Holy Family Escapes to Egypt",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Holy Family Escapes to Egypt” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "An angel warns Joseph in a dream",
+        "Joseph takes Mary and Jesus to Egypt by night",
+        "Herod dies",
+        "The family settles in Nazareth"
+      ]
+    },
+    {
+      "prompt": "Why did the Holy Family need to leave?",
+      "choices": [
+        "They wanted a holiday",
+        "King Herod wanted to harm Jesus",
+        "Their house was too small"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph protected Jesus from danger.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How did God tell Joseph to go?",
+      "choices": [
+        "A bird sang",
+        "A letter came",
+        "An angel spoke in a dream"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God guided Joseph in dreams.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Holy Family Escapes to Egypt” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Herod",
+          "wanted to harm the child"
+        ],
+        [
+          "Egypt",
+          "where the Holy Family stayed safe"
+        ],
+        [
+          "Nazareth",
+          "where Jesus grew up"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Holy Family Escapes to Egypt” in Year A?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Mark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:13-15, 19-23"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 5 (Mt 2:13-15, 19-23), ages 5-7."
+}

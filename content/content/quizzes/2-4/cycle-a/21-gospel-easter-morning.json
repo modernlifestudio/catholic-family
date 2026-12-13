@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-easter-morning-2-4-21",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Tomb Is Empty",
+  "theme": "Year A Sunday Gospel: The Tomb Is Empty",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The empty tomb",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Mary Magdalene finds the stone rolled away",
+        "She runs to tell Peter and John",
+        "The two disciples run to the tomb"
+      ]
+    },
+    {
+      "prompt": "On Easter morning the tomb was…",
+      "choices": [
+        "Empty",
+        "Locked",
+        "Full of toys"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus had risen from the dead.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who came to the tomb first?",
+      "choices": [
+        "Mary Magdalene",
+        "A lion",
+        "The postman"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary came early in the morning.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How did the disciples go to the tomb?",
+      "choices": [
+        "They flew",
+        "They ran",
+        "They crawled"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They ran to see what happened.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Easter is the day Jesus…",
+      "choices": [
+        "Went fishing",
+        "Rose again",
+        "Was born"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Easter is the happiest feast.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 21 (Jn 20:1-9), ages 2-4."
+}

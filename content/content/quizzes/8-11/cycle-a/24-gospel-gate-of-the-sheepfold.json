@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-gate-of-the-sheepfold-8-11-24",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Is the Gate",
+  "theme": "Year A Sunday Gospel: Jesus Is the Gate",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Jesus Is the Gate”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The gate",
+          "Jesus, the way into safety"
+        ],
+        [
+          "The thief",
+          "comes to steal and destroy"
+        ],
+        [
+          "The sheep",
+          "know the shepherd’s voice"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does the thief come to do?",
+      "choices": [
+        "Count the sheep",
+        "Build a fold",
+        "Steal, kill and destroy",
+        "Feed the sheep"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Only Jesus gives life.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Who does the gatekeeper open the gate for?",
+      "choices": [
+        "The thief",
+        "The wolf",
+        "The shepherd",
+        "The stranger"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The true shepherd comes by the gate.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Jesus Is the Gate”?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Mark",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 10:1-10.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Jesus Is the Gate”?",
+      "choices": [
+        "Jn 14:15-21",
+        "Jn 1:29-34",
+        "Jn 10:1-10",
+        "Jn 6:51-58"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 10:1-10. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 10:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 10:1-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 24 (Jn 10:1-10), ages 8-11."
+}

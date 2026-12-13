@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-the-sower-12-14-34",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Parable of the Sower",
+  "theme": "Year A Sunday Gospel: The Parable of the Sower",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What do the thorns represent in Jesus’ explanation?",
+      "choices": [
+        "Worldly anxiety and the lure of riches",
+        "Other people",
+        "Hard work",
+        "Sickness only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Distraction chokes the word.",
+      "refs": [
+        "Mt 13:1-23",
+        "CCC 2547"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why did Jesus teach in parables?",
+      "choices": [
+        "To confuse everybody",
+        "To entertain",
+        "To invite open hearts to understand while hard hearts stay closed",
+        "To avoid danger"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Parables call for a response.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Parable of the Sower”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The path",
+          "birds ate the seed"
+        ],
+        [
+          "Rocky ground",
+          "plants sprang up and withered"
+        ],
+        [
+          "Good soil",
+          "gave thirty, sixty and a hundredfold"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Parable of the Sower”?",
+      "choices": [
+        "Mt 15:21-28",
+        "Mt 20:1-16a",
+        "Mt 21:28-32",
+        "Mt 13:1-23"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 13:1-23.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 13:1-23 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus sits in a boat to teach the crowd",
+        "He tells of a sower scattering seed",
+        "Some seed falls on path, rock and thorns",
+        "Some falls on good soil and gives a great harvest"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 13:1-23"
+  ],
+  "ccc_refs": [
+    "2547"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 34 (Mt 13:1-23), ages 12-14."
+}

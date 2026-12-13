@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-do-not-be-afraid-5-7-31",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Do Not Be Afraid",
+  "theme": "Year A Sunday Gospel: Do Not Be Afraid",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Do Not Be Afraid” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus tells His disciples not to be afraid",
+        "He says nothing hidden will stay secret",
+        "He says God cares for every sparrow",
+        "He says whoever acknowledges Him, He will acknowledge"
+      ]
+    },
+    {
+      "prompt": "Where should Jesus’ friends shout His words from?",
+      "choices": [
+        "The housetops",
+        "A cupboard",
+        "Under the bed"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The good news is for all to hear.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who knows when a sparrow falls?",
+      "choices": [
+        "The postman",
+        "Our Father in heaven",
+        "Nobody"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God sees everything with love.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Do Not Be Afraid” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Sparrows",
+          "not one falls without the Father knowing"
+        ],
+        [
+          "The hairs of your head",
+          "all counted by God"
+        ],
+        [
+          "The housetops",
+          "where Jesus’ words should be proclaimed"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Do Not Be Afraid” in Year A?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 10:26-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 10:26-33"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 31 (Mt 10:26-33), ages 5-7."
+}

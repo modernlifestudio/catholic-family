@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-receive-the-spirit-12-14-28",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Receive the Holy Spirit",
+  "theme": "Year A Sunday Gospel: Receive the Holy Spirit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus’ breathing recall Genesis?",
+      "choices": [
+        "It recalls Babel",
+        "God breathed life into Adam; Jesus breathes new life into the Church",
+        "It recalls the flood",
+        "It is about fresh air"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit brings new creation.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is Pentecost called the birthday of the Church?",
+      "choices": [
+        "It is the oldest feast",
+        "The Pope was elected",
+        "The Spirit is poured out and the Church goes out on mission",
+        "The Church was built that day in stone"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Spirit gives the Church life.",
+      "refs": [
+        "Jn 20:19-23",
+        "CCC 731"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Receive the Holy Spirit”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peace",
+          "Jesus’ first word to the fearful disciples"
+        ],
+        [
+          "Breath",
+          "Jesus gave the Spirit by breathing on them"
+        ],
+        [
+          "Forgiveness",
+          "the power Jesus entrusted to them"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Receive the Holy Spirit”?",
+      "choices": [
+        "Jn 4:5-42",
+        "Jn 14:1-12",
+        "Jn 20:19-23",
+        "Jn 20:19-31"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 20:19-23.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 20:19-23 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The disciples hide behind locked doors",
+        "Jesus stands among them and says, Peace",
+        "He sends them as the Father sent Him",
+        "He breathes on them: Receive the Holy Spirit"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-23"
+  ],
+  "ccc_refs": [
+    "731"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 28 (Jn 20:19-23), ages 12-14."
+}

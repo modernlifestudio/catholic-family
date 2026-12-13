@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-a-the-sower-15-18-34",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Parable of the Sower",
+  "theme": "Year A Sunday Gospel: The Parable of the Sower",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the generous sower suggest about God?",
+      "choices": [
+        "God is unfair",
+        "God is careless",
+        "God saves only the best soil",
+        "God offers His word lavishly to all, even unlikely ground"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Grace is offered freely.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How can a person become “good soil”?",
+      "choices": [
+        "By being born that way",
+        "By studying alone",
+        "By hearing, understanding and persevering with the word",
+        "By luck"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Grace and cooperation produce fruit.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this parable apply to the Church’s mission?",
+      "choices": [
+        "Give up after failure",
+        "Only evangelise likely people",
+        "Measure success by numbers",
+        "Sow generously and trust God for the harvest"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Fruitfulness belongs to God.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Parable of the Sower”: which reference is it?",
+      "choices": [
+        "Mt 15:21-28",
+        "Mt 21:28-32",
+        "Mt 20:1-16a",
+        "Mt 13:1-23"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 13:1-23; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 13:1-23 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 13:1-23"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus sits in a boat to teach the crowd",
+        "He tells of a sower scattering seed",
+        "Some seed falls on path, rock and thorns",
+        "Some falls on good soil and gives a great harvest"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 13:1-23"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 34 (Mt 13:1-23), ages 15-18."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-wedding-banquet-8-11-47",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Wedding Feast",
+  "theme": "Year A Sunday Gospel: The Wedding Feast",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “The Wedding Feast”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The king",
+          "prepared a feast for his son"
+        ],
+        [
+          "The invited guests",
+          "made excuses and stayed away"
+        ],
+        [
+          "The wedding garment",
+          "a sign of being ready"
+        ]
+      ]
+    },
+    {
+      "prompt": "Where did the servants go to find guests?",
+      "choices": [
+        "To the palace",
+        "To the main roads, inviting good and bad alike",
+        "To another country",
+        "To the Temple"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The invitation goes out to all.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say at the end of the parable?",
+      "choices": [
+        "Many are invited, but few are chosen",
+        "Everyone is chosen",
+        "Only kings may come",
+        "Nobody is invited"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Invitation calls for response.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “The Wedding Feast”?",
+      "choices": [
+        "John",
+        "Luke",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 22:1-14.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “The Wedding Feast”?",
+      "choices": [
+        "Mt 22:1-14",
+        "Mt 24:37-44",
+        "Mt 5:1-12a",
+        "Mt 5:17-37"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 22:1-14. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 22:1-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 47 (Mt 22:1-14), ages 8-11."
+}

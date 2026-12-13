@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-voice-in-the-desert-2-4-2",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: John Cries Out in the Desert",
+  "theme": "Year A Sunday Gospel: John Cries Out in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: John in the desert",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "John the Baptist preaches in the desert",
+        "He tells people to turn back to God",
+        "People are baptised in the River Jordan"
+      ]
+    },
+    {
+      "prompt": "Where did John the Baptist live?",
+      "choices": [
+        "In the desert",
+        "On a boat",
+        "In a palace"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John lived in the desert and prayed there.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did John wear?",
+      "choices": [
+        "A football kit",
+        "A coat of camel hair",
+        "A crown"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John wore simple clothes made of camel hair.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Where did John baptise people?",
+      "choices": [
+        "In the sea",
+        "In a bath",
+        "In the River Jordan"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "People came to the River Jordan to be baptised.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "John said someone greater was coming. Who?",
+      "choices": [
+        "A king of Egypt",
+        "A giant",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John got people ready to meet Jesus.",
+      "refs": [
+        "Mt 3:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 3:1-12"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 2 (Mt 3:1-12), ages 2-4."
+}

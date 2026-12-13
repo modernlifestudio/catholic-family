@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-wedding-banquet-5-7-47",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Wedding Feast",
+  "theme": "Year A Sunday Gospel: The Wedding Feast",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Wedding Feast” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A king prepares a wedding feast for his son",
+        "The invited guests refuse to come",
+        "The king invites everyone from the streets",
+        "A guest without a wedding garment is put out"
+      ]
+    },
+    {
+      "prompt": "What did the first guests do?",
+      "choices": [
+        "Made excuses and would not come",
+        "Came early",
+        "Brought presents"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Some people say no to God.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What was one guest not wearing?",
+      "choices": [
+        "A watch",
+        "A wedding garment",
+        "Shoes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We get ready to meet God.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Wedding Feast” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The king",
+          "prepared a feast for his son"
+        ],
+        [
+          "The invited guests",
+          "made excuses and stayed away"
+        ],
+        [
+          "The wedding garment",
+          "a sign of being ready"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Wedding Feast” in Year A?",
+      "choices": [
+        "Mark",
+        "John",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 22:1-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 22:1-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 47 (Mt 22:1-14), ages 5-7."
+}

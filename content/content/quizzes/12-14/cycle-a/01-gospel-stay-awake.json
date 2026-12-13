@@ -1,0 +1,122 @@
+{
+  "id": "quiz-gospel-a-stay-awake-12-14-1",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Stay Awake and Be Ready",
+  "theme": "Year A Sunday Gospel: Stay Awake and Be Ready",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Jesus compare His coming to a thief in the night?",
+      "choices": [
+        "Because night is a bad time",
+        "Because He wants to take things away",
+        "Because He wants us to lock our doors",
+        "Because it will be unexpected, so we must stay prepared"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The image is about surprise, not fear: daily faithfulness keeps us ready.",
+      "refs": [
+        "Mt 24:37-44",
+        "CCC 524"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What two comings of Christ does Advent help us prepare for?",
+      "choices": [
+        "His baptism and His temptation",
+        "His Ascension and Pentecost",
+        "His miracles and parables",
+        "His birth at Bethlehem and His return in glory"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Advent recalls Christ’s first coming and turns us towards His second coming.",
+      "refs": [
+        "Mt 24:37-44",
+        "CCC 524"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Stay Awake and Be Ready”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Noah",
+          "built the ark before the flood"
+        ],
+        [
+          "The house owner",
+          "would stay awake if he knew a thief was coming"
+        ],
+        [
+          "The Son of Man",
+          "will come at an hour we do not expect"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Stay Awake and Be Ready”?",
+      "choices": [
+        "Mt 20:1-16a",
+        "Mt 11:25-30",
+        "Mt 24:37-44",
+        "Mt 28:16-20"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 24:37-44.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 24:37-44 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus talks with His friends",
+        "He says no one knows the day He will come",
+        "He tells them to stay awake and ready",
+        "He says the Son of Man will come at an unexpected hour"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 24:37-44"
+  ],
+  "ccc_refs": [
+    "524"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 1 (Mt 24:37-44), ages 12-14."
+}

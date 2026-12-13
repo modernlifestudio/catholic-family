@@ -149,6 +149,8 @@ export type QuizQuestion = {
   pairs?: [string, string][];
   /** Ordering questions: items in the correct order (schema v2). */
   order?: string[];
+  /** Build 17: dedicated Sunday Gospel quiz question (Cycle A / Cycle C). */
+  gospel?: boolean;
 };
 
 export type Quiz = {

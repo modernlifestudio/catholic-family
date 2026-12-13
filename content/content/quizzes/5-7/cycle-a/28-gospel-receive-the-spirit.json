@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-receive-the-spirit-5-7-28",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Receive the Holy Spirit",
+  "theme": "Year A Sunday Gospel: Receive the Holy Spirit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Receive the Holy Spirit” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The disciples hide behind locked doors",
+        "Jesus stands among them and says, Peace",
+        "He sends them as the Father sent Him",
+        "He breathes on them: Receive the Holy Spirit"
+      ]
+    },
+    {
+      "prompt": "Jesus sends us just as the Father sent…",
+      "choices": [
+        "Moses",
+        "Him",
+        "The angels"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We carry on Jesus’ mission.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus give His friends power to forgive?",
+      "choices": [
+        "Homework",
+        "Sins",
+        "Money"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus forgives through the Church.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Receive the Holy Spirit” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peace",
+          "Jesus’ first word to the fearful disciples"
+        ],
+        [
+          "Breath",
+          "Jesus gave the Spirit by breathing on them"
+        ],
+        [
+          "Forgiveness",
+          "the power Jesus entrusted to them"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Receive the Holy Spirit” in Year A?",
+      "choices": [
+        "John",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 20:19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-23"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 28 (Jn 20:19-23), ages 5-7."
+}

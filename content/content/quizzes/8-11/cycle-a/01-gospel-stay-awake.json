@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-stay-awake-8-11-1",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Stay Awake and Be Ready",
+  "theme": "Year A Sunday Gospel: Stay Awake and Be Ready",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Stay Awake and Be Ready”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Noah",
+          "built the ark before the flood"
+        ],
+        [
+          "The house owner",
+          "would stay awake if he knew a thief was coming"
+        ],
+        [
+          "The Son of Man",
+          "will come at an hour we do not expect"
+        ]
+      ]
+    },
+    {
+      "prompt": "In Jesus’ warning, what were people doing in the days of Noah before the flood?",
+      "choices": [
+        "Praying in the Temple all day",
+        "Fasting in the desert",
+        "Eating, drinking and marrying, not noticing",
+        "Building ships together"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They carried on with ordinary life and did not notice what was coming.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say happens to two men in the field?",
+      "choices": [
+        "One is taken and one is left",
+        "Both fall asleep",
+        "They start to argue",
+        "They both build a house"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus uses this picture to show that being ready matters for each person.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Stay Awake and Be Ready”?",
+      "choices": [
+        "Luke",
+        "John",
+        "Matthew",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 24:37-44.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Stay Awake and Be Ready”?",
+      "choices": [
+        "Mt 28:16-20",
+        "Mt 11:25-30",
+        "Mt 24:37-44",
+        "Mt 20:1-16a"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 24:37-44. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 24:37-44"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 24:37-44"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 1 (Mt 24:37-44), ages 8-11."
+}

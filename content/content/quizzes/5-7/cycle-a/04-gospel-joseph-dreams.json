@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-joseph-dreams-5-7-4",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Joseph's Dream: God Is With Us",
+  "theme": "Year A Sunday Gospel: Joseph's Dream: God Is With Us",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Joseph's Dream: God Is With Us” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Mary is going to have a baby by the Holy Spirit",
+        "Joseph plans to send Mary away quietly",
+        "An angel speaks to Joseph in a dream",
+        "Joseph takes Mary into his home"
+      ]
+    },
+    {
+      "prompt": "In Joseph’s dream, what does the name Emmanuel mean?",
+      "choices": [
+        "Little lamb",
+        "God is with us",
+        "Good king"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is God with us.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Why will the baby be called Jesus?",
+      "choices": [
+        "Because Joseph liked it",
+        "Because it is a short name",
+        "Because He will save His people from their sins"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The name Jesus means God saves.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Joseph's Dream: God Is With Us” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Joseph",
+          "took Mary into his home"
+        ],
+        [
+          "The angel",
+          "spoke to Joseph in a dream"
+        ],
+        [
+          "Emmanuel",
+          "means God is with us"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Joseph's Dream: God Is With Us” in Year A?",
+      "choices": [
+        "Matthew",
+        "Acts of the Apostles",
+        "Mark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 1:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 1:18-24"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 4 (Mt 1:18-24), ages 5-7."
+}

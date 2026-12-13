@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-ten-bridesmaids-2-4-51",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Ten Bridesmaids",
+  "theme": "Year A Sunday Gospel: The Ten Bridesmaids",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The ten bridesmaids",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Ten bridesmaids wait for the bridegroom",
+        "Five bring extra oil and five do not",
+        "The bridegroom comes at midnight"
+      ]
+    },
+    {
+      "prompt": "The bridesmaids carried…",
+      "choices": [
+        "Umbrellas",
+        "Balloons",
+        "Lamps"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They waited with lamps.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The wise ones brought extra…",
+      "choices": [
+        "Sweets",
+        "Oil",
+        "Socks"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They were ready.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When did the bridegroom come?",
+      "choices": [
+        "At midnight",
+        "Never",
+        "At breakfast"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He came late at night.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Like the wise bridesmaids, Jesus wants us to be…",
+      "choices": [
+        "Asleep",
+        "Ready",
+        "Late"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We stay ready for Jesus.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 25:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 51 (Mt 25:1-13), ages 2-4."
+}

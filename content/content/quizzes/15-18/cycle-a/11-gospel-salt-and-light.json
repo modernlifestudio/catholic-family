@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-salt-and-light-15-18-11",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: You Are Salt and Light",
+  "theme": "Year A Sunday Gospel: You Are Salt and Light",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel describe the mission of the laity?",
+      "choices": [
+        "Leaving all work to the clergy",
+        "Living the Gospel in the world so others see Christ",
+        "Withdrawing from society",
+        "Staying silent about faith"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Lay people carry Christ into daily life.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What is the difference between shining for God and showing off?",
+      "choices": [
+        "Showing off is fine if the deed is good",
+        "There is no difference",
+        "Shining directs attention to the Father; showing off seeks praise for self",
+        "Shining means boasting quietly"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Intention matters: the goal is God’s glory.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is light a key image for Christian Baptism?",
+      "choices": [
+        "Baptisms happen at night",
+        "Light keeps babies warm",
+        "Candles look nice",
+        "The baptised are enlightened and called to live as children of light"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "At Baptism we receive the light of Christ.",
+      "refs": [
+        "Mt 5:13-16",
+        "CCC 1213"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “You Are Salt and Light”: which reference is it?",
+      "choices": [
+        "Mt 22:15-21",
+        "Mt 21:33-43",
+        "Mt 13:24-43",
+        "Mt 5:13-16"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 5:13-16; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 5:13-16 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says, You are the salt of the earth",
+        "He says, You are the light of the world",
+        "He says a lamp is not put under a basket",
+        "He says let your good deeds shine so people praise God"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:13-16"
+  ],
+  "ccc_refs": [
+    "1213"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 11 (Mt 5:13-16), ages 15-18."
+}

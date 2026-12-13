@@ -1,0 +1,116 @@
+{
+  "id": "quiz-gospel-a-sheep-and-goats-15-18-52",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Christ the King and the Least of These",
+  "theme": "Year A Sunday Gospel: Christ the King and the Least of These",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What kind of kingship does Christ exercise?",
+      "choices": [
+        "A kingship of service and love, identified with the poor",
+        "Kingship by inheritance",
+        "Political power",
+        "Military rule"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ reigns through love.",
+      "refs": [
+        "Mt 25:31-46",
+        "CCC 2448"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel challenge private faith?",
+      "choices": [
+        "Faith is only private prayer",
+        "Faith ignores society",
+        "Faith in Christ must be lived in concrete care for others",
+        "Works are irrelevant"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Love of neighbour is decisive.",
+      "refs": [
+        "Mt 25:31-46",
+        "CCC 1033"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Christ’s identification with “the least” teach about dignity?",
+      "choices": [
+        "Dignity depends on usefulness",
+        "Every person, especially the poor, bears Christ’s presence",
+        "Only the poor are holy",
+        "The rich are excluded"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "All human life has dignity.",
+      "refs": [
+        "Mt 25:31-46",
+        "CCC 1700"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Christ the King and the Least of These”: which reference is it?",
+      "choices": [
+        "Mt 14:22-33",
+        "Mt 5:17-37",
+        "Mt 13:24-43",
+        "Mt 25:31-46"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 25:31-46; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 25:31-46 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 25:31-46"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "The Son of Man comes in glory with His angels",
+        "He separates people like sheep from goats",
+        "He welcomes those who cared for the hungry, thirsty and sick",
+        "He says, Whatever you did for the least, you did for me"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 25:31-46"
+  ],
+  "ccc_refs": [
+    "2448",
+    "1033",
+    "1700"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 52 (Mt 25:31-46), ages 15-18."
+}

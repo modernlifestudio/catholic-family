@@ -138,8 +138,12 @@ const feastYoung = calendar.feastActivities.find((item) => item.ageGroup === '2-
 const feastTeen = calendar.feastActivities.find((item) => item.ageGroup === '15-18' && item.feastId === 'therese');
 if (!feastYoung || !feastTeen || feastYoung.body === feastTeen.body) throw new Error('feast ages must differ');
 for (const age of ages) {
-  const quizzes = read('quizzes.json').filter((quiz) => quiz.ageGroup === age);
+  const quizzes = read('quizzes.json').filter((quiz) => quiz.ageGroup === age && !quiz.yearCycle);
   assert.equal(quizzes.length, 104, `quizzes ${age}`);
+  for (const cycle of ['A', 'C']) {
+    const own = read('quizzes.json').filter((quiz) => quiz.ageGroup === age && quiz.yearCycle === cycle);
+    assert.ok(own.every((quiz) => quiz.order >= 1 && quiz.order <= 52 && quiz.questions.length >= 5), `gospel quizzes ${cycle} ${age}`);
+  }
 }
 const teenQuiz = read('quizzes.json').find((quiz) => quiz.ageGroup === '15-18' && /faith/i.test(quiz.theme));
 const blob = JSON.stringify(teenQuiz?.questions || []);

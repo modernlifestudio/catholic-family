@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-thomas-believes-15-18-22",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Thomas Meets the Risen Jesus",
+  "theme": "Year A Sunday Gospel: Thomas Meets the Risen Jesus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why is Thomas’ confession the high point of John’s Gospel?",
+      "choices": [
+        "He calls Jesus both Lord and God",
+        "He was the last apostle",
+        "He touches the wounds",
+        "He doubts the longest"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It is the clearest confession of Christ’s divinity.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What can Thomas teach about honest doubt?",
+      "choices": [
+        "Questions brought to Christ can lead to deeper faith",
+        "Faith needs no questions",
+        "Doubt is always a sin",
+        "Doubt should be hidden"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Honest seeking finds the Lord.",
+      "refs": [
+        "Jn 20:19-31",
+        "CCC 162"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does the Risen Jesus keep His wounds?",
+      "choices": [
+        "To scare Thomas",
+        "He was not fully healed",
+        "His glorified body still bears the marks of His love",
+        "To prove He was a ghost"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The wounds are signs of victory.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Thomas Meets the Risen Jesus”: which reference is it?",
+      "choices": [
+        "Jn 3:16-18",
+        "Jn 11:1-45",
+        "Jn 20:19-31",
+        "Jn 14:1-12"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 20:19-31; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 20:19-31 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "The disciples are behind locked doors",
+        "Jesus comes and says, Peace be with you",
+        "Thomas says he will not believe without seeing",
+        "A week later Thomas says, My Lord and my God"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-31"
+  ],
+  "ccc_refs": [
+    "162"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 22 (Jn 20:19-31), ages 15-18."
+}

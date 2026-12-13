@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-on-the-mountain-5-7-16",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Shines on the Mountain",
+  "theme": "Year A Sunday Gospel: Jesus Shines on the Mountain",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Shines on the Mountain” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 17:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus takes Peter, James and John up a high mountain",
+        "His face shines like the sun",
+        "Moses and Elijah appear and a voice speaks from a cloud",
+        "Jesus tells them, Get up and do not be afraid"
+      ]
+    },
+    {
+      "prompt": "Which two holy men from long ago appeared with Jesus?",
+      "choices": [
+        "Noah and Adam",
+        "Moses and Elijah",
+        "David and Goliath"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They showed the Law and prophets point to Jesus.",
+      "refs": [
+        "Mt 17:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Peter want to build?",
+      "choices": [
+        "A boat",
+        "A castle",
+        "Three tents"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Peter wanted to stay on the mountain.",
+      "refs": [
+        "Mt 17:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Shines on the Mountain” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 17:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Moses",
+          "stood for the Law"
+        ],
+        [
+          "Elijah",
+          "stood for the prophets"
+        ],
+        [
+          "The bright cloud",
+          "where the Father’s voice spoke"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Shines on the Mountain” in Year A?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 17:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 17:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 16 (Mt 17:1-9), ages 5-7."
+}

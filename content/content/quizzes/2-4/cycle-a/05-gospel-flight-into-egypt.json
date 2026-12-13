@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-flight-into-egypt-2-4-5",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Holy Family Escapes to Egypt",
+  "theme": "Year A Sunday Gospel: The Holy Family Escapes to Egypt",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The Holy Family runs to Egypt",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "An angel warns Joseph in a dream",
+        "Joseph takes Mary and Jesus to Egypt by night",
+        "Herod dies"
+      ]
+    },
+    {
+      "prompt": "Where did the Holy Family go to be safe?",
+      "choices": [
+        "The seaside",
+        "The moon",
+        "Egypt"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joseph took Mary and Jesus to Egypt.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who kept Mary and Jesus safe?",
+      "choices": [
+        "A soldier",
+        "Joseph",
+        "A lion"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joseph looked after his family with love.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When did they set off?",
+      "choices": [
+        "At school time",
+        "At night",
+        "At teatime"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They left quickly in the night.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Where did Jesus grow up?",
+      "choices": [
+        "London",
+        "Rome",
+        "Nazareth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus grew up in the little town of Nazareth.",
+      "refs": [
+        "Mt 2:13-15, 19-23"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:13-15, 19-23"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 5 (Mt 2:13-15, 19-23), ages 2-4."
+}

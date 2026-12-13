@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-passion-of-matthew-5-7-20",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Passion of the Lord",
+  "theme": "Year A Sunday Gospel: The Passion of the Lord",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Passion of the Lord” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus shares the Last Supper with His friends",
+        "He prays in the garden of Gethsemane",
+        "He is arrested and condemned",
+        "He dies on the Cross"
+      ]
+    },
+    {
+      "prompt": "Which friend betrayed Jesus?",
+      "choices": [
+        "Judas",
+        "Andrew",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Judas handed Jesus over to His enemies.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What do we call the Sunday when we hear this Gospel?",
+      "choices": [
+        "Pentecost",
+        "Palm Sunday",
+        "Easter Sunday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Palm Sunday begins Holy Week.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Passion of the Lord” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Judas",
+          "betrayed Jesus for thirty pieces of silver"
+        ],
+        [
+          "Pilate",
+          "washed his hands before the crowd"
+        ],
+        [
+          "The centurion",
+          "said, Truly this was the Son of God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Passion of the Lord” in Year A?",
+      "choices": [
+        "John",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 26:14 – 27:66"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 20 (Mt 26:14 – 27:66), ages 5-7."
+}

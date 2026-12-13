@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-a-ten-bridesmaids-12-14-51",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Ten Bridesmaids",
+  "theme": "Year A Sunday Gospel: The Ten Bridesmaids",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What might the oil represent?",
+      "choices": [
+        "Faith and good works built up over time",
+        "Perfume",
+        "Money",
+        "Food"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Readiness is a life of faith.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why can the wise not give their oil away?",
+      "choices": [
+        "They were selfish",
+        "A personal relationship with God cannot be handed over at the last minute",
+        "They lacked lamps",
+        "Oil was rare"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Each must prepare.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Ten Bridesmaids”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The wise bridesmaids",
+          "brought extra oil"
+        ],
+        [
+          "The foolish bridesmaids",
+          "ran out of oil"
+        ],
+        [
+          "Midnight",
+          "when the bridegroom arrived"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Ten Bridesmaids”?",
+      "choices": [
+        "Mt 17:1-9",
+        "Mt 25:1-13",
+        "Mt 14:13-21",
+        "Mt 2:13-15, 19-23"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 25:1-13.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 25:1-13 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 25:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Ten bridesmaids wait for the bridegroom",
+        "Five bring extra oil and five do not",
+        "The bridegroom comes at midnight",
+        "The ready ones go in to the feast and the door is shut"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 25:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 51 (Mt 25:1-13), ages 12-14."
+}

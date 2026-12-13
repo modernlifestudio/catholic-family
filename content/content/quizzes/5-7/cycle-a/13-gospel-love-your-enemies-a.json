@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-love-your-enemies-a-5-7-13",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Love Your Enemies",
+  "theme": "Year A Sunday Gospel: Love Your Enemies",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Love Your Enemies” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says do not take revenge",
+        "He says turn the other cheek and go the extra mile",
+        "He says love your enemies and pray for them",
+        "He says be perfect as your Father is perfect"
+      ]
+    },
+    {
+      "prompt": "What does going the extra mile mean?",
+      "choices": [
+        "Running a race",
+        "Getting lost",
+        "Doing more than you are asked, kindly"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus asks for generous hearts.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who does Jesus say we should be perfect like?",
+      "choices": [
+        "A superhero",
+        "Our Father in heaven",
+        "Our neighbour"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We grow towards God’s perfect love.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Love Your Enemies” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The other cheek",
+          "instead of hitting back"
+        ],
+        [
+          "The extra mile",
+          "going further than you are asked"
+        ],
+        [
+          "The sun and the rain",
+          "God gives to good and bad alike"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Love Your Enemies” in Year A?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 5:38-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:38-48"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 13 (Mt 5:38-48), ages 5-7."
+}

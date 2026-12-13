@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-the-canaanite-woman-15-18-39",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Faith of the Canaanite Woman",
+  "theme": "Year A Sunday Gospel: The Faith of the Canaanite Woman",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel model intercessory prayer?",
+      "choices": [
+        "Prayer only for oneself",
+        "Demanding rights from God",
+        "Giving up after silence",
+        "Persistent, humble pleading for another person"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Intercession pleads for others.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why might Jesus’ initial silence be part of the lesson?",
+      "choices": [
+        "He did not care",
+        "It draws out and reveals the depth of her faith",
+        "He disliked foreigners",
+        "He did not hear her"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Delays can deepen faith.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does this story challenge in our communities?",
+      "choices": [
+        "Welcoming foreigners",
+        "Excluding outsiders from Christ’s mercy",
+        "Praying for children",
+        "Asking for help"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church is for all peoples.",
+      "refs": [
+        "Mt 15:21-28",
+        "CCC 831"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Faith of the Canaanite Woman”: which reference is it?",
+      "choices": [
+        "Mt 11:25-30",
+        "Mt 2:1-12",
+        "Mt 1:18-24",
+        "Mt 15:21-28"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 15:21-28; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 15:21-28 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A Canaanite woman cries out for her daughter",
+        "The disciples want to send her away",
+        "Jesus speaks about food for the children",
+        "She answers with great faith and her daughter is healed"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 15:21-28"
+  ],
+  "ccc_refs": [
+    "831"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 39 (Mt 15:21-28), ages 15-18."
+}

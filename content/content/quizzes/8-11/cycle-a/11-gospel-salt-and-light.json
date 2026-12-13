@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-salt-and-light-8-11-11",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: You Are Salt and Light",
+  "theme": "Year A Sunday Gospel: You Are Salt and Light",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “You Are Salt and Light”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Salt",
+          "gives flavour and keeps food good"
+        ],
+        [
+          "A lamp",
+          "is put on a stand to light the house"
+        ],
+        [
+          "A city on a hill",
+          "cannot be hidden"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does Jesus say about salt that loses its taste?",
+      "choices": [
+        "It becomes light",
+        "It turns into sugar",
+        "It is no longer good for anything",
+        "It becomes gold"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Disciples must keep their faith alive.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why would nobody light a lamp and put it under a basket?",
+      "choices": [
+        "Lamps are rare",
+        "The point of a lamp is to give light to all in the house",
+        "It would be too bright",
+        "Baskets catch fire"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Faith is meant to be shared.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “You Are Salt and Light”?",
+      "choices": [
+        "Matthew",
+        "Acts of the Apostles",
+        "John",
+        "Mark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 5:13-16.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “You Are Salt and Light”?",
+      "choices": [
+        "Mt 22:15-21",
+        "Mt 13:24-43",
+        "Mt 5:13-16",
+        "Mt 21:33-43"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 5:13-16. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 5:13-16"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:13-16"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 11 (Mt 5:13-16), ages 8-11."
+}

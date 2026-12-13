@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-five-loaves-5-7-37",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Feeds the Crowd",
+  "theme": "Year A Sunday Gospel: Jesus Feeds the Crowd",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Feeds the Crowd” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus goes to a lonely place and the crowd follows",
+        "He heals their sick",
+        "The disciples find five loaves and two fish",
+        "Jesus blesses the food and everyone eats"
+      ]
+    },
+    {
+      "prompt": "How many baskets were left over?",
+      "choices": [
+        "None",
+        "Twelve",
+        "One"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God gives more than enough.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus tell the disciples?",
+      "choices": [
+        "You give them something to eat",
+        "Send them away",
+        "Go home"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus invites us to share.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Feeds the Crowd” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Five loaves",
+          "what the disciples had"
+        ],
+        [
+          "Two fish",
+          "shared with the crowd"
+        ],
+        [
+          "Twelve baskets",
+          "of leftovers collected"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Feeds the Crowd” in Year A?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 14:13-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 37 (Mt 14:13-21), ages 5-7."
+}

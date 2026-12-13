@@ -1,0 +1,116 @@
+{
+  "id": "quiz-gospel-a-lamb-of-god-15-18-8",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Look, There Is the Lamb of God",
+  "theme": "Year A Sunday Gospel: Look, There Is the Lamb of God",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What role does John play in the Fourth Gospel?",
+      "choices": [
+        "A witness who testifies to the light and points away from himself",
+        "The main hero of the story",
+        "A political leader",
+        "A rival teacher"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christian witness points to Christ, not to self.",
+      "refs": [
+        "Jn 1:29-34",
+        "CCC 1814"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does “takes away the sin of the world” speak of universal salvation?",
+      "choices": [
+        "Sin is ignored, not removed",
+        "Only Israel’s sins are forgiven",
+        "Each person must take away their own sin",
+        "Christ’s sacrifice is offered for all people"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lamb’s sacrifice is for the whole world.",
+      "refs": [
+        "Jn 1:29-34",
+        "CCC 612"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel shape our prayer before Communion?",
+      "choices": [
+        "We acknowledge Jesus as the Lamb who takes away sin and receive Him humbly",
+        "It tells us to stay away from Communion",
+        "It replaces the Our Father",
+        "It is only for priests"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church echoes John’s words before Holy Communion.",
+      "refs": [
+        "Jn 1:29-34",
+        "CCC 1374"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Look, There Is the Lamb of God”: which reference is it?",
+      "choices": [
+        "Jn 9:1-41",
+        "Jn 10:1-10",
+        "Jn 1:29-34",
+        "Jn 3:16-18"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 1:29-34; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 1:29-34 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "John sees Jesus coming towards him",
+        "He says, Look, the Lamb of God",
+        "John tells how the Spirit came down on Jesus",
+        "John says Jesus is the Son of God"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 1:29-34"
+  ],
+  "ccc_refs": [
+    "1814",
+    "612",
+    "1374"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 8 (Jn 1:29-34), ages 15-18."
+}

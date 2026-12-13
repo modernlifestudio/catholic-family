@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-birds-of-the-air-5-7-14",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Look at the Birds and the Flowers",
+  "theme": "Year A Sunday Gospel: Look at the Birds and the Flowers",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Look at the Birds and the Flowers” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says no one can serve two masters",
+        "He says do not worry about food or clothes",
+        "He points to the birds and the lilies",
+        "He says seek first God’s Kingdom"
+      ]
+    },
+    {
+      "prompt": "What should we seek first, Jesus says?",
+      "choices": [
+        "God’s Kingdom",
+        "New toys",
+        "A big house"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "When we put God first, He cares for us.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Can we serve God and money at the same time?",
+      "choices": [
+        "Only on Sundays",
+        "No",
+        "Yes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God must come first in our hearts.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Look at the Birds and the Flowers” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Birds of the air",
+          "God feeds them"
+        ],
+        [
+          "Lilies of the field",
+          "God clothes them beautifully"
+        ],
+        [
+          "Two masters",
+          "God and money cannot both be served"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Look at the Birds and the Flowers” in Year A?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 6:24-34"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 14 (Mt 6:24-34), ages 5-7."
+}

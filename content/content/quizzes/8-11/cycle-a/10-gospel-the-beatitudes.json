@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-the-beatitudes-8-11-10",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Teaches the Beatitudes",
+  "theme": "Year A Sunday Gospel: Jesus Teaches the Beatitudes",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Jesus Teaches the Beatitudes”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The poor in spirit",
+          "theirs is the kingdom of heaven"
+        ],
+        [
+          "The meek",
+          "will inherit the earth"
+        ],
+        [
+          "The peacemakers",
+          "will be called children of God"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does Jesus promise those who mourn?",
+      "choices": [
+        "They will never cry again",
+        "They will be comforted",
+        "They will be famous",
+        "They will be rich"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God comforts those who are sad.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say to those persecuted for His sake?",
+      "choices": [
+        "Give up your faith",
+        "Hide and keep quiet",
+        "Fight back",
+        "Rejoice, for your reward is great in heaven"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Suffering for Jesus is not wasted.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Jesus Teaches the Beatitudes”?",
+      "choices": [
+        "Mark",
+        "Acts of the Apostles",
+        "Luke",
+        "Matthew"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 5:1-12a.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Jesus Teaches the Beatitudes”?",
+      "choices": [
+        "Mt 14:13-21",
+        "Mt 5:1-12a",
+        "Mt 17:1-9",
+        "Mt 16:13-20"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 5:1-12a. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 5:1-12a"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 5:1-12a"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 10 (Mt 5:1-12a), ages 8-11."
+}

@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-a-seventy-seven-times-12-14-43",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Forgive Seventy-Seven Times",
+  "theme": "Year A Sunday Gospel: Forgive Seventy-Seven Times",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the huge difference in the two debts show?",
+      "choices": [
+        "Money matters a lot",
+        "Both debts were equal",
+        "God’s forgiveness of us is far greater than anything we forgive",
+        "Kings are unfair"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We are first forgiven much.",
+      "refs": [
+        "Mt 18:21-35",
+        "CCC 2843"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Does forgiving mean pretending something was not wrong?",
+      "choices": [
+        "Yes, it means saying it did not happen",
+        "It means trusting them immediately",
+        "No, it means letting go of revenge and wishing the person good",
+        "It means never mentioning it"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Forgiveness is a choice of the will.",
+      "refs": [
+        "Mt 18:21-35",
+        "CCC 2840"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Forgive Seventy-Seven Times”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The king",
+          "forgave a huge debt"
+        ],
+        [
+          "The first servant",
+          "would not forgive a small debt"
+        ],
+        [
+          "Seventy-seven times",
+          "how often Jesus asks us to forgive"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Forgive Seventy-Seven Times”?",
+      "choices": [
+        "Mt 15:21-28",
+        "Mt 11:2-11",
+        "Mt 4:12-23",
+        "Mt 18:21-35"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 18:21-35.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 18:21-35 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Peter asks how often he must forgive",
+        "Jesus says seventy-seven times",
+        "He tells of a servant forgiven a huge debt",
+        "That servant will not forgive a small debt and is punished"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 18:21-35"
+  ],
+  "ccc_refs": [
+    "2843",
+    "2840"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 43 (Mt 18:21-35), ages 12-14."
+}

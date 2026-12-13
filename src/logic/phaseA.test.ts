@@ -19,9 +19,11 @@ const BANDS = ['2-4', '5-7', '8-11', '12-14', '15-18'];
 const AUTHORED_THROUGH: Record<string, number> = { '2-4': 104, '5-7': 104, '8-11': 104, '12-14': 104, '15-18': 104 };
 
 test('Phase A: every quiz in the authored range has 5+ of its own questions (no pooling needed)', () => {
-  assert.equal(quizzes.length, 520);
+  const shared = quizzes.filter((q) => !(q as { yearCycle?: string }).yearCycle);
+  assert.equal(shared.length, 520);
+  assert.ok(quizzes.length >= 520, String(quizzes.length));
   for (const band of BANDS) {
-    const list = quizzes.filter((q) => q.ageGroup === band && q.order <= AUTHORED_THROUGH[band]);
+    const list = shared.filter((q) => q.ageGroup === band && q.order <= AUTHORED_THROUGH[band]);
     assert.equal(list.length, AUTHORED_THROUGH[band], band);
     for (const quiz of list) assert.ok(quiz.questions.length >= 5, quiz.id + ' has ' + quiz.questions.length);
   }

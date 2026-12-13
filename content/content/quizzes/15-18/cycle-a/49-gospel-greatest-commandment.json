@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-greatest-commandment-15-18-49",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Greatest Commandment",
+  "theme": "Year A Sunday Gospel: The Greatest Commandment",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why can love of God and neighbour not be separated?",
+      "choices": [
+        "Loving God is enough",
+        "We cannot truly love God while ignoring those made in His image",
+        "Loving neighbours is enough",
+        "They are separate duties"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They form one law of love.",
+      "refs": [
+        "Mt 22:34-40",
+        "CCC 1822"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “as yourself” assume?",
+      "choices": [
+        "Equality of opinions",
+        "A right love of oneself as created and loved by God",
+        "Selfishness",
+        "Self-hatred"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Proper self-respect grounds love of others.",
+      "refs": [
+        "Mt 22:34-40"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does the virtue of charity relate to this Gospel?",
+      "choices": [
+        "Charity means giving money only",
+        "Charity loves God above all and neighbour for God’s sake",
+        "Charity is a feeling",
+        "Charity is optional"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Charity is the greatest virtue.",
+      "refs": [
+        "Mt 22:34-40",
+        "CCC 1827"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Greatest Commandment”: which reference is it?",
+      "choices": [
+        "Mt 20:1-16a",
+        "Mt 22:34-40",
+        "Mt 28:16-20",
+        "Mt 4:12-23"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 22:34-40; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 22:34-40"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 22:34-40 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 22:34-40"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A lawyer asks Jesus which commandment is greatest",
+        "Jesus says love God with all your heart, soul and mind",
+        "He says the second is love your neighbour as yourself",
+        "He says all the Law hangs on these two"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 22:34-40"
+  ],
+  "ccc_refs": [
+    "1822",
+    "1827"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 49 (Mt 22:34-40), ages 15-18."
+}

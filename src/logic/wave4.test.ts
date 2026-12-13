@@ -23,7 +23,7 @@ test('no quiz prompt is repeated anywhere: across all five bands or within a ban
     }
   }
   for (const band of BANDS) {
-    const list = quizzes.filter((q) => q.ageGroup === band);
+    const list = quizzes.filter((q) => q.ageGroup === band && !(q as { yearCycle?: string }).yearCycle);
     assert.equal(list.length, 104, band);
     for (const quiz of list) assert.ok(quiz.questions.length >= 1, quiz.id + ' is empty');
   }
@@ -32,7 +32,7 @@ test('no quiz prompt is repeated anywhere: across all five bands or within a ban
 test('every younger-band quiz has its own age-appropriate question with an explanation and references', () => {
   for (const band of ['2-4', '5-7', '8-11']) {
     for (const quiz of quizzes.filter((q) => q.ageGroup === band)) {
-      const own = quiz.questions.filter((q) => q.wave4);
+      const own = quiz.questions.filter((q) => q.wave4 || ((q as { gospel?: boolean; type?: string }).gospel && (q as { type?: string }).type === 'multiple_choice'));
       assert.ok(own.length >= 1, quiz.id);
       for (const q of own) {
         assert.ok(q.explanation && q.explanation.length >= 15, q.prompt);

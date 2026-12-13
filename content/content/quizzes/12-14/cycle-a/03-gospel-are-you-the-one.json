@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-are-you-the-one-12-14-3",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Are You the One Who Is to Come?",
+  "theme": "Year A Sunday Gospel: Are You the One Who Is to Come?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why did Jesus answer John with signs rather than a simple yes?",
+      "choices": [
+        "His works fulfilled Isaiah’s promises and showed who He is",
+        "John could not understand words",
+        "He did not know the answer",
+        "He wanted to keep it secret from everyone"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The miracles are signs that the Kingdom has come in Jesus.",
+      "refs": [
+        "Mt 11:2-11",
+        "CCC 571"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus mean by “the least in the Kingdom is greater than John”?",
+      "choices": [
+        "Small people are better than tall people",
+        "New life in the Kingdom is a greater gift than any earlier calling",
+        "The Kingdom has no great people",
+        "John was not holy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus shows the newness of the Kingdom He brings.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Are You the One Who Is to Come?”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "John’s friends",
+          "carried his question to Jesus"
+        ],
+        [
+          "The blind",
+          "received their sight"
+        ],
+        [
+          "The poor",
+          "heard the good news"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Are You the One Who Is to Come?”?",
+      "choices": [
+        "Mt 25:1-13",
+        "Mt 11:2-11",
+        "Mt 3:13-17",
+        "Mt 21:33-43"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 11:2-11.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 11:2-11 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 11:2-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "John is in prison",
+        "He sends friends to ask Jesus a question",
+        "Jesus tells them what they have seen and heard",
+        "Jesus praises John"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 11:2-11"
+  ],
+  "ccc_refs": [
+    "571"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 3 (Mt 11:2-11), ages 12-14."
+}

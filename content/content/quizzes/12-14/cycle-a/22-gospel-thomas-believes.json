@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-a-thomas-believes-12-14-22",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Thomas Meets the Risen Jesus",
+  "theme": "Year A Sunday Gospel: Thomas Meets the Risen Jesus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Which sacrament does Jesus give the Church in this Gospel?",
+      "choices": [
+        "Anointing",
+        "Reconciliation, the forgiveness of sins",
+        "Marriage",
+        "Confirmation only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus sends the apostles to forgive.",
+      "refs": [
+        "Jn 20:19-31",
+        "CCC 1421"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is this Sunday called Divine Mercy Sunday?",
+      "choices": [
+        "It is a new feast of Pentecost",
+        "It is about Thomas’ doubts only",
+        "The Risen Christ offers peace and forgiveness to fearful disciples",
+        "It ends Easter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mercy flows from the Risen Lord.",
+      "refs": [
+        "Jn 20:19-31",
+        "CCC 1846"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Thomas Meets the Risen Jesus”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Thomas",
+          "said, My Lord and my God"
+        ],
+        [
+          "The wounds",
+          "Jesus showed in His hands and side"
+        ],
+        [
+          "The locked doors",
+          "Jesus came through to bring peace"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Thomas Meets the Risen Jesus”?",
+      "choices": [
+        "Jn 14:1-12",
+        "Jn 20:19-31",
+        "Jn 11:1-45",
+        "Jn 3:16-18"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 20:19-31 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The disciples are behind locked doors",
+        "Jesus comes and says, Peace be with you",
+        "Thomas says he will not believe without seeing",
+        "A week later Thomas says, My Lord and my God"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-31"
+  ],
+  "ccc_refs": [
+    "1421",
+    "1846"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 22 (Jn 20:19-31), ages 12-14."
+}

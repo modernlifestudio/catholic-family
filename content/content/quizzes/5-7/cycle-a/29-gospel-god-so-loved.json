@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-god-so-loved-5-7-29",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: God So Loved the World",
+  "theme": "Year A Sunday Gospel: God So Loved the World",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “God So Loved the World” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 3:16-18"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus talks to Nicodemus",
+        "He says God so loved the world",
+        "He says God gave His only Son",
+        "He says the Son came to save, not to condemn"
+      ]
+    },
+    {
+      "prompt": "Which feast celebrates God as Father, Son and Holy Spirit?",
+      "choices": [
+        "Christmas",
+        "Trinity Sunday",
+        "Ash Wednesday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "One God in three Persons.",
+      "refs": [
+        "Jn 3:16-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Did God send His Son to condemn the world?",
+      "choices": [
+        "Only to judge",
+        "No, to save it",
+        "Yes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God’s plan is love.",
+      "refs": [
+        "Jn 3:16-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “God So Loved the World” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 3:16-18"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The only Son",
+          "given by the Father out of love"
+        ],
+        [
+          "Eternal life",
+          "promised to whoever believes"
+        ],
+        [
+          "The world",
+          "God came to save, not condemn"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “God So Loved the World” in Year A?",
+      "choices": [
+        "Luke",
+        "Mark",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 3:16-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 3:16-18"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 29 (Jn 3:16-18), ages 5-7."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-easter-morning-8-11-21",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Tomb Is Empty",
+  "theme": "Year A Sunday Gospel: The Tomb Is Empty",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “The Tomb Is Empty”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Mary Magdalene",
+          "came to the tomb while it was still dark"
+        ],
+        [
+          "Peter",
+          "went into the tomb first"
+        ],
+        [
+          "The burial cloths",
+          "were lying there, folded"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did the disciple whom Jesus loved do when he saw the cloths?",
+      "choices": [
+        "He laughed",
+        "He took the cloths home",
+        "He saw and believed",
+        "He ran away"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The empty tomb led to faith.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Mary first think had happened?",
+      "choices": [
+        "Jesus had gone fishing",
+        "Someone had taken the Lord’s body",
+        "It was the wrong tomb",
+        "The soldiers were inside"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "At first she did not understand.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “The Tomb Is Empty”?",
+      "choices": [
+        "John",
+        "Mark",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “The Tomb Is Empty”?",
+      "choices": [
+        "Jn 14:15-21",
+        "Jn 11:1-45",
+        "Jn 20:1-9",
+        "Jn 14:1-12"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 20:1-9. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 21 (Jn 20:1-9), ages 8-11."
+}

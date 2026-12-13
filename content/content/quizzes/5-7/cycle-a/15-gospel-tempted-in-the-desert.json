@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-tempted-in-the-desert-5-7-15",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Is Tempted in the Desert",
+  "theme": "Year A Sunday Gospel: Jesus Is Tempted in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Is Tempted in the Desert” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The Spirit leads Jesus into the desert",
+        "Jesus fasts for forty days",
+        "The devil tempts Him three times",
+        "Angels come and look after Jesus"
+      ]
+    },
+    {
+      "prompt": "What did the devil ask Jesus to turn stones into?",
+      "choices": [
+        "Cake",
+        "Gold",
+        "Bread"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus said we live by every word from God.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Which season remembers Jesus’ forty days in the desert?",
+      "choices": [
+        "Lent",
+        "Advent",
+        "Christmas"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "In Lent we pray, fast and give.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Is Tempted in the Desert” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Stones into bread",
+          "the first temptation"
+        ],
+        [
+          "The Temple roof",
+          "where the devil said, Throw yourself down"
+        ],
+        [
+          "All the kingdoms",
+          "offered if Jesus would worship the devil"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Is Tempted in the Desert” in Year A?",
+      "choices": [
+        "John",
+        "Matthew",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 4:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 4:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 15 (Mt 4:1-11), ages 5-7."
+}

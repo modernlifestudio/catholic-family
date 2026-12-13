@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-the-canaanite-woman-12-14-39",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Faith of the Canaanite Woman",
+  "theme": "Year A Sunday Gospel: The Faith of the Canaanite Woman",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Jesus praise the woman’s faith?",
+      "choices": [
+        "She was from Israel",
+        "She persevered humbly, trusting His mercy beyond barriers",
+        "She argued well",
+        "She was rich"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Persevering faith moves Jesus.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does this healing show about the Gospel’s reach?",
+      "choices": [
+        "Salvation extends to all nations",
+        "It was a mistake",
+        "It was for Israel only",
+        "Only women can be healed"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The nations share in salvation.",
+      "refs": [
+        "Mt 15:21-28",
+        "CCC 831"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Faith of the Canaanite Woman”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The mother",
+          "kept asking Jesus to help her daughter"
+        ],
+        [
+          "The disciples",
+          "wanted to send her away"
+        ],
+        [
+          "The crumbs",
+          "even the dogs eat what falls from the table"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Faith of the Canaanite Woman”?",
+      "choices": [
+        "Mt 11:25-30",
+        "Mt 2:1-12",
+        "Mt 1:18-24",
+        "Mt 15:21-28"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 15:21-28.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 15:21-28 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 15:21-28"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A Canaanite woman cries out for her daughter",
+        "The disciples want to send her away",
+        "Jesus speaks about food for the children",
+        "She answers with great faith and her daughter is healed"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 15:21-28"
+  ],
+  "ccc_refs": [
+    "831"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 39 (Mt 15:21-28), ages 12-14."
+}

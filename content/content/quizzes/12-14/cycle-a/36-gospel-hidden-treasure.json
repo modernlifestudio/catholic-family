@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-a-hidden-treasure-12-14-36",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Treasure and the Pearl",
+  "theme": "Year A Sunday Gospel: The Treasure and the Pearl",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What do the treasure and pearl teach about the Kingdom?",
+      "choices": [
+        "It is a reward for merchants",
+        "It can be bought with money",
+        "It is worth giving up everything for, and brings joy",
+        "It is hidden from everyone"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Total commitment flows from joy.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does the man sell everything “out of joy”?",
+      "choices": [
+        "He was greedy",
+        "He was careless",
+        "Discovering God makes sacrifice feel worthwhile",
+        "He was forced"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Joy, not duty alone, drives discipleship.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Treasure and the Pearl”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Hidden treasure",
+          "found in a field"
+        ],
+        [
+          "The fine pearl",
+          "found by a merchant"
+        ],
+        [
+          "The net",
+          "catches every kind of fish"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Treasure and the Pearl”?",
+      "choices": [
+        "Mt 13:44-52",
+        "Mt 1:18-24",
+        "Mt 11:2-11",
+        "Mt 6:24-34"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 13:44-52.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 13:44-52 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A man finds treasure hidden in a field",
+        "He sells everything to buy the field",
+        "A merchant finds a very fine pearl",
+        "He sells everything to buy it"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 13:44-52"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 36 (Mt 13:44-52), ages 12-14."
+}

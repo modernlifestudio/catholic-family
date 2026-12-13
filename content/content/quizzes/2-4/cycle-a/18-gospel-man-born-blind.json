@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-man-born-blind-2-4-18",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Heals the Man Born Blind",
+  "theme": "Year A Sunday Gospel: Jesus Heals the Man Born Blind",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The man born blind",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus sees a man blind from birth",
+        "He makes mud and puts it on his eyes",
+        "The man washes in the pool of Siloam and can see"
+      ]
+    },
+    {
+      "prompt": "What did Jesus put on the man’s eyes?",
+      "choices": [
+        "Paint",
+        "Mud",
+        "Jam"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus used mud to heal him.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Where did the man wash his eyes?",
+      "choices": [
+        "In a pool",
+        "In a cup",
+        "In the sea"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He washed in the pool of Siloam.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "After washing, the man could…",
+      "choices": [
+        "Fly",
+        "See",
+        "Sing in Latin"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave him his sight.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus said, I am the light of the…",
+      "choices": [
+        "Garden",
+        "Kitchen",
+        "World"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is our light.",
+      "refs": [
+        "Jn 9:1-41"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 9:1-41"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 18 (Jn 9:1-41), ages 2-4."
+}

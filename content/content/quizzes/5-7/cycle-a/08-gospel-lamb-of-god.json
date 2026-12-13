@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-lamb-of-god-5-7-8",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Look, There Is the Lamb of God",
+  "theme": "Year A Sunday Gospel: Look, There Is the Lamb of God",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Look, There Is the Lamb of God” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "John sees Jesus coming towards him",
+        "He says, Look, the Lamb of God",
+        "John tells how the Spirit came down on Jesus",
+        "John says Jesus is the Son of God"
+      ]
+    },
+    {
+      "prompt": "What did John say when he saw Jesus coming?",
+      "choices": [
+        "Look, here comes the baker",
+        "Hello, cousin",
+        "Look, there is the Lamb of God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John helped others to see who Jesus is.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who do we hear called the Lamb of God at every Mass?",
+      "choices": [
+        "Jesus",
+        "John",
+        "The priest"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "At Mass we pray to Jesus, the Lamb of God.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Look, There Is the Lamb of God” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Lamb of God",
+          "takes away the sin of the world"
+        ],
+        [
+          "The Spirit",
+          "came down and stayed on Jesus"
+        ],
+        [
+          "John",
+          "told everyone who Jesus is"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Look, There Is the Lamb of God” in Year A?",
+      "choices": [
+        "John",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 1:29-34"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 8 (Jn 1:29-34), ages 5-7."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-birds-of-the-air-2-4-14",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Look at the Birds and the Flowers",
+  "theme": "Year A Sunday Gospel: Look at the Birds and the Flowers",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Look at the birds",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says no one can serve two masters",
+        "He says do not worry about food or clothes",
+        "He points to the birds and the lilies"
+      ]
+    },
+    {
+      "prompt": "Who feeds the birds?",
+      "choices": [
+        "A robot",
+        "God",
+        "Nobody"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God looks after the birds.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says God loves us even more than the…",
+      "choices": [
+        "Birds",
+        "Bees",
+        "Bins"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We are precious to God.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Which flowers did Jesus talk about?",
+      "choices": [
+        "Cacti",
+        "Lilies",
+        "Cabbages"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God clothes the lilies with beauty.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says we do not need to…",
+      "choices": [
+        "Pray",
+        "Smile",
+        "Worry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Trust God instead of worrying.",
+      "refs": [
+        "Mt 6:24-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 6:24-34"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 14 (Mt 6:24-34), ages 2-4."
+}

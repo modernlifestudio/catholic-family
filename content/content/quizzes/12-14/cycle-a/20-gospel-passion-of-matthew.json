@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-a-passion-of-matthew-12-14-20",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Passion of the Lord",
+  "theme": "Year A Sunday Gospel: The Passion of the Lord",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why is the Last Supper central to the Passion?",
+      "choices": [
+        "It was His birthday",
+        "Jesus gives His Body and Blood, making His sacrifice present in the Eucharist",
+        "It was His last meal before travelling",
+        "It replaced the Cross"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Eucharist is the memorial of His sacrifice.",
+      "refs": [
+        "Mt 26:14 – 27:66",
+        "CCC 1366"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus’ prayer in Gethsemane show?",
+      "choices": [
+        "He was angry with the Father",
+        "He did not pray",
+        "He refused the Cross",
+        "His human will freely accepts the Father’s will"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Obedience in agony saves us.",
+      "refs": [
+        "Mt 26:14 – 27:66",
+        "CCC 612"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “The Passion of the Lord”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Judas",
+          "betrayed Jesus for thirty pieces of silver"
+        ],
+        [
+          "Pilate",
+          "washed his hands before the crowd"
+        ],
+        [
+          "The centurion",
+          "said, Truly this was the Son of God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “The Passion of the Lord”?",
+      "choices": [
+        "Mt 10:37-42",
+        "Mt 14:22-33",
+        "Mt 26:14 – 27:66",
+        "Mt 20:1-16a"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 26:14 – 27:66.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 26:14 – 27:66 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 26:14 – 27:66"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus shares the Last Supper with His friends",
+        "He prays in the garden of Gethsemane",
+        "He is arrested and condemned",
+        "He dies on the Cross"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 26:14 – 27:66"
+  ],
+  "ccc_refs": [
+    "1366",
+    "612"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 20 (Mt 26:14 – 27:66), ages 12-14."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-walking-on-water-5-7-38",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Walks on the Water",
+  "theme": "Year A Sunday Gospel: Jesus Walks on the Water",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Walks on the Water” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 14:22-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus goes up the mountain to pray",
+        "The disciples’ boat is tossed by the wind",
+        "Jesus walks to them on the water",
+        "Peter walks, begins to sink, and Jesus saves him"
+      ]
+    },
+    {
+      "prompt": "Why did Peter begin to sink?",
+      "choices": [
+        "He slipped on a fish",
+        "He looked at the wind and was afraid",
+        "He was too heavy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Keep your eyes on Jesus.",
+      "refs": [
+        "Mt 14:22-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the disciples think Jesus was at first?",
+      "choices": [
+        "A ghost",
+        "A big bird",
+        "A fisherman"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus said, It is I, do not be afraid.",
+      "refs": [
+        "Mt 14:22-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Walks on the Water” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 14:22-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The wind",
+          "frightened Peter so he began to sink"
+        ],
+        [
+          "Peter",
+          "stepped out of the boat"
+        ],
+        [
+          "The boat",
+          "where the disciples worshipped Jesus"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Walks on the Water” in Year A?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 14:22-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 14:22-33"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 38 (Mt 14:22-33), ages 5-7."
+}

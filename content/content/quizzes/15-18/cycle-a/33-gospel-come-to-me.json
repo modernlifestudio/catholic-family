@@ -1,0 +1,116 @@
+{
+  "id": "quiz-gospel-a-come-to-me-15-18-33",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Come to Me and Rest",
+  "theme": "Year A Sunday Gospel: Come to Me and Rest",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel reveal Jesus’ unique relationship with the Father?",
+      "choices": [
+        "The Father is unknowable",
+        "No one knows the Father except the Son and those to whom He reveals Him",
+        "The Son is a creature",
+        "Anyone can know God fully alone"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the revealer of the Father.",
+      "refs": [
+        "Mt 11:25-30",
+        "CCC 253"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does devotion to the Sacred Heart draw from this Gospel?",
+      "choices": [
+        "A private feeling",
+        "Christ’s gentle, humble love offered to all",
+        "A focus on rules",
+        "Fear of God’s anger"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Heart of Jesus is meek and humble.",
+      "refs": [
+        "Mt 11:25-30",
+        "CCC 478"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How can this Gospel help someone experiencing stress?",
+      "choices": [
+        "It tells them to try harder alone",
+        "It invites them to bring burdens to Christ in prayer",
+        "It promises no difficulties",
+        "It says stress is sinful"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prayer is a place of rest.",
+      "refs": [
+        "Mt 11:25-30",
+        "CCC 2737"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Come to Me and Rest”: which reference is it?",
+      "choices": [
+        "Mt 25:1-13",
+        "Mt 10:37-42",
+        "Mt 11:25-30",
+        "Mt 26:14 – 27:66"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 11:25-30; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 11:25-30 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 11:25-30"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus thanks His Father",
+        "He says the Father has shown things to little ones",
+        "He says, Come to me, all who are weary",
+        "He says His yoke is easy and His burden light"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 11:25-30"
+  ],
+  "ccc_refs": [
+    "253",
+    "478",
+    "2737"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 33 (Mt 11:25-30), ages 15-18."
+}

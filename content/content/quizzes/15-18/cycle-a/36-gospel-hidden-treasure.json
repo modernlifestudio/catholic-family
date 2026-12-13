@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-a-hidden-treasure-15-18-36",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Treasure and the Pearl",
+  "theme": "Year A Sunday Gospel: The Treasure and the Pearl",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How do these parables shape a Christian view of possessions?",
+      "choices": [
+        "Wealth proves God’s favour",
+        "Money is irrelevant to faith",
+        "Everything is relative to the surpassing value of the Kingdom",
+        "Possessions are evil"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Detachment springs from a greater love.",
+      "refs": [
+        "Mt 13:44-52",
+        "CCC 2546"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What is the “new and old” a scribe of the Kingdom brings out?",
+      "choices": [
+        "Fashion old and new",
+        "The Old Testament fulfilled and illuminated in Christ",
+        "New ideas replacing Scripture",
+        "Old rules only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The two Testaments shed light on each other.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does the net of fish relate to the Last Judgement?",
+      "choices": [
+        "Judgement already happened",
+        "Final separation of righteous and wicked belongs to the end",
+        "Fishermen judge others",
+        "There is no separation"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Judgement is God’s, at the end.",
+      "refs": [
+        "Mt 13:44-52",
+        "CCC 1033"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Treasure and the Pearl”: which reference is it?",
+      "choices": [
+        "Mt 11:2-11",
+        "Mt 6:24-34",
+        "Mt 13:44-52",
+        "Mt 1:18-24"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 13:44-52; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 13:44-52 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 13:44-52"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A man finds treasure hidden in a field",
+        "He sells everything to buy the field",
+        "A merchant finds a very fine pearl",
+        "He sells everything to buy it"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 13:44-52"
+  ],
+  "ccc_refs": [
+    "2546",
+    "1033"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 36 (Mt 13:44-52), ages 15-18."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-a-take-up-your-cross-5-7-41",
+  "age_group": "5-7",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Take Up Your Cross",
+  "theme": "Year A Sunday Gospel: Take Up Your Cross",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Take Up Your Cross” (Year A)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says He must suffer, die and rise",
+        "Peter says, This must never happen to you",
+        "Jesus says, Get behind me, Satan",
+        "He says, Take up your cross and follow me"
+      ]
+    },
+    {
+      "prompt": "What did Jesus say to Peter when he argued?",
+      "choices": [
+        "Get behind me",
+        "Well done",
+        "Go to sleep"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus chose the Father’s plan.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Is anything worth more than our soul?",
+      "choices": [
+        "No, not even the whole world",
+        "Yes, money",
+        "Yes, games"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Our soul is precious to God.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Take Up Your Cross” (Year A).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peter",
+          "tried to talk Jesus out of the Cross"
+        ],
+        [
+          "The cross",
+          "carried by every disciple"
+        ],
+        [
+          "The whole world",
+          "not worth losing your life for"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Take Up Your Cross” in Year A?",
+      "choices": [
+        "Acts of the Apostles",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 16:21-27"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 41 (Mt 16:21-27), ages 5-7."
+}

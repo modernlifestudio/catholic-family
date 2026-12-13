@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-a-thomas-believes-8-11-22",
+  "age_group": "8-11",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Thomas Meets the Risen Jesus",
+  "theme": "Year A Sunday Gospel: Thomas Meets the Risen Jesus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year A Gospel “Thomas Meets the Risen Jesus”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Thomas",
+          "said, My Lord and my God"
+        ],
+        [
+          "The wounds",
+          "Jesus showed in His hands and side"
+        ],
+        [
+          "The locked doors",
+          "Jesus came through to bring peace"
+        ]
+      ]
+    },
+    {
+      "prompt": "What power did Jesus give the apostles when He breathed on them?",
+      "choices": [
+        "To control the weather",
+        "To build houses",
+        "To become kings",
+        "To forgive sins"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives the gift we receive in Confession.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Who does Jesus call blessed at the end?",
+      "choices": [
+        "Those who saw everything",
+        "Those who have not seen and yet believe",
+        "Only the soldiers",
+        "Only Thomas"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "That includes us.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year A reading “Thomas Meets the Risen Jesus”?",
+      "choices": [
+        "Luke",
+        "Mark",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year A Gospel “Thomas Meets the Risen Jesus”?",
+      "choices": [
+        "Jn 20:19-31",
+        "Jn 3:16-18",
+        "Jn 11:1-45",
+        "Jn 14:1-12"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 20:19-31. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 22 (Jn 20:19-31), ages 8-11."
+}

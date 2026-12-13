@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-a-take-up-your-cross-12-14-41",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Take Up Your Cross",
+  "theme": "Year A Sunday Gospel: Take Up Your Cross",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How can Peter be “rock” one week and called “Satan” the next?",
+      "choices": [
+        "It refers to different Peters",
+        "Peter was replaced",
+        "Jesus changed His mind",
+        "He confessed by God’s grace but then resisted God’s plan of the Cross"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Grace and weakness coexist in disciples.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does denying oneself mean?",
+      "choices": [
+        "Hating oneself",
+        "Putting God’s will before selfish desires",
+        "Never enjoying anything",
+        "Ignoring one’s needs"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Self-denial frees us to love.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Take Up Your Cross”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peter",
+          "tried to talk Jesus out of the Cross"
+        ],
+        [
+          "The cross",
+          "carried by every disciple"
+        ],
+        [
+          "The whole world",
+          "not worth losing your life for"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Take Up Your Cross”?",
+      "choices": [
+        "Mt 13:1-23",
+        "Mt 11:2-11",
+        "Mt 16:21-27",
+        "Mt 10:26-33"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 16:21-27.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 16:21-27 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 16:21-27"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says He must suffer, die and rise",
+        "Peter says, This must never happen to you",
+        "Jesus says, Get behind me, Satan",
+        "He says, Take up your cross and follow me"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 16:21-27"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 41 (Mt 16:21-27), ages 12-14."
+}

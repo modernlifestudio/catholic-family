@@ -1,0 +1,116 @@
+{
+  "id": "quiz-gospel-a-seventy-seven-times-15-18-43",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Forgive Seventy-Seven Times",
+  "theme": "Year A Sunday Gospel: Forgive Seventy-Seven Times",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this parable connect with the Our Father?",
+      "choices": [
+        "God forgives only once",
+        "We earn forgiveness by works",
+        "It does not mention forgiveness",
+        "Our forgiveness of others is linked to receiving God’s mercy"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mercy received must flow outward.",
+      "refs": [
+        "Mt 18:21-35",
+        "CCC 2840"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is forgiveness possible even when it feels impossible?",
+      "choices": [
+        "It is never possible",
+        "It requires the other person to apologise first",
+        "With God’s grace the heart can be changed",
+        "It depends only on feelings"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Forgiveness is a grace and a decision.",
+      "refs": [
+        "Mt 18:21-35",
+        "CCC 2843"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “seventy-seven times” suggest about Christian mercy?",
+      "choices": [
+        "It is precisely 77",
+        "It runs out eventually",
+        "It is limitless, reflecting God’s own mercy",
+        "It is only for friends"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "There is no ceiling on mercy.",
+      "refs": [
+        "Mt 18:21-35",
+        "CCC 1846"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “Forgive Seventy-Seven Times”: which reference is it?",
+      "choices": [
+        "Mt 15:21-28",
+        "Mt 4:12-23",
+        "Mt 18:21-35",
+        "Mt 11:2-11"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 18:21-35; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 18:21-35 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 18:21-35"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Peter asks how often he must forgive",
+        "Jesus says seventy-seven times",
+        "He tells of a servant forgiven a huge debt",
+        "That servant will not forgive a small debt and is punished"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 18:21-35"
+  ],
+  "ccc_refs": [
+    "2840",
+    "2843",
+    "1846"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 43 (Mt 18:21-35), ages 15-18."
+}

@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-a-greatest-is-servant-15-18-50",
+  "age_group": "15-18",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: The Greatest Must Serve",
+  "theme": "Year A Sunday Gospel: The Greatest Must Serve",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How is humility different from low self-esteem?",
+      "choices": [
+        "Humility means never speaking",
+        "Humility sees ourselves truthfully before God, gifts and weaknesses alike",
+        "Humility denies talents",
+        "Humility is thinking badly of oneself"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Humility is truth.",
+      "refs": [
+        "Mt 23:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “practise what you preach” ask of young leaders?",
+      "choices": [
+        "Integrity between words and life",
+        "Leaving leadership to adults",
+        "Silence about faith",
+        "Perfect behaviour before speaking"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Credibility comes from coherence.",
+      "refs": [
+        "Mt 23:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Christ fulfil “the humble will be exalted”?",
+      "choices": [
+        "He humbled Himself to death and the Father exalted Him",
+        "He avoided humiliation",
+        "He sought honour",
+        "He was exalted from birth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Paschal Mystery reveals it.",
+      "refs": [
+        "Mt 23:1-12",
+        "CCC 461"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year A Sunday passage known as “The Greatest Must Serve”: which reference is it?",
+      "choices": [
+        "Mt 18:21-35",
+        "Mt 13:24-43",
+        "Mt 23:1-12",
+        "Mt 22:34-40"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 23:1-12; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 23:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 23:1-12 in the Year A Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 23:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says the scribes and Pharisees teach well but do not practise it",
+        "He says they love places of honour",
+        "He says call no one on earth your master like God",
+        "He says the greatest among you must be your servant"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 23:1-12"
+  ],
+  "ccc_refs": [
+    "461"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 50 (Mt 23:1-12), ages 15-18."
+}

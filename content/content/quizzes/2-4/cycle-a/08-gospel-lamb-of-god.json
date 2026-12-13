@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-a-lamb-of-god-2-4-8",
+  "age_group": "2-4",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Look, There Is the Lamb of God",
+  "theme": "Year A Sunday Gospel: Look, There Is the Lamb of God",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The Lamb of God",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "John sees Jesus coming towards him",
+        "He says, Look, the Lamb of God",
+        "John tells how the Spirit came down on Jesus"
+      ]
+    },
+    {
+      "prompt": "John pointed to Jesus and called Him the Lamb of…",
+      "choices": [
+        "God",
+        "Sheepdogs",
+        "Snow"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We call Jesus the Lamb of God.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who did John point to?",
+      "choices": [
+        "A shepherd",
+        "A soldier",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John showed everyone Jesus.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Holy Spirit came down like a…",
+      "choices": [
+        "Car",
+        "Fish",
+        "Dove"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John saw the Spirit come like a dove.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus takes away our…",
+      "choices": [
+        "Shoes",
+        "Toys",
+        "Sins"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus forgives and takes away sin.",
+      "refs": [
+        "Jn 1:29-34"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 1:29-34"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 8 (Jn 1:29-34), ages 2-4."
+}

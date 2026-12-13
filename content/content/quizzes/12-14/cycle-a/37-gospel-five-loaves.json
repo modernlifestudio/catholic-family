@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-a-five-loaves-12-14-37",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: Jesus Feeds the Crowd",
+  "theme": "Year A Sunday Gospel: Jesus Feeds the Crowd",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How do Jesus’ actions with the loaves foreshadow the Eucharist?",
+      "choices": [
+        "He takes, blesses, breaks and gives, as at the Last Supper",
+        "He sells the bread",
+        "He bakes the bread",
+        "He hides the bread"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The miracle points to the Bread of Life.",
+      "refs": [
+        "Mt 14:13-21",
+        "CCC 1324"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus feel when He saw the crowd?",
+      "choices": [
+        "Fear",
+        "Boredom",
+        "Compassion",
+        "Annoyance"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "His compassion led to healing and feeding.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “Jesus Feeds the Crowd”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Five loaves",
+          "what the disciples had"
+        ],
+        [
+          "Two fish",
+          "shared with the crowd"
+        ],
+        [
+          "Twelve baskets",
+          "of leftovers collected"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “Jesus Feeds the Crowd”?",
+      "choices": [
+        "Mt 5:13-16",
+        "Mt 14:13-21",
+        "Mt 13:24-43",
+        "Mt 22:34-40"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 14:13-21.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 14:13-21 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 14:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus goes to a lonely place and the crowd follows",
+        "He heals their sick",
+        "The disciples find five loaves and two fish",
+        "Jesus blesses the food and everyone eats"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 14:13-21"
+  ],
+  "ccc_refs": [
+    "1324"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 37 (Mt 14:13-21), ages 12-14."
+}

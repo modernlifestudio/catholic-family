@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-a-keys-of-the-kingdom-12-14-40",
+  "age_group": "12-14",
+  "year_cycle": "A",
+  "title": "Gospel Quiz: You Are Peter, the Rock",
+  "theme": "Year A Sunday Gospel: You Are Peter, the Rock",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does Peter’s confession teach about faith?",
+      "choices": [
+        "Faith is a gift revealed by the Father, not just human reasoning",
+        "Faith is the same as knowledge of facts",
+        "Faith is only opinion",
+        "Faith comes from popularity"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith is grace.",
+      "refs": [
+        "Mt 16:13-20",
+        "CCC 162"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the power of the keys mean for the Church?",
+      "choices": [
+        "The keys were for the Temple",
+        "Peter could lock people out of heaven at will",
+        "Peter and his successors have authority to govern and to bind and loose",
+        "It meant Peter owned the Church"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The keys signify authority to serve.",
+      "refs": [
+        "Mt 16:13-20",
+        "CCC 881"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year A passage, “You Are Peter, the Rock”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peter",
+          "the rock on which Christ builds His Church"
+        ],
+        [
+          "The keys",
+          "given to Peter for the Kingdom"
+        ],
+        [
+          "Caesarea Philippi",
+          "where Jesus asked His question"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year A Sunday of “You Are Peter, the Rock”?",
+      "choices": [
+        "Mt 14:13-21",
+        "Mt 16:13-20",
+        "Mt 22:34-40",
+        "Mt 5:13-16"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 16:13-20.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 16:13-20 (Year A) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 16:13-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus asks, Who do people say I am?",
+        "Then He asks, Who do you say I am?",
+        "Peter says, You are the Christ, the Son of the living God",
+        "Jesus says, You are Peter, and on this rock I will build my Church"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 16:13-20"
+  ],
+  "ccc_refs": [
+    "162",
+    "881"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year A, week 40 (Mt 16:13-20), ages 12-14."
+}

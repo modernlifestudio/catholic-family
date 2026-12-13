@@ -11,7 +11,7 @@ import { familyYear } from '../../logic/family';
 import { gameLineup } from '../../logic/lineup';
 import { displayFeastName, printableTitle, topicLabel } from '../../logic/present';
 import { packKind } from '../../logic/sheets';
-import { listForCycle, printableCycleKey, storyCycleKey } from '../../logic/plan';
+import { listForCycle, printableCycleKey, quizzesForCycle, storyCycleKey } from '../../logic/plan';
 import { colors } from '../../theme/tokens';
 import {
   gameLocked,
@@ -139,7 +139,7 @@ export default function LibraryScreen() {
               </Card>
             ))
       : kind === 'games'
-      ? quizzes
+      ? quizzesForCycle(quizzes, cycle)
             .filter((quiz) => itemMatchesAge({ ageGroup: quiz.ageGroup }, ageBand, access))
             .filter((quiz) => !needle || `${quiz.title} ${quiz.theme}`.toLowerCase().includes(needle))
             .map((quiz) => (
