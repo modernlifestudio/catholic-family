@@ -207,7 +207,8 @@ test('Cycle C daily prayer prompts: 365 per band, all reflections distinct, 52+ 
     assert.equal(listC.length, 365); assert.ok(listC.every((p) => p.yearCycle === 'C'));
     const listB = promptsForCycle(prompts, a, 'B');
     assert.equal(listB.length, 365); assert.ok(listB.every((p) => !p.yearCycle));
-    assert.ok(promptsForCycle(prompts, a, 'A').every((p) => !p.yearCycle), 'Cycle A falls back to shared');
+    const listA = promptsForCycle(prompts, a, 'A');
+    assert.equal(listA.length, 365); assert.ok(listA.every((p) => p.yearCycle === 'A'), 'Cycle A uses its own prompts');
   }
   const start = planSource('C').start;
   assert.equal(buildDayPlan(start, '8-11', planSource('C')).prompt?.id, 'prayer-c-8-11-day-001');
@@ -285,4 +286,29 @@ test('Cycle A printables: 52 shared outlines and 52 packs per band, tagged A, ci
   const src = planSource('A');
   for (const cy of ['A', 'C'] as const) assert.equal(pickForCycle(src.printableWeeks, cy, (i) => i.weekNumber === 10 && i.ageGroup === '8-11')?.yearCycle, cy);
   assert.ok(!pickForCycle(src.printableWeeks, 'B', (i) => i.weekNumber === 10 && i.ageGroup === '8-11')?.yearCycle);
+});
+
+
+const YEAR_A_TITLES = fs.readFileSync(new URL('../../content/b17/m2/gospels-a.mjs', import.meta.url), 'utf8').split('\n').filter((l) => l.startsWith('[')).map((l) => (JSON.parse(l.replace(/,$/, '')) as string[])[1]);
+
+test('Cycle A daily prayer prompts: 365 per band, all reflections distinct, 52+ intentions, Matthew-themed, and the Pray tab filters by cycle', () => {
+  const prompts = gen('prompts.json') as { ageGroup: string; reflection: string; intention: string; yearCycle?: string | null; id: string; dayIndex: number }[];
+  for (const a of AGES) {
+    const pool = prompts.filter((p) => p.ageGroup === a && p.yearCycle === 'A');
+    assert.equal(pool.length, 365, a);
+    assert.equal(new Set(pool.map((p) => p.dayIndex)).size, 365);
+    assert.equal(new Set(pool.map((p) => p.id)).size, 365);
+    assert.equal(new Set(pool.map((p) => p.reflection)).size, 365, 'Cycle A reflections repeat in ' + a);
+    assert.ok(new Set(pool.map((p) => p.intention)).size >= 52, 'Cycle A intentions too few in ' + a);
+    for (const p of pool) assert.doesNotMatch(p.reflection + ' ' + p.intention, BANNED_POOL, p.id);
+    for (const p of pool) assert.ok(YEAR_A_TITLES.some((t) => p.reflection.includes(t)), 'no Year A Gospel in ' + p.id);
+    assert.equal(YEAR_A_TITLES.length, 52);
+    const listA = promptsForCycle(prompts, a, 'A');
+    assert.equal(listA.length, 365); assert.ok(listA.every((p) => p.yearCycle === 'A'));
+    assert.ok(promptsForCycle(prompts, a, 'C').every((p) => p.yearCycle === 'C'));
+    assert.ok(promptsForCycle(prompts, a, 'B').every((p) => !p.yearCycle));
+  }
+  const src = planSource('A');
+  assert.equal(buildDayPlan(src.start, '8-11', src).prompt?.id, 'prayer-a-8-11-day-001');
+  assert.equal(buildDayPlan(src.start, '2-4', src).virtueLesson?.yearCycle, 'A');
 });
