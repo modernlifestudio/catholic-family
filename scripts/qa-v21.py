@@ -1,6 +1,7 @@
 """Build 21 release walk: every child tile and game for every age band, free and Premium, plus Parents Space, at 390x844 and 375x667.
 Web export served on http://127.0.0.1:8797 with SPA fallback."""
-import asyncio, os, json, re
+import asyncio, os, json, re, sys
+PHASE=sys.argv[1] if len(sys.argv)>1 else 'all'
 from playwright.async_api import async_playwright
 OUT=os.path.join(os.path.dirname(__file__),'..','qa-v21'); os.makedirs(OUT,exist_ok=True)
 BASE='http://127.0.0.1:8797'
@@ -32,6 +33,7 @@ async def check(page, label, path, shot=None, full=False, expect_back=True):
     m = DEAD.findall(t)
     row={'where':label,'path':path,'w':o['w'],'scrollWidth':o['sw'],'back':o['back'],'small':o['small'],'dead':list(set(m))}
     rows.append(row)
+    open(os.path.join(OUT,'release-walk-%s.jsonl' % PHASE),'a').write(json.dumps(row,ensure_ascii=False)+'\n')
     if m: issues.append({'where':label,'path':path,'issue':'text: '+', '.join(sorted(set(m)))})
     if o['sw'] > o['w'] + 1: issues.append({'where':label,'path':path,'issue':'page overflow %s>%s' % (o['sw'],o['w'])})
     if expect_back and not o['back']: issues.append({'where':label,'path':path,'issue':'no back control'})
@@ -73,7 +75,7 @@ async def walk(page, tier, vw):
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
-        for tier, vw, vh in [('free',390,844),('premium',390,844),('premium',375,667),('free',375,667)]:
+        for tier, vw, vh in [x for x in [('free',390,844),('premium',390,844),('premium',375,667),('free',375,667)] if PHASE in ('all','%s-%d' % (x[0],x[1]))]:
             ctx = await b.new_context(viewport={'width':vw,'height':vh}, device_scale_factor=2)
             page = await ctx.new_page(); errs=[]
             page.on('pageerror', lambda e: errs.append(str(e)[:120]))
@@ -101,7 +103,7 @@ async def main():
             log.append('%s %d page errors: %d %s' % (tier, vw, len(errs), errs[:2]))
             await ctx.close()
         await b.close()
-    json.dump({'rows':rows,'issues':issues},open(os.path.join(OUT,'release-walk.json'),'w'),indent=1,ensure_ascii=False)
+    json.dump({'rows':rows,'issues':issues},open(os.path.join(OUT,'release-walk-%s.json' % PHASE),'w'),indent=1,ensure_ascii=False)
     print('\n'.join(log)); print('screens checked:', len(rows)); print('issues:', len(issues))
     from collections import Counter
     c = Counter((i['issue'][:70], i['path']) for i in issues)
