@@ -1,0 +1,29 @@
+---
+id: discuss-a-gentleness-8-11
+age_group: "8-11"
+title: "Family Discussion: Give to God What Belongs to God"
+theme: "Gentleness / Meekness"
+week_number: 48
+year_cycle: A
+scripture_refs: ["Mt 22:15-21"]
+ccc_refs: ["1832"]
+sources: ["Lectionary for Mass, Sunday Year A", "shared/virtues.json"]
+review_status: approved_draft
+---
+
+# Discussion: Give to God What Belongs to God
+
+**Sunday Gospel (Year A):** Mt 22:15-21  
+**Virtue of the week:** Gentleness / Meekness
+
+## Open
+Read Mt 22:15-21 together, one voice at a time.
+
+## Questions
+1. What does it mean that we belong to God?
+2. Where do you see gentleness / meekness in this Gospel?
+3. What would make it hard to live this at school?
+4. What is one thing our family will do before next Sunday?
+
+## Closing prayer
+Lord Jesus, thank You for speaking to our family in this Gospel. Help us to grow in gentleness / meekness this week. Amen.

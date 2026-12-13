@@ -241,3 +241,26 @@ test('Build 17: Bible story and printable browse lists follow the active cycle, 
   assert.match(screen, /listForCycle\(storyCards\(\), cycle, storyCycleKey\)/);
   assert.match(screen, /listForCycle\(printables, cycle, printableCycleKey\)/);
 });
+
+
+test('Cycle A (Year of Matthew) virtue lessons and discussions cover 52 weeks in every band and win for Cycle A', () => {
+  const lessons = (gen('virtues.json').lessons as { ageGroup: string; weekNumber: number | null; body: string; id: string; yearCycle?: string }[]);
+  const talks = (gen('formation.json').discussions as { ageGroup: string; weekNumber: number | null; body: string; id: string; yearCycle?: string }[]);
+  for (const a of AGES) {
+    const l = lessons.filter((x) => x.ageGroup === a && x.yearCycle === 'A');
+    assert.deepEqual(l.map((x) => x.weekNumber).sort((x, y) => (x ?? 0) - (y ?? 0)), Array.from({ length: 52 }, (_, i) => i + 1), 'Cycle A virtue weeks ' + a);
+    assert.equal(new Set(l.map((x) => x.body)).size, 52, 'Cycle A lessons repeat in ' + a);
+    for (const x of l) { assert.ok(x.body.length >= 300, x.id); assert.match(x.body, /Year A/, x.id); assert.doesNotMatch(x.body, BANNED_POOL, x.id); }
+    const d = talks.filter((t) => t.ageGroup === a && t.yearCycle === 'A');
+    assert.deepEqual(d.map((x) => x.weekNumber).sort((x, y) => (x ?? 0) - (y ?? 0)), Array.from({ length: 52 }, (_, i) => i + 1), 'Cycle A discussion weeks ' + a);
+    for (const t of d) { assert.match(t.body, /Year A/, t.id); assert.doesNotMatch(t.body, BANNED_POOL, t.id); }
+    for (const cy of ['A', 'B', 'C'] as const) {
+      const picked = pickForCycle(lessons, cy, (x) => x.ageGroup === a && x.weekNumber === 10);
+      assert.equal(picked?.yearCycle ?? null, cy === 'B' ? null : cy, 'lesson pick ' + cy + ' ' + a);
+      const pd = pickForCycle(talks, cy, (x) => x.ageGroup === a && x.weekNumber === 10);
+      assert.equal(pd?.yearCycle ?? null, cy === 'B' ? null : cy, 'discussion pick ' + cy + ' ' + a);
+    }
+  }
+  const beat = lessons.find((x) => x.yearCycle === 'A' && x.ageGroup === '8-11' && x.weekNumber === 10);
+  assert.match(beat?.body ?? '', /Mt 5:1-12a/);
+});
