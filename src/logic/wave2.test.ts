@@ -169,7 +169,7 @@ test('Tabs are organised (Build 18): Today, Pray, Stories & Play, More; Mass ope
   for (const dup of ["'/prayer-book'", "'/shop'", 'YearSwitcher', 'SessionTimer']) assert.ok(!more.includes(dup), 'Family hub has no duplicate ' + dup);
   const home = read('src/app/(tabs)/index.tsx');
   for (const piece of ['/prayer/[id]', '/kids', '/parents']) assert.ok(home.includes(piece), piece);
-  const kids = read('src/app/kid-space.tsx');
+  const kids = read('src/app/kid-space.tsx') + read('src/logic/kidPicker.ts');
   for (const piece of ['/library/stories', '/(tabs)/games', '/kids-prayers', '/saints', 'kidSpaceTitle']) assert.ok(kids.includes(piece), piece);
   const parents = read('src/app/parents.tsx');
   for (const piece of ['/(tabs)/mass', '/calendar', '/parent', '/family', '/notifications', '/paywall', '/(tabs)/more']) assert.ok(parents.includes("'" + piece + "'"), piece);

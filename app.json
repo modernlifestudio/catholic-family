@@ -14,7 +14,7 @@
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       },
-      "buildNumber": "20",
+      "buildNumber": "21",
       "config": {
         "usesNonExemptEncryption": false
       },
@@ -56,7 +56,7 @@
     "android": {
       "package": "com.catholicfamily.app",
       "adaptiveIcon": {
-        "backgroundColor": "#F4EFE4",
+        "backgroundColor": "#16264F",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"

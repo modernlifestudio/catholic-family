@@ -5,6 +5,8 @@ import { AppText, Screen } from '../components/ui';
 import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
 import { useToday } from '../state/useToday';
+import { zeroPrepFor } from '../features/logic';
+import { localIso } from '../logic/dates';
 
 /** Build 19 Parents Space: calm, structured, one card per job. */
 export default function ParentsSpace() {
@@ -16,6 +18,7 @@ export default function ParentsSpace() {
     if (await requireParent()) router.push(href as never);
   };
   const sunday = today.mass.main?.name ?? 'Sunday Mass';
+  const inSeason = !!zeroPrepFor(family.previewDate ?? localIso());
   return (
     <Screen back title="Parents Space" kicker="For grown-ups">
       <ParentCard testID="parents-prayer" icon="hands-pray" title="Today’s family prayer" line={today.prayer?.title ?? 'Sign of the Cross'} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: today.prayerId } })} />
@@ -24,6 +27,9 @@ export default function ParentsSpace() {
       <ParentCard testID="parents-calendar" icon="calendar-month-outline" title="Liturgical calendar" line="Seasons, feasts and saints through the year" onPress={() => router.push('/calendar')} />
       <ParentCard testID="parents-guide" icon="lightbulb-on-outline" title="Family guide" line="Bedtime, dinner-table and car-journey ideas" onPress={() => router.push('/parent')} />
       <ParentCard testID="parents-prayer-book" icon="book-cross" title="Prayer Book" line="Every family prayer, with one search" onPress={() => router.push('/(tabs)/prayers')} />
+      <ParentCard testID="parents-faith-plan" icon="map-marker-path" title="Family faith plan" line="One short plan for every child at once" badge={isPremium ? undefined : 'Premium'} onPress={() => router.push('/faith-plan')} />
+      {inSeason ? <ParentCard testID="parents-advent-lent" icon="candle" title="Advent and Lent at the table" line="Five minutes a day, no crafts or printing" onPress={() => router.push('/advent-lent')} /> : null}
+      <ParentCard testID="parents-kids" icon="star-face" title="Kids Space" line="Every child’s stories, games, colouring and Mass guide" onPress={() => router.push('/kids')} />
       <View style={{ height: 4 }} />
       <AppText variant="label">Settings</AppText>
       <ParentCard testID="parents-children" icon="account-child-outline" title="Manage children" line={family.children.map((c) => c.displayName).join(', ') || 'Add your children'} onPress={() => void gated('/family')} />
