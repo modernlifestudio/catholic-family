@@ -105,7 +105,7 @@ test('Wave 1: preview tools are developer-only and reminders are not promised', 
   assert.ok(settings.indexOf('__DEV__') < settings.indexOf("t('settings_preview')"));
   assert.doesNotMatch(settings, /'\/notifications'/);
   assert.doesNotMatch(read('src/app/onboarding.tsx'), /ob_reminder|setReminder/);
-  assert.match(read('src/app/notifications.tsx'), /does not send notifications/);
+  assert.match(read('src/app/notifications.tsx'), /never aimed at children/);
   assert.doesNotMatch(read('src/app/gifts.tsx'), /●/);
 });
 
@@ -138,5 +138,5 @@ test('Wave 1: type has a 12pt floor, Dynamic Type caps and real font faces', () 
   const layout = read('src/app/_layout.tsx');
   for (const face of ['SourceSans3_600SemiBold', 'SourceSans3_700Bold', 'SourceSans3_400Regular_Italic', 'LibreBaskerville_700Bold']) assert.ok(layout.includes(face), face);
   assert.doesNotMatch(layout, /GreatVibes/);
-  assert.match(read('src/app/(tabs)/_layout.tsx'), /fontSize: 12/);
+  assert.match(read('src/components/ui.tsx'), /fontSize: 12/);
 });

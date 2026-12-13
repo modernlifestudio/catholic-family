@@ -17,6 +17,7 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useT } from '../i18n/useT';
+import { useFamily } from '../state/FamilyContext';
 import { reviewLabel } from '../logic/text';
 import { useTheme } from '../theme/ThemeContext';
 import { colors, fontScale, kidType, radius, space, touch, type } from '../theme/tokens';
@@ -554,20 +555,33 @@ export function EmptyState({ title, body, actionLabel, onAction }: { title: stri
   );
 }
 
-export function PremiumPanel() {
+export const PREMIUM_PANEL_LINES = ['All 156 Bible stories for each age', 'Every game, quiz and colouring page', 'The whole family year and every child'];
+
+/** Build 19: a warm, clear preview of what Premium opens, one tap from the Premium page. */
+export function PremiumPanel({ what = 'This' }: { what?: string }) {
   const { palette } = useTheme();
+  const { recordLockedTap } = useFamily();
+  useEffect(() => {
+    recordLockedTap();
+    // Count each locked screen once per visit.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   return (
     <Card style={{ backgroundColor: palette.goldSoft, borderColor: palette.goldSoft }}>
-      <AppText variant="label">Premium family library</AppText>
-      <AppText variant="heading" style={{ marginTop: 4 }}>
-        This piece is part of the full library
-      </AppText>
-      <AppText variant="small" color={palette.ink} style={{ marginTop: 6 }}>
-        One subscription covers every child on the account. Privacy, account deletion, and parental controls stay free.
-      </AppText>
-      <View style={{ marginTop: 12 }}>
-        <Button label="See free and Premium" onPress={() => router.push('/paywall')} />
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+        <Ionicons name="lock-closed" size={16} color={palette.gold} />
+        <AppText variant="label">Part of Premium</AppText>
       </View>
+      <AppText variant="heading" style={{ marginTop: 4 }}>{what} opens with Premium</AppText>
+      <View style={{ gap: 6, marginTop: 6 }}>
+        {PREMIUM_PANEL_LINES.map((line) => (
+          <AppText key={line} variant="small" color={palette.ink}>✓  {line}</AppText>
+        ))}
+      </View>
+      <View style={{ marginTop: 12 }}>
+        <Button testID="premium-panel-open" label="Try 7 days free" onPress={() => router.push('/paywall')} />
+      </View>
+      <AppText variant="small" style={{ marginTop: 6, textAlign: 'center' }}>Today’s prayer, Saint of the Day and your free stories stay free.</AppText>
     </Card>
   );
 }
@@ -660,9 +674,15 @@ export function FavouriteButton({ saved, onPress }: { saved: boolean; onPress: (
   );
 }
 
+/** Build 19: a small, warm Premium pill instead of a bare padlock. */
 export function LockDot() {
   const { palette } = useTheme();
-  return <Ionicons name="lock-closed" size={14} color={palette.gold} accessibilityLabel="Part of the full library" />;
+  return (
+    <View accessibilityLabel="Premium" style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999, backgroundColor: palette.goldSoft }}>
+      <Ionicons name="lock-closed" size={11} color={palette.gold} />
+      <Text style={{ fontSize: 12, fontWeight: '600', color: palette.gold }} maxFontSizeMultiplier={1.2}>Premium</Text>
+    </View>
+  );
 }
 
 const styles = StyleSheet.create({

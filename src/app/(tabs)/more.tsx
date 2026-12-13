@@ -1,7 +1,6 @@
 import type { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { ChildSwitcher } from '../../components/ChildSwitcher';
-import { AppText, Card, ListGroup, ListRow, Screen } from '../../components/ui';
+import { ListGroup, ListRow, Screen } from '../../components/ui';
 import type { AgeBand } from '../../content/types';
 import { useParentGate } from '../../features/ParentGate';
 import { AGE_LABELS } from '../../logic/age';
@@ -59,12 +58,7 @@ export default function FamilyHubScreen() {
       .filter((row) => !row.bands || row.bands.includes(ageBand))
       .map((row) => <ListRow key={row.href} testID={row.testID} icon={row.icon} title={row.title} body={row.body} onPress={() => void open(row)} />);
   return (
-    <Screen title="More" kicker={family.parentName}>
-      <Card>
-        <AppText variant="label">Showing for</AppText>
-        <AppText variant="heading">{child ? child.displayName + ' · ' + AGE_LABELS[child.ageBand] : 'Everyone · ' + AGE_LABELS[ageBand]}</AppText>
-        <ChildSwitcher />
-      </Card>
+    <Screen back title="More" kicker={child ? child.displayName + ' · ' + AGE_LABELS[ageBand] : AGE_LABELS[ageBand]}>
       <ListGroup title="Our family life">{rows(FAMILY_ROWS)}</ListGroup>
       <ListGroup title="Explore">{rows(EXPLORE_ROWS)}</ListGroup>
       <ListGroup title="For grown-ups">{rows(GROWN_UP_ROWS)}</ListGroup>

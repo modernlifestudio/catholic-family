@@ -23,7 +23,7 @@ export default function MassTab() {
   const listen = useMemo(() => listenFor(mass.date, mass.day.season), [mass]);
   const colour = mass.main?.colour ?? 'green';
   return (
-    <Screen title="Mass Follower" kicker="Follow the Mass, quietly">
+    <Screen back title="Mass Follower" kicker="Follow the Mass, quietly">
       <Card>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <View

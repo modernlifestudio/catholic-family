@@ -103,8 +103,10 @@ test('zero-prep Advent and Lent cards cover every day, first week free', () => {
 });
 
 test('season packs now open genuinely additional content', () => {
-  assert.equal(seasonLocked('season-advent', false), false);
-  assert.equal(seasonLocked('season-lent-c', false), false);
+  // Build 19: every seasonal programme is Premium; today's plan and 3 zero-prep days stay free.
+  assert.equal(seasonLocked('season-advent', false), true);
+  assert.equal(seasonLocked('season-lent-c', false), true);
+  assert.equal(seasonLocked('season-advent', true), false);
   assert.equal(seasonLocked('season-advent-8-11', false), true);
   assert.equal(seasonLocked('season-advent-8-11', false, ['pack_advent_2026']), false);
   assert.equal(seasonLocked('season-lent-12-14', false, ['pack_lent']), false);

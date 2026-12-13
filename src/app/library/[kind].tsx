@@ -3,7 +3,7 @@ import { useMemo, useState, type ReactElement } from 'react';
 import { ListScreen } from '../../components/ListScreen';
 import { AgeBar } from '../../components/AgeBar';
 import { Ionicons } from '@expo/vector-icons';
-import { View } from 'react-native';
+import { View, ScrollView } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
 import { feastActivities, guides, massCompanions, prayers, printables, quizzes, resolveCycle, saints, storyCards, STORY_FILTERS } from '../../content/catalog';
 import { AGE_LABELS, itemMatchesAge, preferAgeItems } from '../../logic/age';
@@ -24,6 +24,7 @@ import {
   saintBodyLocked,
   storyLocked,
 } from '../../logic/premium';
+import { useToday } from '../../state/useToday';
 import { useFamily } from '../../state/FamilyContext';
 import type { AgeBand } from '../../content/types';
 import type { ContentAccess } from '../../logic/family';
@@ -31,6 +32,7 @@ import type { ContentAccess } from '../../logic/family';
 export default function LibraryScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
   const { ageBand, family, isPremium } = useFamily();
+  const today = useToday();
   const access = family?.contentAccess ?? 'age-matched';
   const date = family?.previewDate ?? localIso();
   const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
@@ -71,7 +73,7 @@ export default function LibraryScreen() {
             .filter((card) => filter === 'all' || card.category === filter)
             .filter((card) => !needle || `${card.title} ${card.subtitle}`.toLowerCase().includes(needle))
             .map((card) => {
-              const locked = card.kind === 'virtue' ? storyLocked(card.weekNumber, isPremium) : storyLocked(card.weekNumber, isPremium);
+              const locked = storyLocked(card.weekNumber, isPremium, card.id === today.storyId);
               return (
                 <Card key={card.key} onPress={() => openStory(card.kind, card.id)}>
                   <RowTitle title={card.title} locked={locked} />
@@ -99,7 +101,7 @@ export default function LibraryScreen() {
             .filter((prayer) => !needle || prayer.title.toLowerCase().includes(needle))
             .map((prayer) => (
               <Card key={prayer.id} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: prayer.id } })}>
-                <RowTitle title={prayer.title} locked={prayerLocked(prayer.id, isPremium)} />
+                <RowTitle title={prayer.title} locked={prayerLocked(prayer.id, isPremium, today.prayerId)} />
                 <AppText variant="small">{prayer.shelf} · traditional prayer</AppText>
               </Card>
             ))
@@ -133,7 +135,7 @@ export default function LibraryScreen() {
             .filter((item) => !needle || `${item.title} ${item.scriptureRefs.join(' ')}`.toLowerCase().includes(needle))
             .map((item) => (
               <Card key={item.id} onPress={() => router.push({ pathname: '/gospel/[id]', params: { id: item.id } })}>
-                <RowTitle title={item.title} locked={massLocked({ season: item.season, sundayId: item.sundayId, isPremium })} />
+                <RowTitle title={item.title} locked={massLocked({ season: item.season, sundayId: item.sundayId, date: item.date, freeDate: today.sundayDate, isPremium })} />
                 <AppText variant="small">
                   {formatLong(item.date)} · {item.scriptureRefs.join(' · ')}
                 </AppText>
@@ -158,14 +160,14 @@ export default function LibraryScreen() {
       kicker={access === 'age-matched' ? `Ages ${ageBand}` : 'All ages'}
       header={
         <>
-      <AgeBar />
+      <AgeBar label={false} />
       <SearchField value={query} onChangeText={setQuery} placeholder={`Search ${title.toLowerCase()}`} />
       {kind === 'stories' ? (
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
           {STORY_FILTERS.map((item) => (
             <Chip key={item.id} label={item.label} selected={filter === item.id} onPress={() => setFilter(item.id)} />
           ))}
-        </View>
+        </ScrollView>
       ) : null}
       {kind === 'prayers' ? (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
@@ -203,7 +205,7 @@ export default function LibraryScreen() {
         <>
           {gameLineup(ageBand).map((game) => (
             <Card key={game.kind} onPress={() => router.push({ pathname: '/game/[kind]', params: { kind: game.kind } })}>
-              <RowTitle title={game.title} locked={gameLocked(game.kind, isPremium)} />
+              <RowTitle title={game.title} locked={game.kind !== 'colouring' && gameLocked(game.kind, isPremium, ageBand)} />
               <AppText variant="small">{game.subtitle}</AppText>
             </Card>
           ))}

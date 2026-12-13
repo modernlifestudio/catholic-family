@@ -62,7 +62,7 @@ test('one tap on a child switches to that child and their age', () => {
 test('the age bar is on Home, Stories & Play and every library list, with no Parent Gate', () => {
   const bar = read('components/AgeBar.tsx');
   assert.doesNotMatch(bar, /requireParent|ParentGate/);
-  for (const screen of ['app/(tabs)/index.tsx', 'app/(tabs)/games.tsx', 'app/library/[kind].tsx']) assert.match(read(screen), /<AgeBar/);
+  for (const screen of ['app/kids.tsx', 'app/(tabs)/games.tsx', 'app/library/[kind].tsx']) assert.match(read(screen), /<AgeBar/);
   assert.doesNotMatch(read('components/ChildSwitcher.tsx'), /requireParent/);
 });
 
@@ -98,7 +98,7 @@ test('the day plan story and Home cards stay inside the active age for a whole y
       }
     }
   }
-  const home = read('app/(tabs)/index.tsx');
+  const home = read('state/useToday.ts');
   assert.match(home, /itemMatchesAge\(\{ ages: prayer.ages \}, band, 'age-matched'\)/);
 });
 
@@ -170,11 +170,10 @@ test('the subscription page is short, plain and lists everything included', () =
   assert.doesNotMatch(pay, /\/shop|pack_|purchasePack/);
 });
 
-test('four simple tabs', () => {
+test('Build 19 replaces the tab bar with a layered stack', () => {
   const tabs = read('app/(tabs)/_layout.tsx');
-  const visible = (tabs.match(/<Tabs\.Screen/g) ?? []).length - (tabs.match(/href: null/g) ?? []).length;
-  assert.equal(visible, 4);
-  for (const label of ['Today', 'Pray', 'Stories & Play', 'More']) assert.ok(tabs.includes("title: '" + label + "'"), label);
+  assert.match(tabs, /<Stack/);
+  assert.doesNotMatch(tabs, /<Tabs/);
 });
 
 test('Build 18 copy is British English with no AI wording', () => {

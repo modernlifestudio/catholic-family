@@ -1,3 +1,5 @@
+import type { ReminderPrefs } from './reminders';
+import type { NudgeState } from './nudges';
 import type { AgeBand } from '../content/types';
 import { normalizeLang, type LangCode } from '../i18n/lang';
 import { isAgeBand, youngestBand } from './age';
@@ -89,6 +91,10 @@ export type FamilyData = {
   viewBand?: AgeBand | null;
   /** Build 18: strict age filtering was restored once for families who had 'all ages' on. */
   strictAgesV18?: boolean;
+  /** Build 19: opt-in local reminders (all off until a parent turns one on). */
+  reminders?: ReminderPrefs;
+  /** Build 19: counts for the gentle in-app Premium nudge. */
+  nudges?: NudgeState;
 };
 
 export function familyAppearance(family: FamilyData): Appearance {

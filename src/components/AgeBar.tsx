@@ -1,6 +1,8 @@
 import { ScrollView, View } from 'react-native';
 import { AGE_BANDS } from '../content/types';
+import { router } from 'expo-router';
 import { ALL_CHILDREN } from '../logic/family';
+import { childLocked } from '../logic/premium';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
 import { AppText, Chip } from './ui';
@@ -12,7 +14,7 @@ export const SHORT_AGE: Record<string, string> = { '2-4': '2–4', '5-7': '5–7
  * One tap changes what every screen shows. No Settings, no Parent Gate.
  */
 export function AgeBar({ label = true }: { label?: boolean }) {
-  const { family, ageBand, setActiveChild, setAgeBand } = useFamily();
+  const { family, ageBand, setActiveChild, setAgeBand, isPremium } = useFamily();
   const { palette } = useTheme();
   if (!family) return null;
   const many = family.children.length > 1;
@@ -21,15 +23,18 @@ export function AgeBar({ label = true }: { label?: boolean }) {
       {label ? <AppText variant="label">Showing for</AppText> : null}
       {many ? (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
-          {family.children.map((child) => (
-            <Chip
-              key={child.id}
-              testID={'age-bar-child-' + child.id}
-              label={child.displayName + ' · ' + SHORT_AGE[child.ageBand]}
-              selected={family.activeChildId === child.id && !family.viewBand}
-              onPress={() => setActiveChild(child.id)}
-            />
-          ))}
+          {family.children.map((child, index) => {
+            const locked = childLocked(index, isPremium);
+            return (
+              <Chip
+                key={child.id}
+                testID={'age-bar-child-' + child.id}
+                label={child.displayName + ' · ' + SHORT_AGE[child.ageBand] + (locked ? ' · Premium' : '')}
+                selected={!locked && family.activeChildId === child.id && !family.viewBand}
+                onPress={() => (locked ? router.push('/paywall') : setActiveChild(child.id))}
+              />
+            );
+          })}
         </ScrollView>
       ) : null}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>

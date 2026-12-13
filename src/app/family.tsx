@@ -10,7 +10,7 @@ import { useT } from '../i18n/useT';
 import { AGE_LABELS } from '../logic/age';
 import { activeChild, childNote, type HouseholdRole } from '../logic/family';
 import { useParentGate } from '../features/ParentGate';
-import { useFamily } from '../state/FamilyContext';
+import { ADD_CHILD_PREMIUM_MESSAGE, useFamily } from '../state/FamilyContext';
 
 export default function FamilyScreen() {
   return (
@@ -89,6 +89,7 @@ function FamilyScreenInner() {
           ))}
         </View>
         {message ? <AppText variant="small">{message}</AppText> : null}
+        {message === ADD_CHILD_PREMIUM_MESSAGE ? <Button label="See Premium" tone="secondary" onPress={() => router.push('/paywall')} /> : null}
         <Button
           testID="family-add-child"
           label={t('family_add_button')}

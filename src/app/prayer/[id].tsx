@@ -14,6 +14,7 @@ import { localIso } from '../../logic/dates';
 import { completedOn, tasksFor } from '../../logic/family';
 import { prayerLocked } from '../../logic/premium';
 import { previewText } from '../../logic/text';
+import { useToday } from '../../state/useToday';
 import { useFamily } from '../../state/FamilyContext';
 import { formationBridge } from '../../prayerbook/bridge';
 import { bookPrayerLocked } from '../../prayerbook/library';
@@ -23,6 +24,7 @@ export default function PrayerScreen() {
   const prayer = id ? getPrayer(id) : null;
   const promptItem = prompt ? prompts.find((item) => item.id === prompt) : null;
   const { isPremium, saved, toggleSaved, markProgress, markTask, family, progressFor, childId, ageBand } = useFamily();
+  const freeToday = useToday();
   const [justPrayed, setJustPrayed] = useState(false);
   const t = useT();
   const lang = normalizeLang(family?.language);
@@ -33,7 +35,7 @@ export default function PrayerScreen() {
       </Screen>
     );
   }
-  const locked = prayerLocked(prayer.id, isPremium);
+  const locked = prayerLocked(prayer.id, isPremium, freeToday.prayerId);
   const overlay = translatedPrayer(prayer.id, lang);
   const isSaved = saved({ kind: 'prayer', id: prayer.id });
   const today = family?.previewDate ?? localIso();

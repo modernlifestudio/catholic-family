@@ -5,6 +5,7 @@ import { PRIVACY_POLICY_URL, TERMS_OF_USE_URL } from '../config/offers';
 import { SUBSCRIPTION, priceLine } from '../config/subscription';
 import { openExternal } from '../logic/deviceActions';
 import { premiumActive } from '../logic/family';
+import { FREE_VS_PREMIUM } from '../logic/premium';
 import type { PurchaseResult } from '../logic/storeKit';
 import { useStorePrices } from '../logic/storePrices';
 import { useParentGate } from '../features/ParentGate';
@@ -87,6 +88,21 @@ export default function Paywall() {
               <AppText color={palette.gold} style={{ fontWeight: '700' }}>✓</AppText>
             </View>
             <AppText style={{ flex: 1, fontSize: 18 }}>{line}</AppText>
+          </View>
+        ))}
+      </View>
+      <View testID="paywall-matrix" style={{ borderRadius: 20, borderWidth: 1, borderColor: palette.line, backgroundColor: palette.surface, overflow: 'hidden' }}>
+        <View style={{ flexDirection: 'row', paddingHorizontal: 14, paddingVertical: 10, backgroundColor: palette.surfaceAlt }}>
+          <AppText variant="label" style={{ flex: 1 }}>Free</AppText>
+          <AppText variant="label" style={{ flex: 1 }}>Premium</AppText>
+        </View>
+        {FREE_VS_PREMIUM.map((row) => (
+          <View key={row.area} style={{ paddingHorizontal: 14, paddingVertical: 10, borderTopWidth: 1, borderTopColor: palette.line, gap: 4 }}>
+            <AppText style={{ fontWeight: '700' }}>{row.area}</AppText>
+            <View style={{ flexDirection: 'row', gap: 12 }}>
+              <AppText variant="small" style={{ flex: 1 }}>{row.free}</AppText>
+              <AppText variant="small" color={palette.ink} style={{ flex: 1, fontWeight: '600' }}>{row.premium}</AppText>
+            </View>
           </View>
         ))}
       </View>
