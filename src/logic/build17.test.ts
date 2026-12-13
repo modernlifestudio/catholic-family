@@ -216,7 +216,7 @@ test('Cycle C daily prayer prompts: 365 per band, all reflections distinct, 52+ 
   assert.match(screen, /promptsForCycle\(prompts, ageBand, cycle\)/);
 });
 
-test('Build 17: Bible story and printable browse lists follow the active cycle, with shared fallback (Cycle A weeks 1-15 live)', () => {
+test('Build 17: Bible story and printable browse lists follow the active cycle, with shared fallback (Cycle A weeks 1-20 live)', () => {
   const cards = storyCards();
   const bible = (list: typeof cards) => list.filter((c) => c.kind === 'bible');
   const c = listForCycle(cards, 'C', storyCycleKey);
@@ -228,15 +228,15 @@ test('Build 17: Bible story and printable browse lists follow the active cycle, 
     assert.equal(hits[0].yearCycle, 'C');
   }
   assert.equal(c.filter((x) => x.kind !== 'bible').length, cards.filter((x) => x.kind !== 'bible').length, 'saint and virtue cards untouched');
-  // Cycle A (Year of Matthew): weeks 1-15 have their own full-depth stories; any week without one falls back to the shared story.
+  // Cycle A (Year of Matthew): weeks 1-20 have their own full-depth stories; any week without one falls back to the shared story.
   const aBible = bible(listForCycle(cards, 'A', storyCycleKey));
   const aLive = aBible.filter((x) => x.yearCycle === 'A');
-  assert.ok(aLive.length >= 75 && aLive.length % 5 === 0, 'Cycle A Bible stories live: ' + aLive.length);
+  assert.ok(aLive.length >= 100 && aLive.length % 5 === 0, 'Cycle A Bible stories live: ' + aLive.length);
   assert.ok(aBible.every((x) => !x.yearCycle || x.yearCycle === 'A'), 'no other cycle leaks into the Cycle A list');
   for (const a of AGES) for (let w = 1; w <= 52; w++) {
     const hits = aBible.filter((x) => x.ageGroup === a && x.weekNumber === w);
     assert.equal(hits.length, 1, 'one Cycle A Bible story for week ' + w + ' band ' + a);
-    if (w <= 15) assert.equal(hits[0].yearCycle, 'A', 'Cycle A week ' + w + ' band ' + a + ' uses its own story');
+    if (w <= 20) assert.equal(hits[0].yearCycle, 'A', 'Cycle A week ' + w + ' band ' + a + ' uses its own story');
   }
   const bBible = bible(listForCycle(cards, 'B', storyCycleKey));
   assert.ok(bBible.length >= 260 && bBible.every((x) => !x.yearCycle), 'Cycle B falls back to shared Bible stories');
