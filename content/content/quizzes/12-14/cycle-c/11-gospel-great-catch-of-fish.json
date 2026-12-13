@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-great-catch-of-fish-12-14-11",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Great Catch of Fish",
+  "theme": "Year C Sunday Gospel: The Great Catch of Fish",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why did Simon fall at Jesus’ knees?",
+      "choices": [
+        "He wanted payment",
+        "He slipped on fish",
+        "He recognised the holiness of God and his own sinfulness",
+        "He was tired"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Encounter with holiness brings humility.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “put out into the deep” mean for discipleship?",
+      "choices": [
+        "Trusting Christ beyond what feels safe or familiar",
+        "Avoiding risk",
+        "Learning to swim",
+        "Staying in shallow faith"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith takes us further. You can read it in Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Great Catch of Fish”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Simon",
+          "fished all night and caught nothing"
+        ],
+        [
+          "Deep water",
+          "where Jesus told them to let down the nets"
+        ],
+        [
+          "James and John",
+          "partners who helped with the catch"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Great Catch of Fish”?",
+      "choices": [
+        "Lk 17:5-10",
+        "Lk 4:21-30",
+        "Lk 9:11b-17",
+        "Lk 5:1-11"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 5:1-11 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus teaches from Simon’s boat",
+        "He tells Simon to put out into deep water",
+        "The nets fill so full they begin to tear",
+        "Simon kneels and Jesus says, From now on you will catch people"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 5:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 11 (Lk 5:1-11), ages 12-14."
+}

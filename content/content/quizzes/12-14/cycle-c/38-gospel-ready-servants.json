@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-ready-servants-12-14-38",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Servants Waiting for Their Master",
+  "theme": "Year C Sunday Gospel: Servants Waiting for Their Master",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “where your treasure is, there your heart will be” teach?",
+      "choices": [
+        "Treasure is evil",
+        "Hearts are made of gold",
+        "Money is everything",
+        "What we value most shapes our desires and choices"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Values shape the heart. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does the master serve the servants?",
+      "choices": [
+        "It was a joke",
+        "They were tired",
+        "It shows Christ’s astonishing humility and love",
+        "He was a servant"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ came to serve. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Servants Waiting for Their Master”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Little flock",
+          "to whom the Father gives the Kingdom"
+        ],
+        [
+          "Lamps burning",
+          "servants ready for the master"
+        ],
+        [
+          "Much given",
+          "much will be required"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Servants Waiting for Their Master”?",
+      "choices": [
+        "Lk 19:1-10",
+        "Lk 12:49-53",
+        "Lk 12:32-48",
+        "Lk 22:14 – 23:56"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 12:32-48 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, Do not be afraid, little flock",
+        "He says, Sell your belongings and give alms",
+        "He tells of servants waiting with lamps lit",
+        "He says the master will serve the faithful servants"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:32-48"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 38 (Lk 12:32-48), ages 12-14."
+}

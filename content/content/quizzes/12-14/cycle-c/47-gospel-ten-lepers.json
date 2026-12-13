@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-ten-lepers-12-14-47",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Ten Healed, One Says Thank You",
+  "theme": "Year C Sunday Gospel: Ten Healed, One Says Thank You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Jesus notice that the thankful man is a Samaritan?",
+      "choices": [
+        "The outsider shows the response of faith that others lacked",
+        "It is a geography detail",
+        "Samaritans were always grateful",
+        "He disliked the others"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Gratitude reveals faith. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What is the link between gratitude and the Eucharist?",
+      "choices": [
+        "There is none",
+        "Eucharist means thanksgiving",
+        "Eucharist means sacrifice only",
+        "Eucharist means silence"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Mass is our great thanksgiving.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Ten Healed, One Says Thank You”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Ten lepers",
+          "cried out for mercy"
+        ],
+        [
+          "The priests",
+          "to whom the lepers were sent"
+        ],
+        [
+          "The Samaritan",
+          "returned to give thanks"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Ten Healed, One Says Thank You”?",
+      "choices": [
+        "Lk 4:1-13",
+        "Lk 5:1-11",
+        "Lk 17:11-19",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 17:11-19 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Ten lepers call out, Jesus, have pity on us",
+        "Jesus tells them to show themselves to the priests",
+        "On the way, they are healed",
+        "One, a Samaritan, comes back to thank Jesus"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 17:11-19"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 47 (Lk 17:11-19), ages 12-14."
+}

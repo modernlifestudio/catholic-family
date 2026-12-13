@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-fire-on-the-earth-2-4-39",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Brings Fire",
+  "theme": "Year C Sunday Gospel: Jesus Brings Fire",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus brings fire",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says He came to bring fire on the earth",
+        "He speaks of a baptism He must undergo",
+        "He says He brings division, not false peace"
+      ]
+    },
+    {
+      "prompt": "Jesus came to bring a…",
+      "choices": [
+        "Cold wind",
+        "Big storm",
+        "Fire of love"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ love burns brightly. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Following Jesus can be…",
+      "choices": [
+        "Always easy",
+        "Hard sometimes",
+        "Silly"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus helps us when it is hard.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus wants our hearts to be…",
+      "choices": [
+        "Cold",
+        "Warm with love",
+        "Empty"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "His love sets our hearts on fire.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We stay with Jesus even when it is…",
+      "choices": [
+        "Bedtime",
+        "Difficult",
+        "Fun only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are faithful. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:49-53"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 39 (Lk 12:49-53), ages 2-4."
+}

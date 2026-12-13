@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-fire-on-the-earth-5-7-39",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Brings Fire",
+  "theme": "Year C Sunday Gospel: Jesus Brings Fire",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Brings Fire” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says He came to bring fire on the earth",
+        "He speaks of a baptism He must undergo",
+        "He says He brings division, not false peace",
+        "Families may be divided over Him"
+      ]
+    },
+    {
+      "prompt": "What did Jesus say He came to bring on the earth?",
+      "choices": [
+        "Snow",
+        "Gold",
+        "Fire"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus brings the fire of God’s love.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Can choosing Jesus sometimes mean others disagree?",
+      "choices": [
+        "Yes",
+        "No, never",
+        "Only at school"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus understands. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Brings Fire” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Fire",
+          "Jesus came to cast on the earth"
+        ],
+        [
+          "Baptism",
+          "the Passion He must undergo"
+        ],
+        [
+          "Division",
+          "sometimes caused by choosing Christ"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Brings Fire” in Year C?",
+      "choices": [
+        "Mark",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:49-53"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 39 (Lk 12:49-53), ages 5-7."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-prodigal-son-5-7-18",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Father Who Ran",
+  "theme": "Year C Sunday Gospel: The Father Who Ran",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Father Who Ran” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The younger son takes his share and leaves home",
+        "He wastes it all and becomes hungry",
+        "He comes to his senses and goes home",
+        "The father runs to hug him and holds a feast"
+      ]
+    },
+    {
+      "prompt": "What did the father give his son?",
+      "choices": [
+        "Nothing",
+        "A robe, a ring and sandals",
+        "A spade"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The father gave him back his place.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How did the older brother feel?",
+      "choices": [
+        "Happy",
+        "Sleepy",
+        "Angry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The father went out to him too.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Father Who Ran” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The younger son",
+          "wasted his inheritance"
+        ],
+        [
+          "The father",
+          "ran to welcome him home"
+        ],
+        [
+          "The elder son",
+          "refused to join the party"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Father Who Ran” in Year C?",
+      "choices": [
+        "John",
+        "Mark",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 15:1-3, 11-32"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 18 (Lk 15:1-3, 11-32), ages 5-7."
+}

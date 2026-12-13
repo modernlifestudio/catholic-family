@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-king-on-the-cross-5-7-52",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus, Remember Me",
+  "theme": "Year C Sunday Gospel: Jesus, Remember Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus, Remember Me” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus hangs on the cross while leaders mock Him",
+        "The soldiers jeer, If you are King of the Jews, save yourself",
+        "One criminal says, Jesus, remember me",
+        "Jesus says, Today you will be with me in Paradise"
+      ]
+    },
+    {
+      "prompt": "What did the sign above Jesus say?",
+      "choices": [
+        "Welcome",
+        "This is the King of the Jews",
+        "Hello"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus truly is King. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When did Jesus say the thief would be with Him?",
+      "choices": [
+        "Next year",
+        "Never",
+        "Today"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mercy comes at once. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus, Remember Me” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The inscription",
+          "This is the King of the Jews"
+        ],
+        [
+          "The good thief",
+          "asked Jesus to remember him"
+        ],
+        [
+          "Paradise",
+          "promised to the good thief today"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus, Remember Me” in Year C?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 23:35-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 52 (Lk 23:35-43), ages 5-7."
+}

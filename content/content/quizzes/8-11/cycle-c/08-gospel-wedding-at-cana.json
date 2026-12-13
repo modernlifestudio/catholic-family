@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-wedding-at-cana-8-11-8",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wedding at Cana",
+  "theme": "Year C Sunday Gospel: The Wedding at Cana",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Wedding at Cana”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Mary",
+          "noticed the wine had run out"
+        ],
+        [
+          "The servants",
+          "filled the jars with water"
+        ],
+        [
+          "The head waiter",
+          "tasted the best wine"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did the head waiter say about the wine?",
+      "choices": [
+        "It is water",
+        "There is not enough",
+        "You have kept the good wine until now",
+        "It is sour"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The new wine was the best. You can read it in Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What happened after this first sign?",
+      "choices": [
+        "His disciples began to believe in Him",
+        "Jesus went home",
+        "The wedding ended",
+        "Everyone left"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Signs lead to faith. You can read it in Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Wedding at Cana”?",
+      "choices": [
+        "Mark",
+        "John",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Wedding at Cana”?",
+      "choices": [
+        "Jn 2:1-11",
+        "Jn 20:1-9",
+        "Jn 20:19-31",
+        "Jn 10:27-30"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 2:1-11. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 8 (Jn 2:1-11), ages 8-11."
+}

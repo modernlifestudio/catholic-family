@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-good-tree-good-fruit-15-18-14",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: A Good Tree Gives Good Fruit",
+  "theme": "Year C Sunday Gospel: A Good Tree Gives Good Fruit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel relate to examination of conscience?",
+      "choices": [
+        "It forbids self-examination",
+        "We look honestly at our own sins before judging others",
+        "Conscience is unnecessary",
+        "It is only for confession"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Self-knowledge leads to conversion.",
+      "refs": [
+        "Lk 6:39-45",
+        "CCC 1454"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “from the fullness of the heart the mouth speaks” suggest about speech?",
+      "choices": [
+        "Speech reveals and shapes what is in us",
+        "Words are meaningless",
+        "Only actions count",
+        "Speech cannot be controlled"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Guard the heart and the tongue.",
+      "refs": [
+        "Lk 6:39-45",
+        "CCC 2477"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus warn about blind guides?",
+      "choices": [
+        "Blind people cannot be leaders",
+        "Leaders must see clearly by faith to guide others",
+        "Only teachers may speak",
+        "Guides are unnecessary"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Formation precedes leading. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “A Good Tree Gives Good Fruit”: which reference is it?",
+      "choices": [
+        "Lk 6:39-45",
+        "Lk 9:51-62",
+        "Lk 3:1-6",
+        "Lk 2:41-52"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 6:39-45; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 6:39-45 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus asks, Can a blind person lead a blind person?",
+        "He says take the plank out of your own eye first",
+        "He says a good tree bears good fruit",
+        "He says the mouth speaks from the fullness of the heart"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:39-45"
+  ],
+  "ccc_refs": [
+    "1454",
+    "2477"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 14 (Lk 6:39-45), ages 15-18."
+}

@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-teach-us-to-pray-15-18-36",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Lord, Teach Us to Pray",
+  "theme": "Year C Sunday Gospel: Lord, Teach Us to Pray",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Jesus promise the Holy Spirit as the gift of prayer?",
+      "choices": [
+        "The Spirit is the best gift and teaches us to pray",
+        "The Spirit replaces prayer",
+        "Material gifts are wrong",
+        "It is a reward"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit prays in us. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How should we understand unanswered prayers?",
+      "choices": [
+        "We did it wrong",
+        "God does not hear",
+        "God answers in His wisdom, sometimes differently from what we expect",
+        "Prayer is useless"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Trust in the Father’s goodness.",
+      "refs": [
+        "Lk 11:1-13",
+        "CCC 2735"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does addressing God as “Father” express?",
+      "choices": [
+        "Fear",
+        "A metaphor without meaning",
+        "Filial trust and intimacy given in Christ",
+        "Formality"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray as sons and daughters.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Lord, Teach Us to Pray”: which reference is it?",
+      "choices": [
+        "Lk 16:1-13",
+        "Lk 2:41-52",
+        "Lk 22:14 – 23:56",
+        "Lk 11:1-13"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 11:1-13; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 11:1-13 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A disciple asks, Lord, teach us to pray",
+        "Jesus teaches the Our Father",
+        "He tells of a friend knocking at midnight",
+        "He says ask, seek and knock"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 11:1-13"
+  ],
+  "ccc_refs": [
+    "2735"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 36 (Lk 11:1-13), ages 15-18."
+}

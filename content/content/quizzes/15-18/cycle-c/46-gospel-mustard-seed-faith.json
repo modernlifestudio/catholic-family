@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-mustard-seed-faith-15-18-46",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Faith as Small as a Seed",
+  "theme": "Year C Sunday Gospel: Faith as Small as a Seed",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Is faith something we create or receive?",
+      "choices": [
+        "A gift of God to which we freely respond",
+        "We create it alone",
+        "It is inherited",
+        "It is only a feeling"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Faith is grace and response. You can read it in Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10",
+        "CCC 162"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How should Christians view their good works?",
+      "choices": [
+        "As proof of superiority",
+        "As bargaining chips",
+        "As grateful service, not as earning rewards from God",
+        "As unimportant"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Grace precedes merit. You can read it in Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does this Gospel say to someone whose faith feels weak?",
+      "choices": [
+        "Give up",
+        "Small, sincere faith is enough for God to work with",
+        "Weak faith is useless",
+        "Wait until faith is strong"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Ask, like the apostles, for more faith.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Faith as Small as a Seed”: which reference is it?",
+      "choices": [
+        "Lk 15:1-3, 11-32",
+        "Lk 18:9-14",
+        "Lk 17:5-10",
+        "Lk 15:1-10"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 17:5-10; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 17:5-10 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "The apostles say, Increase our faith",
+        "Jesus says faith like a mustard seed could uproot a tree",
+        "He tells of a servant coming in from the field",
+        "He says, We are unprofitable servants, we did our duty"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 17:5-10"
+  ],
+  "ccc_refs": [
+    "162"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 46 (Lk 17:5-10), ages 15-18."
+}

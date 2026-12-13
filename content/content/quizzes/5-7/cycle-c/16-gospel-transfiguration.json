@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-transfiguration-5-7-16",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Shines on the Mountain",
+  "theme": "Year C Sunday Gospel: Jesus Shines on the Mountain",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Shines on the Mountain” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus takes Peter, John and James up to pray",
+        "As He prays His face changes and His clothes become white",
+        "Moses and Elijah speak with Him about His exodus",
+        "A voice says, This is my chosen Son, listen to Him"
+      ]
+    },
+    {
+      "prompt": "Who appeared with Jesus on the mountain?",
+      "choices": [
+        "Peter and Paul",
+        "Abraham and Sarah",
+        "Moses and Elijah"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They talked with Jesus. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did God call Jesus from the cloud?",
+      "choices": [
+        "My chosen Son",
+        "My friend from Nazareth",
+        "My servant only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Father chose Jesus. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Shines on the Mountain” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Moses and Elijah",
+          "spoke with Jesus about Jerusalem"
+        ],
+        [
+          "The sleepy disciples",
+          "woke to see His glory"
+        ],
+        [
+          "The cloud",
+          "overshadowed them as the Father spoke"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Shines on the Mountain” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:28b-36"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 16 (Lk 9:28b-36), ages 5-7."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-teach-us-to-pray-5-7-36",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Lord, Teach Us to Pray",
+  "theme": "Year C Sunday Gospel: Lord, Teach Us to Pray",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Lord, Teach Us to Pray” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A disciple asks, Lord, teach us to pray",
+        "Jesus teaches the Our Father",
+        "He tells of a friend knocking at midnight",
+        "He says ask, seek and knock"
+      ]
+    },
+    {
+      "prompt": "Which prayer did Jesus teach here?",
+      "choices": [
+        "The Our Father",
+        "The Hail Mary",
+        "The Glory Be"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "It is the Lord’s Prayer. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What will the Father give those who ask?",
+      "choices": [
+        "A snake",
+        "The Holy Spirit",
+        "A stone"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God gives good gifts. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Lord, Teach Us to Pray” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The friend at midnight",
+          "kept knocking for bread"
+        ],
+        [
+          "Ask, seek, knock",
+          "Jesus’ invitation to pray"
+        ],
+        [
+          "The Holy Spirit",
+          "the Father gives to those who ask"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Lord, Teach Us to Pray” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 11:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 36 (Lk 11:1-13), ages 5-7."
+}

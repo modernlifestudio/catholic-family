@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-rejected-at-nazareth-2-4-10",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Rejected at Home",
+  "theme": "Year C Sunday Gospel: Jesus Is Rejected at Home",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus is rejected at home",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says the Scripture is fulfilled today",
+        "The people ask, Is this not Joseph’s son?",
+        "Jesus says no prophet is accepted in his own town"
+      ]
+    },
+    {
+      "prompt": "The people in Jesus’ town became…",
+      "choices": [
+        "Happy",
+        "Angry",
+        "Sleepy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They did not want to listen. You can read it in Lk 4:21-30.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus walked away through the…",
+      "choices": [
+        "Wall",
+        "River",
+        "Crowd"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God kept Jesus safe. You can read it in Lk 4:21-30.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The people said Jesus was the son of…",
+      "choices": [
+        "Joseph",
+        "David the king",
+        "Pilate"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They knew His family. You can read it in Lk 4:21-30.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus kept telling God’s…",
+      "choices": [
+        "Jokes",
+        "Secrets",
+        "Truth"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is always truthful. You can read it in Lk 4:21-30.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 4:21-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 10 (Lk 4:21-30), ages 2-4."
+}

@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-fire-on-the-earth-15-18-39",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Brings Fire",
+  "theme": "Year C Sunday Gospel: Jesus Brings Fire",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How can Jesus be Prince of Peace yet bring division?",
+      "choices": [
+        "He contradicts Himself",
+        "Peace is impossible",
+        "His peace is not a false calm but truth that requires decision",
+        "Division is the goal"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "True peace comes through truth.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How should a young Christian respond when faith causes tension at home?",
+      "choices": [
+        "By leaving home",
+        "By arguing constantly",
+        "By hiding faith",
+        "With love, patience and fidelity, without contempt"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Charity and courage together. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus’ distress until His baptism is accomplished reveal?",
+      "choices": [
+        "His real human anguish facing the Passion",
+        "He feared water",
+        "He doubted God",
+        "He was impatient"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ shares our anguish. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Brings Fire”: which reference is it?",
+      "choices": [
+        "Lk 12:49-53",
+        "Lk 24:46-53",
+        "Lk 1:1-4; 4:14-21",
+        "Lk 19:1-10"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 12:49-53; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 12:49-53 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says He came to bring fire on the earth",
+        "He speaks of a baptism He must undergo",
+        "He says He brings division, not false peace",
+        "Families may be divided over Him"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:49-53"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 39 (Lk 12:49-53), ages 15-18."
+}

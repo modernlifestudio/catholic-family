@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-rejected-at-nazareth-15-18-10",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Rejected at Home",
+  "theme": "Year C Sunday Gospel: Jesus Is Rejected at Home",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this rejection foreshadow the Passion?",
+      "choices": [
+        "It ended His ministry",
+        "Jesus is rejected by His own, yet passes through to fulfil His mission",
+        "It shows He feared death",
+        "It has no link"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The pattern of rejection leads to the Cross.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does this Gospel say to Christians who face rejection for speaking truth?",
+      "choices": [
+        "Faithfulness may cost acceptance, but God’s purpose prevails",
+        "Rejection proves we are wrong",
+        "Stay silent to keep peace",
+        "Truth should be softened always"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Witness can be costly. You can read it in Lk 4:21-30.",
+      "refs": [
+        "Lk 4:21-30",
+        "CCC 2473"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is the second reading of 1 Corinthians 13 fitting with this Gospel?",
+      "choices": [
+        "Prophetic truth must be spoken in love",
+        "Prophecy is better than love",
+        "It is unrelated",
+        "Love avoids truth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Truth and love belong together.",
+      "refs": [
+        "Lk 4:21-30",
+        "CCC 1822"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Is Rejected at Home”: which reference is it?",
+      "choices": [
+        "Lk 4:21-30",
+        "Lk 1:1-4; 4:14-21",
+        "Lk 3:1-6",
+        "Lk 23:35-43"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 4:21-30; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 4:21-30 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says the Scripture is fulfilled today",
+        "The people ask, Is this not Joseph’s son?",
+        "Jesus says no prophet is accepted in his own town",
+        "They try to throw Him off a cliff, but He walks away"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 4:21-30"
+  ],
+  "ccc_refs": [
+    "2473",
+    "1822"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 10 (Lk 4:21-30), ages 15-18."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-baptism-of-jesus-8-11-7",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Baptised",
+  "theme": "Year C Sunday Gospel: Jesus Is Baptised",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Jesus Is Baptised”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "John",
+          "said he was not worthy to untie Jesus’ sandals"
+        ],
+        [
+          "The dove",
+          "the Holy Spirit descending"
+        ],
+        [
+          "The voice",
+          "You are my beloved Son"
+        ]
+      ]
+    },
+    {
+      "prompt": "What was Jesus doing when heaven opened?",
+      "choices": [
+        "Praying",
+        "Preaching",
+        "Healing",
+        "Walking"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Luke links Jesus’ baptism with prayer.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How will the one coming baptise, John says?",
+      "choices": [
+        "With water only",
+        "With the Holy Spirit and fire",
+        "With oil",
+        "With sand"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives the Spirit. You can read it in Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Jesus Is Baptised”?",
+      "choices": [
+        "Luke",
+        "Mark",
+        "Matthew",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Jesus Is Baptised”?",
+      "choices": [
+        "Lk 24:46-53",
+        "Lk 3:15-16, 21-22",
+        "Lk 9:51-62",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 3:15-16, 21-22. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:15-16, 21-22"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 7 (Lk 3:15-16, 21-22), ages 8-11."
+}

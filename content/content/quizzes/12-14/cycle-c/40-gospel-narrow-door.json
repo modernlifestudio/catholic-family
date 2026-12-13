@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-narrow-door-12-14-40",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Narrow Door",
+  "theme": "Year C Sunday Gospel: The Narrow Door",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “strive to enter” imply?",
+      "choices": [
+        "Only some may try",
+        "Salvation is a gift that calls for real effort and response",
+        "We earn heaven",
+        "Nothing is needed"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Grace and effort cooperate. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the image of people from all directions teach?",
+      "choices": [
+        "Only Israel is saved",
+        "Travel is holy",
+        "God’s Kingdom gathers all nations",
+        "Directions matter"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Salvation is universal. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30",
+        "CCC 831"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Narrow Door”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The narrow door",
+          "strive to enter through it"
+        ],
+        [
+          "East and west",
+          "people will come to God’s feast"
+        ],
+        [
+          "The last and the first",
+          "some last will be first"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Narrow Door”?",
+      "choices": [
+        "Lk 17:11-19",
+        "Lk 13:22-30",
+        "Lk 9:11b-17",
+        "Lk 11:1-13"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 13:22-30 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Someone asks if only a few will be saved",
+        "Jesus says, Strive to enter through the narrow door",
+        "He says the master will lock the door",
+        "People will come from east and west to the feast"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 13:22-30"
+  ],
+  "ccc_refs": [
+    "831"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 40 (Lk 13:22-30), ages 12-14."
+}

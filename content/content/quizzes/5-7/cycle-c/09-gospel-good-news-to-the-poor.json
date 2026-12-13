@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-good-news-to-the-poor-5-7-9",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Good News to the Poor",
+  "theme": "Year C Sunday Gospel: Good News to the Poor",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Good News to the Poor” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Luke writes an orderly account for Theophilus",
+        "Jesus returns to Galilee in the power of the Spirit",
+        "In Nazareth He reads from Isaiah",
+        "He says, Today this Scripture is fulfilled"
+      ]
+    },
+    {
+      "prompt": "Whose words did Jesus read?",
+      "choices": [
+        "David",
+        "The prophet Isaiah",
+        "Moses"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Isaiah promised the Messiah. You can read it in Lk 1:1-4; 4:14-21.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus say happened today?",
+      "choices": [
+        "He went fishing",
+        "It rained",
+        "The Scripture was fulfilled"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the promise come true.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Good News to the Poor” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Theophilus",
+          "the friend Luke wrote for"
+        ],
+        [
+          "The scroll of Isaiah",
+          "read by Jesus in the synagogue"
+        ],
+        [
+          "Today",
+          "the Scripture is fulfilled"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Good News to the Poor” in Year C?",
+      "choices": [
+        "John",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 1:1-4; 4:14-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 9 (Lk 1:1-4; 4:14-21), ages 5-7."
+}

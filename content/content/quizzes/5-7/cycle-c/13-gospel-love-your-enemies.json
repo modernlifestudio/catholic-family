@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-love-your-enemies-5-7-13",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Love Your Enemies",
+  "theme": "Year C Sunday Gospel: Love Your Enemies",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Love Your Enemies” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 6:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says love your enemies",
+        "He says do good to those who hate you",
+        "He says do to others as you would have them do to you",
+        "He says be merciful as your Father is merciful"
+      ]
+    },
+    {
+      "prompt": "How does Jesus ask us to treat people who hate us?",
+      "choices": [
+        "Do good to them",
+        "Run away",
+        "Hate them back"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love can change hearts. You can read it in Lk 6:27-38.",
+      "refs": [
+        "Lk 6:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say will be given to us if we give?",
+      "choices": [
+        "A bill",
+        "A good measure, running over",
+        "Nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God is generous with the generous.",
+      "refs": [
+        "Lk 6:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Love Your Enemies” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 6:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The golden rule",
+          "do to others as you would want done to you"
+        ],
+        [
+          "A full measure",
+          "pressed down and running over"
+        ],
+        [
+          "Mercy",
+          "to be like the Father’s"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Love Your Enemies” in Year C?",
+      "choices": [
+        "John",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 6:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:27-38"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 13 (Lk 6:27-38), ages 5-7."
+}

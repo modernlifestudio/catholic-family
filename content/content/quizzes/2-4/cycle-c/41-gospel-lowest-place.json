@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-lowest-place-2-4-41",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Take the Lowest Seat",
+  "theme": "Year C Sunday Gospel: Take the Lowest Seat",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Take the lowest seat",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus watches guests choosing places of honour",
+        "He says, Take the lowest place",
+        "He says whoever humbles himself will be exalted"
+      ]
+    },
+    {
+      "prompt": "Jesus said to sit in the…",
+      "choices": [
+        "Lowest place",
+        "Best place",
+        "Biggest chair"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Humble hearts please God. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says to invite people who are…",
+      "choices": [
+        "Poor",
+        "Rich only",
+        "Famous"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Share with those in need. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God lifts up the…",
+      "choices": [
+        "Humble",
+        "Loud",
+        "Proud"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Humility is beautiful. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The host may say, Friend, move…",
+      "choices": [
+        "Up higher",
+        "Away",
+        "Out"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Humility is rewarded. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 14:1, 7-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 41 (Lk 14:1, 7-14), ages 2-4."
+}

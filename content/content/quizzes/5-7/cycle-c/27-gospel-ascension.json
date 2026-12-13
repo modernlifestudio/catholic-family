@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-ascension-5-7-27",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Goes Up to Heaven",
+  "theme": "Year C Sunday Gospel: Jesus Goes Up to Heaven",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Goes Up to Heaven” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says repentance will be preached to all nations",
+        "He promises power from on high",
+        "He blesses them and is taken up to heaven",
+        "They return to Jerusalem with great joy"
+      ]
+    },
+    {
+      "prompt": "Where did the disciples go after the Ascension?",
+      "choices": [
+        "Home to Galilee",
+        "To Egypt",
+        "Back to Jerusalem"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They waited and praised God. You can read it in Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What would be preached to all nations?",
+      "choices": [
+        "Football",
+        "A new law of taxes",
+        "Repentance and forgiveness"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The good news is for all. You can read it in Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Goes Up to Heaven” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Bethany",
+          "where Jesus led the disciples"
+        ],
+        [
+          "Power from on high",
+          "the Spirit promised"
+        ],
+        [
+          "The Temple",
+          "where they praised God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Goes Up to Heaven” in Year C?",
+      "choices": [
+        "Mark",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 24:46-53"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 27 (Lk 24:46-53), ages 5-7."
+}

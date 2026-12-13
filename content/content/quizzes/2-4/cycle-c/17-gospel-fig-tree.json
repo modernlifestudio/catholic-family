@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-fig-tree-2-4-17",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Fig Tree That Got Another Chance",
+  "theme": "Year C Sunday Gospel: The Fig Tree That Got Another Chance",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The fig tree gets another chance",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "People tell Jesus about some Galileans who died",
+        "Jesus says, Unless you repent you will perish",
+        "He tells of a fig tree with no fruit for three years"
+      ]
+    },
+    {
+      "prompt": "The fig tree had no…",
+      "choices": [
+        "Fruit",
+        "Leaves on fire",
+        "Birds"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The tree needed care. You can read it in Lk 13:1-9.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The gardener asked for one more…",
+      "choices": [
+        "Hour",
+        "Biscuit",
+        "Year"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God gives us time to grow. You can read it in Lk 13:1-9.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The gardener wanted to dig and…",
+      "choices": [
+        "Cut it down now",
+        "Paint the tree",
+        "Feed the soil"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Care helps trees grow. You can read it in Lk 13:1-9.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God is very…",
+      "choices": [
+        "Patient",
+        "Hasty",
+        "Grumpy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God gives us another chance. You can read it in Lk 13:1-9.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 13:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 17 (Lk 13:1-9), ages 2-4."
+}

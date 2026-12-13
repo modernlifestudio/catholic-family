@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-rich-fool-2-4-37",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Man with Too Many Barns",
+  "theme": "Year C Sunday Gospel: The Man with Too Many Barns",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The man with too many barns",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Someone asks Jesus to make his brother share an inheritance",
+        "Jesus warns against greed",
+        "He tells of a rich man who builds bigger barns"
+      ]
+    },
+    {
+      "prompt": "The rich man built bigger…",
+      "choices": [
+        "Barns",
+        "Boats",
+        "Bikes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He kept everything for himself.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says, Be careful of…",
+      "choices": [
+        "Greed",
+        "Kindness",
+        "Prayer"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Wanting too much makes us unhappy.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We can be rich in…",
+      "choices": [
+        "Sweets only",
+        "Love for God",
+        "Cars"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Love is real treasure. You can read it in Lk 12:13-21.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The rich man forgot about…",
+      "choices": [
+        "His food",
+        "His barns",
+        "God and others"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Sharing matters. You can read it in Lk 12:13-21.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:13-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 37 (Lk 12:13-21), ages 2-4."
+}

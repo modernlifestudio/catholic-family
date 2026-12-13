@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-martha-and-mary-12-14-35",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Martha and Mary",
+  "theme": "Year C Sunday Gospel: Martha and Mary",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Is Jesus criticising work and service?",
+      "choices": [
+        "No, but He warns against anxiety that crowds out Him",
+        "Yes, all work is bad",
+        "Only prayer matters",
+        "Service is unimportant"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Action and contemplation need balance.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does sitting at Jesus’ feet signify?",
+      "choices": [
+        "Taking the place of a disciple",
+        "Being lazy",
+        "Hiding",
+        "Resting"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary is a learner. You can read it in Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Martha and Mary”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Martha",
+          "was busy with much serving"
+        ],
+        [
+          "Mary",
+          "sat at Jesus’ feet listening"
+        ],
+        [
+          "The better part",
+          "will not be taken from her"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Martha and Mary”?",
+      "choices": [
+        "Lk 15:1-10",
+        "Lk 4:1-13",
+        "Lk 9:51-62",
+        "Lk 10:38-42"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 10:38-42 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus visits the home of Martha",
+        "Mary sits at Jesus’ feet listening",
+        "Martha is busy and asks Jesus to tell Mary to help",
+        "Jesus says Mary has chosen the better part"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:38-42"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 35 (Lk 10:38-42), ages 12-14."
+}

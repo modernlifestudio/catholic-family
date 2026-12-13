@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-lost-sheep-lost-coin-12-14-43",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Lost Sheep and the Lost Coin",
+  "theme": "Year C Sunday Gospel: The Lost Sheep and the Lost Coin",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What do these parables reveal about God?",
+      "choices": [
+        "He searches tirelessly for each lost person",
+        "He forgets the lost",
+        "He loves only the faithful",
+        "He waits passively"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God takes the initiative. You can read it in Lk 15:1-10.",
+      "refs": [
+        "Lk 15:1-10",
+        "CCC 1846"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does heaven rejoice over one repentant sinner?",
+      "choices": [
+        "Sinners are better",
+        "Every person is precious, and conversion brings joy",
+        "The righteous are ignored",
+        "It counts numbers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God delights in mercy. You can read it in Lk 15:1-10.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Lost Sheep and the Lost Coin”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The shepherd",
+          "left the ninety-nine to find one sheep"
+        ],
+        [
+          "The woman",
+          "swept the house for her coin"
+        ],
+        [
+          "Heaven",
+          "rejoices over one sinner who repents"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Lost Sheep and the Lost Coin”?",
+      "choices": [
+        "Lk 12:49-53",
+        "Lk 9:28b-36",
+        "Lk 22:14 – 23:56",
+        "Lk 15:1-10"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 15:1-10.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 15:1-10 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Sinners come close to listen to Jesus",
+        "The Pharisees grumble that He eats with sinners",
+        "Jesus tells of a shepherd who finds his lost sheep",
+        "He tells of a woman who finds her lost coin"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 15:1-10"
+  ],
+  "ccc_refs": [
+    "1846"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 43 (Lk 15:1-10), ages 12-14."
+}

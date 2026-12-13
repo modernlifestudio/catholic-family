@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-pharisee-and-tax-collector-15-18-49",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Two Men Pray in the Temple",
+  "theme": "Year C Sunday Gospel: Two Men Pray in the Temple",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this parable shape the Jesus Prayer?",
+      "choices": [
+        "It copies the Pharisee",
+        "It is unrelated",
+        "“Lord Jesus Christ, have mercy on me, a sinner” echoes the tax collector",
+        "It is from the Psalms only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Humble prayer is timeless. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What is spiritual pride?",
+      "choices": [
+        "Doing good works",
+        "Praying often",
+        "Being joyful",
+        "Trusting in one’s own righteousness and despising others"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Pride corrupts virtue. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does comparing ourselves to others hinder prayer?",
+      "choices": [
+        "It is harmless",
+        "It is necessary",
+        "It helps humility",
+        "It shifts focus from God and breeds pride or despair"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Prayer looks to God. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Two Men Pray in the Temple”: which reference is it?",
+      "choices": [
+        "Lk 3:1-6",
+        "Lk 15:1-3, 11-32",
+        "Lk 18:9-14",
+        "Lk 1:39-45"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 18:9-14; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 18:9-14 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Two men go up to the Temple to pray",
+        "The Pharisee boasts of his good deeds",
+        "The tax collector says, God, be merciful to me, a sinner",
+        "Jesus says the tax collector went home justified"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 18:9-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 49 (Lk 18:9-14), ages 15-18."
+}

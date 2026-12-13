@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-blessed-are-you-5-7-12",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Blessed Are You",
+  "theme": "Year C Sunday Gospel: Blessed Are You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Blessed Are You” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus comes down to a level place with the crowds",
+        "He says blessed are you who are poor",
+        "He says blessed are you who hunger and weep now",
+        "He warns, Woe to you who are rich and full now"
+      ]
+    },
+    {
+      "prompt": "What will people who are hungry now receive?",
+      "choices": [
+        "Nothing",
+        "They will be satisfied",
+        "They will be told off"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God will fill them. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus say about people who are full now?",
+      "choices": [
+        "They will go hungry",
+        "They are best",
+        "They will always be full"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Sharing matters to Jesus. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Blessed Are You” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The poor",
+          "the Kingdom of God is theirs"
+        ],
+        [
+          "Those who weep",
+          "will laugh"
+        ],
+        [
+          "The rich",
+          "have had their comfort already"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Blessed Are You” in Year C?",
+      "choices": [
+        "Mark",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:17, 20-26"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 12 (Lk 6:17, 20-26), ages 5-7."
+}

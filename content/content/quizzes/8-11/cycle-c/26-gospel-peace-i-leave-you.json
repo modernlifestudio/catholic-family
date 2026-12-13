@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-peace-i-leave-you-8-11-26",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Peace I Leave With You",
+  "theme": "Year C Sunday Gospel: Peace I Leave With You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Peace I Leave With You”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Advocate",
+          "will teach you everything"
+        ],
+        [
+          "Peace",
+          "Jesus’ gift, unlike the world’s"
+        ],
+        [
+          "The Father",
+          "will come and make His home with us"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does the Advocate do according to Jesus?",
+      "choices": [
+        "Teaches everything and reminds you of all I told you",
+        "Writes new books",
+        "Builds churches",
+        "Judges the world now"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit keeps Christ’s words alive.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why should the disciples rejoice that Jesus is going?",
+      "choices": [
+        "He is leaving them for ever",
+        "They will be free",
+        "He will forget them",
+        "He is going to the Father"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "His return to the Father brings the Spirit.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Peace I Leave With You”?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "John",
+        "Mark"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Peace I Leave With You”?",
+      "choices": [
+        "Jn 21:1-19",
+        "Jn 14:23-29",
+        "Jn 10:27-30",
+        "Jn 20:19-31"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 14:23-29. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:23-29"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 26 (Jn 14:23-29), ages 8-11."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-stand-tall-2-4-1",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Stand Up Tall, Jesus Is Coming",
+  "theme": "Year C Sunday Gospel: Stand Up Tall, Jesus Is Coming",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Stand up tall, Jesus is coming",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus speaks of signs in the sun, moon and stars",
+        "He says people will see the Son of Man coming in glory",
+        "He says, Stand up and raise your heads"
+      ]
+    },
+    {
+      "prompt": "Jesus says when He comes we should stand up…",
+      "choices": [
+        "Sleepy",
+        "Upside down",
+        "Tall"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We can be glad and brave. You can read it in Lk 21:25-28, 34-36.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "There will be signs in the sun, moon and…",
+      "choices": [
+        "Puddles",
+        "Shops",
+        "Stars"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s creation will show signs.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus asks us to pray at all…",
+      "choices": [
+        "Parties",
+        "Times",
+        "Never"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prayer keeps our hearts ready.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Advent is a time of getting…",
+      "choices": [
+        "Ready for Jesus",
+        "New toys",
+        "Cross"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We prepare our hearts. You can read it in Lk 21:25-28, 34-36.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 21:25-28, 34-36"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 1 (Lk 21:25-28, 34-36), ages 2-4."
+}

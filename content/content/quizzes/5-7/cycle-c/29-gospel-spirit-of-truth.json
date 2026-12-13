@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-spirit-of-truth-5-7-29",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Spirit Will Guide You",
+  "theme": "Year C Sunday Gospel: The Spirit Will Guide You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Spirit Will Guide You” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says He has much more to tell them",
+        "He says the Spirit of truth will guide them",
+        "He says the Spirit will glorify Him",
+        "He says all the Father has is His"
+      ]
+    },
+    {
+      "prompt": "On which Sunday is this Year C Gospel about the Spirit of truth read?",
+      "choices": [
+        "Easter Sunday",
+        "Trinity Sunday",
+        "Palm Sunday"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We praise Father, Son and Spirit.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What will the Spirit of truth do?",
+      "choices": [
+        "Guide us to all truth",
+        "Hide the truth",
+        "Make us sleepy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit is our guide. You can read it in Jn 16:12-15.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Spirit Will Guide You” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Spirit of truth",
+          "guides into all truth"
+        ],
+        [
+          "The Father",
+          "shares everything with the Son"
+        ],
+        [
+          "The Son",
+          "is glorified by the Spirit"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Spirit Will Guide You” in Year C?",
+      "choices": [
+        "Luke",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 16:12-15"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 29 (Jn 16:12-15), ages 5-7."
+}

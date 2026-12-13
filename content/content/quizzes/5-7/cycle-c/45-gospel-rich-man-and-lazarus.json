@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-rich-man-and-lazarus-5-7-45",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Rich Man and Lazarus",
+  "theme": "Year C Sunday Gospel: The Rich Man and Lazarus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Rich Man and Lazarus” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A rich man feasts every day",
+        "Poor Lazarus lies at his gate",
+        "Both die; Lazarus is with Abraham and the rich man suffers",
+        "Abraham says, They have Moses and the prophets"
+      ]
+    },
+    {
+      "prompt": "Who licked Lazarus’ sores?",
+      "choices": [
+        "Birds",
+        "Cats",
+        "Dogs"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Lazarus was very poor and alone.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Where was Lazarus carried by angels?",
+      "choices": [
+        "To the palace",
+        "To the sea",
+        "To Abraham’s side"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God cared for Lazarus. You can read it in Lk 16:19-31.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Rich Man and Lazarus” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Lazarus",
+          "lay hungry at the rich man’s gate"
+        ],
+        [
+          "Abraham",
+          "comforted Lazarus"
+        ],
+        [
+          "The great chasm",
+          "fixed between them"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Rich Man and Lazarus” in Year C?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 45 (Lk 16:19-31), ages 5-7."
+}

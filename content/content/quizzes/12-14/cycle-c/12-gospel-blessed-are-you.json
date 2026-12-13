@@ -1,0 +1,123 @@
+{
+  "id": "quiz-gospel-c-blessed-are-you-12-14-12",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Blessed Are You",
+  "theme": "Year C Sunday Gospel: Blessed Are You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Luke’s version say “you who are poor” rather than “poor in spirit”?",
+      "choices": [
+        "Matthew was wrong",
+        "Luke ignored the spirit",
+        "Luke stresses God’s care for the materially poor",
+        "It is a mistake"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Both together show God’s heart.",
+      "refs": [
+        "Lk 6:17, 20-26",
+        "CCC 2448"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What is the purpose of the woes?",
+      "choices": [
+        "To warn against complacency and trust in wealth",
+        "To be unkind",
+        "To make people afraid",
+        "To curse the rich"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Warnings call to conversion. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26",
+        "CCC 2547"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Blessed Are You”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The poor",
+          "the Kingdom of God is theirs"
+        ],
+        [
+          "Those who weep",
+          "will laugh"
+        ],
+        [
+          "The rich",
+          "have had their comfort already"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Blessed Are You”?",
+      "choices": [
+        "Lk 18:1-8",
+        "Lk 6:17, 20-26",
+        "Lk 18:9-14",
+        "Lk 3:15-16, 21-22"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 6:17, 20-26 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus comes down to a level place with the crowds",
+        "He says blessed are you who are poor",
+        "He says blessed are you who hunger and weep now",
+        "He warns, Woe to you who are rich and full now"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:17, 20-26"
+  ],
+  "ccc_refs": [
+    "2448",
+    "2547"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 12 (Lk 6:17, 20-26), ages 12-14."
+}

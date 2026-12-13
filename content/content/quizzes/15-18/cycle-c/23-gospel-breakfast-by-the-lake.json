@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-breakfast-by-the-lake-15-18-23",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Breakfast by the Lake",
+  "theme": "Year C Sunday Gospel: Breakfast by the Lake",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel show the healing of failure?",
+      "choices": [
+        "Failure is final",
+        "Peter is replaced",
+        "Failure is ignored",
+        "Christ restores Peter, turning shame into mission"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Grace redeems failure. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “another will lead you where you do not want to go” foretell?",
+      "choices": [
+        "Peter’s imprisonment only",
+        "Peter’s martyrdom",
+        "Peter’s retirement",
+        "A journey to Rome for fun"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Peter glorifies God by his death.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does the unbroken net matter?",
+      "choices": [
+        "Nets were strong",
+        "Nothing",
+        "It is a fishing tip",
+        "It suggests the Church holds all peoples in unity"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Church gathers all. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19",
+        "CCC 813"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Breakfast by the Lake”: which reference is it?",
+      "choices": [
+        "Jn 13:31-35",
+        "Jn 10:27-30",
+        "Jn 2:1-11",
+        "Jn 21:1-19"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 21:1-19; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 21:1-19 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Peter and others go fishing and catch nothing",
+        "Jesus on the shore tells them to cast to the right",
+        "They catch 153 fish and share breakfast with Jesus",
+        "Jesus asks Peter three times, Do you love me?"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 21:1-19"
+  ],
+  "ccc_refs": [
+    "813"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 23 (Jn 21:1-19), ages 15-18."
+}

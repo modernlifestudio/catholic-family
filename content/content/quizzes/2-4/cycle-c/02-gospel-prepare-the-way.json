@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-prepare-the-way-2-4-2",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: John Prepares the Way",
+  "theme": "Year C Sunday Gospel: John Prepares the Way",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: John prepares the way",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Luke names the rulers of the time",
+        "God’s word comes to John in the desert",
+        "John preaches a baptism of repentance"
+      ]
+    },
+    {
+      "prompt": "God spoke to John in the…",
+      "choices": [
+        "Bath",
+        "Desert",
+        "Cinema"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John listened in the quiet desert.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "John said, Prepare the way of the…",
+      "choices": [
+        "Bus",
+        "Lord",
+        "Dog"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John got people ready for Jesus.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "John told people to say…",
+      "choices": [
+        "Goodbye",
+        "Sorry to God",
+        "Nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Turning back to God makes the way smooth.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Bumpy roads will be made…",
+      "choices": [
+        "Wet",
+        "Smooth",
+        "Bumpier"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our hearts are made ready. You can read it in Lk 3:1-6.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:1-6"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 2 (Lk 3:1-6), ages 2-4."
+}

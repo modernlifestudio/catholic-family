@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-stand-tall-8-11-1",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Stand Up Tall, Jesus Is Coming",
+  "theme": "Year C Sunday Gospel: Stand Up Tall, Jesus Is Coming",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Stand Up Tall, Jesus Is Coming”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Sun, moon and stars",
+          "where signs will appear"
+        ],
+        [
+          "Raised heads",
+          "how disciples greet Christ’s coming"
+        ],
+        [
+          "Prayer",
+          "keeps us watchful"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does Jesus say is near when these signs happen?",
+      "choices": [
+        "A storm",
+        "The harvest",
+        "A king’s visit",
+        "Your redemption"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Christ comes to set us free. You can read it in Lk 21:25-28, 34-36.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What two things does Jesus ask for at the end of this Gospel?",
+      "choices": [
+        "Run and hide",
+        "Eat and sleep",
+        "Be vigilant and pray",
+        "Build and plant"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Prayerful watchfulness prepares us.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Stand Up Tall, Jesus Is Coming”?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 21:25-28, 34-36.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Stand Up Tall, Jesus Is Coming”?",
+      "choices": [
+        "Lk 1:39-45",
+        "Lk 21:25-28, 34-36",
+        "Lk 12:13-21",
+        "Lk 16:1-13"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 21:25-28, 34-36. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 21:25-28, 34-36"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 1 (Lk 21:25-28, 34-36), ages 8-11."
+}

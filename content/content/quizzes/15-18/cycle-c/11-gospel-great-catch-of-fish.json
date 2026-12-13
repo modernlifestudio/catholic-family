@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-great-catch-of-fish-15-18-11",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Great Catch of Fish",
+  "theme": "Year C Sunday Gospel: The Great Catch of Fish",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus respond to Simon’s confession of sin?",
+      "choices": [
+        "He says “Do not be afraid” and gives him a mission",
+        "He agrees and leaves",
+        "He punishes him",
+        "He ignores it"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mercy and mission go together.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the failed night of fishing teach about human effort alone?",
+      "choices": [
+        "Fishing is hard",
+        "Without Christ our labour is fruitless; with Him it overflows",
+        "Night fishing is unwise",
+        "Work is pointless"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Grace makes work fruitful. You can read it in Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is Peter’s call in Luke tied to a miracle?",
+      "choices": [
+        "He was paid",
+        "Luke liked fish",
+        "He followed for the catch",
+        "He follows after witnessing Christ’s power and his own need"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Faith responds to revelation. You can read it in Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11",
+        "CCC 162"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Great Catch of Fish”: which reference is it?",
+      "choices": [
+        "Lk 17:5-10",
+        "Lk 4:21-30",
+        "Lk 9:11b-17",
+        "Lk 5:1-11"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 5:1-11; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 5:1-11 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus teaches from Simon’s boat",
+        "He tells Simon to put out into deep water",
+        "The nets fill so full they begin to tear",
+        "Simon kneels and Jesus says, From now on you will catch people"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 5:1-11"
+  ],
+  "ccc_refs": [
+    "162"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 11 (Lk 5:1-11), ages 15-18."
+}

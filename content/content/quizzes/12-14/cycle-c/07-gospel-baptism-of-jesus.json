@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-baptism-of-jesus-12-14-7",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Baptised",
+  "theme": "Year C Sunday Gospel: Jesus Is Baptised",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Luke highlight that Jesus was praying?",
+      "choices": [
+        "It is a detail of no meaning",
+        "Prayer is central to Jesus’ life and opens heaven",
+        "He was nervous",
+        "He forgot to pray before"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ prayer reveals His communion with the Father.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does our own Baptism share with Jesus’ baptism?",
+      "choices": [
+        "We become Messiahs",
+        "Nothing",
+        "We become beloved children of the Father, filled with the Spirit",
+        "We see a dove"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Baptism makes us God’s children.",
+      "refs": [
+        "Lk 3:15-16, 21-22",
+        "CCC 1265"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus Is Baptised”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "John",
+          "said he was not worthy to untie Jesus’ sandals"
+        ],
+        [
+          "The dove",
+          "the Holy Spirit descending"
+        ],
+        [
+          "The voice",
+          "You are my beloved Son"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus Is Baptised”?",
+      "choices": [
+        "Lk 9:51-62",
+        "Lk 12:49-53",
+        "Lk 24:46-53",
+        "Lk 3:15-16, 21-22"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 3:15-16, 21-22 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "People wonder if John is the Christ",
+        "John says one mightier is coming",
+        "Jesus is baptised and is praying",
+        "The Spirit descends like a dove and the Father speaks"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:15-16, 21-22"
+  ],
+  "ccc_refs": [
+    "1265"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 7 (Lk 3:15-16, 21-22), ages 12-14."
+}

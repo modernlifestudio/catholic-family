@@ -22,9 +22,11 @@ p('- Mass companions by cycle:', JSON.stringify(tagged(formation.massCompanions)
 p('## Remaining content gaps');
 const missA=52-gWeeks('A').length, missC=52-gWeeks('C').length;
 p('- Bible stories (age): Cycle A', bible.filter(b=>b.kind==='bible-story'&&b.yearCycle==='A').length, 'of 260; Cycle C', bible.filter(b=>b.kind==='bible-story'&&b.yearCycle==='C').length, 'of 260');
-p('- Dedicated Gospel quizzes still to write: Cycle A', missA, 'weeks (', missA*5, 'quizzes ), Cycle C', missC, 'weeks (', missC*5, 'quizzes ); those weeks use the shared quiz bank meanwhile');
-p('- 34th-week weekday plans (Mon-Sat after Christ the King) not yet written for Cycle A (2026-11-23 to 2026-11-28) and Cycle C (2028-11-27 to 2028-12-02); the year ranges end at Christ the King, so those days show the between-cycles notice');
-p('- Total remaining content gaps:', (missA?1:0)+(missC?1:0)+1); p('');
+p('- Dedicated Gospel quizzes still to write: Cycle A', missA, 'weeks (', missA*5, 'quizzes ), Cycle C', missC, 'weeks (', missC*5, 'quizzes )' + (missA || missC ? '; those weeks use the shared quiz bank meanwhile' : '; every week of both cycles has its own Gospel quiz'));
+p('- Total remaining content gaps:', (missA?1:0)+(missC?1:0)); p('');
+p('## Calendar notes (not content gaps)');
+p('- Every liturgical year in the library runs First Sunday of Advent to Christ the King (Cycle A 52 Sundays, Cycle B 52, Cycle C 53), so A/B have 358 Advent-to-Christ-the-King days and C has 365; Mass companions 260/260/265 follow the Sunday count.');
+p('- Cycle B also carries six tagged 34th-week weekdays (2027-11-22 to 2027-11-27). Cycles A and C have no Mon-Sat plans after Christ the King (2026-11-23 to 2026-11-28; 2028-11-27 to 2028-12-02); those dates show the between-cycles notice by design. Extending the year ends to the Saturday before Advent would be a calendar-model change, not a content fill.'); p('');
 p('## Repetition inside existing pools');
 for(const cy of ['shared','A','C']) for(const a of AGES){ const ps=prompts.filter(x=>x.ageGroup===a&&(cy==='shared'?!x.yearCycle:x.yearCycle===cy)); p('- Prompts '+(cy==='shared'?'shared (Cycle B)':'Cycle '+cy)+' '+a+': '+ps.length+' days, '+new Set(ps.map(x=>x.reflection)).size+' distinct reflections, '+new Set(ps.map(x=>x.intention)).size+' distinct intentions'); }
 const oneQ=quizzes.filter(q=>(q.questions||[]).length<=1).length; p('- Quizzes with one question or fewer:', oneQ, 'of', quizzes.length);

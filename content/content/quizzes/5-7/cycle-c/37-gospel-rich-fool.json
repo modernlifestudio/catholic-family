@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-rich-fool-5-7-37",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Man with Too Many Barns",
+  "theme": "Year C Sunday Gospel: The Man with Too Many Barns",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Man with Too Many Barns” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Someone asks Jesus to make his brother share an inheritance",
+        "Jesus warns against greed",
+        "He tells of a rich man who builds bigger barns",
+        "God says, You fool, this night your life is required"
+      ]
+    },
+    {
+      "prompt": "What did the rich man say to himself?",
+      "choices": [
+        "Share with the poor",
+        "Eat, drink and be merry",
+        "Pray more"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He thought only of himself. You can read it in Lk 12:13-21.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did God call the rich man?",
+      "choices": [
+        "Friend",
+        "King",
+        "Fool"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "His plan forgot God. You can read it in Lk 12:13-21.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Man with Too Many Barns” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Bigger barns",
+          "built to store the rich man’s crops"
+        ],
+        [
+          "Greed",
+          "what Jesus warns against"
+        ],
+        [
+          "Rich towards God",
+          "what really matters"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Man with Too Many Barns” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:13-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 37 (Lk 12:13-21), ages 5-7."
+}

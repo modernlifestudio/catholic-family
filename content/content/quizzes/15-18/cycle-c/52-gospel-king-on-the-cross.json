@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-king-on-the-cross-15-18-52",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus, Remember Me",
+  "theme": "Year C Sunday Gospel: Jesus, Remember Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does the Church end the year with Christ the King on the cross?",
+      "choices": [
+        "It is a historical record",
+        "It is ironic only",
+        "Kings must suffer",
+        "His kingship is revealed in the self-gift of the Cross"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The crucified is the King of the universe.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel reflect Luke’s theme of salvation “today”?",
+      "choices": [
+        "Salvation is only future",
+        "Salvation is offered now to all who turn to Christ",
+        "Today means a date",
+        "It is a promise to the apostles only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Luke stresses the present gift.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “remember me” teach about prayer?",
+      "choices": [
+        "Prayer must be formal",
+        "Only priests pray well",
+        "Long prayers are needed",
+        "A simple, humble cry of trust is powerful prayer"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The heart’s cry is heard. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus, Remember Me”: which reference is it?",
+      "choices": [
+        "Lk 23:35-43",
+        "Lk 2:41-52",
+        "Lk 3:15-16, 21-22",
+        "Lk 10:1-12, 17-20"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 23:35-43; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 23:35-43 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus hangs on the cross while leaders mock Him",
+        "The soldiers jeer, If you are King of the Jews, save yourself",
+        "One criminal says, Jesus, remember me",
+        "Jesus says, Today you will be with me in Paradise"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 23:35-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 52 (Lk 23:35-43), ages 15-18."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-feeding-five-thousand-2-4-30",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Five Loaves for Five Thousand",
+  "theme": "Year C Sunday Gospel: Five Loaves for Five Thousand",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Five loaves for five thousand",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus welcomes the crowd and heals them",
+        "The Twelve say, Send them away",
+        "Jesus takes five loaves and two fish and blesses them"
+      ]
+    },
+    {
+      "prompt": "Jesus fed lots of people with five…",
+      "choices": [
+        "Lollies",
+        "Leaves",
+        "Loaves"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus fed everyone. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus looked up to heaven and…",
+      "choices": [
+        "Sang a song",
+        "Blessed the food",
+        "Fell asleep"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He thanked God. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The people sat in groups of…",
+      "choices": [
+        "Hundreds",
+        "Fifty",
+        "Two"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They sat in groups to eat. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Corpus Christi celebrates Jesus’…",
+      "choices": [
+        "Birthday",
+        "Body and Blood",
+        "Baptism"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus feeds us at Mass. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:11b-17"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 30 (Lk 9:11b-17), ages 2-4."
+}

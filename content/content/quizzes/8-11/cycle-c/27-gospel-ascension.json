@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-ascension-8-11-27",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Goes Up to Heaven",
+  "theme": "Year C Sunday Gospel: Jesus Goes Up to Heaven",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Jesus Goes Up to Heaven”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Bethany",
+          "where Jesus led the disciples"
+        ],
+        [
+          "Power from on high",
+          "the Spirit promised"
+        ],
+        [
+          "The Temple",
+          "where they praised God"
+        ]
+      ]
+    },
+    {
+      "prompt": "What were the disciples to be?",
+      "choices": [
+        "Temple guards",
+        "Witnesses of these things",
+        "Soldiers",
+        "Kings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Witness is their mission. You can read it in Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where did the disciples spend their time praising God?",
+      "choices": [
+        "In the Temple",
+        "On the boat",
+        "In Bethany",
+        "In Rome"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Luke ends where it began. You can read it in Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Jesus Goes Up to Heaven”?",
+      "choices": [
+        "John",
+        "Mark",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Jesus Goes Up to Heaven”?",
+      "choices": [
+        "Lk 1:39-45",
+        "Lk 24:46-53",
+        "Lk 3:10-18",
+        "Lk 12:13-21"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 24:46-53. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 24:46-53"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 27 (Lk 24:46-53), ages 8-11."
+}

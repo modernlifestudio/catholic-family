@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-count-the-cost-5-7-42",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Count the Cost",
+  "theme": "Year C Sunday Gospel: Count the Cost",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Count the Cost” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Great crowds travel with Jesus",
+        "He says disciples must carry their cross",
+        "He tells of a builder who counts the cost of a tower",
+        "He tells of a king who weighs up a battle"
+      ]
+    },
+    {
+      "prompt": "What should a builder do before building?",
+      "choices": [
+        "Sit and count the cost",
+        "Ask a bird",
+        "Start straight away"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Thinking ahead is wise. You can read it in Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who was travelling with Jesus?",
+      "choices": [
+        "Nobody",
+        "Only Peter",
+        "Great crowds"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus spoke to them all. You can read it in Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Count the Cost” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The tower",
+          "a builder sits and counts the cost"
+        ],
+        [
+          "The king",
+          "considers whether he can win the battle"
+        ],
+        [
+          "The cross",
+          "to be carried by every disciple"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Count the Cost” in Year C?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 14:25-33"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 42 (Lk 14:25-33), ages 5-7."
+}

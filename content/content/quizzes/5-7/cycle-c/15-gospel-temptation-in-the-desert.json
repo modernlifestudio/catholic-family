@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-temptation-in-the-desert-5-7-15",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus in the Desert",
+  "theme": "Year C Sunday Gospel: Jesus in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus in the Desert” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Full of the Spirit, Jesus is led into the desert",
+        "He fasts for forty days and is hungry",
+        "The devil tempts Him three times",
+        "The devil leaves Him until another time"
+      ]
+    },
+    {
+      "prompt": "Where was the last temptation in Luke?",
+      "choices": [
+        "At the Temple in Jerusalem",
+        "On a boat",
+        "In Nazareth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Luke ends in Jerusalem. You can read it in Lk 4:1-13.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the devil do at the end?",
+      "choices": [
+        "Said sorry",
+        "Won",
+        "Left Jesus until another time"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Temptation returned at the Passion.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus in the Desert” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Bread",
+          "the first temptation in Luke"
+        ],
+        [
+          "The kingdoms of the world",
+          "shown in a single instant"
+        ],
+        [
+          "Jerusalem’s Temple",
+          "the final temptation in Luke"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus in the Desert” in Year C?",
+      "choices": [
+        "Mark",
+        "Luke",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 4:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 15 (Lk 4:1-13), ages 5-7."
+}

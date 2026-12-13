@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-good-samaritan-15-18-34",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Good Samaritan",
+  "theme": "Year C Sunday Gospel: The Good Samaritan",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does the Church read Christ into this parable?",
+      "choices": [
+        "Christ is the Good Samaritan who heals wounded humanity",
+        "The robbers are the Church",
+        "The Samaritan was a priest",
+        "It has no deeper meaning"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ binds our wounds. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What social duty does this parable highlight?",
+      "choices": [
+        "Helping only our own",
+        "Avoiding risk",
+        "Active care for anyone in need, regardless of background",
+        "Leaving it to authorities"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mercy has no borders. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37",
+        "CCC 2447"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why might the priest and Levite have passed by?",
+      "choices": [
+        "They did not see",
+        "They were late for dinner",
+        "They were robbers",
+        "Fear or concern for ritual purity outweighed compassion"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Rules must serve love. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Good Samaritan”: which reference is it?",
+      "choices": [
+        "Lk 4:21-30",
+        "Lk 14:1, 7-14",
+        "Lk 10:25-37",
+        "Lk 18:9-14"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 10:25-37; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 10:25-37 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A lawyer asks, Who is my neighbour?",
+        "A man is attacked by robbers on the road",
+        "A priest and a Levite pass by",
+        "A Samaritan stops, cares for him and pays the innkeeper"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:25-37"
+  ],
+  "ccc_refs": [
+    "2447"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 34 (Lk 10:25-37), ages 15-18."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-great-catch-of-fish-5-7-11",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Great Catch of Fish",
+  "theme": "Year C Sunday Gospel: The Great Catch of Fish",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Great Catch of Fish” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus teaches from Simon’s boat",
+        "He tells Simon to put out into deep water",
+        "The nets fill so full they begin to tear",
+        "Simon kneels and Jesus says, From now on you will catch people"
+      ]
+    },
+    {
+      "prompt": "What did Simon say when he saw the catch?",
+      "choices": [
+        "Give me more",
+        "Depart from me, Lord, I am a sinful man",
+        "Let’s sell the fish"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Simon felt small before Jesus.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the fishermen leave to follow Jesus?",
+      "choices": [
+        "Nothing",
+        "Only their nets for a day",
+        "Everything"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They gave Jesus their whole lives.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Great Catch of Fish” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Simon",
+          "fished all night and caught nothing"
+        ],
+        [
+          "Deep water",
+          "where Jesus told them to let down the nets"
+        ],
+        [
+          "James and John",
+          "partners who helped with the catch"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Great Catch of Fish” in Year C?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 5:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 11 (Lk 5:1-11), ages 5-7."
+}

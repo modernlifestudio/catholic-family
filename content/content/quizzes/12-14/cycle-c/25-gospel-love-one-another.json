@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-love-one-another-12-14-25",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Love One Another",
+  "theme": "Year C Sunday Gospel: Love One Another",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why is Jesus’ love the standard of Christian love?",
+      "choices": [
+        "He loved only friends",
+        "He loved conditionally",
+        "He loved to the point of giving His life",
+        "It was a feeling"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "His self-gift sets the measure.",
+      "refs": [
+        "Jn 13:31-35",
+        "CCC 1822"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How can a parish show the world it follows Christ?",
+      "choices": [
+        "By visible love among its members and for others",
+        "By a large building",
+        "By keeping to itself",
+        "By strict rules alone"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love is our witness. You can read it in Jn 13:31-35.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Love One Another”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The new commandment",
+          "love one another as I have loved you"
+        ],
+        [
+          "Glory",
+          "revealed in Jesus’ self-giving"
+        ],
+        [
+          "Disciples",
+          "known by their love"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Love One Another”?",
+      "choices": [
+        "Jn 10:27-30",
+        "Jn 8:1-11",
+        "Jn 13:31-35",
+        "Jn 2:1-11"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 13:31-35.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 13:31-35 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Judas leaves the supper",
+        "Jesus says, Now the Son of Man is glorified",
+        "He gives a new commandment: Love one another",
+        "He says, This is how all will know you are my disciples"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 13:31-35"
+  ],
+  "ccc_refs": [
+    "1822"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 25 (Jn 13:31-35), ages 12-14."
+}

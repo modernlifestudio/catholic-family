@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-rich-man-and-lazarus-2-4-45",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Rich Man and Lazarus",
+  "theme": "Year C Sunday Gospel: The Rich Man and Lazarus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The rich man and Lazarus",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "A rich man feasts every day",
+        "Poor Lazarus lies at his gate",
+        "Both die; Lazarus is with Abraham and the rich man suffers"
+      ]
+    },
+    {
+      "prompt": "The poor man was called…",
+      "choices": [
+        "Peter",
+        "Herod",
+        "Lazarus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives the poor man a name.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Lazarus was very…",
+      "choices": [
+        "Rich",
+        "Noisy",
+        "Hungry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He wanted crumbs from the table.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The rich man did not…",
+      "choices": [
+        "Eat",
+        "Help Lazarus",
+        "Have a house"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He ignored the poor man. You can read it in Lk 16:19-31.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus wants us to notice people who are…",
+      "choices": [
+        "In need",
+        "Far away only",
+        "Famous"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We help those near us. You can read it in Lk 16:19-31.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 45 (Lk 16:19-31), ages 2-4."
+}

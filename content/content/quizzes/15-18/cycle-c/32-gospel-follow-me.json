@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-follow-me-15-18-32",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Follow Me",
+  "theme": "Year C Sunday Gospel: Follow Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does this Gospel teach about the cost of discipleship?",
+      "choices": [
+        "Discipleship costs nothing",
+        "Family is irrelevant",
+        "Following Christ means putting Him before comfort and ties",
+        "Only monks follow"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ asks for priority. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How should Christians respond when their faith is not welcomed?",
+      "choices": [
+        "With patience and continued witness, not retaliation",
+        "With revenge",
+        "By giving up",
+        "By hiding faith"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Gospel meekness. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is the image of the plough fitting?",
+      "choices": [
+        "It means hard work alone",
+        "It is a farming lesson only",
+        "Ploughs are sacred",
+        "Ploughing straight needs looking forward with focus"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Discipleship needs focus. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Follow Me”: which reference is it?",
+      "choices": [
+        "Lk 24:46-53",
+        "Lk 10:38-42",
+        "Lk 20:27-38",
+        "Lk 9:51-62"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 9:51-62; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 9:51-62 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus resolutely sets out for Jerusalem",
+        "A Samaritan village refuses to welcome Him",
+        "James and John want to call down fire",
+        "Jesus speaks to would-be followers about the cost"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:51-62"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 32 (Lk 9:51-62), ages 15-18."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-god-of-the-living-8-11-51",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: God of the Living",
+  "theme": "Year C Sunday Gospel: God of the Living",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “God of the Living”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Sadducees",
+          "denied the resurrection"
+        ],
+        [
+          "Seven brothers",
+          "in the Sadducees’ story"
+        ],
+        [
+          "The burning bush",
+          "where Moses called God the God of Abraham"
+        ]
+      ]
+    },
+    {
+      "prompt": "How many brothers married the woman in the Sadducees’ story?",
+      "choices": [
+        "Seven",
+        "Three",
+        "Twelve",
+        "Two"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They tried to make the resurrection seem silly.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say the children of the resurrection cannot do?",
+      "choices": [
+        "Pray",
+        "Sing",
+        "See God",
+        "Die any more"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They share God’s life. You can read it in Lk 20:27-38.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “God of the Living”?",
+      "choices": [
+        "John",
+        "Mark",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 20:27-38.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “God of the Living”?",
+      "choices": [
+        "Lk 20:27-38",
+        "Lk 10:25-37",
+        "Lk 19:1-10",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 20:27-38. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 20:27-38"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 51 (Lk 20:27-38), ages 8-11."
+}

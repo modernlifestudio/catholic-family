@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-good-news-to-the-poor-15-18-9",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Good News to the Poor",
+  "theme": "Year C Sunday Gospel: Good News to the Poor",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus’ Nazareth programme shape the Church’s mission?",
+      "choices": [
+        "Care for the poor, the captive and the suffering is central",
+        "Justice is optional",
+        "The Church is for the comfortable",
+        "Mission is only preaching"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Gospel embraces the whole person.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21",
+        "CCC 2448"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Luke’s prologue suggest about Scripture?",
+      "choices": [
+        "The Gospels are faithful accounts handed on by witnesses",
+        "They are random legends",
+        "They were written for fun",
+        "They avoid history"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Scripture rests on apostolic witness.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21",
+        "CCC 126"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What is “a year acceptable to the Lord”?",
+      "choices": [
+        "A time of grace and jubilee proclaimed by Jesus",
+        "A tax year",
+        "A year of punishment",
+        "A leap year"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus brings God’s favour. You can read it in Lk 1:1-4; 4:14-21.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Good News to the Poor”: which reference is it?",
+      "choices": [
+        "Lk 1:1-4; 4:14-21",
+        "Lk 14:1, 7-14",
+        "Lk 4:1-13",
+        "Lk 6:17, 20-26"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 1:1-4; 4:14-21; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 1:1-4; 4:14-21 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Luke writes an orderly account for Theophilus",
+        "Jesus returns to Galilee in the power of the Spirit",
+        "In Nazareth He reads from Isaiah",
+        "He says, Today this Scripture is fulfilled"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 1:1-4; 4:14-21"
+  ],
+  "ccc_refs": [
+    "2448",
+    "126"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 9 (Lk 1:1-4; 4:14-21), ages 15-18."
+}

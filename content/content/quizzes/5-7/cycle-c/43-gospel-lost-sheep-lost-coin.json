@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-lost-sheep-lost-coin-5-7-43",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Lost Sheep and the Lost Coin",
+  "theme": "Year C Sunday Gospel: The Lost Sheep and the Lost Coin",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Lost Sheep and the Lost Coin” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Sinners come close to listen to Jesus",
+        "The Pharisees grumble that He eats with sinners",
+        "Jesus tells of a shepherd who finds his lost sheep",
+        "He tells of a woman who finds her lost coin"
+      ]
+    },
+    {
+      "prompt": "How many sheep were safe?",
+      "choices": [
+        "Ten",
+        "Two",
+        "Ninety-nine"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He went after the one lost sheep.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the woman do when she found the coin?",
+      "choices": [
+        "Called her friends to celebrate",
+        "Spent it",
+        "Hid it"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Good news is shared. You can read it in Lk 15:1-10.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Lost Sheep and the Lost Coin” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The shepherd",
+          "left the ninety-nine to find one sheep"
+        ],
+        [
+          "The woman",
+          "swept the house for her coin"
+        ],
+        [
+          "Heaven",
+          "rejoices over one sinner who repents"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Lost Sheep and the Lost Coin” in Year C?",
+      "choices": [
+        "Luke",
+        "John",
+        "Matthew"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 15:1-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 43 (Lk 15:1-10), ages 5-7."
+}

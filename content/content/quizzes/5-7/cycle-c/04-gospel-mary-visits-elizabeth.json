@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-mary-visits-elizabeth-5-7-4",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Mary Visits Elizabeth",
+  "theme": "Year C Sunday Gospel: Mary Visits Elizabeth",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Mary Visits Elizabeth” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Mary travels quickly to the hill country",
+        "She greets her cousin Elizabeth",
+        "The baby in Elizabeth’s womb leaps for joy",
+        "Elizabeth says, Blessed are you among women"
+      ]
+    },
+    {
+      "prompt": "How did Mary travel?",
+      "choices": [
+        "By ship",
+        "Very slowly",
+        "In a hurry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Love made her go quickly. You can read it in Lk 1:39-45.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Which prayer uses Elizabeth’s words?",
+      "choices": [
+        "Grace before meals",
+        "The Glory Be",
+        "The Hail Mary"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We repeat her greeting. You can read it in Lk 1:39-45.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Mary Visits Elizabeth” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Mary",
+          "hurried to visit her cousin"
+        ],
+        [
+          "Elizabeth",
+          "was filled with the Holy Spirit"
+        ],
+        [
+          "John",
+          "leapt for joy in his mother’s womb"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Mary Visits Elizabeth” in Year C?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 1:39-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 4 (Lk 1:39-45), ages 5-7."
+}

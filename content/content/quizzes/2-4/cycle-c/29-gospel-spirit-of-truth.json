@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-spirit-of-truth-2-4-29",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Spirit Will Guide You",
+  "theme": "Year C Sunday Gospel: The Spirit Will Guide You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The Spirit will guide you",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says He has much more to tell them",
+        "He says the Spirit of truth will guide them",
+        "He says the Spirit will glorify Him"
+      ]
+    },
+    {
+      "prompt": "God is Father, Son and Holy…",
+      "choices": [
+        "Spirit",
+        "Star",
+        "Shepherd"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We believe in one God, three Persons.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Holy Spirit helps us know the…",
+      "choices": [
+        "Truth",
+        "Time",
+        "Weather"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit guides us. You can read it in Jn 16:12-15.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We make the Sign of the…",
+      "choices": [
+        "Fish",
+        "Cross",
+        "Moon"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We pray in the name of the Trinity.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Father, Son and Spirit are how many Gods?",
+      "choices": [
+        "Lots",
+        "One",
+        "Three"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "One God in three Persons. You can read it in Jn 16:12-15.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 16:12-15"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 29 (Jn 16:12-15), ages 2-4."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-follow-me-12-14-32",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Follow Me",
+  "theme": "Year C Sunday Gospel: Follow Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does Jesus’ rebuke of James and John teach?",
+      "choices": [
+        "Anger is holy",
+        "Samaritans deserved it",
+        "Disciples must not answer rejection with violence",
+        "Fire is dangerous"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mission is non-violent. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Luke say Jesus “resolutely” set out?",
+      "choices": [
+        "He was angry",
+        "He freely and firmly embraces His Passion",
+        "He wanted to escape",
+        "He was lost"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus chooses His mission. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Follow Me”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "James and John",
+          "wanted fire to come down"
+        ],
+        [
+          "Foxes and birds",
+          "have homes; the Son of Man has nowhere"
+        ],
+        [
+          "The plough",
+          "do not look back once you start"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Follow Me”?",
+      "choices": [
+        "Lk 10:38-42",
+        "Lk 9:51-62",
+        "Lk 20:27-38",
+        "Lk 24:46-53"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 9:51-62 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus resolutely sets out for Jerusalem",
+        "A Samaritan village refuses to welcome Him",
+        "James and John want to call down fire",
+        "Jesus speaks to would-be followers about the cost"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:51-62"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 32 (Lk 9:51-62), ages 12-14."
+}

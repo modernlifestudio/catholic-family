@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-woman-caught-2-4-19",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Writes in the Sand",
+  "theme": "Year C Sunday Gospel: Jesus Writes in the Sand",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus writes in the sand",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Leaders bring a woman caught in sin to Jesus",
+        "Jesus bends down and writes on the ground",
+        "He says, Let the one without sin throw the first stone"
+      ]
+    },
+    {
+      "prompt": "Jesus wrote with His finger on the…",
+      "choices": [
+        "Wall",
+        "Paper",
+        "Ground"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus stayed calm. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Nobody threw a…",
+      "choices": [
+        "Stone",
+        "Hat",
+        "Ball"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Everyone knew they had done wrong too.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus did not…",
+      "choices": [
+        "Love her",
+        "Speak to her",
+        "Condemn her"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus showed mercy. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus said, Go and do not…",
+      "choices": [
+        "Pray",
+        "Smile",
+        "Sin again"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus helps us start again. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 8:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 19 (Jn 8:1-11), ages 2-4."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-transfiguration-12-14-16",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Shines on the Mountain",
+  "theme": "Year C Sunday Gospel: Jesus Shines on the Mountain",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Luke call Jesus’ death an “exodus”?",
+      "choices": [
+        "He was leaving Galilee",
+        "His Passion is a new liberation, like Israel’s escape from Egypt",
+        "It was a holiday",
+        "It was a mistake"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus leads a new Exodus. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What is the connection between prayer and the Transfiguration in Luke?",
+      "choices": [
+        "Prayer was stopped",
+        "Jesus is transfigured while praying",
+        "Disciples prayed instead",
+        "There is none"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prayer is a place of revelation.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus Shines on the Mountain”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Moses and Elijah",
+          "spoke with Jesus about Jerusalem"
+        ],
+        [
+          "The sleepy disciples",
+          "woke to see His glory"
+        ],
+        [
+          "The cloud",
+          "overshadowed them as the Father spoke"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus Shines on the Mountain”?",
+      "choices": [
+        "Lk 2:41-52",
+        "Lk 9:28b-36",
+        "Lk 9:11b-17",
+        "Lk 13:22-30"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 9:28b-36 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus takes Peter, John and James up to pray",
+        "As He prays His face changes and His clothes become white",
+        "Moses and Elijah speak with Him about His exodus",
+        "A voice says, This is my chosen Son, listen to Him"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:28b-36"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 16 (Lk 9:28b-36), ages 12-14."
+}

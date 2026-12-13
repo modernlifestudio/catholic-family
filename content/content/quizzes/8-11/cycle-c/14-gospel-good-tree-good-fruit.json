@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-good-tree-good-fruit-8-11-14",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: A Good Tree Gives Good Fruit",
+  "theme": "Year C Sunday Gospel: A Good Tree Gives Good Fruit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “A Good Tree Gives Good Fruit”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The plank",
+          "in your own eye"
+        ],
+        [
+          "The splinter",
+          "in your brother’s eye"
+        ],
+        [
+          "The good tree",
+          "bears good fruit"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does a student become when fully trained?",
+      "choices": [
+        "A farmer",
+        "Like his teacher",
+        "A king",
+        "Better than everyone"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Disciples grow like Christ. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the mouth speak from?",
+      "choices": [
+        "The stomach",
+        "The fullness of the heart",
+        "Habit",
+        "The mind only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Words reveal the heart. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “A Good Tree Gives Good Fruit”?",
+      "choices": [
+        "Mark",
+        "Luke",
+        "John",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “A Good Tree Gives Good Fruit”?",
+      "choices": [
+        "Lk 2:41-52",
+        "Lk 6:39-45",
+        "Lk 3:1-6",
+        "Lk 9:51-62"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 6:39-45. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:39-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 14 (Lk 6:39-45), ages 8-11."
+}

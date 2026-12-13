@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-temptation-in-the-desert-12-14-15",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus in the Desert",
+  "theme": "Year C Sunday Gospel: Jesus in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Luke place the Temple temptation last?",
+      "choices": [
+        "It is less important",
+        "Luke made a mistake",
+        "It was the closest place",
+        "Jerusalem is where Jesus’ mission reaches its climax"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Luke’s Gospel moves towards Jerusalem.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Jesus resist temptation?",
+      "choices": [
+        "By running away",
+        "By relying on God’s word in Scripture",
+        "By arguing cleverly",
+        "By eating"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Scripture strengthens us. You can read it in Lk 4:1-13.",
+      "refs": [
+        "Lk 4:1-13",
+        "CCC 2846"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus in the Desert”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Bread",
+          "the first temptation in Luke"
+        ],
+        [
+          "The kingdoms of the world",
+          "shown in a single instant"
+        ],
+        [
+          "Jerusalem’s Temple",
+          "the final temptation in Luke"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus in the Desert”?",
+      "choices": [
+        "Lk 4:1-13",
+        "Lk 5:1-11",
+        "Lk 9:51-62",
+        "Lk 9:28b-36"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 4:1-13.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 4:1-13 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Full of the Spirit, Jesus is led into the desert",
+        "He fasts for forty days and is hungry",
+        "The devil tempts Him three times",
+        "The devil leaves Him until another time"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 4:1-13"
+  ],
+  "ccc_refs": [
+    "2846"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 15 (Lk 4:1-13), ages 12-14."
+}

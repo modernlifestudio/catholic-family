@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-wedding-at-cana-2-4-8",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wedding at Cana",
+  "theme": "Year C Sunday Gospel: The Wedding at Cana",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The wedding at Cana",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "There is a wedding in Cana",
+        "The wine runs out",
+        "Mary says, Do whatever He tells you"
+      ]
+    },
+    {
+      "prompt": "Jesus went to a…",
+      "choices": [
+        "Wedding",
+        "Funeral",
+        "Football match"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus shared in a happy day. You can read it in Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What ran out at the wedding?",
+      "choices": [
+        "Bread",
+        "Chairs",
+        "Wine"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mary noticed the problem. You can read it in Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus changed water into…",
+      "choices": [
+        "Juice",
+        "Wine",
+        "Milk"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This was His first sign. You can read it in Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Mary said, Do whatever He tells…",
+      "choices": [
+        "Me",
+        "You",
+        "Nobody"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary always points us to Jesus.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 8 (Jn 2:1-11), ages 2-4."
+}

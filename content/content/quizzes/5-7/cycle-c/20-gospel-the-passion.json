@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-the-passion-5-7-20",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Gives His Life",
+  "theme": "Year C Sunday Gospel: Jesus Gives His Life",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Gives His Life” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus shares the Passover meal",
+        "He prays on the Mount of Olives",
+        "He is tried before Pilate and Herod",
+        "He is crucified and forgives, then dies"
+      ]
+    },
+    {
+      "prompt": "Which two rulers questioned Jesus in Luke?",
+      "choices": [
+        "Caesar and David",
+        "Pilate and Herod",
+        "Peter and John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Both found no guilt in Him. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who buried Jesus?",
+      "choices": [
+        "Pilate",
+        "Joseph of Arimathea",
+        "Peter"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He placed Jesus in a new tomb.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Gives His Life” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Simon of Cyrene",
+          "carried the cross behind Jesus"
+        ],
+        [
+          "The good thief",
+          "asked Jesus to remember him"
+        ],
+        [
+          "Joseph of Arimathea",
+          "buried Jesus’ body"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Gives His Life” in Year C?",
+      "choices": [
+        "Luke",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 22:14 – 23:56"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 20 (Lk 22:14 – 23:56), ages 5-7."
+}

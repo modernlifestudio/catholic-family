@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-peace-i-leave-you-15-18-26",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Peace I Leave With You",
+  "theme": "Year C Sunday Gospel: Peace I Leave With You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “we will come and make our dwelling with him” reveal?",
+      "choices": [
+        "The indwelling of the Trinity in those who love Christ",
+        "Dwelling means a house",
+        "Only saints know God",
+        "God lives only in Heaven"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God makes His home in us. You can read it in Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How can Christ’s peace coexist with trouble?",
+      "choices": [
+        "It removes all trouble",
+        "It rests on trust in God, not on easy circumstances",
+        "It is impossible",
+        "It denies difficulty"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Peace is a fruit of the Spirit.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does keeping Jesus’ word have to do with love?",
+      "choices": [
+        "Love for Christ shows itself in fidelity to His teaching",
+        "Love is feeling only",
+        "Nothing",
+        "Words can be ignored"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love and obedience unite. You can read it in Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Peace I Leave With You”: which reference is it?",
+      "choices": [
+        "Jn 21:1-19",
+        "Jn 20:19-31",
+        "Jn 14:23-29",
+        "Jn 10:27-30"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 14:23-29; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 14:23-29 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says whoever loves Him will keep His word",
+        "He promises the Father will send the Advocate",
+        "He says, Peace I leave with you",
+        "He says, Do not let your hearts be troubled"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:23-29"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 26 (Jn 14:23-29), ages 15-18."
+}

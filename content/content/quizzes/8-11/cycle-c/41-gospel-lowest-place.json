@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-lowest-place-8-11-41",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Take the Lowest Seat",
+  "theme": "Year C Sunday Gospel: Take the Lowest Seat",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Take the Lowest Seat”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The lowest seat",
+          "where a humble guest sits"
+        ],
+        [
+          "The host",
+          "may say, Friend, move up higher"
+        ],
+        [
+          "The poor",
+          "to be invited to your banquet"
+        ]
+      ]
+    },
+    {
+      "prompt": "Whose house was Jesus dining at?",
+      "choices": [
+        "Zacchaeus’s",
+        "Martha’s",
+        "A leading Pharisee’s",
+        "Peter’s"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He watched the guests closely.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why should you not invite only friends and rich neighbours?",
+      "choices": [
+        "They are boring",
+        "They are busy",
+        "They are unkind",
+        "They might invite you back and repay you"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Give without seeking return. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Take the Lowest Seat”?",
+      "choices": [
+        "Luke",
+        "Acts of the Apostles",
+        "Mark",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Take the Lowest Seat”?",
+      "choices": [
+        "Lk 14:1, 7-14",
+        "Lk 3:10-18",
+        "Lk 6:17, 20-26",
+        "Lk 15:1-10"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 14:1, 7-14. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 14:1, 7-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 41 (Lk 14:1, 7-14), ages 8-11."
+}

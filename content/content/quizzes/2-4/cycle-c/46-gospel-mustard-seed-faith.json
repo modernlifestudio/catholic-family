@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-mustard-seed-faith-2-4-46",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Faith as Small as a Seed",
+  "theme": "Year C Sunday Gospel: Faith as Small as a Seed",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Faith like a mustard seed",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "The apostles say, Increase our faith",
+        "Jesus says faith like a mustard seed could uproot a tree",
+        "He tells of a servant coming in from the field"
+      ]
+    },
+    {
+      "prompt": "Even tiny faith is like a little…",
+      "choices": [
+        "Seed",
+        "Rock",
+        "Bucket"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God makes small faith grow. You can read it in Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The apostles asked Jesus to make their faith…",
+      "choices": [
+        "Go away",
+        "Bigger",
+        "Smaller"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We can ask for more faith. You can read it in Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "A mustard seed is very…",
+      "choices": [
+        "Loud",
+        "Big",
+        "Small"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Small things can grow. You can read it in Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We can ask Jesus to help us…",
+      "choices": [
+        "Shout",
+        "Believe",
+        "Sleep"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Faith is a gift from God. You can read it in Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 17:5-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 46 (Lk 17:5-10), ages 2-4."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-what-should-we-do-2-4-3",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: What Should We Do?",
+  "theme": "Year C Sunday Gospel: What Should We Do?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: What should we do?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "The crowds ask John, What should we do?",
+        "John says share your coats and food",
+        "He tells tax collectors and soldiers to be honest"
+      ]
+    },
+    {
+      "prompt": "John said if you have two coats…",
+      "choices": [
+        "Keep both",
+        "Share one",
+        "Hide them"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Sharing makes others warm. You can read it in Lk 3:10-18.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "If you have food, John says…",
+      "choices": [
+        "Eat it all",
+        "Share it",
+        "Throw it away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We share with the hungry. You can read it in Lk 3:10-18.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "John said someone greater is…",
+      "choices": [
+        "Coming",
+        "Asleep",
+        "Gone"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John meant Jesus. You can read it in Lk 3:10-18.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "This Sunday we are glad because Jesus is…",
+      "choices": [
+        "Far away",
+        "Near",
+        "Hiding"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We rejoice in Advent. You can read it in Lk 3:10-18.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:10-18"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 3 (Lk 3:10-18), ages 2-4."
+}

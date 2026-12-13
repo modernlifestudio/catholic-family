@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-breakfast-by-the-lake-2-4-23",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Breakfast by the Lake",
+  "theme": "Year C Sunday Gospel: Breakfast by the Lake",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Breakfast by the lake",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Peter and others go fishing and catch nothing",
+        "Jesus on the shore tells them to cast to the right",
+        "They catch 153 fish and share breakfast with Jesus"
+      ]
+    },
+    {
+      "prompt": "Jesus cooked breakfast by the…",
+      "choices": [
+        "Lake",
+        "Kitchen",
+        "Road"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus fed His friends. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus asked Peter, Do you…",
+      "choices": [
+        "Love me",
+        "Want to go home",
+        "Like fish"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter said yes three times. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The net was full of…",
+      "choices": [
+        "Shoes",
+        "Fish",
+        "Stars"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus filled the nets. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus told Peter to feed His…",
+      "choices": [
+        "Sheep",
+        "Birds",
+        "Cats"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter would care for Jesus’ people.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 21:1-19"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 23 (Jn 21:1-19), ages 2-4."
+}

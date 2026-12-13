@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-fire-on-the-earth-8-11-39",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Brings Fire",
+  "theme": "Year C Sunday Gospel: Jesus Brings Fire",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Jesus Brings Fire”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Fire",
+          "Jesus came to cast on the earth"
+        ],
+        [
+          "Baptism",
+          "the Passion He must undergo"
+        ],
+        [
+          "Division",
+          "sometimes caused by choosing Christ"
+        ]
+      ]
+    },
+    {
+      "prompt": "What “baptism” was Jesus speaking about?",
+      "choices": [
+        "A river swim",
+        "His Passion and death",
+        "A ceremony in the Temple",
+        "John’s baptism"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He longed to complete His mission.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Jesus describe what He brings rather than peace?",
+      "choices": [
+        "Wealth",
+        "Division",
+        "Rest",
+        "Silence"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "His call demands a choice. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Jesus Brings Fire”?",
+      "choices": [
+        "Matthew",
+        "John",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Jesus Brings Fire”?",
+      "choices": [
+        "Lk 1:1-4; 4:14-21",
+        "Lk 19:1-10",
+        "Lk 24:46-53",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 12:49-53. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:49-53"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 39 (Lk 12:49-53), ages 8-11."
+}

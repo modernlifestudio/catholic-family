@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-ready-servants-5-7-38",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Servants Waiting for Their Master",
+  "theme": "Year C Sunday Gospel: Servants Waiting for Their Master",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Servants Waiting for Their Master” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, Do not be afraid, little flock",
+        "He says, Sell your belongings and give alms",
+        "He tells of servants waiting with lamps lit",
+        "He says the master will serve the faithful servants"
+      ]
+    },
+    {
+      "prompt": "What does the master do for ready servants?",
+      "choices": [
+        "Serves them at table",
+        "Sends them home",
+        "Tells them off"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus serves His friends. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus tell the little flock not to be?",
+      "choices": [
+        "Kind",
+        "Joyful",
+        "Afraid"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Father gives them the Kingdom.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Servants Waiting for Their Master” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Little flock",
+          "to whom the Father gives the Kingdom"
+        ],
+        [
+          "Lamps burning",
+          "servants ready for the master"
+        ],
+        [
+          "Much given",
+          "much will be required"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Servants Waiting for Their Master” in Year C?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:32-48"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 38 (Lk 12:32-48), ages 5-7."
+}

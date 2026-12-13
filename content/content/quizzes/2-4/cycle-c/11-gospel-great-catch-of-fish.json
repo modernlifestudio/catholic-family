@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-great-catch-of-fish-2-4-11",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Great Catch of Fish",
+  "theme": "Year C Sunday Gospel: The Great Catch of Fish",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The great catch of fish",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus teaches from Simon’s boat",
+        "He tells Simon to put out into deep water",
+        "The nets fill so full they begin to tear"
+      ]
+    },
+    {
+      "prompt": "How many fish did Simon catch all night?",
+      "choices": [
+        "None",
+        "Lots",
+        "One shark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Without Jesus the nets were empty.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus told Simon to go into the deep…",
+      "choices": [
+        "Cave",
+        "Water",
+        "Forest"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Simon trusted Jesus. You can read it in Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The nets became so full they began to…",
+      "choices": [
+        "Sing",
+        "Tear",
+        "Float away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God’s gifts overflow. You can read it in Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus said Simon would catch…",
+      "choices": [
+        "Buses",
+        "People",
+        "Butterflies"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Simon would bring people to Jesus.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 5:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 11 (Lk 5:1-11), ages 2-4."
+}

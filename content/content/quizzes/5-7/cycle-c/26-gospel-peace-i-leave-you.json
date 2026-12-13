@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-peace-i-leave-you-5-7-26",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Peace I Leave With You",
+  "theme": "Year C Sunday Gospel: Peace I Leave With You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Peace I Leave With You” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says whoever loves Him will keep His word",
+        "He promises the Father will send the Advocate",
+        "He says, Peace I leave with you",
+        "He says, Do not let your hearts be troubled"
+      ]
+    },
+    {
+      "prompt": "Who will the Father send in Jesus’ name?",
+      "choices": [
+        "An angel",
+        "The Holy Spirit",
+        "A prophet"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit is our helper. You can read it in Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How is Jesus’ peace different?",
+      "choices": [
+        "It is noisier",
+        "It is only for kings",
+        "It is not like the world’s peace"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives a deep peace. You can read it in Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Peace I Leave With You” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Advocate",
+          "will teach you everything"
+        ],
+        [
+          "Peace",
+          "Jesus’ gift, unlike the world’s"
+        ],
+        [
+          "The Father",
+          "will come and make His home with us"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Peace I Leave With You” in Year C?",
+      "choices": [
+        "John",
+        "Acts of the Apostles",
+        "Mark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:23-29"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 26 (Jn 14:23-29), ages 5-7."
+}

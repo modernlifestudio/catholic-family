@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-the-passion-12-14-20",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Gives His Life",
+  "theme": "Year C Sunday Gospel: Jesus Gives His Life",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What is distinctive about Jesus’ words from the cross in Luke?",
+      "choices": [
+        "Silence",
+        "Forgiveness, a promise of paradise and trust in the Father",
+        "Anger",
+        "Only a cry of abandonment"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Luke stresses mercy. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Luke stress Jesus’ innocence?",
+      "choices": [
+        "It is a legal detail",
+        "To blame Pilate alone",
+        "The righteous One dies for sinners",
+        "To excuse Herod"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ suffers innocently for us.",
+      "refs": [
+        "Lk 22:14 – 23:56",
+        "CCC 612"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus Gives His Life”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Simon of Cyrene",
+          "carried the cross behind Jesus"
+        ],
+        [
+          "The good thief",
+          "asked Jesus to remember him"
+        ],
+        [
+          "Joseph of Arimathea",
+          "buried Jesus’ body"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus Gives His Life”?",
+      "choices": [
+        "Lk 9:11b-17",
+        "Lk 22:14 – 23:56",
+        "Lk 24:46-53",
+        "Lk 18:1-8"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 22:14 – 23:56 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus shares the Passover meal",
+        "He prays on the Mount of Olives",
+        "He is tried before Pilate and Herod",
+        "He is crucified and forgives, then dies"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 22:14 – 23:56"
+  ],
+  "ccc_refs": [
+    "612"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 20 (Lk 22:14 – 23:56), ages 12-14."
+}

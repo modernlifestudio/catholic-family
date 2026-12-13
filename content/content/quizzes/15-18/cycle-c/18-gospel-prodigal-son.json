@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-prodigal-son-15-18-18",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Father Who Ran",
+  "theme": "Year C Sunday Gospel: The Father Who Ran",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this parable shape the Sacrament of Reconciliation?",
+      "choices": [
+        "It describes family law",
+        "It is only about money",
+        "Conversion, confession and the Father’s welcome and feast",
+        "It shows confession is unnecessary"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Reconciliation is a homecoming.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “he came to his senses” reveal about conversion?",
+      "choices": [
+        "It needs no thought",
+        "It happens by accident",
+        "Conversion begins with honest recognition of one’s state",
+        "It begins with punishment"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Truth starts the journey home.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does the parable end without telling us if the elder son joined?",
+      "choices": [
+        "Luke forgot",
+        "He definitely went in",
+        "He definitely refused",
+        "It leaves us to answer whether we accept God’s mercy"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The question is for us. You can read it in Lk 15:1-3, 11-32.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Father Who Ran”: which reference is it?",
+      "choices": [
+        "Lk 5:1-11",
+        "Lk 15:1-3, 11-32",
+        "Lk 10:1-12, 17-20",
+        "Lk 22:14 – 23:56"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 15:1-3, 11-32; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 15:1-3, 11-32 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "The younger son takes his share and leaves home",
+        "He wastes it all and becomes hungry",
+        "He comes to his senses and goes home",
+        "The father runs to hug him and holds a feast"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 15:1-3, 11-32"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 18 (Lk 15:1-3, 11-32), ages 15-18."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-finding-in-the-temple-5-7-5",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Found in the Temple",
+  "theme": "Year C Sunday Gospel: Jesus Is Found in the Temple",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Is Found in the Temple” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The Holy Family goes to Jerusalem for Passover",
+        "Jesus stays behind without them knowing",
+        "After three days they find Him in the Temple",
+        "Jesus goes home to Nazareth and obeys them"
+      ]
+    },
+    {
+      "prompt": "How many days did they search for Jesus?",
+      "choices": [
+        "Ten",
+        "Three",
+        "One"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They searched for three days. You can read it in Lk 2:41-52.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus call the Temple?",
+      "choices": [
+        "My Father’s house",
+        "A school",
+        "A palace"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus knew God is His Father. You can read it in Lk 2:41-52.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Is Found in the Temple” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The teachers",
+          "were amazed at Jesus’ answers"
+        ],
+        [
+          "Mary",
+          "kept all these things in her heart"
+        ],
+        [
+          "Nazareth",
+          "where Jesus grew in wisdom"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Is Found in the Temple” in Year C?",
+      "choices": [
+        "Luke",
+        "John",
+        "Mark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 2:41-52"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 5 (Lk 2:41-52), ages 5-7."
+}

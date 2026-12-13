@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-love-one-another-5-7-25",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Love One Another",
+  "theme": "Year C Sunday Gospel: Love One Another",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Love One Another” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Judas leaves the supper",
+        "Jesus says, Now the Son of Man is glorified",
+        "He gives a new commandment: Love one another",
+        "He says, This is how all will know you are my disciples"
+      ]
+    },
+    {
+      "prompt": "What is new about Jesus’ commandment?",
+      "choices": [
+        "It is only for adults",
+        "It is longer",
+        "We love as He has loved us"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is our measure of love. You can read it in Jn 13:31-35.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who left the supper before Jesus spoke?",
+      "choices": [
+        "Peter",
+        "John",
+        "Judas"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus spoke of love after Judas left.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Love One Another” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The new commandment",
+          "love one another as I have loved you"
+        ],
+        [
+          "Glory",
+          "revealed in Jesus’ self-giving"
+        ],
+        [
+          "Disciples",
+          "known by their love"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Love One Another” in Year C?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 13:31-35"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 25 (Jn 13:31-35), ages 5-7."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-baptism-of-jesus-5-7-7",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Baptised",
+  "theme": "Year C Sunday Gospel: Jesus Is Baptised",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Is Baptised” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "People wonder if John is the Christ",
+        "John says one mightier is coming",
+        "Jesus is baptised and is praying",
+        "The Spirit descends like a dove and the Father speaks"
+      ]
+    },
+    {
+      "prompt": "What did people wonder about John?",
+      "choices": [
+        "Whether he was rich",
+        "Whether he was the Christ",
+        "Whether he could swim"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "John pointed to Jesus. You can read it in Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did God say from heaven?",
+      "choices": [
+        "Hurry up",
+        "With you I am well pleased",
+        "Go home"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Father delights in His Son.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Is Baptised” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "John",
+          "said he was not worthy to untie Jesus’ sandals"
+        ],
+        [
+          "The dove",
+          "the Holy Spirit descending"
+        ],
+        [
+          "The voice",
+          "You are my beloved Son"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Is Baptised” in Year C?",
+      "choices": [
+        "John",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:15-16, 21-22"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 7 (Lk 3:15-16, 21-22), ages 5-7."
+}

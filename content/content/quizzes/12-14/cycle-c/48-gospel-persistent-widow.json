@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-persistent-widow-12-14-48",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Widow Who Kept Asking",
+  "theme": "Year C Sunday Gospel: The Widow Who Kept Asking",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What contrast does Jesus draw?",
+      "choices": [
+        "God is like the unjust judge",
+        "Prayer is pointless",
+        "If an unjust judge gives in, how much more will a loving God answer",
+        "Judges are holy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "An argument from lesser to greater.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is perseverance in prayer important?",
+      "choices": [
+        "It makes God tired",
+        "God needs reminding",
+        "It expresses and deepens trust in God",
+        "It earns answers"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Perseverance strengthens faith.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Widow Who Kept Asking”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The widow",
+          "kept coming to the judge"
+        ],
+        [
+          "The unjust judge",
+          "neither feared God nor respected people"
+        ],
+        [
+          "God",
+          "will quickly give justice to His chosen"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Widow Who Kept Asking”?",
+      "choices": [
+        "Lk 18:1-8",
+        "Lk 10:25-37",
+        "Lk 1:1-4; 4:14-21",
+        "Lk 17:11-19"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 18:1-8.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 18:1-8 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus tells a parable about praying always",
+        "A widow keeps asking an unjust judge for justice",
+        "The judge finally gives in",
+        "Jesus asks, Will the Son of Man find faith on earth?"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 18:1-8"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 48 (Lk 18:1-8), ages 12-14."
+}

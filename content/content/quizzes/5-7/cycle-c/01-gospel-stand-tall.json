@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-stand-tall-5-7-1",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Stand Up Tall, Jesus Is Coming",
+  "theme": "Year C Sunday Gospel: Stand Up Tall, Jesus Is Coming",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Stand Up Tall, Jesus Is Coming” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus speaks of signs in the sun, moon and stars",
+        "He says people will see the Son of Man coming in glory",
+        "He says, Stand up and raise your heads",
+        "He says, Be watchful and pray at all times"
+      ]
+    },
+    {
+      "prompt": "Why can Jesus’ friends lift up their heads?",
+      "choices": [
+        "Because He comes to save them",
+        "Because they are tall",
+        "Because it is raining"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ coming is good news. You can read it in Lk 21:25-28, 34-36.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What should not make our hearts heavy?",
+      "choices": [
+        "Prayer",
+        "Kindness",
+        "Too much partying and worry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants light, ready hearts.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Stand Up Tall, Jesus Is Coming” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Sun, moon and stars",
+          "where signs will appear"
+        ],
+        [
+          "Raised heads",
+          "how disciples greet Christ’s coming"
+        ],
+        [
+          "Prayer",
+          "keeps us watchful"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Stand Up Tall, Jesus Is Coming” in Year C?",
+      "choices": [
+        "Luke",
+        "John",
+        "Matthew"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 21:25-28, 34-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 21:25-28, 34-36"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 1 (Lk 21:25-28, 34-36), ages 5-7."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-prepare-the-way-5-7-2",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: John Prepares the Way",
+  "theme": "Year C Sunday Gospel: John Prepares the Way",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “John Prepares the Way” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Luke names the rulers of the time",
+        "God’s word comes to John in the desert",
+        "John preaches a baptism of repentance",
+        "He quotes Isaiah: Prepare the way of the Lord"
+      ]
+    },
+    {
+      "prompt": "Which river did John preach near?",
+      "choices": [
+        "The Jordan",
+        "The Nile",
+        "The Thames"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John baptised in the Jordan region.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who will see God’s salvation, says Isaiah?",
+      "choices": [
+        "All people",
+        "Only kings",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God’s salvation is for everyone.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “John Prepares the Way” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Tiberius Caesar",
+          "the emperor at that time"
+        ],
+        [
+          "John",
+          "received God’s word in the desert"
+        ],
+        [
+          "Every valley",
+          "will be filled in"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “John Prepares the Way” in Year C?",
+      "choices": [
+        "Matthew",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 3:1-6"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:1-6"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 2 (Lk 3:1-6), ages 5-7."
+}

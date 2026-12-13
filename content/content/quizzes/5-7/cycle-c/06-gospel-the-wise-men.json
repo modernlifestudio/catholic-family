@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-the-wise-men-5-7-6",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wise Men Follow the Star",
+  "theme": "Year C Sunday Gospel: The Wise Men Follow the Star",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Wise Men Follow the Star” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Magi from the East arrive in Jerusalem",
+        "Herod asks where the Christ is to be born",
+        "The star stops over the house",
+        "They offer gold, frankincense and myrrh"
+      ]
+    },
+    {
+      "prompt": "Which king was troubled when he heard about Jesus?",
+      "choices": [
+        "Solomon",
+        "Saul",
+        "Herod"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Herod was afraid of losing power.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What feast do we keep with this Gospel?",
+      "choices": [
+        "The Epiphany",
+        "Lent",
+        "Pentecost"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Epiphany means showing Jesus to all.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Wise Men Follow the Star” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Herod",
+          "was troubled by news of a new king"
+        ],
+        [
+          "The star",
+          "stopped over the place where the child was"
+        ],
+        [
+          "Bethlehem",
+          "the town Micah foretold"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Wise Men Follow the Star” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Matthew.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:1-12"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 6 (Mt 2:1-12), ages 5-7."
+}

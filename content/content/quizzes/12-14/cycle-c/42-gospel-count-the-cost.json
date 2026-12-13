@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-count-the-cost-12-14-42",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Count the Cost",
+  "theme": "Year C Sunday Gospel: Count the Cost",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does Jesus mean by “hating” family?",
+      "choices": [
+        "Being rude",
+        "Preferring Christ even above the closest ties",
+        "Leaving them for ever",
+        "Literally hating them"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A Semitic way of stressing priority.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus urge counting the cost?",
+      "choices": [
+        "To discourage followers",
+        "Because towers are expensive",
+        "He wanted fewer followers",
+        "Discipleship requires a mature, deliberate decision"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Commitment must be real. You can read it in Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Count the Cost”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The tower",
+          "a builder sits and counts the cost"
+        ],
+        [
+          "The king",
+          "considers whether he can win the battle"
+        ],
+        [
+          "The cross",
+          "to be carried by every disciple"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Count the Cost”?",
+      "choices": [
+        "Lk 12:13-21",
+        "Lk 18:1-8",
+        "Lk 10:1-12, 17-20",
+        "Lk 14:25-33"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 14:25-33 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Great crowds travel with Jesus",
+        "He says disciples must carry their cross",
+        "He tells of a builder who counts the cost of a tower",
+        "He tells of a king who weighs up a battle"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 14:25-33"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 42 (Lk 14:25-33), ages 12-14."
+}

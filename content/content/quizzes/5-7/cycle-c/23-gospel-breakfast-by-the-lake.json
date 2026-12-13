@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-breakfast-by-the-lake-5-7-23",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Breakfast by the Lake",
+  "theme": "Year C Sunday Gospel: Breakfast by the Lake",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Breakfast by the Lake” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Peter and others go fishing and catch nothing",
+        "Jesus on the shore tells them to cast to the right",
+        "They catch 153 fish and share breakfast with Jesus",
+        "Jesus asks Peter three times, Do you love me?"
+      ]
+    },
+    {
+      "prompt": "How many times did Jesus ask Peter if he loved Him?",
+      "choices": [
+        "One",
+        "Seven",
+        "Three"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Peter could say yes for each denial.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "On which side of the boat did Jesus tell them to cast the net?",
+      "choices": [
+        "The left side",
+        "The right side",
+        "Behind the boat"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Obeying Jesus fills the net. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Breakfast by the Lake” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The charcoal fire",
+          "where Jesus cooked breakfast"
+        ],
+        [
+          "153 fish",
+          "caught without tearing the net"
+        ],
+        [
+          "Feed my sheep",
+          "Jesus’ charge to Peter"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Breakfast by the Lake” in Year C?",
+      "choices": [
+        "Luke",
+        "John",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 21:1-19"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 23 (Jn 21:1-19), ages 5-7."
+}

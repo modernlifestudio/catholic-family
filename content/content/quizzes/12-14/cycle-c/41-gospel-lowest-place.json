@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-lowest-place-12-14-41",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Take the Lowest Seat",
+  "theme": "Year C Sunday Gospel: Take the Lowest Seat",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What is humility?",
+      "choices": [
+        "Seeing ourselves truthfully before God and others",
+        "Thinking we are worthless",
+        "Never speaking",
+        "Pretending to be weak"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Humility is truth. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus tell us to invite those who cannot repay?",
+      "choices": [
+        "They are more polite",
+        "It is a rule",
+        "Love that seeks no return mirrors God’s generosity",
+        "It is cheaper"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Gratuitous love. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Take the Lowest Seat”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The lowest seat",
+          "where a humble guest sits"
+        ],
+        [
+          "The host",
+          "may say, Friend, move up higher"
+        ],
+        [
+          "The poor",
+          "to be invited to your banquet"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Take the Lowest Seat”?",
+      "choices": [
+        "Lk 15:1-10",
+        "Lk 6:17, 20-26",
+        "Lk 14:1, 7-14",
+        "Lk 3:10-18"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 14:1, 7-14 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus watches guests choosing places of honour",
+        "He says, Take the lowest place",
+        "He says whoever humbles himself will be exalted",
+        "He says, Invite the poor, the crippled, the lame and the blind"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 14:1, 7-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 41 (Lk 14:1, 7-14), ages 12-14."
+}

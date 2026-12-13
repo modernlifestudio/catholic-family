@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-who-do-you-say-2-4-31",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Who Do You Say I Am?",
+  "theme": "Year C Sunday Gospel: Who Do You Say I Am?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Who do you say that I am?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus is praying alone with His disciples",
+        "He asks, Who do the crowds say I am?",
+        "Peter says, The Christ of God"
+      ]
+    },
+    {
+      "prompt": "Peter said Jesus is the Christ of…",
+      "choices": [
+        "God",
+        "Egypt",
+        "Rome"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Peter knew Jesus is God’s chosen one.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Before asking His question, Jesus was…",
+      "choices": [
+        "Praying",
+        "Fishing",
+        "Eating"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Luke shows Jesus at prayer. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus asks us to follow Him every…",
+      "choices": [
+        "Day",
+        "Birthday",
+        "Year"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We follow Jesus daily. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who do you say Jesus is?",
+      "choices": [
+        "A king of Egypt",
+        "A sailor",
+        "God’s Son"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is the Son of God. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:18-24"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 31 (Lk 9:18-24), ages 2-4."
+}

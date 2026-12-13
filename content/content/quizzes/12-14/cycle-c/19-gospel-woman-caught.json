@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-woman-caught-12-14-19",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Writes in the Sand",
+  "theme": "Year C Sunday Gospel: Jesus Writes in the Sand",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus hold together mercy and truth?",
+      "choices": [
+        "He refuses to condemn yet calls her to sin no more",
+        "He ignores sin",
+        "He condemns her",
+        "He approves sin"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mercy calls to conversion. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11",
+        "CCC 1846"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the accusers’ departure show?",
+      "choices": [
+        "They were bored",
+        "They recognised their own sinfulness",
+        "They forgot the law",
+        "They were scared of soldiers"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Self-knowledge disarms judgement.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus Writes in the Sand”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The stones",
+          "no one threw them"
+        ],
+        [
+          "The ground",
+          "where Jesus wrote with His finger"
+        ],
+        [
+          "The woman",
+          "was sent away forgiven"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus Writes in the Sand”?",
+      "choices": [
+        "Jn 14:23-29",
+        "Jn 8:1-11",
+        "Jn 20:19-31",
+        "Jn 2:1-11"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 8:1-11 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Leaders bring a woman caught in sin to Jesus",
+        "Jesus bends down and writes on the ground",
+        "He says, Let the one without sin throw the first stone",
+        "Everyone leaves and Jesus says, Go and sin no more"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 8:1-11"
+  ],
+  "ccc_refs": [
+    "1846"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 19 (Jn 8:1-11), ages 12-14."
+}

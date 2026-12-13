@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-empty-tomb-15-18-21",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Empty Tomb",
+  "theme": "Year C Sunday Gospel: The Empty Tomb",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does the Resurrection give meaning to Baptism?",
+      "choices": [
+        "Baptism is about water only",
+        "Baptism replaces Easter",
+        "It has no link",
+        "We die and rise with Christ to new life"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "We share in the Paschal Mystery.",
+      "refs": [
+        "Jn 20:1-9",
+        "CCC 1265"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does John note that the disciple “saw and believed”?",
+      "choices": [
+        "He saw Jesus directly",
+        "He believed before he saw",
+        "Seeing is enough without faith",
+        "Faith begins from signs and moves to trust in the Risen Lord"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Signs open faith. You can read it in Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What is the significance of the Easter Vigil’s darkness to light?",
+      "choices": [
+        "It recalls the creation of the sun",
+        "It is about the time of day only",
+        "It saves electricity",
+        "Christ’s Resurrection overcomes darkness and death"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Light conquers darkness. You can read it in Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9",
+        "CCC 1169"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Empty Tomb”: which reference is it?",
+      "choices": [
+        "Jn 21:1-19",
+        "Jn 16:12-15",
+        "Jn 20:19-31",
+        "Jn 20:1-9"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 20:1-9; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 20:1-9 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Mary Magdalene comes while it is still dark",
+        "She sees the stone removed",
+        "Peter and the other disciple run to the tomb",
+        "The other disciple sees and believes"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:1-9"
+  ],
+  "ccc_refs": [
+    "1265",
+    "1169"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 21 (Jn 20:1-9), ages 15-18."
+}

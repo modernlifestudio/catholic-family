@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-great-catch-of-fish-8-11-11",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Great Catch of Fish",
+  "theme": "Year C Sunday Gospel: The Great Catch of Fish",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Great Catch of Fish”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Simon",
+          "fished all night and caught nothing"
+        ],
+        [
+          "Deep water",
+          "where Jesus told them to let down the nets"
+        ],
+        [
+          "James and John",
+          "partners who helped with the catch"
+        ]
+      ]
+    },
+    {
+      "prompt": "Why did Simon let down the nets though he had caught nothing?",
+      "choices": [
+        "At your command I will lower the nets",
+        "He was bored",
+        "His partner insisted",
+        "He wanted to wash them"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Obedience opened the way to blessing.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Whose boat did Jesus teach from?",
+      "choices": [
+        "Herod’s",
+        "Zebedee’s",
+        "Simon’s",
+        "Matthew’s"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus chose Simon’s boat. You can read it in Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Great Catch of Fish”?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 5:1-11.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Great Catch of Fish”?",
+      "choices": [
+        "Lk 4:21-30",
+        "Lk 9:11b-17",
+        "Lk 5:1-11",
+        "Lk 17:5-10"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 5:1-11. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 5:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 5:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 11 (Lk 5:1-11), ages 8-11."
+}

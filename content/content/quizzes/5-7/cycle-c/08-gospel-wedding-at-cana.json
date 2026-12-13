@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-wedding-at-cana-5-7-8",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wedding at Cana",
+  "theme": "Year C Sunday Gospel: The Wedding at Cana",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Wedding at Cana” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "There is a wedding in Cana",
+        "The wine runs out",
+        "Mary says, Do whatever He tells you",
+        "Jesus turns water into wine"
+      ]
+    },
+    {
+      "prompt": "How many stone jars were there?",
+      "choices": [
+        "Twelve",
+        "Two",
+        "Six"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They were filled to the brim. You can read it in Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who noticed the wine had run out?",
+      "choices": [
+        "The dog",
+        "Mary",
+        "The bride"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary cares about our needs. You can read it in Jn 2:1-11.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Wedding at Cana” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Mary",
+          "noticed the wine had run out"
+        ],
+        [
+          "The servants",
+          "filled the jars with water"
+        ],
+        [
+          "The head waiter",
+          "tasted the best wine"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Wedding at Cana” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 8 (Jn 2:1-11), ages 5-7."
+}

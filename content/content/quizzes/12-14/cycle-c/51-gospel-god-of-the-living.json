@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-god-of-the-living-12-14-51",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: God of the Living",
+  "theme": "Year C Sunday Gospel: God of the Living",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus prove the resurrection from the burning bush?",
+      "choices": [
+        "He performs a miracle",
+        "He refuses to answer",
+        "God calls Himself God of Abraham, Isaac and Jacob, who live to Him",
+        "He quotes a prophet"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God’s covenant faithfulness outlasts death.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What do we profess about the resurrection of the body?",
+      "choices": [
+        "The dead will rise, transformed by God’s power",
+        "It is symbolic",
+        "Only souls survive",
+        "The body is unimportant"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We believe in the resurrection of the body.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “God of the Living”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Sadducees",
+          "denied the resurrection"
+        ],
+        [
+          "Seven brothers",
+          "in the Sadducees’ story"
+        ],
+        [
+          "The burning bush",
+          "where Moses called God the God of Abraham"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “God of the Living”?",
+      "choices": [
+        "Lk 10:25-37",
+        "Lk 20:27-38",
+        "Lk 12:49-53",
+        "Lk 19:1-10"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 20:27-38.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 20:27-38 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Sadducees, who deny the resurrection, question Jesus",
+        "They describe a woman married to seven brothers",
+        "Jesus says the children of the resurrection do not marry",
+        "He says God is the God of the living, not of the dead"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 20:27-38"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 51 (Lk 20:27-38), ages 12-14."
+}

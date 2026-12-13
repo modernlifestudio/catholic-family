@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-peace-i-leave-you-2-4-26",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Peace I Leave With You",
+  "theme": "Year C Sunday Gospel: Peace I Leave With You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus leaves His peace",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says whoever loves Him will keep His word",
+        "He promises the Father will send the Advocate",
+        "He says, Peace I leave with you"
+      ]
+    },
+    {
+      "prompt": "Jesus gives us His…",
+      "choices": [
+        "Pudding",
+        "Peace",
+        "Pencil"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus’ peace fills our hearts.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Holy Spirit will help us…",
+      "choices": [
+        "Be grumpy",
+        "Forget everything",
+        "Remember Jesus’ words"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Spirit teaches us. You can read it in Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says, Do not be…",
+      "choices": [
+        "Glad",
+        "Kind",
+        "Afraid"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus calms our fears. You can read it in Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God wants to live in our…",
+      "choices": [
+        "Hearts",
+        "Cupboards",
+        "Shoes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God makes His home in us. You can read it in Jn 14:23-29.",
+      "refs": [
+        "Jn 14:23-29"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 14:23-29"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 26 (Jn 14:23-29), ages 2-4."
+}

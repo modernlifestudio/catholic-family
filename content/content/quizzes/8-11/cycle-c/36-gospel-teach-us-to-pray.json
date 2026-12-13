@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-teach-us-to-pray-8-11-36",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Lord, Teach Us to Pray",
+  "theme": "Year C Sunday Gospel: Lord, Teach Us to Pray",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Lord, Teach Us to Pray”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The friend at midnight",
+          "kept knocking for bread"
+        ],
+        [
+          "Ask, seek, knock",
+          "Jesus’ invitation to pray"
+        ],
+        [
+          "The Holy Spirit",
+          "the Father gives to those who ask"
+        ]
+      ]
+    },
+    {
+      "prompt": "What would no father give a child who asks for a fish?",
+      "choices": [
+        "An egg",
+        "A snake",
+        "Bread",
+        "A blanket"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God gives what is truly good. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does the friend finally get up and give bread?",
+      "choices": [
+        "He was angry",
+        "He was paid",
+        "He was hungry too",
+        "Because of the persistence of the one knocking"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Persistence in prayer is praised.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Lord, Teach Us to Pray”?",
+      "choices": [
+        "Luke",
+        "John",
+        "Acts of the Apostles",
+        "Matthew"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Lord, Teach Us to Pray”?",
+      "choices": [
+        "Lk 16:1-13",
+        "Lk 2:41-52",
+        "Lk 11:1-13",
+        "Lk 22:14 – 23:56"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 11:1-13. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 11:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 36 (Lk 11:1-13), ages 8-11."
+}

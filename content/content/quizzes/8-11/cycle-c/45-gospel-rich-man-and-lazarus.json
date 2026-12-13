@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-rich-man-and-lazarus-8-11-45",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Rich Man and Lazarus",
+  "theme": "Year C Sunday Gospel: The Rich Man and Lazarus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Rich Man and Lazarus”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Lazarus",
+          "lay hungry at the rich man’s gate"
+        ],
+        [
+          "Abraham",
+          "comforted Lazarus"
+        ],
+        [
+          "The great chasm",
+          "fixed between them"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did the rich man ask Abraham to do for his brothers?",
+      "choices": [
+        "Send them food",
+        "Send Lazarus to warn them",
+        "Give them money",
+        "Build a bridge"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He wanted a sign for them. You can read it in Lk 16:19-31.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Abraham say about someone rising from the dead?",
+      "choices": [
+        "It happens often",
+        "It is impossible",
+        "If they do not listen to Moses and the prophets, they will not be persuaded",
+        "They would believe at once"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Hearts closed to Scripture resist signs.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Rich Man and Lazarus”?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "John",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 16:19-31.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Rich Man and Lazarus”?",
+      "choices": [
+        "Lk 12:13-21",
+        "Lk 16:19-31",
+        "Lk 13:1-9",
+        "Lk 17:5-10"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 16:19-31. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 45 (Lk 16:19-31), ages 8-11."
+}

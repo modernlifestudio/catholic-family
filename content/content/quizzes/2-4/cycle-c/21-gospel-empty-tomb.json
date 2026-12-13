@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-empty-tomb-2-4-21",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Empty Tomb",
+  "theme": "Year C Sunday Gospel: The Empty Tomb",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Mary finds the stone rolled away",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Mary Magdalene comes while it is still dark",
+        "She sees the stone removed",
+        "Peter and the other disciple run to the tomb"
+      ]
+    },
+    {
+      "prompt": "On Easter Day we say Jesus is…",
+      "choices": [
+        "Risen",
+        "Lost",
+        "Sleeping"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Alleluia, Jesus is alive. You can read it in Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Mary see moved from the tomb?",
+      "choices": [
+        "A tree",
+        "The stone",
+        "A door"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The tomb was open. You can read it in Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "On Easter morning, who ran with Peter?",
+      "choices": [
+        "Mary",
+        "A horse",
+        "The other disciple"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They ran to see. You can read it in Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Easter is a day of great…",
+      "choices": [
+        "Fear",
+        "Silence",
+        "Joy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is alive. You can read it in Jn 20:1-9.",
+      "refs": [
+        "Jn 20:1-9"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 21 (Jn 20:1-9), ages 2-4."
+}

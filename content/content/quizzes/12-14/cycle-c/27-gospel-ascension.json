@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-ascension-12-14-27",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Goes Up to Heaven",
+  "theme": "Year C Sunday Gospel: Jesus Goes Up to Heaven",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the Ascension mean for us?",
+      "choices": [
+        "He went to another planet",
+        "He left us alone",
+        "He stopped caring",
+        "Christ our head enters heaven, giving us hope to follow"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Ascension opens heaven to humanity.",
+      "refs": [
+        "Lk 24:46-53",
+        "CCC 1817"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why did the disciples feel joy instead of sadness?",
+      "choices": [
+        "They were glad He left",
+        "They understood Jesus’ new presence and promise",
+        "They misunderstood",
+        "They did not care"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Joy rests on His promise. You can read it in Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus Goes Up to Heaven”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Bethany",
+          "where Jesus led the disciples"
+        ],
+        [
+          "Power from on high",
+          "the Spirit promised"
+        ],
+        [
+          "The Temple",
+          "where they praised God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus Goes Up to Heaven”?",
+      "choices": [
+        "Lk 3:10-18",
+        "Lk 1:39-45",
+        "Lk 12:13-21",
+        "Lk 24:46-53"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 24:46-53 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says repentance will be preached to all nations",
+        "He promises power from on high",
+        "He blesses them and is taken up to heaven",
+        "They return to Jerusalem with great joy"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 24:46-53"
+  ],
+  "ccc_refs": [
+    "1817"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 27 (Lk 24:46-53), ages 12-14."
+}

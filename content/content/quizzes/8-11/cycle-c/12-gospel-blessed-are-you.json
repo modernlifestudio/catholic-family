@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-blessed-are-you-8-11-12",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Blessed Are You",
+  "theme": "Year C Sunday Gospel: Blessed Are You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Blessed Are You”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The poor",
+          "the Kingdom of God is theirs"
+        ],
+        [
+          "Those who weep",
+          "will laugh"
+        ],
+        [
+          "The rich",
+          "have had their comfort already"
+        ]
+      ]
+    },
+    {
+      "prompt": "How many blessings and woes does Luke record?",
+      "choices": [
+        "Ten blessings",
+        "One blessing",
+        "Four blessings and four woes",
+        "Eight blessings"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Luke balances blessings with warnings.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say about when people hate you for His sake?",
+      "choices": [
+        "Hide",
+        "Rejoice, your reward is great in heaven",
+        "Hate them back",
+        "Give up"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Suffering for Christ is blessed.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Blessed Are You”?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Blessed Are You”?",
+      "choices": [
+        "Lk 6:17, 20-26",
+        "Lk 3:15-16, 21-22",
+        "Lk 18:9-14",
+        "Lk 18:1-8"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 6:17, 20-26. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:17, 20-26"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 12 (Lk 6:17, 20-26), ages 8-11."
+}

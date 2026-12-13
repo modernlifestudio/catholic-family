@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-my-sheep-hear-my-voice-2-4-24",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: My Sheep Hear My Voice",
+  "theme": "Year C Sunday Gospel: My Sheep Hear My Voice",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: My sheep hear my voice",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says, My sheep hear my voice",
+        "He says, I know them and they follow me",
+        "He says, I give them eternal life"
+      ]
+    },
+    {
+      "prompt": "Jesus’ sheep know His…",
+      "choices": [
+        "Voice",
+        "Coat",
+        "Car"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We learn to know Jesus’ voice.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says, I know my…",
+      "choices": [
+        "Socks",
+        "Cars",
+        "Sheep"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus knows each of us by name.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "No one can snatch us from Jesus’…",
+      "choices": [
+        "Garden",
+        "Hand",
+        "Bed"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are safe with Jesus. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus gives His sheep life that lasts…",
+      "choices": [
+        "A day",
+        "A week",
+        "For ever"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gives eternal life. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 10:27-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 24 (Jn 10:27-30), ages 2-4."
+}

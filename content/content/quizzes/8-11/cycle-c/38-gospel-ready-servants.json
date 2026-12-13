@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-ready-servants-8-11-38",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Servants Waiting for Their Master",
+  "theme": "Year C Sunday Gospel: Servants Waiting for Their Master",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Servants Waiting for Their Master”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Little flock",
+          "to whom the Father gives the Kingdom"
+        ],
+        [
+          "Lamps burning",
+          "servants ready for the master"
+        ],
+        [
+          "Much given",
+          "much will be required"
+        ]
+      ]
+    },
+    {
+      "prompt": "Where does Jesus say to store treasure?",
+      "choices": [
+        "In barns",
+        "Under the bed",
+        "In a bank",
+        "In heaven, where no thief comes"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Lasting treasure is with God. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say about one to whom much is given?",
+      "choices": [
+        "They should hide it",
+        "Much will be required",
+        "Nothing is expected",
+        "They can relax"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Gifts bring responsibility. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Servants Waiting for Their Master”?",
+      "choices": [
+        "Matthew",
+        "Mark",
+        "Luke",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Servants Waiting for Their Master”?",
+      "choices": [
+        "Lk 19:1-10",
+        "Lk 22:14 – 23:56",
+        "Lk 12:32-48",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 12:32-48. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:32-48"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 38 (Lk 12:32-48), ages 8-11."
+}

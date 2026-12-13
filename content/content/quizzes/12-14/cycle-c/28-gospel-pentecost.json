@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-pentecost-12-14-28",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Holy Spirit Comes",
+  "theme": "Year C Sunday Gospel: The Holy Spirit Comes",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Pentecost reverse the story of Babel?",
+      "choices": [
+        "It has no link",
+        "It ended all languages",
+        "At Babel languages divided; at Pentecost the Spirit unites in understanding",
+        "It repeats Babel"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Spirit gathers the nations.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which sacrament especially gives the gift of Pentecost?",
+      "choices": [
+        "Marriage",
+        "Holy Orders only",
+        "Confirmation",
+        "Anointing"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Confirmation completes Baptism with the Spirit.",
+      "refs": [
+        "Acts 2:1-11",
+        "CCC 1285"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Holy Spirit Comes”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Wind",
+          "the sound that filled the house"
+        ],
+        [
+          "Tongues of fire",
+          "rested on each disciple"
+        ],
+        [
+          "Many languages",
+          "everyone heard in their own tongue"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Holy Spirit Comes”?",
+      "choices": [
+        "Lk 13:1-9",
+        "Lk 11:1-13",
+        "Lk 15:1-3, 11-32",
+        "Acts 2:1-11"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Acts 2:1-11.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Acts 2:1-11 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The disciples are gathered on Pentecost",
+        "A sound like a strong wind fills the house",
+        "Tongues of fire rest on each of them",
+        "They speak in other languages and everyone understands"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Acts 2:1-11"
+  ],
+  "ccc_refs": [
+    "1285"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 28 (Acts 2:1-11), ages 12-14."
+}

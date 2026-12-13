@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-mary-visits-elizabeth-2-4-4",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Mary Visits Elizabeth",
+  "theme": "Year C Sunday Gospel: Mary Visits Elizabeth",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Mary visits Elizabeth",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Mary travels quickly to the hill country",
+        "She greets her cousin Elizabeth",
+        "The baby in Elizabeth’s womb leaps for joy"
+      ]
+    },
+    {
+      "prompt": "Mary hurried to the hill country to visit…",
+      "choices": [
+        "Elizabeth",
+        "Martha",
+        "Ruth"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary went to help her. You can read it in Lk 1:39-45.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The baby inside Elizabeth…",
+      "choices": [
+        "Jumped for joy",
+        "Cried",
+        "Fell asleep"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Baby John was happy Jesus was near.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Elizabeth said Mary is…",
+      "choices": [
+        "Blessed",
+        "Lost",
+        "Grumpy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We call Mary blessed too. You can read it in Lk 1:39-45.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Mary carried baby…",
+      "choices": [
+        "John",
+        "Moses",
+        "Jesus"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus was growing inside Mary.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 1:39-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 4 (Lk 1:39-45), ages 2-4."
+}

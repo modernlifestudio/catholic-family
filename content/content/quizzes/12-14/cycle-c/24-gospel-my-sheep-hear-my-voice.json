@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-my-sheep-hear-my-voice-12-14-24",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: My Sheep Hear My Voice",
+  "theme": "Year C Sunday Gospel: My Sheep Hear My Voice",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “I and the Father are one” teach?",
+      "choices": [
+        "The Son is less than God",
+        "The Son shares the one divine nature with the Father",
+        "It is a figure of speech",
+        "They are the same Person"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Distinct Persons, one God. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30",
+        "CCC 253"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How can young people listen for the Shepherd’s voice?",
+      "choices": [
+        "By ignoring silence",
+        "By avoiding questions",
+        "Through prayer, Scripture, the Church and conscience",
+        "By following trends"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God speaks in many ways. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “My Sheep Hear My Voice”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The sheep",
+          "hear and follow the shepherd"
+        ],
+        [
+          "The Father’s hand",
+          "no one can snatch them from it"
+        ],
+        [
+          "Eternal life",
+          "given by the shepherd"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “My Sheep Hear My Voice”?",
+      "choices": [
+        "Jn 13:31-35",
+        "Jn 10:27-30",
+        "Jn 8:1-11",
+        "Jn 20:19-31"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 10:27-30 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, My sheep hear my voice",
+        "He says, I know them and they follow me",
+        "He says, I give them eternal life",
+        "He says, The Father and I are one"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 10:27-30"
+  ],
+  "ccc_refs": [
+    "253"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 24 (Jn 10:27-30), ages 12-14."
+}

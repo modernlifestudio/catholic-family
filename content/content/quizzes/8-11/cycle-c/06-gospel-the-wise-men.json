@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-the-wise-men-8-11-6",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wise Men Follow the Star",
+  "theme": "Year C Sunday Gospel: The Wise Men Follow the Star",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Wise Men Follow the Star”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Herod",
+          "was troubled by news of a new king"
+        ],
+        [
+          "The star",
+          "stopped over the place where the child was"
+        ],
+        [
+          "Bethlehem",
+          "the town Micah foretold"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which prophet named Bethlehem as the Messiah’s birthplace?",
+      "choices": [
+        "Jonah",
+        "Hosea",
+        "Isaiah",
+        "Micah"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The scribes quoted Micah. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the Magi do when they found the child?",
+      "choices": [
+        "Asked for directions",
+        "Left quickly",
+        "Took Him to Herod",
+        "Prostrated themselves and did Him homage"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They worshipped Jesus. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Wise Men Follow the Star”?",
+      "choices": [
+        "Mark",
+        "Matthew",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Matthew, Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Wise Men Follow the Star”?",
+      "choices": [
+        "Lk 4:21-30",
+        "Mt 2:1-12",
+        "Jn 20:1-9",
+        "Lk 17:11-19"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Mt 2:1-12. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:1-12"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 6 (Mt 2:1-12), ages 8-11."
+}

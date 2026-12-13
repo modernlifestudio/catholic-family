@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-martha-and-mary-5-7-35",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Martha and Mary",
+  "theme": "Year C Sunday Gospel: Martha and Mary",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Martha and Mary” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus visits the home of Martha",
+        "Mary sits at Jesus’ feet listening",
+        "Martha is busy and asks Jesus to tell Mary to help",
+        "Jesus says Mary has chosen the better part"
+      ]
+    },
+    {
+      "prompt": "What did Martha ask Jesus?",
+      "choices": [
+        "Where are you going?",
+        "Can you cook?",
+        "Tell Mary to help me"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "She felt left alone with work.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus say Mary chose?",
+      "choices": [
+        "The wrong part",
+        "The better part",
+        "The easy part"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Listening to Jesus comes first.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Martha and Mary” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Martha",
+          "was busy with much serving"
+        ],
+        [
+          "Mary",
+          "sat at Jesus’ feet listening"
+        ],
+        [
+          "The better part",
+          "will not be taken from her"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Martha and Mary” in Year C?",
+      "choices": [
+        "Luke",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:38-42"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 35 (Lk 10:38-42), ages 5-7."
+}

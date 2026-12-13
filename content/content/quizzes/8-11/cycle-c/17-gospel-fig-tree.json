@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-fig-tree-8-11-17",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Fig Tree That Got Another Chance",
+  "theme": "Year C Sunday Gospel: The Fig Tree That Got Another Chance",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Fig Tree That Got Another Chance”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The fig tree",
+          "had no fruit for three years"
+        ],
+        [
+          "The owner",
+          "wanted to cut it down"
+        ],
+        [
+          "The gardener",
+          "asked for one more year"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did Jesus say about the Galileans who died?",
+      "choices": [
+        "They were Romans",
+        "They were heroes",
+        "They deserved it",
+        "They were not worse sinners; all must repent"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Disasters are not punishments for sin.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the tower in Siloam do?",
+      "choices": [
+        "It shone a light",
+        "It fell and killed eighteen people",
+        "It was a hiding place",
+        "It was rebuilt"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus calls everyone to conversion.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Fig Tree That Got Another Chance”?",
+      "choices": [
+        "Acts of the Apostles",
+        "Luke",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 13:1-9.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Fig Tree That Got Another Chance”?",
+      "choices": [
+        "Lk 9:18-24",
+        "Lk 14:25-33",
+        "Lk 11:1-13",
+        "Lk 13:1-9"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 13:1-9. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 13:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 17 (Lk 13:1-9), ages 8-11."
+}

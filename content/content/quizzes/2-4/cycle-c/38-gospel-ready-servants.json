@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-ready-servants-2-4-38",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Servants Waiting for Their Master",
+  "theme": "Year C Sunday Gospel: Servants Waiting for Their Master",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Servants waiting for their master",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus says, Do not be afraid, little flock",
+        "He says, Sell your belongings and give alms",
+        "He tells of servants waiting with lamps lit"
+      ]
+    },
+    {
+      "prompt": "Jesus calls His friends His little…",
+      "choices": [
+        "Dogs",
+        "Ducks",
+        "Flock"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We are Jesus’ sheep. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The servants kept their lamps…",
+      "choices": [
+        "Burning",
+        "Hidden",
+        "Broken"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They were ready. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says our heart is where our…",
+      "choices": [
+        "Treasure is",
+        "Shoes are",
+        "Bed is"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We treasure God. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The master came home at…",
+      "choices": [
+        "School time",
+        "Breakfast",
+        "Night"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "They waited up for him. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:32-48"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 38 (Lk 12:32-48), ages 2-4."
+}

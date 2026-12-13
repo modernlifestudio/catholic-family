@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-love-one-another-15-18-25",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Love One Another",
+  "theme": "Year C Sunday Gospel: Love One Another",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Jesus speak of glory just as betrayal begins?",
+      "choices": [
+        "Glory and betrayal are unrelated",
+        "He misunderstood",
+        "The Cross is the hour of glory in John’s Gospel",
+        "He meant future fame"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Love’s self-gift is glory. You can read it in Jn 13:31-35.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How is Christian love different from mere niceness?",
+      "choices": [
+        "It wills the good of the other, even at cost",
+        "It depends on reward",
+        "It is a mood",
+        "It avoids conflict"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Charity is self-giving. You can read it in Jn 13:31-35.",
+      "refs": [
+        "Jn 13:31-35",
+        "CCC 1822"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this commandment relate to the Eucharist?",
+      "choices": [
+        "It was given in Galilee",
+        "It replaced the Eucharist",
+        "Jesus gives it at the Last Supper where He gives Himself",
+        "It is unrelated"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Love and Eucharist are bound together.",
+      "refs": [
+        "Jn 13:31-35",
+        "CCC 1324"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Love One Another”: which reference is it?",
+      "choices": [
+        "Jn 13:31-35",
+        "Jn 2:1-11",
+        "Jn 10:27-30",
+        "Jn 8:1-11"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 13:31-35; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 13:31-35 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Judas leaves the supper",
+        "Jesus says, Now the Son of Man is glorified",
+        "He gives a new commandment: Love one another",
+        "He says, This is how all will know you are my disciples"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 13:31-35"
+  ],
+  "ccc_refs": [
+    "1822",
+    "1324"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 25 (Jn 13:31-35), ages 15-18."
+}

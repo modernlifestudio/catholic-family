@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-good-tree-good-fruit-12-14-14",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: A Good Tree Gives Good Fruit",
+  "theme": "Year C Sunday Gospel: A Good Tree Gives Good Fruit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What is the point of the plank and splinter image?",
+      "choices": [
+        "Eyes are fragile",
+        "Others’ faults are worse",
+        "Never correct anyone",
+        "Examine yourself honestly before correcting others"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Humility comes first. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How does the good tree image relate to character?",
+      "choices": [
+        "Good actions flow from a heart formed by God",
+        "Trees are holy",
+        "Character never changes",
+        "Fruit is luck"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Virtue bears fruit. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “A Good Tree Gives Good Fruit”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The plank",
+          "in your own eye"
+        ],
+        [
+          "The splinter",
+          "in your brother’s eye"
+        ],
+        [
+          "The good tree",
+          "bears good fruit"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “A Good Tree Gives Good Fruit”?",
+      "choices": [
+        "Lk 9:51-62",
+        "Lk 6:39-45",
+        "Lk 2:41-52",
+        "Lk 3:1-6"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 6:39-45 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus asks, Can a blind person lead a blind person?",
+        "He says take the plank out of your own eye first",
+        "He says a good tree bears good fruit",
+        "He says the mouth speaks from the fullness of the heart"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:39-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 14 (Lk 6:39-45), ages 12-14."
+}

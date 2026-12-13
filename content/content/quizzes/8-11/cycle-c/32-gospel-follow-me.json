@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-follow-me-8-11-32",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Follow Me",
+  "theme": "Year C Sunday Gospel: Follow Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Follow Me”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "James and John",
+          "wanted fire to come down"
+        ],
+        [
+          "Foxes and birds",
+          "have homes; the Son of Man has nowhere"
+        ],
+        [
+          "The plough",
+          "do not look back once you start"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did Jesus say to the man who wanted to bury his father first?",
+      "choices": [
+        "Stay home for ever",
+        "Bring your father",
+        "Take a year off",
+        "Let the dead bury their dead; go and proclaim the Kingdom"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Kingdom is urgent. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say about putting a hand to the plough?",
+      "choices": [
+        "Plough slowly",
+        "Plough only on Sundays",
+        "No one who looks back is fit for the Kingdom",
+        "Rest first"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Commitment must be wholehearted.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Follow Me”?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Follow Me”?",
+      "choices": [
+        "Lk 24:46-53",
+        "Lk 10:38-42",
+        "Lk 20:27-38",
+        "Lk 9:51-62"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 9:51-62. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:51-62"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 32 (Lk 9:51-62), ages 8-11."
+}

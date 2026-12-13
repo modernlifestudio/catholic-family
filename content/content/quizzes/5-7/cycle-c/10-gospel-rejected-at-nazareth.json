@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-rejected-at-nazareth-5-7-10",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Rejected at Home",
+  "theme": "Year C Sunday Gospel: Jesus Is Rejected at Home",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Is Rejected at Home” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says the Scripture is fulfilled today",
+        "The people ask, Is this not Joseph’s son?",
+        "Jesus says no prophet is accepted in his own town",
+        "They try to throw Him off a cliff, but He walks away"
+      ]
+    },
+    {
+      "prompt": "Where did the crowd try to throw Jesus?",
+      "choices": [
+        "Into a cave",
+        "Into a lake",
+        "Off a cliff"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus passed through them safely.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Is it always easy to be welcomed at home when you speak about God?",
+      "choices": [
+        "Only on Sundays",
+        "No, even Jesus was rejected",
+        "Yes, always"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus understands when we are not listened to.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Is Rejected at Home” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Elijah",
+          "was sent to a widow in Zarephath"
+        ],
+        [
+          "Elisha",
+          "healed Naaman the Syrian"
+        ],
+        [
+          "The cliff",
+          "where the angry crowd led Jesus"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Is Rejected at Home” in Year C?",
+      "choices": [
+        "Luke",
+        "John",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 4:21-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 4:21-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 10 (Lk 4:21-30), ages 5-7."
+}

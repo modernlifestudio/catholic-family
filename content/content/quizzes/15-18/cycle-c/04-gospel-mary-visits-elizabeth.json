@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-mary-visits-elizabeth-15-18-4",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Mary Visits Elizabeth",
+  "theme": "Year C Sunday Gospel: Mary Visits Elizabeth",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does the Visitation show Mary as the Ark of the Covenant?",
+      "choices": [
+        "She stayed three days",
+        "She carries God’s presence, and others rejoice like David before the Ark",
+        "She was a temple",
+        "She was made of wood"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Mary bears the living God. You can read it in Lk 1:39-45.",
+      "refs": [
+        "Lk 1:39-45",
+        "CCC 2676"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does this Gospel say about the dignity of unborn life?",
+      "choices": [
+        "Only Jesus counts",
+        "Life begins at birth only",
+        "It says nothing",
+        "John and Jesus are already persons with a mission before birth"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Life is sacred from conception.",
+      "refs": [
+        "Lk 1:39-45",
+        "CCC 2258"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Mary’s haste teach about charity?",
+      "choices": [
+        "Charity can wait",
+        "Visits should be short",
+        "Rushing is a virtue",
+        "Grace moves us quickly to serve others"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Love goes out to others. You can read it in Lk 1:39-45.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Mary Visits Elizabeth”: which reference is it?",
+      "choices": [
+        "Lk 23:35-43",
+        "Lk 1:39-45",
+        "Lk 15:1-3, 11-32",
+        "Lk 9:18-24"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 1:39-45; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 1:39-45 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Mary travels quickly to the hill country",
+        "She greets her cousin Elizabeth",
+        "The baby in Elizabeth’s womb leaps for joy",
+        "Elizabeth says, Blessed are you among women"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 1:39-45"
+  ],
+  "ccc_refs": [
+    "2676",
+    "2258"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 4 (Lk 1:39-45), ages 15-18."
+}

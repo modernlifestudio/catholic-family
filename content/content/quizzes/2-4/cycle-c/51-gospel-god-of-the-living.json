@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-god-of-the-living-2-4-51",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: God of the Living",
+  "theme": "Year C Sunday Gospel: God of the Living",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: God of the living",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Sadducees, who deny the resurrection, question Jesus",
+        "They describe a woman married to seven brothers",
+        "Jesus says the children of the resurrection do not marry"
+      ]
+    },
+    {
+      "prompt": "God is the God of the…",
+      "choices": [
+        "Living",
+        "Sleepy",
+        "Grumpy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "With God everyone is alive. You can read it in Lk 20:27-38.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus promises that we will…",
+      "choices": [
+        "Turn into stars",
+        "Disappear",
+        "Rise again"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We hope for the resurrection. You can read it in Lk 20:27-38.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "In heaven we will be like the…",
+      "choices": [
+        "Giants",
+        "Angels",
+        "Fish"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We will be full of God’s life.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God loves Abraham, Isaac and…",
+      "choices": [
+        "Jacob",
+        "Pilate",
+        "Herod"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God’s friends live with Him. You can read it in Lk 20:27-38.",
+      "refs": [
+        "Lk 20:27-38"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 20:27-38"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 51 (Lk 20:27-38), ages 2-4."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-clever-steward-5-7-44",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Clever Manager",
+  "theme": "Year C Sunday Gospel: The Clever Manager",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Clever Manager” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A rich man hears his manager is wasting his property",
+        "The manager is told he will lose his job",
+        "He reduces the debts owed to his master",
+        "Jesus says, You cannot serve God and money"
+      ]
+    },
+    {
+      "prompt": "What did the debtors owe?",
+      "choices": [
+        "Oil and wheat",
+        "Toys",
+        "Sweets"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The manager cut their debts. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who did the manager work for?",
+      "choices": [
+        "A king",
+        "A fisherman",
+        "A rich man"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He was a steward. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Clever Manager” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The manager",
+          "reduced the debts to make friends"
+        ],
+        [
+          "The debtors",
+          "owed oil and wheat"
+        ],
+        [
+          "Mammon",
+          "cannot be served along with God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Clever Manager” in Year C?",
+      "choices": [
+        "Mark",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 44 (Lk 16:1-13), ages 5-7."
+}

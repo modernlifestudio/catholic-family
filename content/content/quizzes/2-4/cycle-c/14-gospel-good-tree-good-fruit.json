@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-good-tree-good-fruit-2-4-14",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: A Good Tree Gives Good Fruit",
+  "theme": "Year C Sunday Gospel: A Good Tree Gives Good Fruit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: A good tree gives good fruit",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus asks, Can a blind person lead a blind person?",
+        "He says take the plank out of your own eye first",
+        "He says a good tree bears good fruit"
+      ]
+    },
+    {
+      "prompt": "A good tree gives good…",
+      "choices": [
+        "Bricks",
+        "Shoes",
+        "Fruit"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Good hearts do good things. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Can a blind person lead another blind person?",
+      "choices": [
+        "Yes",
+        "No",
+        "Only at night"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They would both fall. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says look at your own…",
+      "choices": [
+        "Toys",
+        "Eye first",
+        "Shoes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Fix your own faults first. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Our words come from our…",
+      "choices": [
+        "Feet",
+        "Heart",
+        "Shoes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Kind hearts speak kindly. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:39-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 14 (Lk 6:39-45), ages 2-4."
+}

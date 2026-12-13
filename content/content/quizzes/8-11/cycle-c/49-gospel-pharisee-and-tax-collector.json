@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-pharisee-and-tax-collector-8-11-49",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Two Men Pray in the Temple",
+  "theme": "Year C Sunday Gospel: Two Men Pray in the Temple",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Two Men Pray in the Temple”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Pharisee",
+          "thanked God he was not like others"
+        ],
+        [
+          "The tax collector",
+          "beat his breast and asked for mercy"
+        ],
+        [
+          "Justified",
+          "how the tax collector went home"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did the Pharisee say about how often he fasted?",
+      "choices": [
+        "Once a year",
+        "Twice a week",
+        "Every day",
+        "Never"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He listed his deeds. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where did the tax collector stand?",
+      "choices": [
+        "On the steps",
+        "At the front",
+        "Far off, not even raising his eyes",
+        "At the altar"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Humility kept him at a distance.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Two Men Pray in the Temple”?",
+      "choices": [
+        "Luke",
+        "John",
+        "Acts of the Apostles",
+        "Matthew"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Two Men Pray in the Temple”?",
+      "choices": [
+        "Lk 3:1-6",
+        "Lk 18:9-14",
+        "Lk 1:39-45",
+        "Lk 15:1-3, 11-32"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 18:9-14. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 18:9-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 49 (Lk 18:9-14), ages 8-11."
+}

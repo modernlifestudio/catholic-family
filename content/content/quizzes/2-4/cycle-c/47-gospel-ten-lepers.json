@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-ten-lepers-2-4-47",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Ten Healed, One Says Thank You",
+  "theme": "Year C Sunday Gospel: Ten Healed, One Says Thank You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Ten healed, one says thank you",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Ten lepers call out, Jesus, have pity on us",
+        "Jesus tells them to show themselves to the priests",
+        "On the way, they are healed"
+      ]
+    },
+    {
+      "prompt": "How many people did Jesus heal?",
+      "choices": [
+        "Ten",
+        "Five",
+        "One"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "All ten were made well. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How many came back to say thank you?",
+      "choices": [
+        "Ten",
+        "One",
+        "None"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saying thank you matters. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The man who came back…",
+      "choices": [
+        "Hid",
+        "Grumbled",
+        "Praised God"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He was full of thanks. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We say thank you to God when we…",
+      "choices": [
+        "Sulk",
+        "Pray",
+        "Shout"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Thanking God is prayer. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 17:11-19"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 47 (Lk 17:11-19), ages 2-4."
+}

@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-spirit-of-truth-12-14-29",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Spirit Will Guide You",
+  "theme": "Year C Sunday Gospel: The Spirit Will Guide You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the Trinity teach about God?",
+      "choices": [
+        "Three gods",
+        "One God in three costumes",
+        "A family of gods",
+        "One God in three distinct Persons: Father, Son and Holy Spirit"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The central mystery of faith. You can read it in Jn 16:12-15.",
+      "refs": [
+        "Jn 16:12-15",
+        "CCC 234"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How does the Spirit guide the Church into truth?",
+      "choices": [
+        "By adding new revelations",
+        "By helping it understand Christ’s revelation more deeply over time",
+        "By changing doctrine at will",
+        "By ending tradition"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Revelation unfolds in understanding.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Spirit Will Guide You”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Spirit of truth",
+          "guides into all truth"
+        ],
+        [
+          "The Father",
+          "shares everything with the Son"
+        ],
+        [
+          "The Son",
+          "is glorified by the Spirit"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Spirit Will Guide You”?",
+      "choices": [
+        "Jn 20:1-9",
+        "Jn 16:12-15",
+        "Jn 21:1-19",
+        "Jn 13:31-35"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 16:12-15.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 16:12-15 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says He has much more to tell them",
+        "He says the Spirit of truth will guide them",
+        "He says the Spirit will glorify Him",
+        "He says all the Father has is His"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 16:12-15"
+  ],
+  "ccc_refs": [
+    "234"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 29 (Jn 16:12-15), ages 12-14."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-narrow-door-2-4-40",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Narrow Door",
+  "theme": "Year C Sunday Gospel: The Narrow Door",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The narrow door",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Someone asks if only a few will be saved",
+        "Jesus says, Strive to enter through the narrow door",
+        "He says the master will lock the door"
+      ]
+    },
+    {
+      "prompt": "Jesus said to go in by the narrow…",
+      "choices": [
+        "Door",
+        "Tunnel",
+        "Window"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Following Jesus takes effort. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "People will come to God’s feast from east and…",
+      "choices": [
+        "Nowhere",
+        "West",
+        "Under the sea"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Everyone is invited. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Some who are last will be…",
+      "choices": [
+        "Cross",
+        "First",
+        "Lost"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God surprises us. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We get through the narrow door with…",
+      "choices": [
+        "Jesus’ help",
+        "Shouting",
+        "Pushing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus helps us. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 13:22-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 40 (Lk 13:22-30), ages 2-4."
+}

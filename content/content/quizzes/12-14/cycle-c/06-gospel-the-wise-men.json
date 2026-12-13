@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-the-wise-men-12-14-6",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wise Men Follow the Star",
+  "theme": "Year C Sunday Gospel: The Wise Men Follow the Star",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why are the Magi important to Matthew’s Gospel?",
+      "choices": [
+        "They show the nations coming to worship Christ",
+        "They were Herod’s spies",
+        "They were Jewish priests",
+        "They wrote the Gospel"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Epiphany reveals Christ to the Gentiles.",
+      "refs": [
+        "Mt 2:1-12",
+        "CCC 437"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What contrast does the story draw between Herod and the Magi?",
+      "choices": [
+        "Both worship",
+        "Both are evil",
+        "Herod clings to power; the Magi seek and worship",
+        "Herod is humble"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Our response to Christ reveals our hearts.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Wise Men Follow the Star”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Herod",
+          "was troubled by news of a new king"
+        ],
+        [
+          "The star",
+          "stopped over the place where the child was"
+        ],
+        [
+          "Bethlehem",
+          "the town Micah foretold"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Wise Men Follow the Star”?",
+      "choices": [
+        "Mt 2:1-12",
+        "Lk 4:21-30",
+        "Lk 17:11-19",
+        "Jn 20:1-9"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Mt 2:1-12 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Magi from the East arrive in Jerusalem",
+        "Herod asks where the Christ is to be born",
+        "The star stops over the house",
+        "They offer gold, frankincense and myrrh"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:1-12"
+  ],
+  "ccc_refs": [
+    "437"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 6 (Mt 2:1-12), ages 12-14."
+}

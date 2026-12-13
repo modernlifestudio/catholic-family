@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-pharisee-and-tax-collector-2-4-49",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Two Men Pray in the Temple",
+  "theme": "Year C Sunday Gospel: Two Men Pray in the Temple",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Two men pray in the Temple",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Two men go up to the Temple to pray",
+        "The Pharisee boasts of his good deeds",
+        "The tax collector says, God, be merciful to me, a sinner"
+      ]
+    },
+    {
+      "prompt": "The tax collector said, God, be…",
+      "choices": [
+        "Proud of me",
+        "Far away",
+        "Merciful to me"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He asked for mercy. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Which man prayed humbly?",
+      "choices": [
+        "Neither",
+        "The tax collector",
+        "The Pharisee"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God loves humble prayer. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Pharisee was…",
+      "choices": [
+        "Crying",
+        "Showing off",
+        "Saying sorry"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Pride spoils prayer. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When we pray we can say…",
+      "choices": [
+        "I am the best",
+        "Nothing",
+        "Sorry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God forgives humble hearts. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 18:9-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 49 (Lk 18:9-14), ages 2-4."
+}

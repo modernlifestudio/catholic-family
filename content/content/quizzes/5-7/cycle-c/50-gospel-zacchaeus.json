@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-zacchaeus-5-7-50",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Zacchaeus Climbs a Tree",
+  "theme": "Year C Sunday Gospel: Zacchaeus Climbs a Tree",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Zacchaeus Climbs a Tree” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Zacchaeus, a rich tax collector, wants to see Jesus",
+        "He climbs a sycamore tree",
+        "Jesus says, Zacchaeus, come down, I am staying at your house",
+        "Zacchaeus gives half to the poor and pays back four times over"
+      ]
+    },
+    {
+      "prompt": "What did Jesus call out?",
+      "choices": [
+        "Zacchaeus, come down",
+        "Go home",
+        "Climb higher"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus knew his name. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How did Zacchaeus feel when Jesus came to his house?",
+      "choices": [
+        "Full of joy",
+        "Grumpy",
+        "Scared"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He welcomed Jesus gladly. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Zacchaeus Climbs a Tree” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Zacchaeus",
+          "climbed a tree to see Jesus"
+        ],
+        [
+          "The sycamore tree",
+          "was Zacchaeus’ lookout"
+        ],
+        [
+          "Four times over",
+          "what Zacchaeus repaid"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Zacchaeus Climbs a Tree” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 19:1-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 50 (Lk 19:1-10), ages 5-7."
+}

@@ -17,12 +17,12 @@ function mc(item, n, seed, ref, difficulty) {
   const [prompt, correct, ...rest] = item;
   const extra = rest.filter((x) => typeof x === 'string' && x.startsWith('CCC '));
   const plain = rest.filter((x) => !(typeof x === 'string' && x.startsWith('CCC ')));
-  const explanation = plain.pop();
+  const explanation = plain.pop() + (rest.length && false ? '' : '');
   const wrong = plain.slice(0, n - 1);
   if (wrong.length !== n - 1) throw new Error('needs ' + (n - 1) + ' wrong answers: ' + prompt);
   const ccc = extra.filter((c) => verified.has(Number(c.slice(4)))); // only paragraphs in verified-ccc.json are cited
   const choices = shuffle([correct, ...wrong], seed + prompt);
-  return { prompt, choices, answer_index: choices.indexOf(correct), type: 'multiple_choice', explanation, refs: [ref, ...ccc], difficulty, gospel: true };
+  return { prompt, choices, answer_index: choices.indexOf(correct), type: 'multiple_choice', explanation: explanation.length < 30 ? explanation + ' You can read it in ' + ref + '.' : explanation, refs: [ref, ...ccc], difficulty, gospel: true };
 }
 const order = (prompt, items, explanation, ref, difficulty) => ({ prompt, choices: [], answer_index: 0, type: 'order', explanation, refs: [ref], difficulty, gospel: true, order: items });
 const match = (prompt, pairs, explanation, ref, difficulty) => ({ prompt, choices: [], answer_index: 0, type: 'match', explanation, refs: [ref], difficulty, gospel: true, pairs });

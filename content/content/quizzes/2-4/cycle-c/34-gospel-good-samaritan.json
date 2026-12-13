@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-good-samaritan-2-4-34",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Good Samaritan",
+  "theme": "Year C Sunday Gospel: The Good Samaritan",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The Good Samaritan",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "A lawyer asks, Who is my neighbour?",
+        "A man is attacked by robbers on the road",
+        "A priest and a Levite pass by"
+      ]
+    },
+    {
+      "prompt": "Who helped the hurt man?",
+      "choices": [
+        "The robbers",
+        "The Samaritan",
+        "Nobody"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Samaritan was kind. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Samaritan took the man to an…",
+      "choices": [
+        "Igloo",
+        "Island",
+        "Inn"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He found a safe place. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Samaritan put on…",
+      "choices": [
+        "Bandages",
+        "A hat",
+        "Music"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He cared for the man’s wounds.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says, Go and do…",
+      "choices": [
+        "Something silly",
+        "The same",
+        "Nothing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We help people too. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:25-37"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 34 (Lk 10:25-37), ages 2-4."
+}

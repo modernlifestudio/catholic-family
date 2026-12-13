@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-clever-steward-2-4-44",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Clever Manager",
+  "theme": "Year C Sunday Gospel: The Clever Manager",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The clever manager",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "A rich man hears his manager is wasting his property",
+        "The manager is told he will lose his job",
+        "He reduces the debts owed to his master"
+      ]
+    },
+    {
+      "prompt": "Jesus says we cannot serve God and…",
+      "choices": [
+        "Money",
+        "Prayer",
+        "Friends"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God comes first. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Be honest in small…",
+      "choices": [
+        "Hats",
+        "Shoes",
+        "Things"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Little things matter. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The manager was in charge of his master’s…",
+      "choices": [
+        "Things",
+        "School",
+        "Zoo"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He was meant to look after them.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God wants us to be…",
+      "choices": [
+        "Lazy",
+        "Greedy",
+        "Trustworthy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God trusts us with gifts. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 44 (Lk 16:1-13), ages 2-4."
+}

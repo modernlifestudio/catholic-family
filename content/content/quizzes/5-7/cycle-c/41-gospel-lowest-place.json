@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-lowest-place-5-7-41",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Take the Lowest Seat",
+  "theme": "Year C Sunday Gospel: Take the Lowest Seat",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Take the Lowest Seat” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus watches guests choosing places of honour",
+        "He says, Take the lowest place",
+        "He says whoever humbles himself will be exalted",
+        "He says, Invite the poor, the crippled, the lame and the blind"
+      ]
+    },
+    {
+      "prompt": "Where did people try to sit at the dinner?",
+      "choices": [
+        "Outside",
+        "On the floor",
+        "In the places of honour"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus noticed. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When will we be repaid for inviting the poor?",
+      "choices": [
+        "At the resurrection of the righteous",
+        "Straight away",
+        "Never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God repays generosity. You can read it in Lk 14:1, 7-14.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Take the Lowest Seat” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The lowest seat",
+          "where a humble guest sits"
+        ],
+        [
+          "The host",
+          "may say, Friend, move up higher"
+        ],
+        [
+          "The poor",
+          "to be invited to your banquet"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Take the Lowest Seat” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "Luke",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 14:1, 7-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 14:1, 7-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 41 (Lk 14:1, 7-14), ages 5-7."
+}

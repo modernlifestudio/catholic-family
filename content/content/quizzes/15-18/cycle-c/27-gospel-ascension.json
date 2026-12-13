@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-ascension-15-18-27",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Goes Up to Heaven",
+  "theme": "Year C Sunday Gospel: Jesus Goes Up to Heaven",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does the Ascension prepare for Pentecost?",
+      "choices": [
+        "Jesus promises “power from on high”, the Holy Spirit",
+        "It is unrelated",
+        "It cancels Pentecost",
+        "It replaces the Spirit"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Ascension leads to the Spirit’s gift.",
+      "refs": [
+        "Lk 24:46-53",
+        "CCC 731"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Christ’s blessing at the Ascension express?",
+      "choices": [
+        "A secret sign",
+        "His priestly blessing over the Church for all time",
+        "A goodbye wave",
+        "A warning"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Christ is our eternal priest. You can read it in Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What mission flows from being “witnesses”?",
+      "choices": [
+        "To proclaim forgiveness in Christ’s name to all nations",
+        "To keep silent",
+        "To build a monument",
+        "To return to fishing"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church is sent. You can read it in Lk 24:46-53.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Goes Up to Heaven”: which reference is it?",
+      "choices": [
+        "Lk 3:10-18",
+        "Lk 1:39-45",
+        "Lk 24:46-53",
+        "Lk 12:13-21"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 24:46-53; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 24:46-53 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 24:46-53"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says repentance will be preached to all nations",
+        "He promises power from on high",
+        "He blesses them and is taken up to heaven",
+        "They return to Jerusalem with great joy"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 24:46-53"
+  ],
+  "ccc_refs": [
+    "731"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 27 (Lk 24:46-53), ages 15-18."
+}

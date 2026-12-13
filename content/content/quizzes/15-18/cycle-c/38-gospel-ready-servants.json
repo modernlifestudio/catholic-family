@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-ready-servants-15-18-38",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Servants Waiting for Their Master",
+  "theme": "Year C Sunday Gospel: Servants Waiting for Their Master",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “much is required” mean for privileged young people?",
+      "choices": [
+        "Nothing is required",
+        "Talents and opportunities are entrusted for service",
+        "Privilege is a reward",
+        "It means pressure to succeed"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Gifts are for others. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel describe faith?",
+      "choices": [
+        "A feeling only",
+        "Certainty about dates",
+        "Readiness and trust, like servants waiting for the master",
+        "Avoiding responsibility"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Faith is watchful and active. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48",
+        "CCC 1814"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus encourage almsgiving here?",
+      "choices": [
+        "It replaces prayer",
+        "It buys salvation",
+        "Generosity loosens attachment and stores treasure in heaven",
+        "It is a tax"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Almsgiving is love in action. You can read it in Lk 12:32-48.",
+      "refs": [
+        "Lk 12:32-48",
+        "CCC 2447"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Servants Waiting for Their Master”: which reference is it?",
+      "choices": [
+        "Lk 12:32-48",
+        "Lk 22:14 – 23:56",
+        "Lk 19:1-10",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 12:32-48; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 12:32-48 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 12:32-48"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says, Do not be afraid, little flock",
+        "He says, Sell your belongings and give alms",
+        "He tells of servants waiting with lamps lit",
+        "He says the master will serve the faithful servants"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:32-48"
+  ],
+  "ccc_refs": [
+    "1814",
+    "2447"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 38 (Lk 12:32-48), ages 15-18."
+}

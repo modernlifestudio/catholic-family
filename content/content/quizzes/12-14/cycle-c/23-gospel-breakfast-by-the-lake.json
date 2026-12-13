@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-breakfast-by-the-lake-12-14-23",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Breakfast by the Lake",
+  "theme": "Year C Sunday Gospel: Breakfast by the Lake",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Jesus ask Peter three times?",
+      "choices": [
+        "To test his memory",
+        "Peter did not hear",
+        "To heal Peter’s threefold denial with threefold love",
+        "To embarrass him"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Mercy restores Peter. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What mission does Jesus give Peter?",
+      "choices": [
+        "To write a Gospel",
+        "To shepherd and feed His flock",
+        "To fish for a living",
+        "To go home"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Peter becomes chief shepherd. You can read it in Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19",
+        "CCC 881"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Breakfast by the Lake”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The charcoal fire",
+          "where Jesus cooked breakfast"
+        ],
+        [
+          "153 fish",
+          "caught without tearing the net"
+        ],
+        [
+          "Feed my sheep",
+          "Jesus’ charge to Peter"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Breakfast by the Lake”?",
+      "choices": [
+        "Jn 13:31-35",
+        "Jn 2:1-11",
+        "Jn 10:27-30",
+        "Jn 21:1-19"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 21:1-19.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 21:1-19 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 21:1-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Peter and others go fishing and catch nothing",
+        "Jesus on the shore tells them to cast to the right",
+        "They catch 153 fish and share breakfast with Jesus",
+        "Jesus asks Peter three times, Do you love me?"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 21:1-19"
+  ],
+  "ccc_refs": [
+    "881"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 23 (Jn 21:1-19), ages 12-14."
+}

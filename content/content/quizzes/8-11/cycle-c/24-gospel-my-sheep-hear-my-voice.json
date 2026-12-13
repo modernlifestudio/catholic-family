@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-my-sheep-hear-my-voice-8-11-24",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: My Sheep Hear My Voice",
+  "theme": "Year C Sunday Gospel: My Sheep Hear My Voice",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “My Sheep Hear My Voice”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The sheep",
+          "hear and follow the shepherd"
+        ],
+        [
+          "The Father’s hand",
+          "no one can snatch them from it"
+        ],
+        [
+          "Eternal life",
+          "given by the shepherd"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does Jesus say about anyone taking His sheep?",
+      "choices": [
+        "No one can take them out of my hand",
+        "They will wander away",
+        "They belong to the Pharisees",
+        "Wolves will take them"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ holds us securely. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is the Father greater than all, in this passage?",
+      "choices": [
+        "No one can snatch them from the Father’s hand",
+        "He has more sheep",
+        "He is older",
+        "He is a king"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Father guards us. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “My Sheep Hear My Voice”?",
+      "choices": [
+        "Mark",
+        "Acts of the Apostles",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “My Sheep Hear My Voice”?",
+      "choices": [
+        "Jn 20:19-31",
+        "Jn 8:1-11",
+        "Jn 13:31-35",
+        "Jn 10:27-30"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 10:27-30. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 10:27-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 24 (Jn 10:27-30), ages 8-11."
+}

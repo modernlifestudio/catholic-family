@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-my-sheep-hear-my-voice-15-18-24",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: My Sheep Hear My Voice",
+  "theme": "Year C Sunday Gospel: My Sheep Hear My Voice",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel ground Christian confidence?",
+      "choices": [
+        "Salvation is uncertain",
+        "Christ’s grip on His sheep is secure in the Father’s hand",
+        "Sheep save themselves",
+        "We must hold on by our own strength"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Hope rests on God’s faithfulness.",
+      "refs": [
+        "Jn 10:27-30",
+        "CCC 1817"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is this Sunday a day of prayer for vocations?",
+      "choices": [
+        "Sheep are important",
+        "It is the shortest Gospel",
+        "The Good Shepherd calls some to shepherd His people",
+        "Vocations are rare"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray for shepherds. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does mutual knowing between shepherd and sheep suggest?",
+      "choices": [
+        "Information only",
+        "Distance",
+        "An intimate personal relationship with Christ",
+        "A legal contract"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Faith is personal communion. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “My Sheep Hear My Voice”: which reference is it?",
+      "choices": [
+        "Jn 13:31-35",
+        "Jn 10:27-30",
+        "Jn 20:19-31",
+        "Jn 8:1-11"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 10:27-30; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 10:27-30 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus says, My sheep hear my voice",
+        "He says, I know them and they follow me",
+        "He says, I give them eternal life",
+        "He says, The Father and I are one"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 10:27-30"
+  ],
+  "ccc_refs": [
+    "1817"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 24 (Jn 10:27-30), ages 15-18."
+}

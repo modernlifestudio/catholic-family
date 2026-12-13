@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-my-sheep-hear-my-voice-5-7-24",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: My Sheep Hear My Voice",
+  "theme": "Year C Sunday Gospel: My Sheep Hear My Voice",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “My Sheep Hear My Voice” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says, My sheep hear my voice",
+        "He says, I know them and they follow me",
+        "He says, I give them eternal life",
+        "He says, The Father and I are one"
+      ]
+    },
+    {
+      "prompt": "Who does Jesus say He is one with?",
+      "choices": [
+        "The Father",
+        "Peter",
+        "Moses"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus and the Father are one. You can read it in Jn 10:27-30.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What do the sheep do when they hear Jesus?",
+      "choices": [
+        "Sleep",
+        "Run away",
+        "Follow Him"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Following is what friends of Jesus do.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “My Sheep Hear My Voice” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The sheep",
+          "hear and follow the shepherd"
+        ],
+        [
+          "The Father’s hand",
+          "no one can snatch them from it"
+        ],
+        [
+          "Eternal life",
+          "given by the shepherd"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “My Sheep Hear My Voice” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 10:27-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 10:27-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 24 (Jn 10:27-30), ages 5-7."
+}

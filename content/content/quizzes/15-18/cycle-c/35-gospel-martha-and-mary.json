@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-martha-and-mary-15-18-35",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Martha and Mary",
+  "theme": "Year C Sunday Gospel: Martha and Mary",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this story relate contemplation and action?",
+      "choices": [
+        "Action is superior",
+        "Prayerful listening grounds and directs our service",
+        "They are opposed",
+        "Prayer replaces charity"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Both belong in Christian life.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What modern “many things” can distract from the one thing needed?",
+      "choices": [
+        "Constant busyness, screens and worry",
+        "Scripture",
+        "Prayer",
+        "Mass"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Distraction crowds out God. You can read it in Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is it significant that a woman sits as a disciple?",
+      "choices": [
+        "Mary was a rabbi",
+        "Jesus welcomes women as learners of His word",
+        "It was common",
+        "It is not significant"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus breaks barriers. You can read it in Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Martha and Mary”: which reference is it?",
+      "choices": [
+        "Lk 15:1-10",
+        "Lk 4:1-13",
+        "Lk 10:38-42",
+        "Lk 9:51-62"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 10:38-42; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 10:38-42 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus visits the home of Martha",
+        "Mary sits at Jesus’ feet listening",
+        "Martha is busy and asks Jesus to tell Mary to help",
+        "Jesus says Mary has chosen the better part"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:38-42"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 35 (Lk 10:38-42), ages 15-18."
+}

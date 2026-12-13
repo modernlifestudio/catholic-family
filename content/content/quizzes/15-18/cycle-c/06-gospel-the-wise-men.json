@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-the-wise-men-15-18-6",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wise Men Follow the Star",
+  "theme": "Year C Sunday Gospel: The Wise Men Follow the Star",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does frankincense signify about Jesus?",
+      "choices": [
+        "His death",
+        "His divinity, as incense is offered to God",
+        "His royal birth only",
+        "His wealth"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Incense honours God. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does the Epiphany call the Church to mission today?",
+      "choices": [
+        "Only Wise Men are called",
+        "Faith is a private matter",
+        "Christ is to be made known to all peoples",
+        "It is about astronomy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Church is missionary. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12",
+        "CCC 831"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What can the Magi teach about faith and reason?",
+      "choices": [
+        "Reason is opposed to faith",
+        "Honest searching with the mind can lead to Christ, completed by revelation",
+        "Stars are divine",
+        "Faith needs no thinking"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Faith and reason work together.",
+      "refs": [
+        "Mt 2:1-12",
+        "CCC 159"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Wise Men Follow the Star”: which reference is it?",
+      "choices": [
+        "Lk 17:11-19",
+        "Mt 2:1-12",
+        "Jn 20:1-9",
+        "Lk 4:21-30"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Mt 2:1-12; read it in its wider chapter to see the context.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Mt 2:1-12 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Magi from the East arrive in Jerusalem",
+        "Herod asks where the Christ is to be born",
+        "The star stops over the house",
+        "They offer gold, frankincense and myrrh"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:1-12"
+  ],
+  "ccc_refs": [
+    "831",
+    "159"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 6 (Mt 2:1-12), ages 15-18."
+}

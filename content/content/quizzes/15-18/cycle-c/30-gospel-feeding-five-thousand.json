@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-feeding-five-thousand-15-18-30",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Five Loaves for Five Thousand",
+  "theme": "Year C Sunday Gospel: Five Loaves for Five Thousand",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the feast of Corpus Christi celebrate?",
+      "choices": [
+        "The end of Easter",
+        "A saint’s day",
+        "A harvest",
+        "The Real Presence of Christ in the Eucharist"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Body and Blood of Christ. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17",
+        "CCC 1374"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why do the leftovers matter theologically?",
+      "choices": [
+        "They were for animals",
+        "They prove people were full",
+        "They show waste",
+        "They show the superabundance of Christ’s gift"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "God’s gift exceeds our need. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does the Eucharist relate to care for the poor?",
+      "choices": [
+        "Charity replaces Mass",
+        "Receiving Christ’s Body commits us to the poor",
+        "The poor cannot receive",
+        "They are unrelated"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Eucharist and charity belong together.",
+      "refs": [
+        "Lk 9:11b-17",
+        "CCC 2448"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Five Loaves for Five Thousand”: which reference is it?",
+      "choices": [
+        "Lk 13:1-9",
+        "Lk 18:9-14",
+        "Lk 9:11b-17",
+        "Lk 15:1-10"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 9:11b-17; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 9:11b-17 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus welcomes the crowd and heals them",
+        "The Twelve say, Send them away",
+        "Jesus takes five loaves and two fish and blesses them",
+        "All eat and twelve baskets are left over"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:11b-17"
+  ],
+  "ccc_refs": [
+    "1374",
+    "2448"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 30 (Lk 9:11b-17), ages 15-18."
+}

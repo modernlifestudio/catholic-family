@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-finding-in-the-temple-2-4-5",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Found in the Temple",
+  "theme": "Year C Sunday Gospel: Jesus Is Found in the Temple",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus is found in the Temple",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "The Holy Family goes to Jerusalem for Passover",
+        "Jesus stays behind without them knowing",
+        "After three days they find Him in the Temple"
+      ]
+    },
+    {
+      "prompt": "Where did Mary and Joseph find Jesus?",
+      "choices": [
+        "In the Temple",
+        "In a shop",
+        "At a farm"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus was in His Father’s house.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "How old was Jesus?",
+      "choices": [
+        "Twelve",
+        "Fifty",
+        "Two"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He was a young boy. You can read it in Lk 2:41-52.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Mary and Joseph were…",
+      "choices": [
+        "Asleep",
+        "Worried",
+        "Laughing"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They looked everywhere for Him.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus went home and…",
+      "choices": [
+        "Ran away again",
+        "Hid",
+        "Obeyed His parents"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus obeyed Mary and Joseph. You can read it in Lk 2:41-52.",
+      "refs": [
+        "Lk 2:41-52"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 2:41-52"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 5 (Lk 2:41-52), ages 2-4."
+}

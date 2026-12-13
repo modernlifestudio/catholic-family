@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-baptism-of-jesus-15-18-7",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Baptised",
+  "theme": "Year C Sunday Gospel: Jesus Is Baptised",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How is the Trinity revealed at the Jordan in Luke?",
+      "choices": [
+        "Father speaks, Son prays, Spirit descends in bodily form",
+        "John is divine",
+        "Only the Son is present",
+        "Three prophets appear"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Trinity is revealed. You can read it in Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22",
+        "CCC 234"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does John’s humility about the sandals teach?",
+      "choices": [
+        "John was rude",
+        "Footwear matters",
+        "True greatness lies in pointing to Christ",
+        "Servants should never serve"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Humility serves the Gospel. You can read it in Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Jesus’ baptism inaugurate His mission?",
+      "choices": [
+        "It ended His mission",
+        "It made Him sinless",
+        "The Father’s word and the Spirit anoint Him for public ministry",
+        "It was private"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The Anointed One begins His work.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Is Baptised”: which reference is it?",
+      "choices": [
+        "Lk 12:49-53",
+        "Lk 24:46-53",
+        "Lk 9:51-62",
+        "Lk 3:15-16, 21-22"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 3:15-16, 21-22; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 3:15-16, 21-22 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "People wonder if John is the Christ",
+        "John says one mightier is coming",
+        "Jesus is baptised and is praying",
+        "The Spirit descends like a dove and the Father speaks"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:15-16, 21-22"
+  ],
+  "ccc_refs": [
+    "234"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 7 (Lk 3:15-16, 21-22), ages 15-18."
+}

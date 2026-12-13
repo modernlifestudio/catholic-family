@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-prodigal-son-2-4-18",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Father Who Ran",
+  "theme": "Year C Sunday Gospel: The Father Who Ran",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The father who ran",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "The younger son takes his share and leaves home",
+        "He wastes it all and becomes hungry",
+        "He comes to his senses and goes home"
+      ]
+    },
+    {
+      "prompt": "When the son came home, the father…",
+      "choices": [
+        "Ran to hug him",
+        "Shut the door",
+        "Laughed"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God runs to welcome us. You can read it in Lk 15:1-3, 11-32.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The son looked after…",
+      "choices": [
+        "Lions",
+        "Fish",
+        "Pigs"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He was hungry and far from home.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The father gave a big…",
+      "choices": [
+        "Party",
+        "Telling-off",
+        "Bill"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "There was joy when the son came home.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The son said…",
+      "choices": [
+        "Go away",
+        "I am sorry",
+        "Give me more"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Saying sorry brings us home. You can read it in Lk 15:1-3, 11-32.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 15:1-3, 11-32"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 18 (Lk 15:1-3, 11-32), ages 2-4."
+}

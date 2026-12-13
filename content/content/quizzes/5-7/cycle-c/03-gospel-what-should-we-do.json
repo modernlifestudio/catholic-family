@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-what-should-we-do-5-7-3",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: What Should We Do?",
+  "theme": "Year C Sunday Gospel: What Should We Do?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “What Should We Do?” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The crowds ask John, What should we do?",
+        "John says share your coats and food",
+        "He tells tax collectors and soldiers to be honest",
+        "He says one mightier is coming with the Holy Spirit and fire"
+      ]
+    },
+    {
+      "prompt": "What did John tell the soldiers?",
+      "choices": [
+        "Fight more",
+        "Go home",
+        "Do not bully or cheat anyone"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Be fair and kind. You can read it in Lk 3:10-18.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the people ask John?",
+      "choices": [
+        "What should we do?",
+        "What is for tea?",
+        "Where do you live?"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They wanted to change their lives.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “What Should We Do?” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Two coats",
+          "share with someone who has none"
+        ],
+        [
+          "Tax collectors",
+          "collect no more than is fair"
+        ],
+        [
+          "Soldiers",
+          "do not bully anyone"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “What Should We Do?” in Year C?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 3:10-18"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:10-18"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 3 (Lk 3:10-18), ages 5-7."
+}

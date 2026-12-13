@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-who-do-you-say-8-11-31",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Who Do You Say I Am?",
+  "theme": "Year C Sunday Gospel: Who Do You Say I Am?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Who Do You Say I Am?”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peter",
+          "said Jesus is the Christ of God"
+        ],
+        [
+          "The crowds",
+          "thought He was John, Elijah or a prophet"
+        ],
+        [
+          "The cross",
+          "to be taken up daily"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does Jesus say about saving one’s life?",
+      "choices": [
+        "Whoever wishes to save their life will lose it",
+        "Save it at all costs",
+        "Life cannot be saved",
+        "It is easy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Self-giving brings life. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Jesus say the Son of Man must do?",
+      "choices": [
+        "Suffer, be rejected, be killed and be raised",
+        "Leave for Egypt",
+        "Build a Temple",
+        "Become king"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Messiah suffers. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Who Do You Say I Am?”?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "Mark",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Who Do You Say I Am?”?",
+      "choices": [
+        "Lk 9:28b-36",
+        "Lk 9:18-24",
+        "Lk 19:1-10",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 9:18-24. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:18-24"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 31 (Lk 9:18-24), ages 8-11."
+}

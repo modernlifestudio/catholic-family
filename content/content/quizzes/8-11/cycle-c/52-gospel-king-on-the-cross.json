@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-king-on-the-cross-8-11-52",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus, Remember Me",
+  "theme": "Year C Sunday Gospel: Jesus, Remember Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Jesus, Remember Me”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The inscription",
+          "This is the King of the Jews"
+        ],
+        [
+          "The good thief",
+          "asked Jesus to remember him"
+        ],
+        [
+          "Paradise",
+          "promised to the good thief today"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did the other criminal say?",
+      "choices": [
+        "Remember me",
+        "We deserve this",
+        "Forgive them",
+        "Are you not the Christ? Save yourself and us"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "He mocked Jesus. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the good thief say about Jesus?",
+      "choices": [
+        "He deserves it",
+        "This man has done nothing wrong",
+        "He is a soldier",
+        "He is a prophet only"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He saw Jesus’ innocence. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Jesus, Remember Me”?",
+      "choices": [
+        "John",
+        "Mark",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Jesus, Remember Me”?",
+      "choices": [
+        "Lk 2:41-52",
+        "Lk 10:1-12, 17-20",
+        "Lk 23:35-43",
+        "Lk 3:15-16, 21-22"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 23:35-43. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 23:35-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 52 (Lk 23:35-43), ages 8-11."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-mary-visits-elizabeth-12-14-4",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Mary Visits Elizabeth",
+  "theme": "Year C Sunday Gospel: Mary Visits Elizabeth",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why does Elizabeth call Mary blessed?",
+      "choices": [
+        "Because she believed God’s word would be fulfilled",
+        "Because she travelled far",
+        "Because she was older",
+        "Because she was rich"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mary’s faith is her blessedness.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does John’s leap reveal?",
+      "choices": [
+        "Even before birth he rejoiced at the presence of the Lord",
+        "Babies kick at random",
+        "He wanted to be born",
+        "He was frightened"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "John begins his mission early.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Mary Visits Elizabeth”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Mary",
+          "hurried to visit her cousin"
+        ],
+        [
+          "Elizabeth",
+          "was filled with the Holy Spirit"
+        ],
+        [
+          "John",
+          "leapt for joy in his mother’s womb"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Mary Visits Elizabeth”?",
+      "choices": [
+        "Lk 9:18-24",
+        "Lk 15:1-3, 11-32",
+        "Lk 23:35-43",
+        "Lk 1:39-45"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 1:39-45.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 1:39-45 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 1:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Mary travels quickly to the hill country",
+        "She greets her cousin Elizabeth",
+        "The baby in Elizabeth’s womb leaps for joy",
+        "Elizabeth says, Blessed are you among women"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 1:39-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 4 (Lk 1:39-45), ages 12-14."
+}

@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-persistent-widow-15-18-48",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Widow Who Kept Asking",
+  "theme": "Year C Sunday Gospel: The Widow Who Kept Asking",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the widow represent in the biblical tradition?",
+      "choices": [
+        "The priests",
+        "The vulnerable whom God defends",
+        "The powerful",
+        "The wealthy"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God hears the cry of the poor.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How can one keep praying when answers seem delayed?",
+      "choices": [
+        "By giving up faith",
+        "By stopping",
+        "By demanding",
+        "By trusting that God hears and acts in His time and wisdom"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Faith endures and keeps trusting.",
+      "refs": [
+        "Lk 18:1-8",
+        "CCC 2735"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus end with a question about faith?",
+      "choices": [
+        "He knew the answer was no",
+        "He doubted the disciples",
+        "Perseverance in prayer is the test of real faith",
+        "It was rhetorical only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Faith keeps praying. You can read it in Lk 18:1-8.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Widow Who Kept Asking”: which reference is it?",
+      "choices": [
+        "Lk 1:1-4; 4:14-21",
+        "Lk 10:25-37",
+        "Lk 17:11-19",
+        "Lk 18:1-8"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 18:1-8; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 18:1-8 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 18:1-8"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus tells a parable about praying always",
+        "A widow keeps asking an unjust judge for justice",
+        "The judge finally gives in",
+        "Jesus asks, Will the Son of Man find faith on earth?"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 18:1-8"
+  ],
+  "ccc_refs": [
+    "2735"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 48 (Lk 18:1-8), ages 15-18."
+}

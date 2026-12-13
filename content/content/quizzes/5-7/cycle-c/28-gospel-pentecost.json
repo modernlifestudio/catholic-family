@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-pentecost-5-7-28",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Holy Spirit Comes",
+  "theme": "Year C Sunday Gospel: The Holy Spirit Comes",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Holy Spirit Comes” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "The disciples are gathered on Pentecost",
+        "A sound like a strong wind fills the house",
+        "Tongues of fire rest on each of them",
+        "They speak in other languages and everyone understands"
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us about Pentecost?",
+      "choices": [
+        "Psalms",
+        "Acts of the Apostles",
+        "Genesis"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Acts tells the Church’s early story.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the crowds hear?",
+      "choices": [
+        "The disciples speaking in their own languages",
+        "Thunder only",
+        "Silence"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Gospel is for all peoples.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Holy Spirit Comes” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Wind",
+          "the sound that filled the house"
+        ],
+        [
+          "Tongues of fire",
+          "rested on each disciple"
+        ],
+        [
+          "Many languages",
+          "everyone heard in their own tongue"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Holy Spirit Comes” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Acts of the Apostles.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Acts 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 28 (Acts 2:1-11), ages 5-7."
+}

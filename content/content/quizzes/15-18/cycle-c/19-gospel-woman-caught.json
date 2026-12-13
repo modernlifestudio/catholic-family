@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-woman-caught-15-18-19",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Writes in the Sand",
+  "theme": "Year C Sunday Gospel: Jesus Writes in the Sand",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why is this passage a warning against hypocrisy?",
+      "choices": [
+        "Hypocrisy is harmless",
+        "We easily condemn others while ignoring our own sins",
+        "Only leaders sin",
+        "Law should be ignored"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Humility comes before judgement.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “go and sin no more” teach about forgiveness?",
+      "choices": [
+        "Forgiveness empowers a changed life",
+        "Change is not expected",
+        "Forgiveness is permission",
+        "Sin is no longer possible"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Grace calls to a new life. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11",
+        "CCC 1451"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel challenge a culture of public shaming?",
+      "choices": [
+        "Dignity depends on behaviour",
+        "Shaming helps people change",
+        "It shows mercy that protects dignity while calling to conversion",
+        "Public judgement is justice"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Every person keeps dignity. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11",
+        "CCC 1700"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Writes in the Sand”: which reference is it?",
+      "choices": [
+        "Jn 8:1-11",
+        "Jn 20:19-31",
+        "Jn 2:1-11",
+        "Jn 14:23-29"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Jn 8:1-11; read it in its wider chapter to see the context.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Jn 8:1-11 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Leaders bring a woman caught in sin to Jesus",
+        "Jesus bends down and writes on the ground",
+        "He says, Let the one without sin throw the first stone",
+        "Everyone leaves and Jesus says, Go and sin no more"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 8:1-11"
+  ],
+  "ccc_refs": [
+    "1451",
+    "1700"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 19 (Jn 8:1-11), ages 15-18."
+}

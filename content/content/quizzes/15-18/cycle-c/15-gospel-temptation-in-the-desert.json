@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-temptation-in-the-desert-15-18-15",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus in the Desert",
+  "theme": "Year C Sunday Gospel: Jesus in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “until an opportune time” suggest?",
+      "choices": [
+        "The struggle with evil continues until the Passion",
+        "The devil gave up for ever",
+        "It was a dream",
+        "Temptation ends after Lent"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ’s victory is completed on the Cross.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does each temptation offer Jesus?",
+      "choices": [
+        "A shortcut avoiding the Father’s way of the Cross",
+        "A holiday",
+        "An honest job",
+        "A good meal only"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus refuses false messiahship.",
+      "refs": [
+        "Lk 4:1-13",
+        "CCC 540"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel help a young person facing temptation?",
+      "choices": [
+        "Temptation is not sin; with God’s word and prayer we can resist",
+        "Temptation means we have sinned",
+        "We must resist alone",
+        "Avoid all prayer"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Christ shares our struggle. You can read it in Lk 4:1-13.",
+      "refs": [
+        "Lk 4:1-13",
+        "CCC 2846"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus in the Desert”: which reference is it?",
+      "choices": [
+        "Lk 5:1-11",
+        "Lk 9:51-62",
+        "Lk 4:1-13",
+        "Lk 9:28b-36"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 4:1-13; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 4:1-13 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Full of the Spirit, Jesus is led into the desert",
+        "He fasts for forty days and is hungry",
+        "The devil tempts Him three times",
+        "The devil leaves Him until another time"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 4:1-13"
+  ],
+  "ccc_refs": [
+    "540",
+    "2846"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 15 (Lk 4:1-13), ages 15-18."
+}

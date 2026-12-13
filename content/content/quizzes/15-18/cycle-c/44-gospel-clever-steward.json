@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-clever-steward-15-18-44",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Clever Manager",
+  "theme": "Year C Sunday Gospel: The Clever Manager",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How can wealth make “friends” for eternal dwellings?",
+      "choices": [
+        "Bribing heaven",
+        "Saving for retirement",
+        "Investing wisely",
+        "Using goods generously for the poor"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Charity turns money into love.",
+      "refs": [
+        "Lk 16:1-13",
+        "CCC 2447"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this parable apply to stewardship of creation and resources?",
+      "choices": [
+        "Resources are infinite",
+        "It is only about money",
+        "We own everything absolutely",
+        "We manage gifts entrusted by God and must give an account"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Stewardship is a duty. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13",
+        "CCC 2415"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “children of this world are more shrewd” warn believers about?",
+      "choices": [
+        "Shrewdness is sinful",
+        "Faith requires naivety",
+        "Worldly people are evil",
+        "Christians can lack energy and creativity for God’s Kingdom"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Zeal for good matters. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Clever Manager”: which reference is it?",
+      "choices": [
+        "Lk 1:1-4; 4:14-21",
+        "Lk 2:41-52",
+        "Lk 16:1-13",
+        "Lk 6:27-38"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 16:1-13; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 16:1-13 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A rich man hears his manager is wasting his property",
+        "The manager is told he will lose his job",
+        "He reduces the debts owed to his master",
+        "Jesus says, You cannot serve God and money"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:1-13"
+  ],
+  "ccc_refs": [
+    "2447",
+    "2415"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 44 (Lk 16:1-13), ages 15-18."
+}

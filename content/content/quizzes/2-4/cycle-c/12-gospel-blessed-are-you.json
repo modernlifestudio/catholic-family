@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-blessed-are-you-2-4-12",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Blessed Are You",
+  "theme": "Year C Sunday Gospel: Blessed Are You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Blessed are you",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus comes down to a level place with the crowds",
+        "He says blessed are you who are poor",
+        "He says blessed are you who hunger and weep now"
+      ]
+    },
+    {
+      "prompt": "Jesus said, Blessed are you who are…",
+      "choices": [
+        "Noisy",
+        "Poor",
+        "Rich"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God is close to the poor. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "People who are sad now will one day…",
+      "choices": [
+        "Sleep",
+        "Laugh",
+        "Shout"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God will bring joy. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus stood on a level…",
+      "choices": [
+        "Place",
+        "Wall",
+        "Roof"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He taught everyone together. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God fills those who are…",
+      "choices": [
+        "Greedy",
+        "Full",
+        "Hungry"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God cares for the hungry. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:17, 20-26"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 12 (Lk 6:17, 20-26), ages 2-4."
+}

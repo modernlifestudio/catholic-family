@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-woman-caught-5-7-19",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Writes in the Sand",
+  "theme": "Year C Sunday Gospel: Jesus Writes in the Sand",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Jesus Writes in the Sand” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Leaders bring a woman caught in sin to Jesus",
+        "Jesus bends down and writes on the ground",
+        "He says, Let the one without sin throw the first stone",
+        "Everyone leaves and Jesus says, Go and sin no more"
+      ]
+    },
+    {
+      "prompt": "Who went away first?",
+      "choices": [
+        "The soldiers",
+        "The oldest",
+        "The youngest"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They knew their own sins. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Why did the leaders bring the woman?",
+      "choices": [
+        "To give her a gift",
+        "To test Jesus",
+        "To ask for directions"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus answered with mercy. You can read it in Jn 8:1-11.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Jesus Writes in the Sand” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The stones",
+          "no one threw them"
+        ],
+        [
+          "The ground",
+          "where Jesus wrote with His finger"
+        ],
+        [
+          "The woman",
+          "was sent away forgiven"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Jesus Writes in the Sand” in Year C?",
+      "choices": [
+        "Luke",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 8:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 8:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 19 (Jn 8:1-11), ages 5-7."
+}

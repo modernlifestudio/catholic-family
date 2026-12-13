@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-baptism-of-jesus-2-4-7",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Is Baptised",
+  "theme": "Year C Sunday Gospel: Jesus Is Baptised",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus prays at His baptism",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "People wonder if John is the Christ",
+        "John says one mightier is coming",
+        "Jesus is baptised and is praying"
+      ]
+    },
+    {
+      "prompt": "After His baptism, Jesus was…",
+      "choices": [
+        "Praying",
+        "Eating",
+        "Sleeping"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Luke tells us Jesus was praying.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Spirit came down in the shape of a…",
+      "choices": [
+        "Dove",
+        "Star",
+        "Fish"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Holy Spirit came upon Jesus.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "God called Jesus His beloved…",
+      "choices": [
+        "Friend from school",
+        "Son",
+        "Helper"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "God loves His Son. You can read it in Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "John said he was not worthy to untie Jesus’…",
+      "choices": [
+        "Boat",
+        "Belt",
+        "Sandals"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "John was humble. You can read it in Lk 3:15-16, 21-22.",
+      "refs": [
+        "Lk 3:15-16, 21-22"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 3:15-16, 21-22"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 7 (Lk 3:15-16, 21-22), ages 2-4."
+}

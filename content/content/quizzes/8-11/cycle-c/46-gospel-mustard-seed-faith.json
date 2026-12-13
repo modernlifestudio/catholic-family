@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-mustard-seed-faith-8-11-46",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Faith as Small as a Seed",
+  "theme": "Year C Sunday Gospel: Faith as Small as a Seed",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Faith as Small as a Seed”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "A mustard seed",
+          "tiny faith that can do great things"
+        ],
+        [
+          "The mulberry tree",
+          "could be planted in the sea"
+        ],
+        [
+          "The servant",
+          "does what was commanded"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did the apostles ask Jesus?",
+      "choices": [
+        "Show us the Father",
+        "Give us bread",
+        "Teach us to fish",
+        "Increase our faith"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Faith is a gift to pray for. You can read it in Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What should servants say after doing all they were commanded?",
+      "choices": [
+        "We are unprofitable servants",
+        "Thank us",
+        "Pay us more",
+        "We are tired"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Humble service seeks no praise.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Faith as Small as a Seed”?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 17:5-10.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Faith as Small as a Seed”?",
+      "choices": [
+        "Lk 15:1-3, 11-32",
+        "Lk 15:1-10",
+        "Lk 18:9-14",
+        "Lk 17:5-10"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 17:5-10. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 17:5-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 17:5-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 46 (Lk 17:5-10), ages 8-11."
+}

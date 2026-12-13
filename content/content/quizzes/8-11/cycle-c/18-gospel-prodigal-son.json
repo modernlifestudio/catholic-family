@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-prodigal-son-8-11-18",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Father Who Ran",
+  "theme": "Year C Sunday Gospel: The Father Who Ran",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Father Who Ran”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The younger son",
+          "wasted his inheritance"
+        ],
+        [
+          "The father",
+          "ran to welcome him home"
+        ],
+        [
+          "The elder son",
+          "refused to join the party"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did the younger son plan to say to his father?",
+      "choices": [
+        "I am no longer worthy to be called your son",
+        "Give me more money",
+        "Why did you not find me",
+        "I am the best son"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He came home humbled. You can read it in Lk 15:1-3, 11-32.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the father say to the elder son?",
+      "choices": [
+        "You are not my son",
+        "You must leave",
+        "Everything I have is yours",
+        "Go away"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The father loves both sons. You can read it in Lk 15:1-3, 11-32.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Father Who Ran”?",
+      "choices": [
+        "Luke",
+        "Acts of the Apostles",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 15:1-3, 11-32.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Father Who Ran”?",
+      "choices": [
+        "Lk 22:14 – 23:56",
+        "Lk 10:1-12, 17-20",
+        "Lk 5:1-11",
+        "Lk 15:1-3, 11-32"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 15:1-3, 11-32. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 15:1-3, 11-32"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 15:1-3, 11-32"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 18 (Lk 15:1-3, 11-32), ages 8-11."
+}

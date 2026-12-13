@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-ten-lepers-15-18-47",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Ten Healed, One Says Thank You",
+  "theme": "Year C Sunday Gospel: Ten Healed, One Says Thank You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What is the difference between being healed and being saved in this story?",
+      "choices": [
+        "There is no difference",
+        "All ten were healed, but the one who returned received salvation through faith",
+        "Salvation is physical",
+        "Only one was healed"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Faith completes healing. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How can gratitude shape a teenager’s spiritual life?",
+      "choices": [
+        "It is childish",
+        "It is only polite",
+        "It is unnecessary",
+        "Thanksgiving turns attention to God as giver of every good"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Gratitude is a form of prayer.",
+      "refs": [
+        "Lk 17:11-19",
+        "CCC 2638"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why did Jesus send the lepers to the priests before healing them?",
+      "choices": [
+        "He forgot",
+        "It tested their faith and obedience",
+        "It was a delay tactic",
+        "Priests healed them"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Obedience opened the way to healing.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Ten Healed, One Says Thank You”: which reference is it?",
+      "choices": [
+        "Lk 17:11-19",
+        "Lk 12:49-53",
+        "Lk 5:1-11",
+        "Lk 4:1-13"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 17:11-19; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 17:11-19 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Ten lepers call out, Jesus, have pity on us",
+        "Jesus tells them to show themselves to the priests",
+        "On the way, they are healed",
+        "One, a Samaritan, comes back to thank Jesus"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 17:11-19"
+  ],
+  "ccc_refs": [
+    "2638"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 47 (Lk 17:11-19), ages 15-18."
+}

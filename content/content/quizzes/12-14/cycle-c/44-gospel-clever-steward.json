@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-clever-steward-12-14-44",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Clever Manager",
+  "theme": "Year C Sunday Gospel: The Clever Manager",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Is Jesus praising dishonesty?",
+      "choices": [
+        "No; He praises prudent foresight, urging disciples to use goods for eternal ends",
+        "He praises the debtors",
+        "He praises the master",
+        "Yes, cheating is good"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Shrewdness for the Kingdom. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why can we not serve two masters?",
+      "choices": [
+        "It is tiring",
+        "Masters do not like each other",
+        "Money demands total loyalty that belongs only to God",
+        "It is a legal rule"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Idolatry of money. You can read it in Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13",
+        "CCC 2536"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Clever Manager”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The manager",
+          "reduced the debts to make friends"
+        ],
+        [
+          "The debtors",
+          "owed oil and wheat"
+        ],
+        [
+          "Mammon",
+          "cannot be served along with God"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Clever Manager”?",
+      "choices": [
+        "Lk 16:1-13",
+        "Lk 1:1-4; 4:14-21",
+        "Lk 2:41-52",
+        "Lk 6:27-38"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 16:1-13.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 16:1-13 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 16:1-13"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A rich man hears his manager is wasting his property",
+        "The manager is told he will lose his job",
+        "He reduces the debts owed to his master",
+        "Jesus says, You cannot serve God and money"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:1-13"
+  ],
+  "ccc_refs": [
+    "2536"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 44 (Lk 16:1-13), ages 12-14."
+}

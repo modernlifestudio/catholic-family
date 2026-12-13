@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-good-news-to-the-poor-8-11-9",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Good News to the Poor",
+  "theme": "Year C Sunday Gospel: Good News to the Poor",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Good News to the Poor”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Theophilus",
+          "the friend Luke wrote for"
+        ],
+        [
+          "The scroll of Isaiah",
+          "read by Jesus in the synagogue"
+        ],
+        [
+          "Today",
+          "the Scripture is fulfilled"
+        ]
+      ]
+    },
+    {
+      "prompt": "Why did Luke write his Gospel?",
+      "choices": [
+        "To win a prize",
+        "So Theophilus would know the certainty of what he was taught",
+        "To list kings",
+        "To describe Rome"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Luke wrote carefully for faith.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Who did Jesus say He was sent to set free?",
+      "choices": [
+        "Captives and the oppressed",
+        "Soldiers",
+        "Merchants",
+        "Pharisees"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus brings liberty. You can read it in Lk 1:1-4; 4:14-21.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Good News to the Poor”?",
+      "choices": [
+        "Acts of the Apostles",
+        "Luke",
+        "John",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 1:1-4; 4:14-21.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Good News to the Poor”?",
+      "choices": [
+        "Lk 14:1, 7-14",
+        "Lk 1:1-4; 4:14-21",
+        "Lk 4:1-13",
+        "Lk 6:17, 20-26"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 1:1-4; 4:14-21. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 1:1-4; 4:14-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 1:1-4; 4:14-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 9 (Lk 1:1-4; 4:14-21), ages 8-11."
+}

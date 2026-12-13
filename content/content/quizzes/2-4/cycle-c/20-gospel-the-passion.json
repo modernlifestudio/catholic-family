@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-the-passion-2-4-20",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Gives His Life",
+  "theme": "Year C Sunday Gospel: Jesus Gives His Life",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus gives His life for us",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus shares the Passover meal",
+        "He prays on the Mount of Olives",
+        "He is tried before Pilate and Herod"
+      ]
+    },
+    {
+      "prompt": "In Luke’s Passion, who carried the cross behind Jesus?",
+      "choices": [
+        "Pilate",
+        "Herod",
+        "Simon"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Simon helped Jesus. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "On the cross Jesus said, Father…",
+      "choices": [
+        "Go away",
+        "I am cross",
+        "Forgive them"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus forgave even then. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus died on a…",
+      "choices": [
+        "Ship",
+        "Throne",
+        "Cross"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus gave His life for love. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Holy Week starts on…",
+      "choices": [
+        "Pentecost",
+        "Christmas Day",
+        "Palm Sunday"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We wave palms for Jesus. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 22:14 – 23:56"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 20 (Lk 22:14 – 23:56), ages 2-4."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-ten-lepers-5-7-47",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Ten Healed, One Says Thank You",
+  "theme": "Year C Sunday Gospel: Ten Healed, One Says Thank You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Ten Healed, One Says Thank You” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Ten lepers call out, Jesus, have pity on us",
+        "Jesus tells them to show themselves to the priests",
+        "On the way, they are healed",
+        "One, a Samaritan, comes back to thank Jesus"
+      ]
+    },
+    {
+      "prompt": "Where did Jesus send the ten men?",
+      "choices": [
+        "To Rome",
+        "Home to bed",
+        "To show themselves to the priests"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "On the way, they were healed. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the thankful man do?",
+      "choices": [
+        "Fell at Jesus’ feet",
+        "Ran away",
+        "Went shopping"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He thanked Jesus. You can read it in Lk 17:11-19.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Ten Healed, One Says Thank You” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Ten lepers",
+          "cried out for mercy"
+        ],
+        [
+          "The priests",
+          "to whom the lepers were sent"
+        ],
+        [
+          "The Samaritan",
+          "returned to give thanks"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Ten Healed, One Says Thank You” in Year C?",
+      "choices": [
+        "Mark",
+        "Luke",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 17:11-19"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 17:11-19"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 47 (Lk 17:11-19), ages 5-7."
+}

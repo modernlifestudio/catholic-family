@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-count-the-cost-2-4-42",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Count the Cost",
+  "theme": "Year C Sunday Gospel: Count the Cost",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Count the cost",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Great crowds travel with Jesus",
+        "He says disciples must carry their cross",
+        "He tells of a builder who counts the cost of a tower"
+      ]
+    },
+    {
+      "prompt": "A builder planned a tall…",
+      "choices": [
+        "Kite",
+        "Tower",
+        "Cake"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He checked he could finish. You can read it in Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus asks us to carry our…",
+      "choices": [
+        "Bags",
+        "Cross",
+        "Toys"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Following Jesus takes love. You can read it in Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus wants us to follow Him with our whole…",
+      "choices": [
+        "Shoe",
+        "Lunch",
+        "Heart"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus asks for everything. You can read it in Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "A wise king thought before going to…",
+      "choices": [
+        "Battle",
+        "Bed",
+        "Lunch"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Wise people think ahead. You can read it in Lk 14:25-33.",
+      "refs": [
+        "Lk 14:25-33"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 14:25-33"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 42 (Lk 14:25-33), ages 2-4."
+}

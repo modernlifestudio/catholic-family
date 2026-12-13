@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-the-passion-8-11-20",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Gives His Life",
+  "theme": "Year C Sunday Gospel: Jesus Gives His Life",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Jesus Gives His Life”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Simon of Cyrene",
+          "carried the cross behind Jesus"
+        ],
+        [
+          "The good thief",
+          "asked Jesus to remember him"
+        ],
+        [
+          "Joseph of Arimathea",
+          "buried Jesus’ body"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did Jesus say as He died in Luke?",
+      "choices": [
+        "Where are you",
+        "Father, into your hands I commend my spirit",
+        "It is over",
+        "I thirst"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus trusted the Father to the end.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the centurion say in Luke?",
+      "choices": [
+        "This man was innocent beyond doubt",
+        "He was a king",
+        "He deserved it",
+        "Let us go"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "A pagan recognises His innocence.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Jesus Gives His Life”?",
+      "choices": [
+        "Mark",
+        "Luke",
+        "Acts of the Apostles",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Jesus Gives His Life”?",
+      "choices": [
+        "Lk 9:11b-17",
+        "Lk 18:1-8",
+        "Lk 22:14 – 23:56",
+        "Lk 24:46-53"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 22:14 – 23:56. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 22:14 – 23:56"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 20 (Lk 22:14 – 23:56), ages 8-11."
+}

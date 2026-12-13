@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-rich-fool-8-11-37",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Man with Too Many Barns",
+  "theme": "Year C Sunday Gospel: The Man with Too Many Barns",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Man with Too Many Barns”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Bigger barns",
+          "built to store the rich man’s crops"
+        ],
+        [
+          "Greed",
+          "what Jesus warns against"
+        ],
+        [
+          "Rich towards God",
+          "what really matters"
+        ]
+      ]
+    },
+    {
+      "prompt": "What does Jesus say one’s life does not consist of?",
+      "choices": [
+        "Family",
+        "Friendship",
+        "Prayer",
+        "Possessions"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Life is more than things. You can read it in Lk 12:13-21.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the man ask Jesus to do?",
+      "choices": [
+        "Tell his brother to share the inheritance",
+        "Pay taxes",
+        "Bless his barns",
+        "Heal his son"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus warned about greed instead.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Man with Too Many Barns”?",
+      "choices": [
+        "Acts of the Apostles",
+        "Luke",
+        "Mark",
+        "Matthew"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 12:13-21.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Man with Too Many Barns”?",
+      "choices": [
+        "Lk 20:27-38",
+        "Lk 9:51-62",
+        "Lk 12:13-21",
+        "Lk 18:9-14"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 12:13-21. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 12:13-21"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:13-21"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 37 (Lk 12:13-21), ages 8-11."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-king-on-the-cross-2-4-52",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus, Remember Me",
+  "theme": "Year C Sunday Gospel: Jesus, Remember Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus, remember me",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus hangs on the cross while leaders mock Him",
+        "The soldiers jeer, If you are King of the Jews, save yourself",
+        "One criminal says, Jesus, remember me"
+      ]
+    },
+    {
+      "prompt": "Jesus is our…",
+      "choices": [
+        "Baker",
+        "Neighbour only",
+        "King"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus is King of all. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The good thief said, Jesus, remember…",
+      "choices": [
+        "Me",
+        "My dog",
+        "My house"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus remembered him. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus promised him…",
+      "choices": [
+        "A job",
+        "A crown",
+        "Paradise"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus forgives and welcomes. You can read it in Lk 23:35-43.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus is a King of…",
+      "choices": [
+        "Toys",
+        "Love",
+        "Weather"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He rules from the cross with love.",
+      "refs": [
+        "Lk 23:35-43"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 23:35-43"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 52 (Lk 23:35-43), ages 2-4."
+}

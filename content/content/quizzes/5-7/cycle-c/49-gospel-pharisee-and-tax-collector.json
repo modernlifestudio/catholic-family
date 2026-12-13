@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-pharisee-and-tax-collector-5-7-49",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Two Men Pray in the Temple",
+  "theme": "Year C Sunday Gospel: Two Men Pray in the Temple",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Two Men Pray in the Temple” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Two men go up to the Temple to pray",
+        "The Pharisee boasts of his good deeds",
+        "The tax collector says, God, be merciful to me, a sinner",
+        "Jesus says the tax collector went home justified"
+      ]
+    },
+    {
+      "prompt": "What did the tax collector do as he prayed?",
+      "choices": [
+        "Beat his breast",
+        "Danced",
+        "Clapped"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He was sorry for his sins. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Where did both men pray?",
+      "choices": [
+        "In the Temple",
+        "In the fields",
+        "On a boat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "They went to pray. You can read it in Lk 18:9-14.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Two Men Pray in the Temple” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Pharisee",
+          "thanked God he was not like others"
+        ],
+        [
+          "The tax collector",
+          "beat his breast and asked for mercy"
+        ],
+        [
+          "Justified",
+          "how the tax collector went home"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Two Men Pray in the Temple” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 18:9-14"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 18:9-14"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 49 (Lk 18:9-14), ages 5-7."
+}

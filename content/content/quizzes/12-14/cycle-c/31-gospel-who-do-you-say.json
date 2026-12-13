@@ -1,0 +1,121 @@
+{
+  "id": "quiz-gospel-c-who-do-you-say-12-14-31",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Who Do You Say I Am?",
+  "theme": "Year C Sunday Gospel: Who Do You Say I Am?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does Luke’s word “daily” add to taking up the cross?",
+      "choices": [
+        "It is a one-off",
+        "It means literal crosses",
+        "It is for clergy",
+        "Discipleship is a steady, everyday commitment"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Daily faithfulness counts. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why did Jesus link His identity with suffering?",
+      "choices": [
+        "He was pessimistic",
+        "The Messiah saves through the Cross, not worldly power",
+        "He wanted pity",
+        "He was confused"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Cross reveals the Messiah.",
+      "refs": [
+        "Lk 9:18-24",
+        "CCC 571"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Who Do You Say I Am?”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Peter",
+          "said Jesus is the Christ of God"
+        ],
+        [
+          "The crowds",
+          "thought He was John, Elijah or a prophet"
+        ],
+        [
+          "The cross",
+          "to be taken up daily"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Who Do You Say I Am?”?",
+      "choices": [
+        "Lk 12:49-53",
+        "Lk 19:1-10",
+        "Lk 9:28b-36",
+        "Lk 9:18-24"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 9:18-24 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus is praying alone with His disciples",
+        "He asks, Who do the crowds say I am?",
+        "Peter says, The Christ of God",
+        "Jesus says the Son of Man must suffer, and disciples must take up their cross daily"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:18-24"
+  ],
+  "ccc_refs": [
+    "571"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 31 (Lk 9:18-24), ages 12-14."
+}

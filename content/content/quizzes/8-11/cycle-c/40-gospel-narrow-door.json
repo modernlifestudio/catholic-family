@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-narrow-door-8-11-40",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Narrow Door",
+  "theme": "Year C Sunday Gospel: The Narrow Door",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Narrow Door”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The narrow door",
+          "strive to enter through it"
+        ],
+        [
+          "East and west",
+          "people will come to God’s feast"
+        ],
+        [
+          "The last and the first",
+          "some last will be first"
+        ]
+      ]
+    },
+    {
+      "prompt": "What will the master say to those outside?",
+      "choices": [
+        "Wait a minute",
+        "I do not know where you are from",
+        "Come in at once",
+        "Bring more food"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Knowing Jesus matters. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the people outside claim?",
+      "choices": [
+        "We have tickets",
+        "We are related to you",
+        "We ate and drank with you",
+        "We built the door"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Closeness without conversion is not enough.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Narrow Door”?",
+      "choices": [
+        "Luke",
+        "John",
+        "Matthew",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Narrow Door”?",
+      "choices": [
+        "Lk 9:11b-17",
+        "Lk 11:1-13",
+        "Lk 13:22-30",
+        "Lk 17:11-19"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 13:22-30. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 13:22-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 40 (Lk 13:22-30), ages 8-11."
+}

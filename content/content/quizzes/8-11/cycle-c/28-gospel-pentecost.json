@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-pentecost-8-11-28",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Holy Spirit Comes",
+  "theme": "Year C Sunday Gospel: The Holy Spirit Comes",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Holy Spirit Comes”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Wind",
+          "the sound that filled the house"
+        ],
+        [
+          "Tongues of fire",
+          "rested on each disciple"
+        ],
+        [
+          "Many languages",
+          "everyone heard in their own tongue"
+        ]
+      ]
+    },
+    {
+      "prompt": "Why were people from many nations in Jerusalem?",
+      "choices": [
+        "For the feast",
+        "By accident",
+        "For a market only",
+        "For a war"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Pilgrims had come for Pentecost.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What were the disciples speaking about?",
+      "choices": [
+        "The weather",
+        "Their homes",
+        "Food",
+        "The mighty works of God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "They proclaimed God’s deeds. You can read it in Acts 2:1-11.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Holy Spirit Comes”?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Acts of the Apostles, Acts 2:1-11.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Holy Spirit Comes”?",
+      "choices": [
+        "Lk 11:1-13",
+        "Acts 2:1-11",
+        "Lk 15:1-3, 11-32",
+        "Lk 13:1-9"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Acts 2:1-11. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Acts 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 28 (Acts 2:1-11), ages 8-11."
+}

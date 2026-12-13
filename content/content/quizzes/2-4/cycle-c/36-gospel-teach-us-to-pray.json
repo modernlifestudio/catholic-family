@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-teach-us-to-pray-2-4-36",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Lord, Teach Us to Pray",
+  "theme": "Year C Sunday Gospel: Lord, Teach Us to Pray",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Teach us to pray",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "A disciple asks, Lord, teach us to pray",
+        "Jesus teaches the Our Father",
+        "He tells of a friend knocking at midnight"
+      ]
+    },
+    {
+      "prompt": "The disciples asked Jesus to teach them to…",
+      "choices": [
+        "Swim",
+        "Pray",
+        "Fish"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus taught them a prayer. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus taught us to call God…",
+      "choices": [
+        "Boss",
+        "Father",
+        "Stranger"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "We are God’s children. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus says, Knock and the door will…",
+      "choices": [
+        "Stick",
+        "Fall",
+        "Open"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God answers prayer. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "A friend knocked at night asking for…",
+      "choices": [
+        "A lamp",
+        "Bread",
+        "Shoes"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He kept asking. You can read it in Lk 11:1-13.",
+      "refs": [
+        "Lk 11:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 11:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 36 (Lk 11:1-13), ages 2-4."
+}

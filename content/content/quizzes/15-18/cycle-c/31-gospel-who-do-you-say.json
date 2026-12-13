@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-who-do-you-say-15-18-31",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Who Do You Say I Am?",
+  "theme": "Year C Sunday Gospel: Who Do You Say I Am?",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Peter’s confession relate to the Church’s faith?",
+      "choices": [
+        "It was wrong",
+        "It voices the faith on which the Church stands",
+        "It is a private opinion",
+        "It was forgotten"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Church confesses Christ. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24",
+        "CCC 882"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus pray before this key question?",
+      "choices": [
+        "To impress the disciples",
+        "His decisions and revelations flow from communion with the Father",
+        "He was nervous",
+        "It was the Sabbath"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Prayer frames revelation. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does losing one’s life for Christ look like for a teenager?",
+      "choices": [
+        "Choosing love, truth and service over comfort and popularity",
+        "Hating oneself",
+        "Giving up school",
+        "Seeking danger"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Daily choices are crosses. You can read it in Lk 9:18-24.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Who Do You Say I Am?”: which reference is it?",
+      "choices": [
+        "Lk 19:1-10",
+        "Lk 9:18-24",
+        "Lk 9:28b-36",
+        "Lk 12:49-53"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 9:18-24; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 9:18-24 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 9:18-24"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus is praying alone with His disciples",
+        "He asks, Who do the crowds say I am?",
+        "Peter says, The Christ of God",
+        "Jesus says the Son of Man must suffer, and disciples must take up their cross daily"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:18-24"
+  ],
+  "ccc_refs": [
+    "882"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 31 (Lk 9:18-24), ages 15-18."
+}

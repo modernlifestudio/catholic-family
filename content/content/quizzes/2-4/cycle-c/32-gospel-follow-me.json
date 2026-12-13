@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-follow-me-2-4-32",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Follow Me",
+  "theme": "Year C Sunday Gospel: Follow Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus sets out for Jerusalem",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus resolutely sets out for Jerusalem",
+        "A Samaritan village refuses to welcome Him",
+        "James and John want to call down fire"
+      ]
+    },
+    {
+      "prompt": "Jesus set off for…",
+      "choices": [
+        "London",
+        "Rome",
+        "Jerusalem"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He knew His mission. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "James and John wanted to send down…",
+      "choices": [
+        "Rain",
+        "Fire",
+        "Sweets"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus told them that was not His way.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus told them off for being…",
+      "choices": [
+        "Quiet",
+        "Unkind",
+        "Kind"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants gentle hearts. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "When we follow Jesus we do not look…",
+      "choices": [
+        "Back",
+        "Up",
+        "Kind"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We keep going with Jesus. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:51-62"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 32 (Lk 9:51-62), ages 2-4."
+}

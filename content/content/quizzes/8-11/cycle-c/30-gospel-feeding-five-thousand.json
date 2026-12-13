@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-feeding-five-thousand-8-11-30",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Five Loaves for Five Thousand",
+  "theme": "Year C Sunday Gospel: Five Loaves for Five Thousand",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Five Loaves for Five Thousand”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Twelve",
+          "wanted to send the crowds away"
+        ],
+        [
+          "Groups of fifty",
+          "how the people sat"
+        ],
+        [
+          "Twelve baskets",
+          "of fragments left over"
+        ]
+      ]
+    },
+    {
+      "prompt": "What actions does Jesus perform with the bread?",
+      "choices": [
+        "He hides and finds",
+        "He sells and buys",
+        "He takes, blesses, breaks and gives",
+        "He bakes and eats"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "These echo the Mass. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus do for the crowd before feeding them?",
+      "choices": [
+        "Spoke of the Kingdom and healed the sick",
+        "Asked for money",
+        "Sent them home",
+        "Told them to fast"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Word and healing came first. You can read it in Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Five Loaves for Five Thousand”?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "Acts of the Apostles",
+        "John"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 9:11b-17.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Five Loaves for Five Thousand”?",
+      "choices": [
+        "Lk 18:9-14",
+        "Lk 13:1-9",
+        "Lk 15:1-10",
+        "Lk 9:11b-17"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 9:11b-17. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 9:11b-17"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:11b-17"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 30 (Lk 9:11b-17), ages 8-11."
+}

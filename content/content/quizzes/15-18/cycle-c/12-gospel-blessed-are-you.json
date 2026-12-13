@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-blessed-are-you-15-18-12",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Blessed Are You",
+  "theme": "Year C Sunday Gospel: Blessed Are You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How do the woes challenge a comfortable society?",
+      "choices": [
+        "They praise poverty as an end",
+        "They ignore society",
+        "They warn that self-satisfied comfort can close us to God and others",
+        "They condemn all enjoyment"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Comfort can blind us. You can read it in Lk 6:17, 20-26.",
+      "refs": [
+        "Lk 6:17, 20-26",
+        "CCC 2547"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why does Jesus come down to a level place?",
+      "choices": [
+        "To hide",
+        "To be among the people as one of them",
+        "Mountains were closed",
+        "He was tired"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Luke shows Jesus among the crowd.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this Gospel relate to the Church’s preferential option for the poor?",
+      "choices": [
+        "Only the poor matter",
+        "It is political, not faith",
+        "God’s special love for the poor shapes the Church’s priorities",
+        "The rich cannot be saved"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Love for the poor is Gospel love.",
+      "refs": [
+        "Lk 6:17, 20-26",
+        "CCC 2448"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Blessed Are You”: which reference is it?",
+      "choices": [
+        "Lk 18:1-8",
+        "Lk 6:17, 20-26",
+        "Lk 3:15-16, 21-22",
+        "Lk 18:9-14"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 6:17, 20-26; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 6:17, 20-26 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 6:17, 20-26"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus comes down to a level place with the crowds",
+        "He says blessed are you who are poor",
+        "He says blessed are you who hunger and weep now",
+        "He warns, Woe to you who are rich and full now"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:17, 20-26"
+  ],
+  "ccc_refs": [
+    "2547",
+    "2448"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 12 (Lk 6:17, 20-26), ages 15-18."
+}

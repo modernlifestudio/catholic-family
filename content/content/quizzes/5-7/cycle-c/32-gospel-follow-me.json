@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-follow-me-5-7-32",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Follow Me",
+  "theme": "Year C Sunday Gospel: Follow Me",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Follow Me” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus resolutely sets out for Jerusalem",
+        "A Samaritan village refuses to welcome Him",
+        "James and John want to call down fire",
+        "Jesus speaks to would-be followers about the cost"
+      ]
+    },
+    {
+      "prompt": "Who did not welcome Jesus?",
+      "choices": [
+        "A Samaritan village",
+        "Mary",
+        "The disciples"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus did not punish them. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What do foxes have, Jesus says?",
+      "choices": [
+        "Holes",
+        "Boats",
+        "Crowns"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus had no home of His own. You can read it in Lk 9:51-62.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Follow Me” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "James and John",
+          "wanted fire to come down"
+        ],
+        [
+          "Foxes and birds",
+          "have homes; the Son of Man has nowhere"
+        ],
+        [
+          "The plough",
+          "do not look back once you start"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Follow Me” in Year C?",
+      "choices": [
+        "Mark",
+        "Acts of the Apostles",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 9:51-62"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:51-62"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 32 (Lk 9:51-62), ages 5-7."
+}

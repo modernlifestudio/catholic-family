@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-love-one-another-2-4-25",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Love One Another",
+  "theme": "Year C Sunday Gospel: Love One Another",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Love one another",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Judas leaves the supper",
+        "Jesus says, Now the Son of Man is glorified",
+        "He gives a new commandment: Love one another"
+      ]
+    },
+    {
+      "prompt": "Jesus said, Love one…",
+      "choices": [
+        "Another",
+        "Day",
+        "Toy"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus wants us to love each other.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "People will know we follow Jesus by our…",
+      "choices": [
+        "Love",
+        "Hair",
+        "Clothes"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Love shows we belong to Jesus.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus loves us…",
+      "choices": [
+        "Very much",
+        "A little",
+        "Never"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We love because He loved us first.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We can show love by…",
+      "choices": [
+        "Sulking",
+        "Pushing",
+        "Helping"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Love is something we do. You can read it in Jn 13:31-35.",
+      "refs": [
+        "Jn 13:31-35"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 13:31-35"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 25 (Jn 13:31-35), ages 2-4."
+}

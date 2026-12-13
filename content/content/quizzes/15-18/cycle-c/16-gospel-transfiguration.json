@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-transfiguration-15-18-16",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Shines on the Mountain",
+  "theme": "Year C Sunday Gospel: Jesus Shines on the Mountain",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does the Transfiguration prepare for Lent and Easter?",
+      "choices": [
+        "It shows the glory that lies beyond the Cross",
+        "It ends Lent early",
+        "It is only about Moses",
+        "It replaces Easter"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Glory follows suffering. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why did Peter want to build three tents?",
+      "choices": [
+        "Moses asked for them",
+        "He was a builder",
+        "It was raining",
+        "He wished to hold on to the moment, not understanding"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Glory cannot be captured. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “Listen to Him” mean for the Christian life?",
+      "choices": [
+        "Only listen during Mass",
+        "It is optional",
+        "Listen to Moses instead",
+        "Christ’s word is our guide above all others"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Father points to the Son. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Shines on the Mountain”: which reference is it?",
+      "choices": [
+        "Lk 2:41-52",
+        "Lk 9:28b-36",
+        "Lk 13:22-30",
+        "Lk 9:11b-17"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 9:28b-36; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 9:28b-36 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus takes Peter, John and James up to pray",
+        "As He prays His face changes and His clothes become white",
+        "Moses and Elijah speak with Him about His exodus",
+        "A voice says, This is my chosen Son, listen to Him"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:28b-36"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 16 (Lk 9:28b-36), ages 15-18."
+}

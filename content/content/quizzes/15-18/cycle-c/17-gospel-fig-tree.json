@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-fig-tree-15-18-17",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Fig Tree That Got Another Chance",
+  "theme": "Year C Sunday Gospel: The Fig Tree That Got Another Chance",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does this Gospel present the urgency of repentance?",
+      "choices": [
+        "There is unlimited time",
+        "Repentance is optional",
+        "Only disasters bring repentance",
+        "God’s patience is real but our time is limited"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Now is the time of conversion.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How can Christians respond to disasters in the light of this Gospel?",
+      "choices": [
+        "By ignoring them",
+        "With compassion and personal conversion, not blame",
+        "By predicting more",
+        "By blaming victims"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Charity and humility, not judgement.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does “dig around it and fertilise it” suggest about grace?",
+      "choices": [
+        "God actively works to make us fruitful",
+        "Grace is passive",
+        "Trees never change",
+        "Effort alone saves"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "God tends us patiently. You can read it in Lk 13:1-9.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Fig Tree That Got Another Chance”: which reference is it?",
+      "choices": [
+        "Lk 13:1-9",
+        "Lk 11:1-13",
+        "Lk 9:18-24",
+        "Lk 14:25-33"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 13:1-9; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 13:1-9 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 13:1-9"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "People tell Jesus about some Galileans who died",
+        "Jesus says, Unless you repent you will perish",
+        "He tells of a fig tree with no fruit for three years",
+        "The gardener asks for one more year to dig and fertilise"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 13:1-9"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 17 (Lk 13:1-9), ages 15-18."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-sending-the-seventy-two-8-11-33",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Sends Out Seventy-Two",
+  "theme": "Year C Sunday Gospel: Jesus Sends Out Seventy-Two",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Jesus Sends Out Seventy-Two”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Pairs",
+          "how the seventy-two were sent"
+        ],
+        [
+          "The harvest",
+          "plentiful, with few labourers"
+        ],
+        [
+          "Names in heaven",
+          "the real reason to rejoice"
+        ]
+      ]
+    },
+    {
+      "prompt": "What did Jesus say is the real reason to rejoice?",
+      "choices": [
+        "You travelled far",
+        "You have money",
+        "Your names are written in heaven",
+        "Demons obey you"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Belonging to God is the greatest joy.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What were the seventy-two to do in each town?",
+      "choices": [
+        "Heal the sick and say the Kingdom of God is near",
+        "Collect taxes",
+        "Count people",
+        "Build houses"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Word and healing together. You can read it in Lk 10:1-12, 17-20.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Jesus Sends Out Seventy-Two”?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "Mark",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 10:1-12, 17-20.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Jesus Sends Out Seventy-Two”?",
+      "choices": [
+        "Lk 24:46-53",
+        "Lk 10:1-12, 17-20",
+        "Lk 18:1-8",
+        "Lk 10:38-42"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 10:1-12, 17-20. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:1-12, 17-20"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 33 (Lk 10:1-12, 17-20), ages 8-11."
+}

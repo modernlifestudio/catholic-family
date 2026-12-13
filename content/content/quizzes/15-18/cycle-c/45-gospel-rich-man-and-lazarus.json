@@ -1,0 +1,114 @@
+{
+  "id": "quiz-gospel-c-rich-man-and-lazarus-15-18-45",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Rich Man and Lazarus",
+  "theme": "Year C Sunday Gospel: The Rich Man and Lazarus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the great chasm suggest about our choices?",
+      "choices": [
+        "Everyone changes after death",
+        "Choices in this life can become final",
+        "There is no afterlife",
+        "Heaven and hell are the same"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Our freedom matters eternally.",
+      "refs": [
+        "Lk 16:19-31",
+        "CCC 1033"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does this parable challenge global inequality?",
+      "choices": [
+        "It promises wealth",
+        "It ignores society",
+        "It calls the comfortable to see and serve the poor at their gate",
+        "It says poverty is deserved"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Solidarity is a Gospel demand.",
+      "refs": [
+        "Lk 16:19-31",
+        "CCC 2448"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does Abraham’s answer about Moses and the prophets teach?",
+      "choices": [
+        "Miracles are needed",
+        "Scripture is outdated",
+        "Only visions convert",
+        "Scripture already reveals what we need to turn to God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "God’s word is enough to call us.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Rich Man and Lazarus”: which reference is it?",
+      "choices": [
+        "Lk 16:19-31",
+        "Lk 13:1-9",
+        "Lk 12:13-21",
+        "Lk 17:5-10"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 16:19-31; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 16:19-31 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 16:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "A rich man feasts every day",
+        "Poor Lazarus lies at his gate",
+        "Both die; Lazarus is with Abraham and the rich man suffers",
+        "Abraham says, They have Moses and the prophets"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 16:19-31"
+  ],
+  "ccc_refs": [
+    "1033",
+    "2448"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 45 (Lk 16:19-31), ages 15-18."
+}

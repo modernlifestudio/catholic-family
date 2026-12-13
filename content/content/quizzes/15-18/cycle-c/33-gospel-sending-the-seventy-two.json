@@ -1,0 +1,109 @@
+{
+  "id": "quiz-gospel-c-sending-the-seventy-two-15-18-33",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Sends Out Seventy-Two",
+  "theme": "Year C Sunday Gospel: Jesus Sends Out Seventy-Two",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does “the harvest is plentiful” challenge the Church today?",
+      "choices": [
+        "The harvest is ruined",
+        "Nobody is interested",
+        "There are many open to God but few willing to share faith",
+        "Mission is complete"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "We pray and act for labourers.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why are they sent “like lambs among wolves”?",
+      "choices": [
+        "It is a farming image only",
+        "Mission involves vulnerability and trust, not force",
+        "Wolves are friends",
+        "Lambs are brave"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Gospel power is not violence. You can read it in Lk 10:1-12, 17-20.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the shaking of dust from feet signify?",
+      "choices": [
+        "Cleaning shoes",
+        "A blessing",
+        "A witness that the message was offered and refused",
+        "Anger"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Freedom respects refusal. You can read it in Lk 10:1-12, 17-20.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Sends Out Seventy-Two”: which reference is it?",
+      "choices": [
+        "Lk 10:1-12, 17-20",
+        "Lk 10:38-42",
+        "Lk 24:46-53",
+        "Lk 18:1-8"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 10:1-12, 17-20; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 10:1-12, 17-20 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus sends seventy-two ahead in pairs",
+        "He says, The harvest is plentiful but labourers are few",
+        "He tells them to say, Peace to this house",
+        "They return rejoicing that even demons obey them"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:1-12, 17-20"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 33 (Lk 10:1-12, 17-20), ages 15-18."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-sending-the-seventy-two-12-14-33",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Sends Out Seventy-Two",
+  "theme": "Year C Sunday Gospel: Jesus Sends Out Seventy-Two",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the sending of the seventy-two show about mission?",
+      "choices": [
+        "All disciples, not just the Twelve, share in mission",
+        "Mission is only for apostles",
+        "Only priests preach",
+        "Mission is optional"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Every Christian is sent. You can read it in Lk 10:1-12, 17-20.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why travel light?",
+      "choices": [
+        "To go faster",
+        "Because bags were expensive",
+        "To depend on God and the hospitality of others",
+        "To look poor"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Dependence on God frees mission.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus Sends Out Seventy-Two”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Pairs",
+          "how the seventy-two were sent"
+        ],
+        [
+          "The harvest",
+          "plentiful, with few labourers"
+        ],
+        [
+          "Names in heaven",
+          "the real reason to rejoice"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus Sends Out Seventy-Two”?",
+      "choices": [
+        "Lk 24:46-53",
+        "Lk 18:1-8",
+        "Lk 10:38-42",
+        "Lk 10:1-12, 17-20"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 10:1-12, 17-20.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 10:1-12, 17-20 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 10:1-12, 17-20"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus sends seventy-two ahead in pairs",
+        "He says, The harvest is plentiful but labourers are few",
+        "He tells them to say, Peace to this house",
+        "They return rejoicing that even demons obey them"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:1-12, 17-20"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 33 (Lk 10:1-12, 17-20), ages 12-14."
+}

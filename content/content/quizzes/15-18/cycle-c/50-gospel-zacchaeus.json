@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-zacchaeus-15-18-50",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Zacchaeus Climbs a Tree",
+  "theme": "Year C Sunday Gospel: Zacchaeus Climbs a Tree",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does “the Son of Man came to seek and to save what was lost” sum up?",
+      "choices": [
+        "Luke’s whole picture of Jesus’ mission",
+        "A Pharisee teaching",
+        "A Roman law",
+        "Only this story"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mission of mercy. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Zacchaeus’ curiosity become faith?",
+      "choices": [
+        "He found Jesus by himself",
+        "Curiosity is sinful",
+        "His desire to see Jesus is met by Jesus seeking him",
+        "He stayed curious only"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God meets our seeking. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does this Gospel teach about restitution in Confession?",
+      "choices": [
+        "Conversion includes repairing harm where possible",
+        "Only words matter",
+        "Repair is unnecessary",
+        "Money cannot be returned"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Justice accompanies mercy. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10",
+        "CCC 2412"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Zacchaeus Climbs a Tree”: which reference is it?",
+      "choices": [
+        "Lk 6:39-45",
+        "Lk 9:51-62",
+        "Lk 20:27-38",
+        "Lk 19:1-10"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 19:1-10; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 19:1-10 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Zacchaeus, a rich tax collector, wants to see Jesus",
+        "He climbs a sycamore tree",
+        "Jesus says, Zacchaeus, come down, I am staying at your house",
+        "Zacchaeus gives half to the poor and pays back four times over"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 19:1-10"
+  ],
+  "ccc_refs": [
+    "2412"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 50 (Lk 19:1-10), ages 15-18."
+}

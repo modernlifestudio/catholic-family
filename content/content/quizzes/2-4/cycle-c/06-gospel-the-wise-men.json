@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-the-wise-men-2-4-6",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Wise Men Follow the Star",
+  "theme": "Year C Sunday Gospel: The Wise Men Follow the Star",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The Wise Men find Jesus",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Magi from the East arrive in Jerusalem",
+        "Herod asks where the Christ is to be born",
+        "The star stops over the house"
+      ]
+    },
+    {
+      "prompt": "The Wise Men came from the…",
+      "choices": [
+        "Seaside",
+        "East",
+        "Moon"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They travelled a long way. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The star stopped over the…",
+      "choices": [
+        "Tree",
+        "House",
+        "Hill"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They found Jesus there. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Wise Men were filled with…",
+      "choices": [
+        "Joy",
+        "Anger",
+        "Fear"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Finding Jesus brings joy. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The Wise Men gave Jesus…",
+      "choices": [
+        "Gold, frankincense and myrrh",
+        "Sweets",
+        "Flowers"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Precious gifts for a king. You can read it in Mt 2:1-12.",
+      "refs": [
+        "Mt 2:1-12"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Mt 2:1-12"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 6 (Mt 2:1-12), ages 2-4."
+}

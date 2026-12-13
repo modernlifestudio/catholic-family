@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-spirit-of-truth-8-11-29",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Spirit Will Guide You",
+  "theme": "Year C Sunday Gospel: The Spirit Will Guide You",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “The Spirit Will Guide You”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The Spirit of truth",
+          "guides into all truth"
+        ],
+        [
+          "The Father",
+          "shares everything with the Son"
+        ],
+        [
+          "The Son",
+          "is glorified by the Spirit"
+        ]
+      ]
+    },
+    {
+      "prompt": "Why could the disciples not hear everything yet?",
+      "choices": [
+        "There was no time",
+        "Jesus forgot",
+        "They could not bear it now",
+        "It was secret"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Understanding grows with the Spirit.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the Spirit take from Jesus?",
+      "choices": [
+        "His power away",
+        "What is His, to declare it to us",
+        "Nothing",
+        "His glory away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit glorifies the Son. You can read it in Jn 16:12-15.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “The Spirit Will Guide You”?",
+      "choices": [
+        "John",
+        "Luke",
+        "Mark",
+        "Acts of the Apostles"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The reading is from John, Jn 16:12-15.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “The Spirit Will Guide You”?",
+      "choices": [
+        "Jn 13:31-35",
+        "Jn 16:12-15",
+        "Jn 20:1-9",
+        "Jn 21:1-19"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Jn 16:12-15. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Jn 16:12-15"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 16:12-15"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 29 (Jn 16:12-15), ages 8-11."
+}

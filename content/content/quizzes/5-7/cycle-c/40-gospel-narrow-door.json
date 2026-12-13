@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-narrow-door-5-7-40",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Narrow Door",
+  "theme": "Year C Sunday Gospel: The Narrow Door",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Narrow Door” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Someone asks if only a few will be saved",
+        "Jesus says, Strive to enter through the narrow door",
+        "He says the master will lock the door",
+        "People will come from east and west to the feast"
+      ]
+    },
+    {
+      "prompt": "What question did someone ask Jesus?",
+      "choices": [
+        "Where is the door?",
+        "What time is it?",
+        "Will only a few be saved?"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus answered about effort. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who will sit at table in the Kingdom?",
+      "choices": [
+        "Nobody",
+        "Abraham, Isaac, Jacob and all the prophets",
+        "Only kings"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "A great feast awaits. You can read it in Lk 13:22-30.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Narrow Door” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The narrow door",
+          "strive to enter through it"
+        ],
+        [
+          "East and west",
+          "people will come to God’s feast"
+        ],
+        [
+          "The last and the first",
+          "some last will be first"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Narrow Door” in Year C?",
+      "choices": [
+        "Matthew",
+        "Luke",
+        "Mark"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 13:22-30"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 13:22-30"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 40 (Lk 13:22-30), ages 5-7."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "quiz-gospel-c-zacchaeus-8-11-50",
+  "age_group": "8-11",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Zacchaeus Climbs a Tree",
+  "theme": "Year C Sunday Gospel: Zacchaeus Climbs a Tree",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Pair each name or thing with what it does in the Year C Gospel “Zacchaeus Climbs a Tree”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Matching the people to their actions helps you follow the whole Gospel.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Zacchaeus",
+          "climbed a tree to see Jesus"
+        ],
+        [
+          "The sycamore tree",
+          "was Zacchaeus’ lookout"
+        ],
+        [
+          "Four times over",
+          "what Zacchaeus repaid"
+        ]
+      ]
+    },
+    {
+      "prompt": "How much did Zacchaeus give to the poor?",
+      "choices": [
+        "Nothing",
+        "One coin",
+        "All his money",
+        "Half his possessions"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "His heart was changed. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "What did Jesus say had come to Zacchaeus’ house?",
+      "choices": [
+        "A feast",
+        "Salvation",
+        "A storm",
+        "A thief"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Jesus came to seek and save the lost.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Which Gospel writer gives us the Year C reading “Zacchaeus Climbs a Tree”?",
+      "choices": [
+        "Acts of the Apostles",
+        "Luke",
+        "Matthew",
+        "John"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The reading is from Luke, Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Where in the Bible would you look up the Year C Gospel “Zacchaeus Climbs a Tree”?",
+      "choices": [
+        "Lk 19:1-10",
+        "Lk 9:51-62",
+        "Lk 20:27-38",
+        "Lk 6:39-45"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "You can find it at Lk 19:1-10. Look it up in a family Bible and read it together.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 19:1-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 50 (Lk 19:1-10), ages 8-11."
+}

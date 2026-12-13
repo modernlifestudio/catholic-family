@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-zacchaeus-2-4-50",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Zacchaeus Climbs a Tree",
+  "theme": "Year C Sunday Gospel: Zacchaeus Climbs a Tree",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Zacchaeus climbs a tree",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Zacchaeus, a rich tax collector, wants to see Jesus",
+        "He climbs a sycamore tree",
+        "Jesus says, Zacchaeus, come down, I am staying at your house"
+      ]
+    },
+    {
+      "prompt": "Zacchaeus climbed a…",
+      "choices": [
+        "Tree",
+        "Wall",
+        "Ladder"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He wanted to see Jesus. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Zacchaeus was very…",
+      "choices": [
+        "Sleepy",
+        "Tall",
+        "Short"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "He could not see over the crowd.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus went to Zacchaeus’…",
+      "choices": [
+        "Boat",
+        "School",
+        "House"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus wanted to be his friend.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Zacchaeus gave to the…",
+      "choices": [
+        "Shop",
+        "Bin",
+        "Poor"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Meeting Jesus changed him. You can read it in Lk 19:1-10.",
+      "refs": [
+        "Lk 19:1-10"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 19:1-10"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 50 (Lk 19:1-10), ages 2-4."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-temptation-in-the-desert-2-4-15",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus in the Desert",
+  "theme": "Year C Sunday Gospel: Jesus in the Desert",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus is tempted in the wilderness",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Full of the Spirit, Jesus is led into the desert",
+        "He fasts for forty days and is hungry",
+        "The devil tempts Him three times"
+      ]
+    },
+    {
+      "prompt": "Jesus was full of the Holy…",
+      "choices": [
+        "Sandwiches",
+        "Spirit",
+        "Sea"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Spirit led Him. You can read it in Lk 4:1-13.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus did not eat for forty…",
+      "choices": [
+        "Minutes",
+        "Days",
+        "Years"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He fasted and prayed. You can read it in Lk 4:1-13.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus said no to the…",
+      "choices": [
+        "Angels",
+        "Birds",
+        "Devil"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus helps us say no to wrong.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "In Lent we pray, give and…",
+      "choices": [
+        "Hide",
+        "Fast",
+        "Shout"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Lent follows Jesus in the desert.",
+      "refs": [
+        "Lk 4:1-13"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 4:1-13"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 15 (Lk 4:1-13), ages 2-4."
+}

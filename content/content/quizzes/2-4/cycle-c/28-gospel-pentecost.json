@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-pentecost-2-4-28",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Holy Spirit Comes",
+  "theme": "Year C Sunday Gospel: The Holy Spirit Comes",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: The Holy Spirit comes like fire",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "The disciples are gathered on Pentecost",
+        "A sound like a strong wind fills the house",
+        "Tongues of fire rest on each of them"
+      ]
+    },
+    {
+      "prompt": "On Pentecost the Spirit came like…",
+      "choices": [
+        "Fire",
+        "Ice",
+        "Sand"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Little flames rested on them. You can read it in Acts 2:1-11.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "There was a sound like a strong…",
+      "choices": [
+        "Wind",
+        "Drum",
+        "Dog"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Spirit came with power. You can read it in Acts 2:1-11.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The disciples spoke in many…",
+      "choices": [
+        "Whispers",
+        "Languages",
+        "Songs about food"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Everyone could understand. You can read it in Acts 2:1-11.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Pentecost is the birthday of the…",
+      "choices": [
+        "Church",
+        "Moon",
+        "Queen"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Church went out to share Jesus.",
+      "refs": [
+        "Acts 2:1-11"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Acts 2:1-11"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 28 (Acts 2:1-11), ages 2-4."
+}

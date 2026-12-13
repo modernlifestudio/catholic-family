@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-doubting-thomas-2-4-22",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Thomas Meets the Risen Jesus",
+  "theme": "Year C Sunday Gospel: Thomas Meets the Risen Jesus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Thomas touches the wounds",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus appears to the disciples on Easter evening",
+        "He breathes the Holy Spirit on them",
+        "Thomas refuses to believe without seeing"
+      ]
+    },
+    {
+      "prompt": "Thomas wanted to see Jesus’…",
+      "choices": [
+        "Hat",
+        "Lunch",
+        "Wounds"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Then Thomas believed. You can read it in Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus came even though the doors were…",
+      "choices": [
+        "Painted",
+        "Open wide",
+        "Locked"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Nothing stops Jesus. You can read it in Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "After meeting Jesus, Thomas…",
+      "choices": [
+        "Believed",
+        "Ran away",
+        "Laughed"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "He knew Jesus is God. You can read it in Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We can believe in Jesus even if we cannot…",
+      "choices": [
+        "See Him",
+        "Sing",
+        "Pray"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus blesses us. You can read it in Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 22 (Jn 20:19-31), ages 2-4."
+}

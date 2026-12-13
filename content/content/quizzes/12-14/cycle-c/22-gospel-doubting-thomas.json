@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-doubting-thomas-12-14-22",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Thomas Meets the Risen Jesus",
+  "theme": "Year C Sunday Gospel: Thomas Meets the Risen Jesus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does Thomas’ confession show about Jesus?",
+      "choices": [
+        "He is only a prophet",
+        "He is an angel",
+        "He is a ghost",
+        "He is both Lord and God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Thomas confesses Christ’s divinity.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Jesus respond to doubt?",
+      "choices": [
+        "He comes to Thomas with patience and invites faith",
+        "He rejects him",
+        "He scolds the others",
+        "He ignores him"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus meets doubters. You can read it in Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Thomas Meets the Risen Jesus”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Thomas",
+          "said, My Lord and my God"
+        ],
+        [
+          "Peace",
+          "Jesus’ greeting"
+        ],
+        [
+          "The Holy Spirit",
+          "breathed on the disciples"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Thomas Meets the Risen Jesus”?",
+      "choices": [
+        "Jn 20:19-31",
+        "Jn 13:31-35",
+        "Jn 20:1-9",
+        "Jn 14:23-29"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Jn 20:19-31 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus appears to the disciples on Easter evening",
+        "He breathes the Holy Spirit on them",
+        "Thomas refuses to believe without seeing",
+        "Eight days later Thomas believes"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 22 (Jn 20:19-31), ages 12-14."
+}

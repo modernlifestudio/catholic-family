@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-good-samaritan-12-14-34",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Good Samaritan",
+  "theme": "Year C Sunday Gospel: The Good Samaritan",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Why was it shocking that the hero was a Samaritan?",
+      "choices": [
+        "He was rich",
+        "Samaritans were doctors",
+        "Jews and Samaritans were enemies",
+        "He was a priest"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Love crosses every boundary. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "How does Jesus change the lawyer’s question?",
+      "choices": [
+        "From “who is my neighbour?” to “who acted as neighbour?”",
+        "He answers with a list",
+        "He refuses",
+        "He ignores it"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We become neighbours by mercy.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “The Good Samaritan”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The priest",
+          "passed by on the other side"
+        ],
+        [
+          "The Samaritan",
+          "bandaged the man and took him to an inn"
+        ],
+        [
+          "The innkeeper",
+          "was paid two silver coins"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “The Good Samaritan”?",
+      "choices": [
+        "Lk 4:21-30",
+        "Lk 10:25-37",
+        "Lk 14:1, 7-14",
+        "Lk 18:9-14"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 10:25-37 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A lawyer asks, Who is my neighbour?",
+        "A man is attacked by robbers on the road",
+        "A priest and a Levite pass by",
+        "A Samaritan stops, cares for him and pays the innkeeper"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:25-37"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 34 (Lk 10:25-37), ages 12-14."
+}

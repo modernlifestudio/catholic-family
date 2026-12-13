@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-the-passion-15-18-20",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Gives His Life",
+  "theme": "Year C Sunday Gospel: Jesus Gives His Life",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "How does Jesus’ prayer for His executioners shape Christian forgiveness?",
+      "choices": [
+        "It ignored justice",
+        "It was only for soldiers",
+        "It shows forgiveness offered even to those who harm us",
+        "It shows forgiveness has limits"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Christ models mercy. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56",
+        "CCC 2843"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Why is Simon of Cyrene a model for disciples?",
+      "choices": [
+        "He refused at first",
+        "He was a priest",
+        "He was a soldier",
+        "He carries the cross behind Jesus"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Discipleship means following with the cross.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What does the Last Supper in Luke reveal about service?",
+      "choices": [
+        "Leaders should be served",
+        "Jesus says He is among them as one who serves",
+        "It is about seating plans",
+        "It shows only a meal"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Authority is service. You can read it in Lk 22:14 – 23:56.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “Jesus Gives His Life”: which reference is it?",
+      "choices": [
+        "Lk 18:1-8",
+        "Lk 24:46-53",
+        "Lk 9:11b-17",
+        "Lk 22:14 – 23:56"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 22:14 – 23:56; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 22:14 – 23:56 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 22:14 – 23:56"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Jesus shares the Passover meal",
+        "He prays on the Mount of Olives",
+        "He is tried before Pilate and Herod",
+        "He is crucified and forgives, then dies"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 22:14 – 23:56"
+  ],
+  "ccc_refs": [
+    "2843"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 20 (Lk 22:14 – 23:56), ages 15-18."
+}

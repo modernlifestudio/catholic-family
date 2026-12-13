@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-good-tree-good-fruit-5-7-14",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: A Good Tree Gives Good Fruit",
+  "theme": "Year C Sunday Gospel: A Good Tree Gives Good Fruit",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “A Good Tree Gives Good Fruit” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus asks, Can a blind person lead a blind person?",
+        "He says take the plank out of your own eye first",
+        "He says a good tree bears good fruit",
+        "He says the mouth speaks from the fullness of the heart"
+      ]
+    },
+    {
+      "prompt": "What is in your own eye in Jesus’ story?",
+      "choices": [
+        "A plank",
+        "A feather",
+        "A pebble"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "We often miss our own faults. You can read it in Lk 6:39-45.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Do figs grow on thorn bushes?",
+      "choices": [
+        "Only in winter",
+        "Yes",
+        "No"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "What grows shows what is inside.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “A Good Tree Gives Good Fruit” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The plank",
+          "in your own eye"
+        ],
+        [
+          "The splinter",
+          "in your brother’s eye"
+        ],
+        [
+          "The good tree",
+          "bears good fruit"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “A Good Tree Gives Good Fruit” in Year C?",
+      "choices": [
+        "Luke",
+        "Matthew",
+        "Mark"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 6:39-45"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 6:39-45"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 14 (Lk 6:39-45), ages 5-7."
+}

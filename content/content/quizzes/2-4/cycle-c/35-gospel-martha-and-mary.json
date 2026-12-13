@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-martha-and-mary-2-4-35",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Martha and Mary",
+  "theme": "Year C Sunday Gospel: Martha and Mary",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Martha and Mary",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus visits the home of Martha",
+        "Mary sits at Jesus’ feet listening",
+        "Martha is busy and asks Jesus to tell Mary to help"
+      ]
+    },
+    {
+      "prompt": "Mary sat and…",
+      "choices": [
+        "Listened to Jesus",
+        "Danced",
+        "Slept"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Listening to Jesus is good. You can read it in Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Martha was very…",
+      "choices": [
+        "Tiny",
+        "Bored",
+        "Busy"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "She worked hard. You can read it in Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus visited their…",
+      "choices": [
+        "House",
+        "School",
+        "Boat"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus came to their home. You can read it in Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "We listen to Jesus when we…",
+      "choices": [
+        "Pray",
+        "Shout",
+        "Run off"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Prayer is listening. You can read it in Lk 10:38-42.",
+      "refs": [
+        "Lk 10:38-42"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:38-42"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 35 (Lk 10:38-42), ages 2-4."
+}

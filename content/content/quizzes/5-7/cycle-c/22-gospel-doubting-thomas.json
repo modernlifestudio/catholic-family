@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-doubting-thomas-5-7-22",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Thomas Meets the Risen Jesus",
+  "theme": "Year C Sunday Gospel: Thomas Meets the Risen Jesus",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “Thomas Meets the Risen Jesus” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus appears to the disciples on Easter evening",
+        "He breathes the Holy Spirit on them",
+        "Thomas refuses to believe without seeing",
+        "Eight days later Thomas believes"
+      ]
+    },
+    {
+      "prompt": "What did Jesus show Thomas?",
+      "choices": [
+        "His hands and His side",
+        "His boat",
+        "His sandals"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Thomas saw the wounds of love.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the disciples say to Thomas?",
+      "choices": [
+        "We are going fishing",
+        "We have seen the Lord",
+        "Go away"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They shared the good news. You can read it in Jn 20:19-31.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “Thomas Meets the Risen Jesus” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Thomas",
+          "said, My Lord and my God"
+        ],
+        [
+          "Peace",
+          "Jesus’ greeting"
+        ],
+        [
+          "The Holy Spirit",
+          "breathed on the disciples"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “Thomas Meets the Risen Jesus” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "John",
+        "Luke"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of John.",
+      "refs": [
+        "Jn 20:19-31"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Jn 20:19-31"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 22 (Jn 20:19-31), ages 5-7."
+}

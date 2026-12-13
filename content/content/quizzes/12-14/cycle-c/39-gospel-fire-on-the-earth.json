@@ -1,0 +1,118 @@
+{
+  "id": "quiz-gospel-c-fire-on-the-earth-12-14-39",
+  "age_group": "12-14",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Brings Fire",
+  "theme": "Year C Sunday Gospel: Jesus Brings Fire",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does the fire Jesus brings represent?",
+      "choices": [
+        "Destruction",
+        "Anger",
+        "A cooking fire",
+        "The Holy Spirit and the purifying love of God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Fire is a sign of the Spirit. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Why might faith cause division in a family?",
+      "choices": [
+        "Choosing Christ can clash with others’ choices",
+        "Faith is meant to divide",
+        "Families are bad",
+        "Jesus wants arguments"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Fidelity can be costly. You can read it in Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true
+    },
+    {
+      "prompt": "Connect each figure or image with its role in this Year C passage, “Jesus Brings Fire”.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each figure carries part of the meaning of the passage.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "Fire",
+          "Jesus came to cast on the earth"
+        ],
+        [
+          "Baptism",
+          "the Passion He must undergo"
+        ],
+        [
+          "Division",
+          "sometimes caused by choosing Christ"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which citation gives the passage read on the Year C Sunday of “Jesus Brings Fire”?",
+      "choices": [
+        "Lk 19:1-10",
+        "Lk 12:49-53",
+        "Lk 1:1-4; 4:14-21",
+        "Lk 24:46-53"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "The Lectionary reading is Lk 12:49-53.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Arrange the key moments of Lk 12:49-53 (Year C) in sequence.",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Following the sequence shows how the passage builds to its point.",
+      "refs": [
+        "Lk 12:49-53"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "Jesus says He came to bring fire on the earth",
+        "He speaks of a baptism He must undergo",
+        "He says He brings division, not false peace",
+        "Families may be divided over Him"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 12:49-53"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 39 (Lk 12:49-53), ages 12-14."
+}

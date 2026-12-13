@@ -1,0 +1,112 @@
+{
+  "id": "quiz-gospel-c-lost-sheep-lost-coin-15-18-43",
+  "age_group": "15-18",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Lost Sheep and the Lost Coin",
+  "theme": "Year C Sunday Gospel: The Lost Sheep and the Lost Coin",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What does leaving the ninety-nine teach about the Church’s mission?",
+      "choices": [
+        "The lost are not our concern",
+        "Stay with the safe",
+        "Numbers matter most",
+        "Seek out those who are far from God"
+      ],
+      "answer_index": 3,
+      "type": "multiple_choice",
+      "explanation": "Mission goes to the margins. You can read it in Lk 15:1-10.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "How do these parables lead into the Prodigal Son in Luke 15?",
+      "choices": [
+        "They are about farming and money",
+        "All three show God’s joy at finding the lost",
+        "They oppose each other",
+        "They are unrelated"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "Luke 15 is a chapter of mercy.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "What attitude do these parables challenge in religious people?",
+      "choices": [
+        "Resentment at God’s mercy to sinners",
+        "Prayer",
+        "Fasting",
+        "Charity"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Mercy should bring joy. You can read it in Lk 15:1-10.",
+      "refs": [
+        "Lk 15:1-10",
+        "CCC 1847"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Locate the Year C Sunday passage known as “The Lost Sheep and the Lost Coin”: which reference is it?",
+      "choices": [
+        "Lk 12:49-53",
+        "Lk 22:14 – 23:56",
+        "Lk 15:1-10",
+        "Lk 9:28b-36"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "The passage is Lk 15:1-10; read it in its wider chapter to see the context.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true
+    },
+    {
+      "prompt": "Reconstruct the movement of Lk 15:1-10 in the Year C Lectionary: what comes first to last?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "The order of the passage shows its argument and its turning point.",
+      "refs": [
+        "Lk 15:1-10"
+      ],
+      "difficulty": 3,
+      "gospel": true,
+      "order": [
+        "Sinners come close to listen to Jesus",
+        "The Pharisees grumble that He eats with sinners",
+        "Jesus tells of a shepherd who finds his lost sheep",
+        "He tells of a woman who finds her lost coin"
+      ]
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 15:1-10"
+  ],
+  "ccc_refs": [
+    "1847"
+  ],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 43 (Lk 15:1-10), ages 15-18."
+}

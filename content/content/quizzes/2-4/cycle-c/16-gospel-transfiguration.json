@@ -1,0 +1,104 @@
+{
+  "id": "quiz-gospel-c-transfiguration-2-4-16",
+  "age_group": "2-4",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: Jesus Shines on the Mountain",
+  "theme": "Year C Sunday Gospel: Jesus Shines on the Mountain",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "Put the story in order: Jesus shines with glory",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "This is how the Gospel story goes, step by step.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true,
+      "order": [
+        "Jesus takes Peter, John and James up to pray",
+        "As He prays His face changes and His clothes become white",
+        "Moses and Elijah speak with Him about His exodus"
+      ]
+    },
+    {
+      "prompt": "Jesus went up the mountain to…",
+      "choices": [
+        "Pray",
+        "Play",
+        "Sleep"
+      ],
+      "answer_index": 0,
+      "type": "multiple_choice",
+      "explanation": "Jesus loved to pray. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Jesus’ clothes became dazzling…",
+      "choices": [
+        "Red",
+        "Brown",
+        "White"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "Jesus shone with God’s light. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Who spoke from the cloud?",
+      "choices": [
+        "A bird",
+        "A pilot",
+        "God the Father"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "God said, Listen to Jesus. You can read it in Lk 9:28b-36.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "The friends had been very…",
+      "choices": [
+        "Noisy",
+        "Sleepy",
+        "Hungry"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They woke to see Jesus shining.",
+      "refs": [
+        "Lk 9:28b-36"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 9:28b-36"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 16 (Lk 9:28b-36), ages 2-4."
+}

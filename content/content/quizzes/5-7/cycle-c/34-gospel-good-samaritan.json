@@ -1,0 +1,115 @@
+{
+  "id": "quiz-gospel-c-good-samaritan-5-7-34",
+  "age_group": "5-7",
+  "year_cycle": "C",
+  "title": "Gospel Quiz: The Good Samaritan",
+  "theme": "Year C Sunday Gospel: The Good Samaritan",
+  "quiz_type": "multiple_choice",
+  "schema_version": 2,
+  "questions": [
+    {
+      "prompt": "What happens first, next and last in “The Good Samaritan” (Year C)?",
+      "choices": [],
+      "answer_index": 0,
+      "type": "order",
+      "explanation": "Telling the story in order helps us remember what Jesus did and said.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "order": [
+        "A lawyer asks, Who is my neighbour?",
+        "A man is attacked by robbers on the road",
+        "A priest and a Levite pass by",
+        "A Samaritan stops, cares for him and pays the innkeeper"
+      ]
+    },
+    {
+      "prompt": "Who passed by without helping?",
+      "choices": [
+        "The innkeeper",
+        "A priest and a Levite",
+        "The Samaritan"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "They did not stop. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "What did the Samaritan give the innkeeper?",
+      "choices": [
+        "A goat",
+        "Two silver coins",
+        "A song"
+      ],
+      "answer_index": 1,
+      "type": "multiple_choice",
+      "explanation": "He paid for the man’s care. You can read it in Lk 10:25-37.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    },
+    {
+      "prompt": "Match each one to its part in “The Good Samaritan” (Year C).",
+      "choices": [],
+      "answer_index": 0,
+      "type": "match",
+      "explanation": "Each person or thing has its own part in this Gospel.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 2,
+      "gospel": true,
+      "pairs": [
+        [
+          "The priest",
+          "passed by on the other side"
+        ],
+        [
+          "The Samaritan",
+          "bandaged the man and took him to an inn"
+        ],
+        [
+          "The innkeeper",
+          "was paid two silver coins"
+        ]
+      ]
+    },
+    {
+      "prompt": "Which book of the Bible tells us “The Good Samaritan” in Year C?",
+      "choices": [
+        "Acts of the Apostles",
+        "Matthew",
+        "Luke"
+      ],
+      "answer_index": 2,
+      "type": "multiple_choice",
+      "explanation": "This Sunday Gospel comes from the book of Luke.",
+      "refs": [
+        "Lk 10:25-37"
+      ],
+      "difficulty": 1,
+      "gospel": true
+    }
+  ],
+  "puzzle": null,
+  "scripture_refs": [
+    "Lk 10:25-37"
+  ],
+  "ccc_refs": [],
+  "sources": [
+    "Sacred Scripture",
+    "CCC",
+    "Lectionary for Mass (citations only)"
+  ],
+  "review_status": "approved_draft",
+  "body": "Sunday Gospel quiz for Year C, week 34 (Lk 10:25-37), ages 5-7."
+}
