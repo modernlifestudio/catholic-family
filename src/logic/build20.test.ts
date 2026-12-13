@@ -112,7 +112,7 @@ test('Build 20 first-open trial: honest pros, Start 7-Day Free Trial, Continue w
   const trial = src('app/trial.tsx');
   assert.match(trial, /Start 7-Day Free Trial/);
   assert.match(trial, /Continue with Free/);
-  assert.match(trial, /then \{annual\} a year/);
+  assert.match(trial + src('logic/conversion.ts'), /then ' \+ annualPrice \+ ' a year|then \{annual\} a year/);
   assert.match(trial, /Cancel any time/);
   assert.match(trial, /requireParent/);
   for (const pro of ['156 Bible stories', '100\\+ fresh games', '436 saints', 'liturgical year', 'Unlimited children', 'Cancel any time']) assert.match(trial, new RegExp(pro));

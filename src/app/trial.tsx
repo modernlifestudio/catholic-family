@@ -1,7 +1,7 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Redirect, router } from 'expo-router';
-import { useState } from 'react';
-import { Image, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import { Image, Pressable, View } from 'react-native';
 import { AppText, Banner, Button, Screen, TextLink } from '../components/ui';
 import { PRIVACY_POLICY_URL, TERMS_OF_USE_URL } from '../config/offers';
 import { SUBSCRIPTION, priceLine } from '../config/subscription';
@@ -11,12 +11,14 @@ import { useStorePrices } from '../logic/storePrices';
 import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
+import { SAVE_BADGE, trialCta, trialPlanLine, trialSmallPrint, type PlanId } from '../logic/conversion';
+import { beginPreview, noteFirstOpen } from '../state/conversionStore';
 
 /** Set the moment a new family is created, so the first open shows this screen once (cleared on leaving it). */
 let firstOpen = false;
 export function markFirstOpen(): void { firstOpen = true; }
 export function isFirstOpen(): boolean { return firstOpen; }
-function leave(): void { firstOpen = false; router.replace('/(tabs)'); }
+function leave(): void { firstOpen = false; void beginPreview(); router.replace('/(tabs)'); }
 
 type Icon = keyof typeof MaterialCommunityIcons.glyphMap;
 
@@ -43,14 +45,20 @@ export default function TrialWelcome() {
   const { requireParent } = useParentGate();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
+  const [plan, setPlan] = useState<PlanId>('annual');
+  useEffect(() => {
+    void noteFirstOpen();
+  }, []);
   if (!family) return <Redirect href="/" />;
   if (premiumActive(family)) { firstOpen = false; return <Redirect href="/(tabs)" />; }
   const annual = prices[SUBSCRIPTION.annual.id] ?? priceLine('annual', family.country).split(' ')[0];
+  const monthly = prices[SUBSCRIPTION.monthly.id] ?? priceLine('monthly', family.country).split(' ')[0];
   const start = async () => {
+    const chosen = plan;
     if (!(await requireParent())) return;
     setBusy(true);
     setNote(null);
-    const result = await purchasePlan('annual');
+    const result = await purchasePlan(chosen);
     setBusy(false);
     if (result.status === 'purchased' || result.status === 'restored') return leave();
     if (result.status === 'cancelled') return setNote('No problem. You can start the trial any time from Parents Space.');
@@ -78,8 +86,12 @@ export default function TrialWelcome() {
           </View>
         ))}
       </View>
-      <Button testID="trial-start" label={busy ? 'Contacting the App Store…' : TRIAL_CTA} disabled={busy} onPress={() => void start()} />
-      <AppText variant="small" style={{ textAlign: 'center' }}>Free for 7 days, then {annual} a year. Renews automatically unless cancelled at least 24 hours before the trial ends. Cancel any time in your Apple ID settings.</AppText>
+      <View style={{ flexDirection: 'row', gap: 12 }} testID="trial-plans">
+        <PlanCard id="annual" title="Yearly" price={annual} line={trialPlanLine('annual', annual, monthly)} badge={SAVE_BADGE} plan={plan} onPick={setPlan} />
+        <PlanCard id="monthly" title="Monthly" price={monthly} line={trialPlanLine('monthly', annual, monthly)} plan={plan} onPick={setPlan} />
+      </View>
+      <Button testID="trial-start" label={busy ? 'Contacting the App Store…' : trialCta(plan)} disabled={busy} onPress={() => void start()} />
+      <AppText variant="small" style={{ textAlign: "center" }}>{trialSmallPrint(plan, annual, monthly)}</AppText>
       <Button testID="trial-free" label={TRIAL_FREE} tone="secondary" onPress={leave} />
       <AppText variant="small" style={{ textAlign: 'center' }}>Free includes today’s prayer, Saint of the Day, Bible stories and games for every age, and one child.</AppText>
       <View style={{ flexDirection: 'row', gap: 18, justifyContent: 'center' }}>
@@ -87,5 +99,29 @@ export default function TrialWelcome() {
         <TextLink label="Privacy" onPress={() => void openExternal(PRIVACY_POLICY_URL)} />
       </View>
     </Screen>
+  );
+}
+
+function PlanCard({ id, title, price, line, badge, plan, onPick }: { id: PlanId; title: string; price: string; line: string; badge?: string; plan: PlanId; onPick: (p: PlanId) => void }) {
+  const { palette } = useTheme();
+  const selected = plan === id;
+  return (
+    <Pressable
+      testID={'trial-plan-' + id}
+      accessibilityRole="radio"
+      accessibilityState={{ selected }}
+      accessibilityLabel={title + ', ' + line}
+      onPress={() => onPick(id)}
+      style={{ flex: 1, minHeight: 120, borderRadius: 20, borderWidth: selected ? 3 : 1.5, borderColor: selected ? palette.ink : palette.line, backgroundColor: palette.surface, padding: 14, gap: 6 }}
+    >
+      {badge ? (
+        <View style={{ alignSelf: 'flex-start', backgroundColor: palette.gold, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 }}>
+          <AppText variant="small" color="#FFFFFF" style={{ fontWeight: '700' }}>{badge}</AppText>
+        </View>
+      ) : <View style={{ height: 22 }} />}
+      <AppText variant="heading">{title}</AppText>
+      <AppText variant="title">{price}</AppText>
+      <AppText variant="small">{line}</AppText>
+    </Pressable>
   );
 }
