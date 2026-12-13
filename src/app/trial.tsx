@@ -11,6 +11,7 @@ import { useStorePrices } from '../logic/storePrices';
 import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
+import { useWindowDimensions } from 'react-native';
 import { SAVE_BADGE, trialCta, trialPlanLine, trialSmallPrint, type PlanId } from '../logic/conversion';
 import { beginPreview, noteFirstOpen } from '../state/conversionStore';
 
@@ -31,6 +32,15 @@ export const TRIAL_PROS: { icon: Icon; title: string; line: string }[] = [
   { icon: 'account-group', title: 'Unlimited children', line: 'Each child gets their own space' },
   { icon: 'check-decagram', title: 'Cancel any time', line: 'No extra purchases, ever' },
 ];
+/** Short titles for the compact two-column benefits grid on the first-open screen. */
+export const SHORT_TITLES: Record<string, string> = {
+  'All 156 Bible stories for each age': '156 Bible stories for each age',
+  '100+ fresh games and colouring pages': '100+ games and colouring pages',
+  '436 saints': '436 saints',
+  'The full family liturgical year': 'Full family liturgical year',
+  'Unlimited children': 'Unlimited children',
+  'Cancel any time': 'Cancel any time',
+};
 export const TRIAL_CTA = 'Start 7-Day Free Trial';
 export const TRIAL_FREE = 'Continue with Free';
 
@@ -42,6 +52,8 @@ export default function TrialWelcome() {
   const { family, purchasePlan } = useFamily();
   const { palette } = useTheme();
   const prices = useStorePrices();
+  const { height } = useWindowDimensions();
+  const compact = height < 720;
   const { requireParent } = useParentGate();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
@@ -67,22 +79,19 @@ export default function TrialWelcome() {
   };
   return (
     <Screen>
-      <View style={{ alignItems: 'center', gap: 10, marginTop: 12 }}>
-        <Image source={require('../../assets/icon.png')} style={{ width: 88, height: 88, borderRadius: 20 }} accessibilityLabel="Catholic Family" />
+      <View style={{ alignItems: 'center', gap: compact ? 2 : 6 }}>
+        {compact ? null : <Image source={require('../../assets/icon.png')} style={{ width: 52, height: 52, borderRadius: 12 }} accessibilityLabel="Catholic Family" />}
         <AppText variant="label">Welcome to Catholic Family</AppText>
-        <AppText variant="display" style={{ textAlign: 'center' }}>Try everything free for 7 days</AppText>
+        <AppText variant="title" style={{ textAlign: 'center' }}>Try everything free for 7 days</AppText>
       </View>
       {note ? <Banner tone="gold" text={note} /> : null}
-      <View style={{ gap: 12 }} testID="trial-pros">
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: compact ? 6 : 8, columnGap: 10 }} testID="trial-pros">
         {TRIAL_PROS.map((pro) => (
-          <View key={pro.title} style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
-            <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: palette.goldSoft, alignItems: 'center', justifyContent: 'center' }}>
-              <MaterialCommunityIcons name={pro.icon} size={24} color={palette.gold} />
+          <View key={pro.title} accessibilityLabel={pro.title + '. ' + pro.line} style={{ width: '48%', flexGrow: 1, flexDirection: 'row', gap: 8, alignItems: 'center', minHeight: 34 }}>
+            <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: palette.goldSoft, alignItems: 'center', justifyContent: 'center' }}>
+              <MaterialCommunityIcons name={pro.icon} size={17} color={palette.gold} />
             </View>
-            <View style={{ flex: 1 }}>
-              <AppText style={{ fontWeight: '700' }}>{pro.title}</AppText>
-              <AppText variant="small">{pro.line}</AppText>
-            </View>
+            <AppText variant="small" style={{ flex: 1, fontWeight: '700', lineHeight: 18 }}>{SHORT_TITLES[pro.title] ?? pro.title}</AppText>
           </View>
         ))}
       </View>
@@ -105,6 +114,8 @@ export default function TrialWelcome() {
 function PlanCard({ id, title, price, line, badge, plan, onPick }: { id: PlanId; title: string; price: string; line: string; badge?: string; plan: PlanId; onPick: (p: PlanId) => void }) {
   const { palette } = useTheme();
   const selected = plan === id;
+  const { height } = useWindowDimensions();
+  const compact = height < 720;
   return (
     <Pressable
       testID={'trial-plan-' + id}
@@ -112,7 +123,7 @@ function PlanCard({ id, title, price, line, badge, plan, onPick }: { id: PlanId;
       accessibilityState={{ selected }}
       accessibilityLabel={title + ', ' + line}
       onPress={() => onPick(id)}
-      style={{ flex: 1, minHeight: 120, borderRadius: 20, borderWidth: selected ? 3 : 1.5, borderColor: selected ? palette.ink : palette.line, backgroundColor: palette.surface, padding: 14, gap: 6 }}
+      style={{ flex: 1, minHeight: compact ? 104 : 112, borderRadius: 20, borderWidth: selected ? 3 : 1.5, borderColor: selected ? palette.ink : palette.line, backgroundColor: palette.surface, padding: compact ? 10 : 12, gap: 4 }}
     >
       {badge ? (
         <View style={{ alignSelf: 'flex-start', backgroundColor: palette.gold, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 }}>
