@@ -1,0 +1,706 @@
+[
+ {
+  "screen": "01-first-open-7-day-trial",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "02-entry-hub-after-free",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "03-kid-space-single-child",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "04-kid-space-change-age",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "05-whos-playing-kid-picker",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "06-leo-kid-space-2-4",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "07-leo-play-games-2-4",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "08-who-is-this-2-4-two-choices",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "08b-who-is-this-2-4-correct",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "09-story-order-2-4-fresh",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "10-saint-match-2-4-fresh",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "11-saint-match-5-7-symbols",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "12-story-order-5-7-four-steps",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "13-story-order-8-11-five-steps",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "14-parents-space",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "15-entry-hub",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /kids",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /kid-space",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /(tabs)/games",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /library/stories",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 11,
+  "overflowSample": [
+   "All\nOld Testament\nNew Testamen",
+   "Life of Jesus",
+   "Life of Jesus",
+   "Mary"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /kids-prayers",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /saints",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 34,
+  "overflowSample": [
+   "Any month\nJanuary\nFebruary\nMar",
+   "March",
+   "March",
+   "April"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/match",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/bible",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/who-am-i",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/memory",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/virtue",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/reflection",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/citation",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /game/mass-prep",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /quiet-pages",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 11,
+  "overflowSample": [
+   "All\nBig shapes (ages 2–4)\nAt M",
+   "Saints",
+   "Saints",
+   "Sacraments"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /parents",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /plan",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /(tabs)/mass",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 1,
+  "smallSample": [
+   "Keep screen awake in Mass 40x20"
+  ]
+ },
+ {
+  "screen": "390x844 /calendar",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /parent",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /(tabs)/prayers",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 5,
+  "overflowSample": [
+   "Ages 2–4\nAges 5–7\nAges 8–11\nAg",
+   "Ages 12–14",
+   "Ages 12–14",
+   "Ages 15–18"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /family",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /notifications",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 5,
+  "smallSample": [
+   "Morning family prayer 40x20",
+   "Evening family prayer 40x20",
+   "Sunday Mass prep 40x20",
+   "Feast days 40x20",
+   "Premium tips 40x20"
+  ]
+ },
+ {
+  "screen": "390x844 /paywall",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /(tabs)/more",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /settings",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "390x844 /trial",
+  "w": 390,
+  "scrollWidth": 390,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /kids",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /kid-space",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /(tabs)/games",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /library/stories",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 11,
+  "overflowSample": [
+   "All\nOld Testament\nNew Testamen",
+   "Life of Jesus",
+   "Life of Jesus",
+   "Mary"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /kids-prayers",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /saints",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 34,
+  "overflowSample": [
+   "Any month\nJanuary\nFebruary\nMar",
+   "March",
+   "March",
+   "April"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/match",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/bible",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/who-am-i",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/memory",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/virtue",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/reflection",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/citation",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /game/mass-prep",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /quiet-pages",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 11,
+  "overflowSample": [
+   "All\nBig shapes (ages 2–4)\nAt M",
+   "Saints",
+   "Saints",
+   "Sacraments"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /parents",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /plan",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /(tabs)/mass",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 1,
+  "smallSample": [
+   "Keep screen awake in Mass 40x20"
+  ]
+ },
+ {
+  "screen": "375x667 /calendar",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /parent",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /(tabs)/prayers",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 5,
+  "overflowSample": [
+   "Ages 2–4\nAges 5–7\nAges 8–11\nAg",
+   "Ages 12–14",
+   "Ages 12–14",
+   "Ages 15–18"
+  ],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /family",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /notifications",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 5,
+  "smallSample": [
+   "Morning family prayer 40x20",
+   "Evening family prayer 40x20",
+   "Sunday Mass prep 40x20",
+   "Feast days 40x20",
+   "Premium tips 40x20"
+  ]
+ },
+ {
+  "screen": "375x667 /paywall",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /(tabs)/more",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /settings",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ },
+ {
+  "screen": "375x667 /trial",
+  "w": 375,
+  "scrollWidth": 375,
+  "overflow": 0,
+  "overflowSample": [],
+  "smallTargets": 0,
+  "smallSample": []
+ }
+]

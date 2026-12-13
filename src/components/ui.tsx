@@ -120,8 +120,11 @@ export function Screen({
   scroll = true,
   footer,
   onBack,
+  backLabel,
 }: {
   children: ReactNode;
+  /** Build 20: a word beside the back arrow, for example "Switch child". */
+  backLabel?: string;
   title?: string;
   kicker?: string;
   back?: boolean;
@@ -149,9 +152,12 @@ export function Screen({
                 else if (router.canGoBack()) router.back();
                 else router.replace('/');
               }}
-              style={[styles.back, { backgroundColor: palette.surface, borderColor: palette.line }]}
+              accessibilityHint={backLabel}
+              testID="screen-back"
+              style={[styles.back, backLabel ? { width: 'auto', minWidth: 48, flexShrink: 0, paddingLeft: 10, paddingRight: 16, flexDirection: 'row', alignItems: 'center', gap: 4 } : null, { backgroundColor: palette.surface, borderColor: palette.line }]}
             >
               <Ionicons name="chevron-back" size={22} color={palette.ink} />
+              {backLabel ? <AppText numberOfLines={1} style={{ fontWeight: '600' }}>{backLabel}</AppText> : null}
             </Pressable>
           ) : null}
           <View style={{ flex: 1 }}>
@@ -691,9 +697,9 @@ const styles = StyleSheet.create({
   column: { width: '100%', maxWidth: 760, alignSelf: 'center', paddingHorizontal: space.lg, paddingTop: 8, gap: 16 },
   header: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 4 },
   back: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
+    width: 48,
+    height: 48,
+    borderRadius: 24,
     backgroundColor: colors.surface,
     alignItems: 'center',
     justifyContent: 'center',

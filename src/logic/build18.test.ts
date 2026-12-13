@@ -62,7 +62,9 @@ test('one tap on a child switches to that child and their age', () => {
 test('the age bar is on Home, Stories & Play and every library list, with no Parent Gate', () => {
   const bar = read('components/AgeBar.tsx');
   assert.doesNotMatch(bar, /requireParent|ParentGate/);
-  for (const screen of ['app/kids.tsx', 'app/(tabs)/games.tsx', 'app/library/[kind].tsx']) assert.match(read(screen), /<AgeBar/);
+  // Build 20: Kids Space picks the child first; kid screens show one quiet line instead of chips.
+  for (const screen of ['app/(tabs)/games.tsx', 'app/library/[kind].tsx']) assert.match(read(screen), /<ShowingFor/);
+  assert.match(read('app/kids.tsx'), /kid-card-/);
   assert.doesNotMatch(read('components/ChildSwitcher.tsx'), /requireParent/);
 });
 
@@ -134,8 +136,8 @@ test('toddler Story Order is three short picture steps placed by tapping', () =>
 
 test('every 2–4 game routes to the toddler version or offers 3 choices at most', () => {
   const screen = read('app/game/[kind].tsx');
-  assert.match(screen, /isToddler\(ageBand\) && \(kind === 'match' \|\| kind === 'memory'\)/);
-  assert.match(screen, /isToddler\(ageBand\) && \(kind === 'order' \|\| kind === 'bible'\)/);
+  assert.match(screen, /toddler && \(kind === 'match' \|\| kind === 'memory'\)/);
+  assert.match(screen, /toddler && \(kind === 'order' \|\| kind === 'bible'\)/);
   assert.ok(TODDLER_MAX_CHOICES <= 3);
   assert.ok(matchCount('2-4', 'standard') <= 3 && memoryPairs('2-4', 'standard') <= 3);
   assert.ok(gameLineup('2-4').every((g) => ['colouring', 'match', 'bible', 'who-am-i'].includes(g.kind)));

@@ -73,7 +73,7 @@ function screens(dir: string): string[] {
 
 test('screen audit: every pushed screen has a back control, and copy stays calm', () => {
   const appDir = path.join(root, 'src/app');
-  const entry = new Set(['index.tsx', 'welcome.tsx', '+not-found.tsx', '_layout.tsx']);
+  const entry = new Set(['index.tsx', 'welcome.tsx', 'trial.tsx', '+not-found.tsx', '_layout.tsx']);
   for (const file of screens(appDir)) {
     const rel = path.relative(appDir, file);
     const text = fs.readFileSync(file, 'utf8');

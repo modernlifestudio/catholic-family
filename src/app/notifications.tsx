@@ -41,24 +41,24 @@ export default function NotificationsScreen() {
       {denied ? <Banner tone="gold" text="Notifications are off for Catholic Family in your iPhone Settings. Turn them on there to receive reminders." /> : null}
       {ROWS.map((row) => (
         <Card key={row.key}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Pressable accessibilityRole="switch" accessibilityState={{ checked: prefs[row.key].on }} accessibilityLabel={row.title} onPress={() => void toggle(row.key, !prefs[row.key].on)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48 }}>
             <View style={{ flex: 1, gap: 2 }}>
               <AppText variant="heading">{row.title}</AppText>
               <AppText variant="small">{row.body}</AppText>
             </View>
             <Switch testID={'reminder-' + row.key} accessibilityLabel={row.title} value={prefs[row.key].on} onValueChange={(v) => void toggle(row.key, v)} trackColor={{ true: palette.sage, false: palette.line }} />
-          </View>
+          </Pressable>
           {prefs[row.key].on ? <TimePicker testID={'reminder-time-' + row.key} time={prefs[row.key].time} onStep={(m) => shift(row.key, m)} /> : null}
         </Card>
       ))}
       <Card>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Pressable accessibilityRole="switch" accessibilityState={{ checked: prefs.premiumTips.on }} accessibilityLabel="Premium tips" onPress={() => void toggle('premiumTips', !prefs.premiumTips.on)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48 }}>
           <View style={{ flex: 1, gap: 2 }}>
             <AppText variant="heading">Premium tips</AppText>
             <AppText variant="small">At most one note as Advent begins and one as Lent begins, about the 7-day free trial. Never sent once you have Premium.</AppText>
           </View>
           <Switch testID="reminder-premiumTips" accessibilityLabel="Premium tips" value={prefs.premiumTips.on} onValueChange={(v) => void toggle('premiumTips', v)} trackColor={{ true: palette.sage, false: palette.line }} />
-        </View>
+        </Pressable>
       </Card>
       <AppText variant="small">Catholic Family only sends reminders you have chosen here. No marketing messages are sent without your say-so.</AppText>
     </Screen>

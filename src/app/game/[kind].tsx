@@ -40,8 +40,23 @@ import { gameLocked } from '../../logic/premium';
 import { localIso } from '../../logic/dates';
 import type { AgeBand } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
-import { ToddlerMatch, ToddlerStoryOrder } from '../../components/ToddlerGames';
-import { isToddler } from '../../logic/toddler';
+import { ToddlerMatch, ToddlerStoryOrder, ToddlerWho } from '../../components/ToddlerGames';
+import { TODDLER_SAINT_PAIRS, TODDLER_STORIES, isToddler, type ToddlerCard, type ToddlerPair } from '../../logic/toddler';
+import { SAINT_SYMBOLS, TEEN_VIRTUE_SCENES, TODDLER_WHO, pickFresh, pictureMatchPairs, recentCap, storyOrderPool, virtueTag, type TeenScene } from '../../logic/kidGames';
+import { useRecentRounds } from '../../state/recentRounds';
+import type { Saint } from '../../content/types';
+
+function pictureDeck(pairs: ToddlerPair[], rng: () => number): ToddlerCard[] {
+  return shuffle(
+    pairs.flatMap((p) => [
+      { key: p.id + ':saint', pairId: p.id, side: 'saint' as const, picture: '😇', label: p.saint },
+      { key: p.id + ':picture', pairId: p.id, side: 'picture' as const, picture: p.picture, label: p.word },
+    ]),
+    rng,
+  );
+}
+
+const WHY = Object.fromEntries(SAINT_SYMBOLS.map((s) => [s.id, s.why]));
 
 export default function GameScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
@@ -64,6 +79,65 @@ export default function GameScreen() {
     month: Number((family?.previewDate ?? localIso()).slice(5, 7)),
   };
   const rng = useMemo(() => mulberry32(seed), [seed]);
+  // Build 20: every game remembers the rounds this child played recently and starts with fresh ones.
+  const fresh = useRecentRounds(`${kind}:${childId}:${ageBand}`);
+  const lesson = useMemo(() => {
+    if (kind !== 'virtue') return '';
+    const date = family?.previewDate ?? localIso();
+    const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
+    const found = plan.virtueLesson ?? virtueLessons.find((item) => item.ageGroup === ageBand && item.weekNumber === 1);
+    return found?.title || plan.virtue?.title || 'this week’s virtue';
+  }, [kind, ageBand, family]);
+  const pick = useMemo(() => {
+    if (!fresh.ready) return null;
+    const r = mulberry32(seed ^ 0x9e3779b9);
+    const recent = fresh.recent;
+    const toddler = isToddler(ageBand);
+    if (toddler && (kind === 'match' || kind === 'memory')) {
+      const pairs = pickFresh(TODDLER_SAINT_PAIRS, (p) => p.id, recent, 2, r);
+      return { ids: pairs.map((p) => p.id), cap: recentCap(TODDLER_SAINT_PAIRS.length, 2), deck: pictureDeck(pairs, r) };
+    }
+    if (ageBand === '5-7' && kind === 'match') {
+      const n = pictureMatchPairs(level);
+      const pairs = pickFresh(TODDLER_SAINT_PAIRS, (p) => p.id, recent, n, r);
+      return { ids: pairs.map((p) => p.id), cap: recentCap(TODDLER_SAINT_PAIRS.length, n), deck: pictureDeck(pairs, r) };
+    }
+    if (toddler && (kind === 'order' || kind === 'bible')) {
+      const [story] = pickFresh(TODDLER_STORIES, (p) => p.id, recent, 1, r);
+      return { ids: [story.id], cap: recentCap(TODDLER_STORIES.length, 1), story };
+    }
+    const puzzles = storyOrderPool(ageBand);
+    if (puzzles && (kind === 'order' || kind === 'bible')) {
+      const [story] = pickFresh(puzzles, (p) => p.id, recent, 1, r);
+      return { ids: [story.id], cap: recentCap(puzzles.length, 1), story };
+    }
+    if (toddler && kind === 'who-am-i') {
+      const [card] = pickFresh(TODDLER_WHO, (p) => p.id, recent, 1, r);
+      return { ids: [card.id], cap: recentCap(TODDLER_WHO.length, 1), card };
+    }
+    if (kind === 'who-am-i') {
+      const pool = saints.filter((item) => !recent.includes(item.id));
+      return { ids: [] as string[], cap: recentCap(saints.length, 1), saints: pool.length >= 8 ? pool : saints };
+    }
+    if (kind === 'virtue' && (ageBand === '12-14' || ageBand === '15-18')) {
+      const tag = virtueTag(lesson);
+      const [scene] = pickFresh(TEEN_VIRTUE_SCENES, (p) => p.id, recent, 1, r, (p) => p.virtue === tag);
+      return { ids: [scene.id], cap: recentCap(TEEN_VIRTUE_SCENES.length, 1), scene };
+    }
+    if (kind === 'reflection') {
+      const pool = discussions.filter((item) => item.ageGroup === ageBand);
+      const [card] = pickFresh(pool, (p) => p.id, recent, 1, r);
+      return card ? { ids: [card.id], cap: recentCap(pool.length, 1), discussion: card } : null;
+    }
+    return { ids: [] as string[], cap: 1 };
+    // Chosen once per round: remembering this round must not reshuffle the board on screen.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [seed, fresh.ready, kind, ageBand, lesson]);
+  useEffect(() => {
+    if (pick && pick.ids.length) fresh.remember(pick.ids, pick.cap);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pick]);
+  const again = () => setRound(round + 1);
 
   if (!kind) return null;
   if (kind !== 'colouring' && gameLocked(kind, isPremium, ageBand)) {
@@ -74,10 +148,12 @@ export default function GameScreen() {
     );
   }
 
-  // Build 18: ages 2–4 get their own picture games: 4 big cards, 3 big steps, no timer.
-  if (isToddler(ageBand) && (kind === 'match' || kind === 'memory')) return <ToddlerMatch key={seed} rng={rng} onAgain={() => setRound(round + 1)} />;
-  if (isToddler(ageBand) && (kind === 'order' || kind === 'bible')) return <ToddlerStoryOrder key={seed} rng={rng} onAgain={() => setRound(round + 1)} />;
-  if (kind === 'who-am-i') return <Who key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
+  if (!pick) return <Screen back title="Game"><AppText variant="small">Shuffling a fresh round…</AppText></Screen>;
+  // Build 18/20: ages 2–4 (and Saint Match for 5–7) get big picture games, drawn fresh from bigger pools.
+  if ('deck' in pick && pick.deck) return <ToddlerMatch key={seed} deck={pick.deck} why={WHY} kicker={isToddler(ageBand) ? 'Ages 2–4 · no timer' : 'Ages 5–7 · saints and their symbols'} onAgain={again} />;
+  if ('story' in pick && pick.story) return <ToddlerStoryOrder key={seed} story={pick.story} rng={rng} kicker={isToddler(ageBand) ? 'Ages 2–4 · tap in order' : 'Ages ' + ageBand.replace('-', '–') + ' · tap in order'} onAgain={again} />;
+  if ('card' in pick && pick.card) return <ToddlerWho key={seed} card={pick.card} rng={rng} onAgain={again} />;
+  if (kind === 'who-am-i') return <Who key={seed} rng={rng} age={ageBand} pool={'saints' in pick && pick.saints ? pick.saints : saints} onShown={(id) => fresh.remember([id], recentCap(saints.length, 1))} onNext={again} />;
   if (kind === 'memory') return <Memory key={seed} rng={rng} age={ageBand} options={deckOptions} />;
   if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title="Story order" options={deckOptions} />;
   if (kind === 'match') return <Match key={seed} rng={rng} age={ageBand} options={deckOptions} />;
@@ -95,14 +171,10 @@ export default function GameScreen() {
   if (kind === 'citation') return <Citation key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
   if (kind === 'mass-prep') return <MassPrep key={seed} rng={rng} age={ageBand} />;
   if (kind === 'journal') return <Journal age={ageBand} />;
-  if (kind === 'reflection') return <Reflection key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
+  if (kind === 'reflection') return <Reflection key={seed} rng={rng} age={ageBand} card={'discussion' in pick ? pick.discussion : undefined} onNext={again} />;
   if (kind === 'calendar' || kind === 'symbols') return <QuestionGame key={seed} rng={rng} theme={kind === 'calendar' ? 'liturgical' : 'symbol'} age={ageBand} onNext={() => setRound(round + 1)} />;
   if (kind === 'virtue') {
-    const date = family?.previewDate ?? localIso();
-    const plan = buildDayPlan(date, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', date)));
-    const lesson = plan.virtueLesson ?? virtueLessons.find((item) => item.ageGroup === ageBand && item.weekNumber === 1);
-    const title = lesson?.title || plan.virtue?.title || 'this week’s virtue';
-    return <VirtuePlay age={ageBand} virtueTitle={title} onDone={() => recordTask('virtue')} />;
+    return <VirtuePlay key={seed} age={ageBand} virtueTitle={lesson} scene={'scene' in pick ? pick.scene : undefined} onDone={() => recordTask('virtue')} onNext={again} />;
   }
   return (
     <Screen back title="Game">
@@ -177,8 +249,12 @@ function DeckBar({ options, packs, age }: { options: DeckOptions; packs: boolean
   );
 }
 
-function Who({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: () => void }) {
-  const round = useMemo(() => whoAmIRound(saints, age, rng), [rng, age]);
+function Who({ rng, age, pool, onShown, onNext }: { rng: () => number; age: AgeBand; pool: Saint[]; onShown: (id: string) => void; onNext: () => void }) {
+  const [round] = useState(() => whoAmIRound(pool, age, rng));
+  useEffect(() => {
+    if (round) onShown(round.saintId);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const [shown, setShown] = useState(1);
   const [result, setResult] = useState<string | null>(null);
   if (!round) return <EmptyState title="No saint for this round" body="Try another round in a moment." />;
@@ -731,12 +807,13 @@ function Journal({ age }: { age: AgeBand }) {
   );
 }
 
-function Reflection({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNext: () => void }) {
+function Reflection({ rng, age, card: chosen, onNext }: { rng: () => number; age: AgeBand; card?: (typeof discussions)[number]; onNext: () => void }) {
   const card = useMemo(() => {
+    if (chosen) return chosen;
     const pool = discussions.filter((item) => item.ageGroup === age);
     if (!pool.length) return null;
     return pool[Math.floor(rng() * pool.length)] ?? null;
-  }, [age, rng]);
+  }, [age, rng, chosen]);
   const questions = card ? extractQuestions(card.body) : [];
   const [index, setIndex] = useState(0);
   if (!card) {
@@ -778,8 +855,8 @@ function Reflection({ rng, age, onNext }: { rng: () => number; age: AgeBand; onN
   );
 }
 
-function VirtuePlay({ age, virtueTitle, onDone }: { age: AgeBand; virtueTitle: string; onDone: () => void }) {
-  const scene = virtueScene(age, virtueTitle);
+function VirtuePlay({ age, virtueTitle, scene: chosen, onDone, onNext }: { age: AgeBand; virtueTitle: string; scene?: TeenScene; onDone: () => void; onNext: () => void }) {
+  const scene = chosen ?? virtueScene(age, virtueTitle);
   const [note, setNote] = useState<string | null>(null);
   return (
     <Screen back title="Virtue scenario" kicker={virtueTitle}>
@@ -794,6 +871,7 @@ function VirtuePlay({ age, virtueTitle, onDone }: { age: AgeBand; virtueTitle: s
       ))}
       {note ? <AppText>{note}</AppText> : null}
       {note ? <Button label="We practised this" onPress={onDone} /> : null}
+      {note ? <Button testID="game-again" label="Another scenario" tone="secondary" onPress={onNext} /> : null}
     </Screen>
   );
 }

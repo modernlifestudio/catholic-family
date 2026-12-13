@@ -52,7 +52,7 @@ test('screens are wired to the age lock', () => {
     assert.ok(!src.includes('updateChild'), file + ' must not change the saved age group');
   }
   // Build 18: switching age or child is one tap on the age bar, everywhere.
-  assert.ok(read('src/app/(tabs)/games.tsx').includes('<AgeBar'));
+  assert.ok(read('src/app/(tabs)/games.tsx').includes('<ShowingFor'));
   assert.ok(read('src/components/ChildSwitcher.tsx').includes('AgeBar'));
   assert.ok(read('src/app/family.tsx').includes('<ParentOnlyScreen'));
   assert.ok(read('src/app/_layout.tsx').includes('<RouteAgeGuard />'));
