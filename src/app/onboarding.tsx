@@ -1,4 +1,5 @@
 import { router } from 'expo-router';
+import { markFirstOpen } from './trial';
 import { useState } from 'react';
 import { Ionicons } from '@expo/vector-icons';
 import { Pressable, View } from 'react-native';
@@ -49,12 +50,13 @@ export default function Onboarding() {
   const finish = async (useDraft: boolean) => {
     setBusy(true);
     try {
+      markFirstOpen();
       await startLocal(
         useDraft
           ? { parentName, country, language, goals, sessionLengthMin: session, children: children.filter((child) => cleanDisplayName(child.displayName)) }
           : {},
       );
-      router.replace('/(tabs)');
+      router.replace('/trial');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not finish setup. Try again.');
     } finally {

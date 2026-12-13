@@ -1,4 +1,5 @@
 import { Redirect, router } from 'expo-router';
+import { isFirstOpen, markFirstOpen } from './trial';
 import { View } from 'react-native';
 import { AppText, Button, Logo, Screen } from '../components/ui';
 import { useT } from '../i18n/useT';
@@ -8,7 +9,7 @@ import { colors } from '../theme/tokens';
 export default function Welcome() {
   const { email, family, startLocal } = useFamily();
   const t = useT();
-  if (email && family?.onboarded) return <Redirect href="/(tabs)" />;
+  if (email && family?.onboarded) return <Redirect href={isFirstOpen() ? '/trial' : '/(tabs)'} />;
 
   return (
     <Screen>
@@ -32,7 +33,7 @@ export default function Welcome() {
         testID="welcome-start-now"
         label="Start now, set up later"
         tone="secondary"
-        onPress={() => void startLocal().then(() => router.replace('/(tabs)'))}
+        onPress={() => { markFirstOpen(); void startLocal().then(() => router.replace('/trial')); }}
       />
       <Button testID="welcome-sign-in" label={t('welcome_signin')} tone="ghost" onPress={() => router.push('/sign-in')} />
     </Screen>

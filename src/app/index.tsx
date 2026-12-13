@@ -1,4 +1,5 @@
 import { Redirect } from 'expo-router';
+import { isFirstOpen } from './trial';
 import { View } from 'react-native';
 import { AppText, Logo, Screen } from '../components/ui';
 import { useFamily } from '../state/FamilyContext';
@@ -18,5 +19,5 @@ export default function Gate() {
   }
   if (!email || !family) return <Redirect href="/welcome" />;
   if (!family.onboarded) return <Redirect href="/onboarding" />;
-  return <Redirect href="/(tabs)" />;
+  return <Redirect href={isFirstOpen() ? '/trial' : '/(tabs)'} />;
 }

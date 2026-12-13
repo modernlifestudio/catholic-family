@@ -1,0 +1,27 @@
+01-first-open-7-day-trial: scrollWidth=390 overflow=0 small=0 []
+trial: url=http://127.0.0.1:8792/trial cta=True free=True price-line=True
+02-entry-hub-after-free: scrollWidth=390 overflow=0 small=0 []
+hub after free: True
+single child kids -> http://127.0.0.1:8792/kid-space
+03-kid-space-single-child: scrollWidth=390 overflow=0 small=0 []
+04-kid-space-change-age: scrollWidth=390 overflow=0 small=0 []
+qa children injected into 1 store(s)
+05-whos-playing-kid-picker: scrollWidth=390 overflow=0 small=0 []
+picker: url=http://127.0.0.1:8792/kids names=True
+06-leo-kid-space-2-4: scrollWidth=390 overflow=0 small=0 []
+leo space: switch=True chips-menu=False
+07-leo-play-games-2-4: scrollWidth=390 overflow=0 small=0 []
+08-who-is-this-2-4-two-choices: scrollWidth=390 overflow=0 small=0 []
+08b-who-is-this-2-4-correct: scrollWidth=390 overflow=0 small=0 []
+09-story-order-2-4-fresh: scrollWidth=390 overflow=0 small=0 []
+10-saint-match-2-4-fresh: scrollWidth=390 overflow=0 small=0 []
+11-saint-match-5-7-symbols: scrollWidth=390 overflow=0 small=0 []
+12-story-order-5-7-four-steps: scrollWidth=390 overflow=0 small=0 []
+13-story-order-8-11-five-steps: scrollWidth=390 overflow=0 small=0 []
+who-is-this 6 plays: 6 unique of 6: ['Who is the Good Shepherd?', 'Who are Jesus’ twelve special friends?', 'Which angel brought Mary good news?', 'Who built a big boat?', 'Which saint wears a crown of candles?', 'Who followed the star to Jesus?']
+14-parents-space: scrollWidth=390 overflow=0 small=0 []
+15-entry-hub: scrollWidth=390 overflow=0 small=0 []
+page errors: 0 []
+AUDIT overflow screens: ['390x844 /library/stories', '390x844 /saints', '390x844 /quiet-pages', '390x844 /(tabs)/prayers', '375x667 /library/stories', '375x667 /saints', '375x667 /quiet-pages', '375x667 /(tabs)/prayers']
+AUDIT small-target screens: 4
+top small targets: [('Keep screen awake in Mas 40x20', 2), ('Morning family prayer 40x20', 2), ('Evening family prayer 40x20', 2), ('Sunday Mass prep 40x20', 2), ('Feast days 40x20', 2), ('Premium tips 40x20', 2)]

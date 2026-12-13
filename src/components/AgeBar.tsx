@@ -5,6 +5,8 @@ import { ALL_CHILDREN } from '../logic/family';
 import { childLocked } from '../logic/premium';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
+import { Pressable } from 'react-native';
+import { activeChild } from '../logic/family';
 import { AppText, Chip } from './ui';
 
 export const SHORT_AGE: Record<string, string> = { '2-4': '2–4', '5-7': '5–7', '8-11': '8–11', '12-14': '12–14', '15-18': '15–18' };
@@ -43,6 +45,25 @@ export function AgeBar({ label = true }: { label?: boolean }) {
         ))}
       </ScrollView>
       {family.activeChildId === ALL_CHILDREN && many ? <AppText variant="small" color={palette.muted}>Everyone · showing the youngest age</AppText> : null}
+    </View>
+  );
+}
+
+/**
+ * Build 20: one quiet line instead of a chip menu inside Kids Space screens.
+ * "For Ava · Ages 5–7 · Switch" — Switch goes back to the Who's playing? layer.
+ */
+export function ShowingFor() {
+  const { family, ageBand } = useFamily();
+  const { palette } = useTheme();
+  if (!family) return null;
+  const child = family.viewBand ? null : activeChild(family);
+  return (
+    <View testID="showing-for" style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+      <AppText variant="small" style={{ flex: 1 }}>{(child ? 'For ' + child.displayName + ' · ' : '') + 'Ages ' + SHORT_AGE[ageBand]}</AppText>
+      <Pressable testID="showing-for-switch" accessibilityRole="button" accessibilityLabel="Switch child or age" onPress={() => router.push('/kids')} style={{ minHeight: 48, justifyContent: 'center', paddingHorizontal: 12 }}>
+        <AppText color={palette.accent} style={{ fontWeight: '700' }}>Switch</AppText>
+      </Pressable>
     </View>
   );
 }

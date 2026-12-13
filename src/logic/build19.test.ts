@@ -147,8 +147,9 @@ test('Layered entrance: Entry Hub with a 1-minute prayer and two doors; Kids Spa
   const hub = read('app/(tabs)/index.tsx');
   for (const id of ['hub-today-prayer', 'hub-kids', 'hub-parents']) assert.ok(hub.includes(id), id);
   assert.doesNotMatch(hub, /<AgeBar/, 'no age chips on the calm hub');
-  const kids = read('app/kids.tsx');
-  assert.match(kids, /<Screen back title="Kids Space"/);
+  // Build 20: Kids Space is a Who's playing? layer, then the child's own space with the four tiles.
+  const kids = read('app/kid-space.tsx');
+  assert.match(kids, /<Screen\s+back/);
   for (const t of ['Bible Stories', 'Play Games', 'Kids Prayers', 'Saints']) assert.ok(kids.includes('title="' + t + '"'), t);
   assert.ok(!/parents|paywall|settings/.test(kids), 'no grown-up links in Kids Space');
   const parents = read('app/parents.tsx');
@@ -240,7 +241,7 @@ test('In-app nudge: after 3 free opens or 3 locked taps, then day 3, day 7 and w
 test('Build 19: iOS build number 19, version 1.0.0, local notifications without push entitlement', () => {
   const app = JSON.parse(readFileSync(join(SRC, '..', 'app.json'), 'utf8')).expo;
   assert.equal(app.version, '1.0.0');
-  assert.equal(app.ios.buildNumber, '19');
+  assert.equal(app.ios.buildNumber, '20');
   const plugin = app.plugins.find((p: unknown) => Array.isArray(p) && p[0] === 'expo-notifications');
   assert.ok(plugin, 'expo-notifications plugin');
   assert.equal(plugin[1].enableRemoteNotifications, false);

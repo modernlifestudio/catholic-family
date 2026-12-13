@@ -21,15 +21,15 @@ const YOUNG: GameFeature[] = [
 ];
 
 const CHILD: GameFeature[] = [
-  { kind: 'match', title: 'Saints Match', subtitle: 'Pair a saint with a care they are known for', art: 'saints' },
-  { kind: 'bible', title: 'Story order', subtitle: 'Put the Bible stories back in order', art: 'bible' },
+  { kind: 'match', title: 'Saint Match', subtitle: 'Big pictures: match each saint to their symbol', art: 'saints' },
+  { kind: 'bible', title: 'Story Order', subtitle: 'Tap four story pictures in the right order', art: 'bible' },
   { kind: 'memory', title: 'Memory', subtitle: 'A small set of names and patronages', art: 'puzzle' },
   { kind: 'colouring', title: 'Quiet Pages', subtitle: QUIET_PAGE_COUNT + ' pages to colour, silent at Mass', art: 'colour' },
 ];
 
 const MIDDLE: GameFeature[] = [
   { kind: 'memory', title: 'Memory', subtitle: 'Match a saint’s name to a patronage', art: 'saints' },
-  { kind: 'bible', title: 'Story order', subtitle: 'The year’s Bible stories, in order', art: 'bible' },
+  { kind: 'bible', title: 'Story Order', subtitle: 'Bible and saint stories in five steps', art: 'bible' },
   { kind: 'puzzle', title: 'Name puzzle', subtitle: 'Unscramble a saint from the calendar', art: 'puzzle' },
   { kind: 'match', title: 'Saints Match', subtitle: 'Pair each saint with what they are known for', art: 'saints' },
   { kind: 'colouring', title: 'Quiet Pages', subtitle: QUIET_PAGE_COUNT + ' detailed pages to colour, also at Mass', art: 'colour' },

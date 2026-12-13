@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
-import { Switch, View } from 'react-native';
+import { Pressable, Switch, View } from 'react-native';
 import { AppText, Button, Card, ListGroup, ListRow, Screen, WordChip } from '../../components/ui';
 import { AGE_LABELS } from '../../logic/age';
 import { formatLong, localIso } from '../../logic/dates';
@@ -75,7 +75,16 @@ export default function MassTab() {
             : 'The full responses, why we do each part, and notes from the Church’s instructions for Mass.'}
       </AppText>
       {mode !== 'full' ? <AppText variant="small">{SEASON_MEANING[mass.day.season]}</AppText> : null}
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+      <Pressable
+        accessibilityRole="switch"
+        accessibilityState={{ checked: keepAwake }}
+        accessibilityLabel="Keep screen awake in Mass"
+        onPress={() => {
+          setKeepAwake(!keepAwake);
+          void saveMassPrefs({ keepAwake: !keepAwake });
+        }}
+        style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48 }}
+      >
         <View style={{ flex: 1 }}>
           <AppText variant="heading">Keep screen awake in Mass</AppText>
           <AppText variant="small">So you do not have to keep unlocking the phone.</AppText>
@@ -88,7 +97,7 @@ export default function MassTab() {
             void saveMassPrefs({ keepAwake: value });
           }}
         />
-      </View>
+      </Pressable>
       {mode === 'tracker' ? (
         <Card onPress={() => router.push({ pathname: '/quiet-pages', params: { mass: '1' } })}>
           <AppText variant="heading">Quiet Pages</AppText>

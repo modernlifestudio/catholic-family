@@ -1,7 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState, type ReactElement } from 'react';
 import { ListScreen } from '../../components/ListScreen';
-import { AgeBar } from '../../components/AgeBar';
+import { ShowingFor } from '../../components/AgeBar';
 import { Ionicons } from '@expo/vector-icons';
 import { View, ScrollView } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
@@ -160,7 +160,7 @@ export default function LibraryScreen() {
       kicker={access === 'age-matched' ? `Ages ${ageBand}` : 'All ages'}
       header={
         <>
-      <AgeBar label={false} />
+      <ShowingFor />
       <SearchField value={query} onChangeText={setQuery} placeholder={`Search ${title.toLowerCase()}`} />
       {kind === 'stories' ? (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>

@@ -133,7 +133,7 @@ export const liturgical = {
 } as const;
 
 /** Apple HIG minimum, and generous targets for the youngest bands. */
-export const touch = { min: 44, kid: 56, toddler: 64 } as const;
+export const touch = { min: 48, kid: 56, toddler: 64 } as const;
 
 /** Type ramp. Body text never goes below 12pt; kid ramp is used for ages 2-4 and 5-7. */
 export const type = {
