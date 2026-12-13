@@ -1,7 +1,7 @@
 {
  "rows": [
   {
-   "where": "free 375 picker",
+   "where": "premium 375 picker",
    "path": "/kids",
    "w": 375,
    "scrollWidth": 375,
@@ -10,7 +10,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kid-space",
+   "where": "premium 375 12-14 kid-space",
    "path": "/kid-space",
    "w": 375,
    "scrollWidth": 375,
@@ -19,18 +19,16 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-stories",
+   "where": "premium 375 12-14 kids-stories",
    "path": "/library/stories",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
    "small": 0,
-   "dead": [
-    "nan"
-   ]
+   "dead": []
   },
   {
-   "where": "free 375 2-4 kids-games",
+   "where": "premium 375 12-14 kids-games",
    "path": "/games",
    "w": 375,
    "scrollWidth": 375,
@@ -39,16 +37,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-colouring",
-   "path": "/quiet-pages",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 2-4 kids-mass",
+   "where": "premium 375 12-14 kids-mass",
    "path": "/mass-follow",
    "w": 375,
    "scrollWidth": 375,
@@ -57,7 +46,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-prayers",
+   "where": "premium 375 12-14 kids-prayers",
    "path": "/kids-prayers",
    "w": 375,
    "scrollWidth": 375,
@@ -66,7 +55,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-saints",
+   "where": "premium 375 12-14 kids-saints",
    "path": "/saints",
    "w": 375,
    "scrollWidth": 375,
@@ -75,7 +64,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-saint-of-day",
+   "where": "premium 375 12-14 kids-saint-of-day",
    "path": "/saint/lucy?ofDay=1",
    "w": 375,
    "scrollWidth": 375,
@@ -84,8 +73,8 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-todays-story",
-   "path": "/story/bible-story-noah-2-4",
+   "where": "premium 375 12-14 kids-todays-story",
+   "path": "/story/bible-story-noah-12-14",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -93,7 +82,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-advent-lent",
+   "where": "premium 375 12-14 kids-advent-lent",
    "path": "/advent-lent",
    "w": 375,
    "scrollWidth": 375,
@@ -102,8 +91,8 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-i-spy",
-   "path": "/i-spy-mass",
+   "where": "premium 375 12-14 kids-rosary",
+   "path": "/rosary",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -111,8 +100,8 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-picture-play",
-   "path": "/picture-play",
+   "where": "premium 375 12-14 kids-church-year",
+   "path": "/calendar",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -120,7 +109,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-sanctuary",
+   "where": "premium 375 12-14 kids-sanctuary",
    "path": "/sanctuary",
    "w": 375,
    "scrollWidth": 375,
@@ -129,7 +118,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 kids-gifts",
+   "where": "premium 375 12-14 kids-gifts",
    "path": "/gifts",
    "w": 375,
    "scrollWidth": 375,
@@ -138,8 +127,8 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 game match",
-   "path": "/game/match",
+   "where": "premium 375 12-14 kids-stations",
+   "path": "/stations",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -147,8 +136,8 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 game bible",
-   "path": "/game/bible",
+   "where": "premium 375 12-14 kids-examen",
+   "path": "/examen",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -156,61 +145,7 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 game who-am-i",
-   "path": "/game/who-am-i",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 2-4 game memory",
-   "path": "/game/memory",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 2-4 game puzzle",
-   "path": "/game/puzzle",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 2-4 game virtue",
-   "path": "/game/virtue",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 2-4 game citation",
-   "path": "/game/citation",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 2-4 game mass-prep",
-   "path": "/game/mass-prep",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 2-4 game reflection",
+   "where": "premium 375 12-14 kids-reflection",
    "path": "/game/reflection",
    "w": 375,
    "scrollWidth": 375,
@@ -219,7 +154,133 @@
    "dead": []
   },
   {
-   "where": "free 375 2-4 game journal",
+   "where": "premium 375 12-14 kids-big-questions",
+   "path": "/big-questions",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 kids-sparring",
+   "path": "/sparring",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 kids-compass",
+   "path": "/compass",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 kids-lectio",
+   "path": "/lectio",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 kids-quiet-room",
+   "path": "/quiet-room",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game match",
+   "path": "/game/match",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game bible",
+   "path": "/game/bible",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game who-am-i",
+   "path": "/game/who-am-i",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game memory",
+   "path": "/game/memory",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game puzzle",
+   "path": "/game/puzzle",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game virtue",
+   "path": "/game/virtue",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game citation",
+   "path": "/game/citation",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game mass-prep",
+   "path": "/game/mass-prep",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game reflection",
+   "path": "/game/reflection",
+   "w": 375,
+   "scrollWidth": 375,
+   "back": true,
+   "small": 0,
+   "dead": []
+  },
+  {
+   "where": "premium 375 12-14 game journal",
    "path": "/game/journal",
    "w": 375,
    "scrollWidth": 375,
@@ -228,8 +289,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents",
-   "path": "/parents",
+   "where": "premium 375 15-18 kid-space",
+   "path": "/kid-space",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -237,8 +298,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-prayer",
-   "path": "/prayer/guardian-angel",
+   "where": "premium 375 15-18 kids-stories",
+   "path": "/library/stories",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -246,8 +307,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-today",
-   "path": "/plan",
+   "where": "premium 375 15-18 kids-games",
+   "path": "/games",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -255,8 +316,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-mass",
-   "path": "/mass",
+   "where": "premium 375 15-18 kids-mass",
+   "path": "/mass-follow",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -264,8 +325,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-calendar",
-   "path": "/calendar",
+   "where": "premium 375 15-18 kids-prayers",
+   "path": "/kids-prayers",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -273,8 +334,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-guide",
-   "path": "/parent",
+   "where": "premium 375 15-18 kids-saints",
+   "path": "/saints",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -282,8 +343,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-prayer-book",
-   "path": "/prayers",
+   "where": "premium 375 15-18 kids-saint-of-day",
+   "path": "/saint/lucy?ofDay=1",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -291,8 +352,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-faith-plan",
-   "path": "/faith-plan",
+   "where": "premium 375 15-18 kids-todays-story",
+   "path": "/story/bible-story-noah-15-18",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -300,7 +361,7 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-advent-lent",
+   "where": "premium 375 15-18 kids-advent-lent",
    "path": "/advent-lent",
    "w": 375,
    "scrollWidth": 375,
@@ -309,8 +370,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-kids",
-   "path": "/kids",
+   "where": "premium 375 15-18 kids-rosary",
+   "path": "/rosary",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -318,70 +379,7 @@
    "dead": []
   },
   {
-   "where": "free 375 parents-notifications",
-   "path": "/notifications",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parents-subscription",
-   "path": "/paywall",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parents-more",
-   "path": "/more",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parent-route",
-   "path": "/(tabs)/more",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parent-route",
-   "path": "/settings",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parent-route",
-   "path": "/notifications",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parent-route",
-   "path": "/plan",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parent-route",
+   "where": "premium 375 15-18 kids-church-year",
    "path": "/calendar",
    "w": 375,
    "scrollWidth": 375,
@@ -390,8 +388,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/(tabs)/mass",
+   "where": "premium 375 15-18 kids-sanctuary",
+   "path": "/sanctuary",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -399,8 +397,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/(tabs)/prayers",
+   "where": "premium 375 15-18 kids-gifts",
+   "path": "/gifts",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -408,8 +406,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/faith-plan",
+   "where": "premium 375 15-18 kids-stations",
+   "path": "/stations",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -417,8 +415,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/advent-lent",
+   "where": "premium 375 15-18 kids-examen",
+   "path": "/examen",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -426,8 +424,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/resources",
+   "where": "premium 375 15-18 kids-reflection",
+   "path": "/game/reflection",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -435,8 +433,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/discover",
+   "where": "premium 375 15-18 kids-big-questions",
+   "path": "/big-questions",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -444,8 +442,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/customs",
+   "where": "premium 375 15-18 kids-sparring",
+   "path": "/sparring",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -453,8 +451,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/routines",
+   "where": "premium 375 15-18 kids-compass",
+   "path": "/compass",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -462,8 +460,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/sacrament-prep",
+   "where": "premium 375 15-18 kids-lectio",
+   "path": "/lectio",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -471,8 +469,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/parent-coach",
+   "where": "premium 375 15-18 kids-quiet-room",
+   "path": "/quiet-room",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -480,8 +478,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/novenas",
+   "where": "premium 375 15-18 game match",
+   "path": "/game/match",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -489,8 +487,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/devotions",
+   "where": "premium 375 15-18 game bible",
+   "path": "/game/bible",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -498,8 +496,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/season-printables",
+   "where": "premium 375 15-18 game who-am-i",
+   "path": "/game/who-am-i",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -507,8 +505,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/acknowledgements",
+   "where": "premium 375 15-18 game memory",
+   "path": "/game/memory",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -516,8 +514,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/privacy",
+   "where": "premium 375 15-18 game puzzle",
+   "path": "/game/puzzle",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -525,8 +523,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/subscription",
+   "where": "premium 375 15-18 game virtue",
+   "path": "/game/virtue",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -534,8 +532,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/favourites",
+   "where": "premium 375 15-18 game citation",
+   "path": "/game/citation",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -543,8 +541,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/personal-dates",
+   "where": "premium 375 15-18 game mass-prep",
+   "path": "/game/mass-prep",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -552,8 +550,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/capsule",
+   "where": "premium 375 15-18 game reflection",
+   "path": "/game/reflection",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -561,17 +559,8 @@
    "dead": []
   },
   {
-   "where": "free 375 parent-route",
-   "path": "/turn-taker",
-   "w": 375,
-   "scrollWidth": 375,
-   "back": true,
-   "small": 0,
-   "dead": []
-  },
-  {
-   "where": "free 375 parent-route",
-   "path": "/invite-family",
+   "where": "premium 375 15-18 game journal",
+   "path": "/game/journal",
    "w": 375,
    "scrollWidth": 375,
    "back": true,
@@ -579,11 +568,5 @@
    "dead": []
   }
  ],
- "issues": [
-  {
-   "where": "free 375 2-4 kids-stories",
-   "path": "/library/stories",
-   "issue": "text: nan"
-  }
- ]
+ "issues": []
 }

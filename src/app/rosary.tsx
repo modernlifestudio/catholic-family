@@ -41,9 +41,11 @@ export default function RosaryScreen() {
           <Chip key={s.id} label={s.title.replace(' Mysteries', '') + (s.id === suggested ? ' · today' : '')} selected={s.id === setId} onPress={() => choose(s.id)} />
         ))}
       </View>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+      <View style={{ flexDirection: 'row', gap: 8 }}>
         {set.decades.map((d, i) => (
-          <Chip key={d.title} label={String(i + 1)} selected={i === pos.decade} onPress={() => { setPos({ decade: i, bead: 0 }); setFinished(false); }} />
+          <View key={d.title} style={{ flex: 1, minWidth: 48 }}>
+            <Chip block testID={'rosary-decade-' + (i + 1)} label={String(i + 1)} selected={i === pos.decade} onPress={() => { setPos({ decade: i, bead: 0 }); setFinished(false); }} />
+          </View>
         ))}
       </View>
       <Card>

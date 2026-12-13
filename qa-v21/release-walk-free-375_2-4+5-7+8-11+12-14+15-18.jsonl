@@ -1,6 +1,6 @@
 {"where": "free 375 picker", "path": "/kids", "w": 375, "scrollWidth": 375, "back": true, "small": 0, "dead": []}
 {"where": "free 375 2-4 kid-space", "path": "/kid-space", "w": 375, "scrollWidth": 375, "back": true, "small": 0, "dead": []}
-{"where": "free 375 2-4 kids-stories", "path": "/library/stories", "w": 375, "scrollWidth": 375, "back": true, "small": 0, "dead": ["nan"]}
+{"where": "free 375 2-4 kids-stories", "path": "/library/stories", "w": 375, "scrollWidth": 375, "back": true, "small": 0, "dead": []}
 {"where": "free 375 2-4 kids-games", "path": "/games", "w": 375, "scrollWidth": 375, "back": true, "small": 0, "dead": []}
 {"where": "free 375 2-4 kids-colouring", "path": "/quiet-pages", "w": 375, "scrollWidth": 375, "back": true, "small": 0, "dead": []}
 {"where": "free 375 2-4 kids-mass", "path": "/mass-follow", "w": 375, "scrollWidth": 375, "back": true, "small": 0, "dead": []}

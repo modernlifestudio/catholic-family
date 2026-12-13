@@ -2,11 +2,13 @@
 Web export served on http://127.0.0.1:8797 with SPA fallback."""
 import asyncio, os, json, re, sys
 PHASE=sys.argv[1] if len(sys.argv)>1 else 'all'
+BSET=(sys.argv[2].split(',') if len(sys.argv)>2 else ['2-4','5-7','8-11','12-14','15-18'])
+RUN=PHASE+'_'+'+'.join(BSET)
 from playwright.async_api import async_playwright
 OUT=os.path.join(os.path.dirname(__file__),'..','qa-v21'); os.makedirs(OUT,exist_ok=True)
 BASE='http://127.0.0.1:8797'
 BANDS=['2-4','5-7','8-11','12-14','15-18']
-DEAD=re.compile(r"Not enough|Unknown game|Unmatched Route|This screen doesn|not found|No saint for this round|No matching quizzes|No discussion for this age|No name to unscramble|Not this age’s game|undefined|NaN|\bAI\b|artificial intelligence|color\b|favorite|center\b",re.I)
+DEAD=re.compile(r"(?i:Not enough|Unknown game|Unmatched Route|This screen doesn|not found|No saint for this round|No matching quizzes|No discussion for this age|No name to unscramble|Not this age’s game|color\b|favorite|center\b|artificial intelligence)|\bundefined\b|\bNaN\b|\bAI\b")
 AUDIT_JS="""() => { const w = window.innerWidth; const sw = document.scrollingElement.scrollWidth;
  const back = !!document.querySelector('[aria-label="Go back"]');
  let small = 0, smallS = [];
@@ -33,7 +35,7 @@ async def check(page, label, path, shot=None, full=False, expect_back=True):
     m = DEAD.findall(t)
     row={'where':label,'path':path,'w':o['w'],'scrollWidth':o['sw'],'back':o['back'],'small':o['small'],'dead':list(set(m))}
     rows.append(row)
-    open(os.path.join(OUT,'release-walk-%s.jsonl' % PHASE),'a').write(json.dumps(row,ensure_ascii=False)+'\n')
+    open(os.path.join(OUT,'release-walk-%s.jsonl' % RUN),'a').write(json.dumps(row,ensure_ascii=False)+'\n')
     if m: issues.append({'where':label,'path':path,'issue':'text: '+', '.join(sorted(set(m)))})
     if o['sw'] > o['w'] + 1: issues.append({'where':label,'path':path,'issue':'page overflow %s>%s' % (o['sw'],o['w'])})
     if expect_back and not o['back']: issues.append({'where':label,'path':path,'issue':'no back control'})
@@ -45,6 +47,7 @@ async def tiles_on(page):
     return await page.evaluate("""() => [...document.querySelectorAll('[data-testid^="kids-"]')].map(e => e.getAttribute('data-testid'))""")
 async def walk(page, tier, vw):
     for i, (name, band) in enumerate(KIDS):
+        if band not in BSET: continue
         await page.goto(BASE+'/kids', wait_until='networkidle'); await page.wait_for_timeout(900)
         await page.get_by_test_id('kid-card-%d' % i).click(); await page.wait_for_timeout(1200)
         if tier == 'free' and i > 0:
@@ -88,6 +91,7 @@ async def main():
             if vw==390: await check(page,'%s hub'%tier,'/', '00-entry-hub-%s'%tier, False, False)
             await check(page,'%s %d picker'%(tier,vw),'/kids','05-whos-playing-%s'%tier if vw==390 else None)
             await walk(page, tier, vw)
+            if '2-4' not in BSET: await ctx.close(); continue
             # Parents Space and every card
             await check(page,'%s %d parents'%(tier,vw),'/parents','06-parents-space-%s'%tier if vw==390 else None, True)
             pids = await page.evaluate("""() => [...document.querySelectorAll('[data-testid^="parents-"]')].map(e => e.getAttribute('data-testid'))""")
@@ -103,7 +107,7 @@ async def main():
             log.append('%s %d page errors: %d %s' % (tier, vw, len(errs), errs[:2]))
             await ctx.close()
         await b.close()
-    json.dump({'rows':rows,'issues':issues},open(os.path.join(OUT,'release-walk-%s.json' % PHASE),'w'),indent=1,ensure_ascii=False)
+    json.dump({'rows':rows,'issues':issues},open(os.path.join(OUT,'release-walk-%s.json' % RUN),'w'),indent=1,ensure_ascii=False)
     print('\n'.join(log)); print('screens checked:', len(rows)); print('issues:', len(issues))
     from collections import Counter
     c = Counter((i['issue'][:70], i['path']) for i in issues)
