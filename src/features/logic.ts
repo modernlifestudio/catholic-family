@@ -186,7 +186,7 @@ export function zeroPrepFor(date: string): ZeroPrepDay | null {
   return null;
 }
 
-/** The first week of each season is free. The rest comes with Premium or that season’s pack. */
+/** The first week of each season is free. The rest comes with the one subscription (legacy pack owners keep theirs). */
 export const ZERO_PREP_FREE_DAYS = 7;
 export function zeroPrepLocked(day: ZeroPrepDay, isPremium: boolean, ownedPacks: string[]): boolean {
   if (isPremium || day.index < ZERO_PREP_FREE_DAYS) return false;

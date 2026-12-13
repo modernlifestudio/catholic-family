@@ -50,9 +50,10 @@ test('screens are wired to the age lock', () => {
   for (const file of ['src/app/(tabs)/games.tsx', 'src/app/parent.tsx']) {
     const src = read(file);
     assert.ok(!src.includes('updateChild'), file + ' must not change the saved age group');
-    assert.ok(src.includes('requireParent'), file + ' gates previews');
   }
-  assert.ok(read('src/components/ChildSwitcher.tsx').includes('requireParent'));
+  // Build 18: switching age or child is one tap on the age bar, everywhere.
+  assert.ok(read('src/app/(tabs)/games.tsx').includes('<AgeBar'));
+  assert.ok(read('src/components/ChildSwitcher.tsx').includes('AgeBar'));
   assert.ok(read('src/app/family.tsx').includes('<ParentOnlyScreen'));
   assert.ok(read('src/app/_layout.tsx').includes('<RouteAgeGuard />'));
   for (const route of ITEM_ROUTES) assert.ok(fs.existsSync(path.join(root, 'src/app', route)), route);

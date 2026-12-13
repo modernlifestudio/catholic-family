@@ -15,9 +15,9 @@ export type GameFeature = {
 
 const YOUNG: GameFeature[] = [
   { kind: 'colouring', title: 'Quiet Pages', subtitle: QUIET_PAGE_COUNT + ' pages to colour, silent at Mass', art: 'colour' },
-  { kind: 'match', title: 'Simple match', subtitle: 'Two saints and the care they are known for', art: 'saints' },
-  { kind: 'who-am-i', title: 'Who is this?', subtitle: 'Two choices from the calendar', art: 'puzzle' },
-  { kind: 'bible', title: 'Story order', subtitle: 'Three Bible stories, earliest first', art: 'bible' },
+  { kind: 'match', title: 'Saint Match', subtitle: 'Four big pictures, tap two that go together', art: 'saints' },
+  { kind: 'bible', title: 'Story Order', subtitle: 'Three pictures: first, next, last', art: 'bible' },
+  { kind: 'who-am-i', title: 'Who is this?', subtitle: 'Two big choices', art: 'puzzle' },
 ];
 
 const CHILD: GameFeature[] = [
@@ -58,7 +58,7 @@ export function gameLineup(age: AgeBand): GameFeature[] {
 }
 
 export function gamesBlurb(age: AgeBand, quizCount: number): string {
-  if (age === '2-4') return `${quizCount} short quizzes, plus colouring, a two-card match, and a two-choice saint guess.`;
+  if (age === '2-4') return `Picture games with big buttons and short words, plus colouring and ${quizCount} tiny quizzes.`;
   if (age === '5-7') return `${quizCount} short quizzes, plus matching, story order, and memory. Colouring is optional.`;
   if (age === '8-11') return `${quizCount} quizzes, plus memory, story order, a name puzzle, and Quiet Pages colouring.`;
   if (age === '12-14') return `${quizCount} quizzes with serious choices, plus a virtue scenario, citation practice, and Mass prep.`;

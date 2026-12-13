@@ -107,10 +107,6 @@ export default function ParentScreen() {
         <AppText variant="heading">{t('parent_notes')}</AppText>
         <AppText variant="small">{t('parent_notes_sub')}</AppText>
       </Card>
-      <Card onPress={() => router.push('/shop')}>
-        <AppText variant="heading">{t('parent_shop')}</AppText>
-        <AppText variant="small">{t('shop_more_body')}</AppText>
-      </Card>
       <Card onPress={() => router.push('/assistant')}>
         <AppText variant="label">Ask the library</AppText>
         <AppText variant="heading">Search what is already on this device</AppText>

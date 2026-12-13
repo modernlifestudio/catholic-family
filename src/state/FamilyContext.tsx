@@ -7,6 +7,9 @@ import {
   ALL_CHILDREN,
   cleanDisplayName,
   createFamily,
+  migrateBuild18,
+  pickAgeBand,
+  pickChild,
   isFavourite,
   premiumActive,
   progressKey,
@@ -100,6 +103,8 @@ type FamilyContextValue = {
   signOut: () => Promise<void>;
   updateFamily: (recipe: (family: FamilyData) => FamilyData) => void;
   setActiveChild: (id: string) => void;
+  /** Build 18: one tap on the age bar. */
+  setAgeBand: (band: AgeBand) => void;
   addChild: (displayName: string, ageBand: AgeBand) => string | null;
   updateChild: (id: string, displayName: string, ageBand: AgeBand) => void;
   removeChild: (id: string) => void;
@@ -122,7 +127,6 @@ type FamilyContextValue = {
   addHouseholdMember: (displayName: string, role: HouseholdRole) => string | null;
   removeHouseholdMember: (id: string) => void;
   purchasePlan: (plan: 'annual' | 'monthly') => Promise<PurchaseResult>;
-  purchasePack: (packId: string) => Promise<PurchaseResult>;
   restorePurchases: () => Promise<PurchaseResult>;
   exportPayload: () => string;
   deleteAccount: () => Promise<void>;
@@ -161,8 +165,10 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
     load()
       .then((store) => {
         if (cancelled) return;
-        setAccounts(store.accounts);
+        const migrated = Object.fromEntries(Object.entries(store.accounts).map(([key, fam]) => [key, migrateBuild18(fam)]));
+        setAccounts(migrated);
         setEmail(store.sessionEmail);
+        if (Object.keys(migrated).some((key) => migrated[key] !== store.accounts[key])) void saveStore({ ...store, accounts: migrated }).catch(() => undefined);
       })
       .catch(() => undefined)
       .finally(() => {
@@ -227,7 +233,8 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!ready || !email || Platform.OS === 'web') return;
     let cancelled = false;
-    void loadStoreGrants().then((result) => {
+    // Build 18: a quiet read of current entitlements. Never AppStore.sync at launch, so opening the app never asks for an Apple ID.
+    void loadStoreGrants({ askAppleId: false }).then((result) => {
       if (cancelled || result.status !== 'restored') return;
       void syncGrants(result.grants, 'auto');
     });
@@ -352,7 +359,8 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         persist(null, accounts);
       },
       updateFamily,
-      setActiveChild: (id) => updateFamily((current) => ({ ...current, activeChildId: id })),
+      setActiveChild: (id) => updateFamily((current) => pickChild(current, id)),
+      setAgeBand: (band) => updateFamily((current) => pickAgeBand(current, band)),
       addChild: (displayName, band) => {
         const name = cleanDisplayName(displayName);
         if (!name || !family) return 'Enter a display name.';
@@ -420,16 +428,8 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };
         return result;
       },
-      purchasePack: async (packId) => {
-        const token = email ? await accountToken(email) : null;
-        const result = await requestStorePurchase(packId, token);
-        if (result.status !== 'purchased') return result;
-        const synced = await syncGrants(result.grants, 'purchase');
-        if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };
-        return result;
-      },
       restorePurchases: async () => {
-        const result = await loadStoreGrants();
+        const result = await loadStoreGrants({ askAppleId: true });
         if (result.status !== 'restored') return result;
         const synced = await syncGrants(result.grants, 'restore');
         if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };

@@ -1,0 +1,43 @@
+import { ScrollView, View } from 'react-native';
+import { AGE_BANDS } from '../content/types';
+import { ALL_CHILDREN } from '../logic/family';
+import { useFamily } from '../state/FamilyContext';
+import { useTheme } from '../theme/ThemeContext';
+import { AppText, Chip } from './ui';
+
+export const SHORT_AGE: Record<string, string> = { '2-4': '2–4', '5-7': '5–7', '8-11': '8–11', '12-14': '12–14', '15-18': '15–18' };
+
+/**
+ * Build 18: the one-tap age bar. Children first (when there is more than one), then the five age groups.
+ * One tap changes what every screen shows. No Settings, no Parent Gate.
+ */
+export function AgeBar({ label = true }: { label?: boolean }) {
+  const { family, ageBand, setActiveChild, setAgeBand } = useFamily();
+  const { palette } = useTheme();
+  if (!family) return null;
+  const many = family.children.length > 1;
+  return (
+    <View style={{ gap: 6 }} testID="age-bar">
+      {label ? <AppText variant="label">Showing for</AppText> : null}
+      {many ? (
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
+          {family.children.map((child) => (
+            <Chip
+              key={child.id}
+              testID={'age-bar-child-' + child.id}
+              label={child.displayName + ' · ' + SHORT_AGE[child.ageBand]}
+              selected={family.activeChildId === child.id && !family.viewBand}
+              onPress={() => setActiveChild(child.id)}
+            />
+          ))}
+        </ScrollView>
+      ) : null}
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
+        {AGE_BANDS.map((band) => (
+          <Chip key={band} testID={'age-bar-' + band} label={'Ages ' + SHORT_AGE[band]} selected={ageBand === band} onPress={() => setAgeBand(band)} />
+        ))}
+      </ScrollView>
+      {family.activeChildId === ALL_CHILDREN && many ? <AppText variant="small" color={palette.muted}>Everyone · showing the youngest age</AppText> : null}
+    </View>
+  );
+}

@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Platform } from 'react-native';
-import { PACK_PRODUCT_IDS, SUBSCRIPTION_PRODUCT_IDS } from './products';
+import { SUBSCRIPTION_PRODUCT_IDS } from './products';
 
 const SUBSCRIPTION_IDS = [...SUBSCRIPTION_PRODUCT_IDS];
-const PACK_IDS = [...PACK_PRODUCT_IDS];
 
 type StoreItem = {
   id?: string;
@@ -26,9 +25,8 @@ export function useStorePrices(): Record<string, string> {
         const iap = await import('expo-iap');
         await iap.initConnection();
         const subscriptions = (await iap.fetchProducts({ skus: SUBSCRIPTION_IDS, type: 'subs' })) as StoreItem[] | null;
-        const packs = (await iap.fetchProducts({ skus: PACK_IDS, type: 'in-app' })) as StoreItem[] | null;
         const next: Record<string, string> = {};
-        for (const item of [...(subscriptions ?? []), ...(packs ?? [])]) {
+        for (const item of [...(subscriptions ?? [])]) {
           const id = itemId(item);
           if (id && item.displayPrice) next[id] = item.displayPrice;
         }

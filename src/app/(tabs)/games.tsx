@@ -3,11 +3,10 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { ListScreen } from '../../components/ListScreen';
-import { useParentGate } from '../../features/ParentGate';
-import { previewNeedsParent } from '../../logic/ageScope';
-import { AppText, Card, Chip, ListGroup, ListRow, LockDot, SearchField } from '../../components/ui';
+import { AgeBar } from '../../components/AgeBar';
+import { AppText, Card, ListGroup, ListRow, LockDot, SearchField } from '../../components/ui';
 import { quizzes } from '../../content/catalog';
-import { AGE_BANDS, type AgeBand } from '../../content/types';
+import type { AgeBand } from '../../content/types';
 import { AGE_LABELS } from '../../logic/age';
 import { itemMatchesAge } from '../../logic/age';
 import { activeChild } from '../../logic/family';
@@ -22,22 +21,12 @@ const ICON = { saints: 'account-group-outline', bible: 'book-open-page-variant-o
 
 export default function GamesScreen() {
   const { ageBand, family, isPremium, progressFor } = useFamily();
-  const { requireParent } = useParentGate();
   const { palette, kid } = useTheme();
   const access = family?.contentAccess ?? 'age-matched';
   const child = family ? activeChild(family) : null;
-  const [browse, setBrowse] = useState<AgeBand>(ageBand);
+  // Build 18: one age everywhere. The age bar changes it for the whole app in one tap.
+  const browse: AgeBand = ageBand;
   const [query, setQuery] = useState('');
-  const [seenAge, setSeenAge] = useState<AgeBand>(ageBand);
-  if (seenAge !== ageBand) {
-    setSeenAge(ageBand);
-    setBrowse(ageBand);
-  }
-
-  // Age chips preview another band; they never change the child's saved age group.
-  const chooseAge = async (band: AgeBand) => {
-    if (!previewNeedsParent(ageBand, band) || (await requireParent())) setBrowse(band);
-  };
 
   const features = gameLineup(browse);
   const searching = query.trim().length > 0;
@@ -49,13 +38,13 @@ export default function GamesScreen() {
   const header = (
     <>
       <SearchField testID="games-search" value={query} onChangeText={setQuery} placeholder="Search quizzes" />
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-        {AGE_BANDS.map((band) => (
-          <Chip key={band} label={AGE_LABELS[band]} selected={browse === band} onPress={() => void chooseAge(band)} />
-        ))}
-      </View>
+      <AgeBar />
       {searching ? null : (
         <>
+          <ListGroup title="Stories and saints">
+            <ListRow testID="games-stories" title="Bible stories" body={'Stories for ' + AGE_LABELS[browse]} onPress={() => router.push('/library/stories')} />
+            <ListRow title="Saints" body="Saints told for this age" onPress={() => router.push('/saints')} />
+          </ListGroup>
           <AppText variant="small">{gamesBlurb(browse, list.length)}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
             {features.map((feature) => (
@@ -97,10 +86,6 @@ export default function GamesScreen() {
               <ListRow title="Lectio Divina" body="Read, reflect, pray and rest with the Gospel" onPress={() => router.push('/lectio')} />
             </ListGroup>
           ) : null}
-          <ListGroup title="Learn">
-            <ListRow title="Bible stories" body="Read together, or tap Listen" onPress={() => router.push('/library/stories')} />
-            <ListRow title="Saints" body="By month, theme, and UK and Ireland" onPress={() => router.push('/saints')} />
-          </ListGroup>
           <AppText variant="heading" accessibilityRole="header">Quizzes</AppText>
         </>
       )}
@@ -108,7 +93,7 @@ export default function GamesScreen() {
   );
   return (
     <ListScreen
-      title="Play & Learn"
+      title="Stories & Play"
       kicker={child ? child.displayName + ' · ' + AGE_LABELS[browse] : AGE_LABELS[browse]}
       header={header}
       data={list}

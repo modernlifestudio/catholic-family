@@ -163,7 +163,6 @@ export default function SettingsScreen() {
       ))}
 
       <Button label={t('subscription')} tone="secondary" onPress={() => router.push('/subscription')} />
-      <Button label={t('shop')} tone="secondary" onPress={() => router.push('/shop')} />
       <Button label={t('privacy')} tone="secondary" onPress={() => router.push('/privacy')} />
       <Button label={t('about_library')} tone="secondary" onPress={() => router.push('/admin')} />
 

@@ -84,14 +84,18 @@ export async function requestStorePurchase(productId: string, appAccountToken?: 
   });
 }
 
-/** Read current StoreKit entitlements. Finishes any transaction still open. */
-export async function loadStoreGrants(): Promise<PurchaseResult> {
+/**
+ * Read current StoreKit entitlements. Finishes any transaction still open.
+ * askAppleId: true only when a parent taps Restore Purchases. AppStore.sync can show the Apple ID sign-in sheet,
+ * so it never runs at launch (Build 18).
+ */
+export async function loadStoreGrants(options: { askAppleId: boolean } = { askAppleId: false }): Promise<PurchaseResult> {
   const store = await iap();
   if (!store) return { status: 'unavailable', message: 'Restore is available on iPhone.' };
   try {
     await store.initConnection();
-    await store.restorePurchases();
-    const purchases = await store.getAvailablePurchases();
+    if (options.askAppleId) await store.restorePurchases();
+    const purchases = await store.getAvailablePurchases({ alsoPublishToEventListenerIOS: false, onlyIncludeActiveItemsIOS: true });
     for (const purchase of purchases) {
       try {
         await store.finishTransaction({ purchase: purchase as never, isConsumable: false });

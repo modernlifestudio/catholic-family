@@ -1,18 +1,25 @@
-import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { AppText, Banner, Button, Card, Screen, TextLink } from '../components/ui';
-import { TERMS_OF_USE_URL } from '../config/offers';
-import { PRIVACY_POLICY_URL } from '../config/offers';
+import { AppText, Banner, Button, Screen, TextLink } from '../components/ui';
+import { PRIVACY_POLICY_URL, TERMS_OF_USE_URL } from '../config/offers';
 import { SUBSCRIPTION, priceLine } from '../config/subscription';
-import { useT } from '../i18n/useT';
 import { openExternal } from '../logic/deviceActions';
 import { premiumActive } from '../logic/family';
 import type { PurchaseResult } from '../logic/storeKit';
 import { useStorePrices } from '../logic/storePrices';
 import { useParentGate } from '../features/ParentGate';
-import { bibleStories, guides, prayers, printables, quizzes, saints } from '../content/catalog';
 import { useFamily } from '../state/FamilyContext';
+import { useTheme } from '../theme/ThemeContext';
+
+/** Build 18: five plain benefits. No packs, no add-ons, no tiers. */
+export const PAYWALL_HEADLINE = 'Everything for your Catholic family, in one place';
+export const PAYWALL_BENEFITS = [
+  'Every age from 2 to 18, for all your children',
+  'Daily prayers and Bible stories',
+  'Toddler-to-teen games and quizzes',
+  'Every liturgical season included',
+  'No extra purchases, ever',
+];
 
 function resultMessage(result: PurchaseResult): string | null {
   if (result.status === 'purchased' || result.status === 'restored') return null;
@@ -25,15 +32,15 @@ function resultMessage(result: PurchaseResult): string | null {
 export default function Paywall() {
   const { family, purchasePlan, restorePurchases } = useFamily();
   const storePrices = useStorePrices();
-  const t = useT();
+  const { palette } = useTheme();
   const { requireParent } = useParentGate();
+  const [plan, setPlan] = useState<'annual' | 'monthly'>('annual');
   const [note, setNote] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   if (!family) return null;
-  const country = family.country;
   const entitled = premiumActive(family);
-  const annualPrice = storePrices[SUBSCRIPTION.annual.id] ?? priceLine('annual', country);
-  const monthlyPrice = storePrices[SUBSCRIPTION.monthly.id] ?? priceLine('monthly', country);
+  const annualPrice = storePrices[SUBSCRIPTION.annual.id] ?? priceLine('annual', family.country).split(' ')[0];
+  const monthlyPrice = storePrices[SUBSCRIPTION.monthly.id] ?? priceLine('monthly', family.country).split(' ')[0];
 
   const run = async (key: string, action: () => Promise<PurchaseResult>) => {
     if (key !== 'restore' && !(await requireParent())) return;
@@ -41,73 +48,72 @@ export default function Paywall() {
     setNote(null);
     const result = await action();
     setBusy(null);
-    if (result.status === 'restored' && result.grants.length === 0) {
-      setNote('No purchases were found for this Apple ID.');
-      return;
-    }
-    if (result.status === 'purchased' || result.status === 'restored') {
-      setNote(result.status === 'restored' ? 'Purchases restored.' : 'Purchase confirmed.');
-      return;
-    }
+    if (result.status === 'restored' && result.grants.length === 0) return setNote('No purchases were found for this Apple ID.');
+    if (result.status === 'purchased' || result.status === 'restored') return setNote(result.status === 'restored' ? 'Purchases restored.' : 'Purchase confirmed. Welcome!');
     setNote(resultMessage(result));
   };
 
+  const PlanCard = ({ id, title, price, line, badge }: { id: 'annual' | 'monthly'; title: string; price: string; line: string; badge?: string }) => {
+    const selected = plan === id;
+    return (
+      <Pressable
+        testID={'paywall-plan-' + id}
+        accessibilityRole="radio"
+        accessibilityState={{ selected }}
+        accessibilityLabel={title + ', ' + price}
+        onPress={() => setPlan(id)}
+        style={{ flex: 1, minHeight: 132, borderRadius: 20, borderWidth: selected ? 3 : 1.5, borderColor: selected ? palette.ink : palette.line, backgroundColor: palette.surface, padding: 16, gap: 6 }}
+      >
+        {badge ? (
+          <View style={{ alignSelf: 'flex-start', backgroundColor: palette.gold, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 }}>
+            <AppText variant="small" color="#FFFFFF" style={{ fontWeight: '700' }}>{badge}</AppText>
+          </View>
+        ) : <View style={{ height: 22 }} />}
+        <AppText variant="heading">{title}</AppText>
+        <AppText variant="title">{price}</AppText>
+        <AppText variant="small">{line}</AppText>
+      </Pressable>
+    );
+  };
+
   return (
-    <Screen back title={t('paywall_title')} kicker={t('paywall_kicker')}>
-      {note ? <Banner tone={note.includes('confirmed') || note.includes('restored') ? 'sage' : 'danger'} text={note} /> : null}
-      <Card>
-        <AppText variant="heading">{t('paywall_free')}</AppText>
-        <AppText>{t('paywall_free_body')}</AppText>
-        <AppText variant="small">{t('paywall_free_note')}</AppText>
-      </Card>
-      <Card>
-        <AppText variant="label">Premium includes, for every child in the household</AppText>
-        <AppText variant="small">• {prayers.length} prayers · {quizzes.length} quizzes · {bibleStories.filter((s) => s.kind === 'bible-story').length} Bible stories</AppText>
-        <AppText variant="small">• {saints.length} saints · {guides.length} parent guides · {printables.length} printables</AppText>
-        <AppText variant="small">• Every season programme and every Advent and Lent dinner-table card</AppText>
-      </Card>
-      <Card>
-        <AppText variant="label">1 year · auto-renewable</AppText>
-        <AppText variant="title">{annualPrice}</AppText>
-        <AppText>{t('paywall_hero')}</AppText>
-        <AppText variant="small">
-          New subscribers get a 7-day free trial from the App Store, then {annualPrice} per year. The subscription renews automatically unless you cancel at least 24 hours before the trial or the current period ends. Payment is charged to your Apple ID.
-        </AppText>
-        {entitled ? <AppText variant="small">{t('paywall_included')}</AppText> : null}
-        <Button
-          testID="paywall-trial"
-          label={busy === 'annual' ? 'Contacting the App Store…' : t('paywall_trial')}
-          disabled={!!busy}
-          onPress={() => void run('annual', () => purchasePlan('annual'))}
-        />
-      </Card>
-      <Card>
-        <AppText variant="label">1 month · auto-renewable</AppText>
-        <AppText variant="heading">{monthlyPrice}</AppText>
-        <AppText variant="small">
-          {monthlyPrice} per month. No free trial. It renews automatically unless you cancel at least 24 hours before the period ends. Payment is charged to your Apple ID.
-        </AppText>
-        <Button
-          testID="paywall-monthly"
-          label={busy === 'monthly' ? 'Contacting the App Store…' : t('paywall_monthly')}
-          tone="secondary"
-          disabled={!!busy}
-          onPress={() => void run('monthly', () => purchasePlan('monthly'))}
-        />
-      </Card>
-      <AppText variant="small">Manage or cancel in Settings, Apple ID, Subscriptions.</AppText>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 16 }}>
-        <TextLink label="Terms of Use" onPress={() => void openExternal(TERMS_OF_USE_URL)} />
-        <TextLink label="Privacy Policy" onPress={() => void openExternal(PRIVACY_POLICY_URL)} />
+    <Screen back title="Premium">
+      {note ? <Banner tone={/confirmed|restored/i.test(note) ? 'sage' : 'danger'} text={note} /> : null}
+      <AppText variant="display">{PAYWALL_HEADLINE}</AppText>
+      <View style={{ gap: 12 }}>
+        {PAYWALL_BENEFITS.map((line) => (
+          <View key={line} style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+            <View style={{ width: 28, height: 28, borderRadius: 14, backgroundColor: palette.goldSoft, alignItems: 'center', justifyContent: 'center' }}>
+              <AppText color={palette.gold} style={{ fontWeight: '700' }}>✓</AppText>
+            </View>
+            <AppText style={{ flex: 1, fontSize: 18 }}>{line}</AppText>
+          </View>
+        ))}
       </View>
-      <Button label={t('paywall_seasons')} tone="secondary" onPress={() => router.push('/shop')} />
-      <Button
-        testID="paywall-restore"
-        label={busy === 'restore' ? 'Restoring…' : t('restore')}
-        tone="secondary"
-        disabled={!!busy}
-        onPress={() => void run('restore', () => restorePurchases())}
-      />
+      {entitled ? (
+        <Banner tone="sage" text="You have Premium. Everything is open for every child." />
+      ) : (
+        <>
+          <View style={{ flexDirection: 'row', gap: 12 }}>
+            <PlanCard id="annual" title="Yearly" price={annualPrice} line="7 days free, then per year" badge="Save 50%" />
+            <PlanCard id="monthly" title="Monthly" price={monthlyPrice} line="per month, no trial" />
+          </View>
+          <Button
+            testID="paywall-continue"
+            label={busy && busy !== 'restore' ? 'Contacting the App Store…' : plan === 'annual' ? 'Start 7-day free trial' : 'Subscribe monthly'}
+            disabled={!!busy}
+            onPress={() => void run(plan, () => purchasePlan(plan))}
+          />
+          <AppText variant="small" style={{ textAlign: 'center' }}>
+            {plan === 'annual' ? 'Free for 7 days, then ' + annualPrice + ' a year.' : monthlyPrice + ' a month.'} Renews automatically. Cancel any time in your Apple ID settings, at least 24 hours before renewal.
+          </AppText>
+        </>
+      )}
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 18, justifyContent: 'center' }}>
+        <TextLink label={busy === 'restore' ? 'Restoring…' : 'Restore purchases'} accessibilityRole="button" onPress={() => void run('restore', () => restorePurchases())} />
+        <TextLink label="Terms" onPress={() => void openExternal(TERMS_OF_USE_URL)} />
+        <TextLink label="Privacy" onPress={() => void openExternal(PRIVACY_POLICY_URL)} />
+      </View>
     </Screen>
   );
 }

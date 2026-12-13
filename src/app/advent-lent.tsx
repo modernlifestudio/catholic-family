@@ -25,9 +25,9 @@ export default function AdventLentScreen() {
       <AppText variant="small">Five minutes at the dinner table. No crafts, glue or printing.</AppText>
       {locked ? (
         <Card>
-          <AppText variant="heading">The rest of {name} is in the {name} pack</AppText>
-          <AppText>The first week is free. The {name} pack or Premium opens every day’s card.</AppText>
-          <Button label={'See what the ' + name + ' pack includes'} onPress={() => router.push({ pathname: '/pack/[id]', params: { id: day.season === 'advent' ? 'pack_advent_2026' : 'pack_lent' } })} />
+          <AppText variant="heading">The rest of {name} is in Premium</AppText>
+          <AppText>The first week is free. Premium opens every day’s card, and every season, with no extra purchases.</AppText>
+          <Button label="See Premium" onPress={() => router.push('/paywall')} />
         </Card>
       ) : (
         <Card>

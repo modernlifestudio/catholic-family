@@ -82,7 +82,7 @@ test('trial, prices, notes, and prayers', () => {
   assert.equal(bought.ownedPacks?.[0], 'pack_advent_2026');
   const revoked = applyStorePurchases(locked, [{ productId: 'pack_lent', state: 'purchased', revoked: true }]);
   assert.equal(revoked.ownedPacks?.length, 0);
-  assert.equal(isSafetyRoute('/shop'), true);
+  assert.equal(isSafetyRoute('/paywall'), true);
   assert.equal(SUPPORT_EMAIL, 'hello@modernlife.studio');
   assert.equal(DEVELOPER_WEBSITE, 'https://modernlife.studio');
   assert.match(mailtoSupport(), /^mailto:hello@modernlife\.studio\?subject=/);

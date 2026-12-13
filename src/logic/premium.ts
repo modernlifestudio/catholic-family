@@ -32,7 +32,6 @@ const SAFETY_PREFIXES = [
   '/notifications',
   '/paywall',
   '/subscription',
-  '/shop',
   '/welcome',
   '/sign-in',
   '/onboarding',
@@ -83,7 +82,7 @@ export function seasonLocked(id: string, isPremium: boolean, ownedPacks: string[
   if (isPremium) return false;
   if (ownedPacks.some((packId) => packOpensSeason(packId, id))) return false;
   if (FREE_SEASON_IDS.has(id)) return false;
-  // The general Advent and Lent programmes are free samples. The age-by-age programmes come with the season pack.
+  // The general Advent and Lent programmes are free samples. Everything else comes with the one subscription (no separate packs).
   return !/^season-(advent|lent)(-[abc])?$/.test(id);
 }
 

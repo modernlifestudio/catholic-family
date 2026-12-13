@@ -1,6 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState, type ReactElement } from 'react';
 import { ListScreen } from '../../components/ListScreen';
+import { AgeBar } from '../../components/AgeBar';
 import { Ionicons } from '@expo/vector-icons';
 import { View } from 'react-native';
 import { AppText, Card, Chip, LockDot, Screen, SearchField } from '../../components/ui';
@@ -75,7 +76,7 @@ export default function LibraryScreen() {
                 <Card key={card.key} onPress={() => openStory(card.kind, card.id)}>
                   <RowTitle title={card.title} locked={locked} />
                   <AppText variant="small">
-                    {card.subtitle} · ages {card.ageGroup}
+                    {card.subtitle} · {AGE_LABELS[card.ageGroup as AgeBand] ?? 'All ages'}
                   </AppText>
                 </Card>
               );
@@ -157,6 +158,7 @@ export default function LibraryScreen() {
       kicker={access === 'age-matched' ? `Ages ${ageBand}` : 'All ages'}
       header={
         <>
+      <AgeBar />
       <SearchField value={query} onChangeText={setQuery} placeholder={`Search ${title.toLowerCase()}`} />
       {kind === 'stories' ? (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>

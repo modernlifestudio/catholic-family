@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../../theme/ThemeContext';
 import { fontScale } from '../../theme/tokens';
 
-/** Five tabs, one clear job each: Today · Pray · Mass · Play & Learn · Family. */
+/** Build 18: four tabs, one clear job each: Today · Pray · Stories & Play · More. Mass opens from Today. */
 export default function TabLayout() {
   const insets = useSafeAreaInsets();
   const { palette } = useTheme();
@@ -50,6 +50,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="mass"
         options={{
+          href: null,
           title: 'Mass',
           tabBarAccessibilityLabel: 'Mass',
           tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><MaterialCommunityIcons name="church" color={tint(color)} size={size - 2} /></TabIcon>,
@@ -58,17 +59,17 @@ export default function TabLayout() {
       <Tabs.Screen
         name="games"
         options={{
-          title: 'Play & Learn',
-          tabBarAccessibilityLabel: 'Play and Learn',
+          title: 'Stories & Play',
+          tabBarAccessibilityLabel: 'Stories and Play',
           tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="extension-puzzle-outline" color={tint(color)} size={size - 2} /></TabIcon>,
         }}
       />
       <Tabs.Screen
         name="more"
         options={{
-          title: 'Family',
-          tabBarAccessibilityLabel: 'Family',
-          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="people-outline" color={tint(color)} size={size - 2} /></TabIcon>,
+          title: 'More',
+          tabBarAccessibilityLabel: 'More',
+          tabBarIcon: ({ color, size, focused }) => <TabIcon focused={focused} accent={palette.accent}><Ionicons name="menu-outline" color={tint(color)} size={size - 2} /></TabIcon>,
         }}
       />
     </Tabs>

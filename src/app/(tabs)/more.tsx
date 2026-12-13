@@ -40,7 +40,7 @@ const GROWN_UP_ROWS: Row[] = [
 
 const APP_ROWS: Row[] = [
   { title: 'Settings', href: '/settings', parent: true, icon: 'settings-outline' },
-  { title: 'Premium family library', href: '/subscription', parent: true, icon: 'star-outline' },
+  { title: 'Premium', body: 'Everything included, no extra purchases', href: '/subscription', parent: true, icon: 'star-outline' },
   { title: 'Sources and acknowledgements', href: '/acknowledgements', icon: 'library-outline' },
 ];
 
@@ -59,9 +59,9 @@ export default function FamilyHubScreen() {
       .filter((row) => !row.bands || row.bands.includes(ageBand))
       .map((row) => <ListRow key={row.href} testID={row.testID} icon={row.icon} title={row.title} body={row.body} onPress={() => void open(row)} />);
   return (
-    <Screen title="Family" kicker={family.parentName}>
+    <Screen title="More" kicker={family.parentName}>
       <Card>
-        <AppText variant="label">Open now</AppText>
+        <AppText variant="label">Showing for</AppText>
         <AppText variant="heading">{child ? child.displayName + ' · ' + AGE_LABELS[child.ageBand] : 'Everyone · ' + AGE_LABELS[ageBand]}</AppText>
         <ChildSwitcher />
       </Card>
