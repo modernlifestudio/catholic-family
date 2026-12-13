@@ -66,10 +66,10 @@ export default function GameScreen() {
   const rng = useMemo(() => mulberry32(seed), [seed]);
 
   if (!kind) return null;
-  if (gameLocked(kind, isPremium)) {
+  if (kind !== 'colouring' && gameLocked(kind, isPremium, ageBand)) {
     return (
       <Screen back title="Game">
-        <PremiumPanel />
+        <PremiumPanel what="This game" />
       </Screen>
     );
   }

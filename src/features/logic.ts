@@ -187,7 +187,7 @@ export function zeroPrepFor(date: string): ZeroPrepDay | null {
 }
 
 /** The first week of each season is free. The rest comes with the one subscription (legacy pack owners keep theirs). */
-export const ZERO_PREP_FREE_DAYS = 7;
+export const ZERO_PREP_FREE_DAYS = 3;
 export function zeroPrepLocked(day: ZeroPrepDay, isPremium: boolean, ownedPacks: string[]): boolean {
   if (isPremium || day.index < ZERO_PREP_FREE_DAYS) return false;
   const pack = day.season === 'advent' ? ['pack_advent_2026', 'pack_advent'] : ['pack_lent'];

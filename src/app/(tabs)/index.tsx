@@ -1,89 +1,78 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { useMemo } from 'react';
+import { useEffect, useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { AgeBar } from '../../components/AgeBar';
-import { AppText, Screen } from '../../components/ui';
-import { getBibleStory, getPrayer, planSource, resolveCycle, saints } from '../../content/catalog';
-import type { AgeBand } from '../../content/types';
-import { itemMatchesAge } from '../../logic/age';
+import { Door } from '../../components/Hub';
+import { AppText, Button, Screen } from '../../components/ui';
 import { formatLong, localIso } from '../../logic/dates';
-import { activeChild, familyYear } from '../../logic/family';
-import { buildDayPlan } from '../../logic/plan';
-import { massForDate } from '../../mass/today';
+import { activeChild } from '../../logic/family';
+import { NUDGE_COPY, shouldShowNudge } from '../../logic/nudges';
 import { useFamily } from '../../state/FamilyContext';
+import { useToday } from '../../state/useToday';
 import { useTheme } from '../../theme/ThemeContext';
+
+export { saintOfDayFor, todaysPrayerFor } from '../../state/useToday';
 
 function greeting(): string {
   const h = new Date().getHours();
   return h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
 }
 
-/** Today's prayer for this age, never one tagged for another age group. */
-export function todaysPrayerFor(promptPrayerId: string | null | undefined, band: AgeBand) {
-  const prayer = promptPrayerId ? getPrayer(promptPrayerId) : null;
-  if (prayer && itemMatchesAge({ ages: prayer.ages }, band, 'age-matched')) return prayer;
-  return getPrayer('sign-of-cross');
-}
-
-/** Saint of the day with a profile written for this age. */
-export function saintOfDayFor(date: string, band: AgeBand) {
-  const md = date.slice(5, 10);
-  return saints.find((s) => s.feastDate === md && s.profiles[band]?.body) ?? saints.find((s) => s.feastDate === md) ?? null;
-}
-
-/** Build 18 Home: one calm welcome, the one-tap age bar, and four big cards. */
-export default function HomeScreen() {
-  const { family, ageBand } = useFamily();
-  const today = localIso();
-  const date = family?.previewDate ?? today;
-  const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
-  const plan = useMemo(() => buildDayPlan(date, ageBand, planSource(cycle)), [date, ageBand, cycle]);
-  const mass = useMemo(() => massForDate(date), [date]);
+/**
+ * Build 19 Entry Hub: a warm greeting, a one-tap "Today's 1-minute prayer", and two clear doors.
+ * Nothing else, so a busy parent always knows where to tap.
+ */
+export default function EntryHub() {
+  const { family, isPremium, nudgeSeen } = useFamily();
+  const { palette } = useTheme();
+  const today = useToday();
+  const day = localIso();
+  const [nudge, setNudge] = useState(false);
+  const wants = family ? shouldShowNudge(family.nudges, isPremium, day) : false;
+  useEffect(() => {
+    if (wants && !nudge) {
+      setNudge(true);
+      nudgeSeen(day);
+    }
+    // Shown once per visit; the cap is recorded the moment it appears.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wants]);
   if (!family) return null;
   const child = activeChild(family);
-  const prayer = todaysPrayerFor(plan.prompt?.traditionalPrayer, ageBand);
-  const story = plan.bibleStoryId ? getBibleStory(plan.bibleStoryId) : null;
-  const saint = saintOfDayFor(date, ageBand);
-  const toddler = ageBand === '2-4';
   return (
     <Screen>
-      <View style={{ gap: 4, marginTop: 6 }}>
-        <AppText variant="label">{formatLong(date)}</AppText>
-        <AppText variant="display">{greeting()}{child && !family.viewBand ? ', ' + child.displayName : ''}</AppText>
+      <View style={{ gap: 4, marginTop: 10 }}>
+        <AppText variant="label">{formatLong(today.date)}</AppText>
+        <AppText variant="display">{greeting()}{family.parentName ? ', ' + family.parentName : ''}</AppText>
       </View>
-      <AgeBar />
-      <BigCard testID="home-prayer" icon="hands-pray" kicker="Today’s prayer" title={prayer?.title ?? 'Sign of the Cross'} line={toddler ? 'Say it together' : 'Pray together today'} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: prayer?.id ?? 'sign-of-cross' } })} />
-      <BigCard testID="home-story" icon="book-open-page-variant" kicker="Bible story" title={story?.title ?? 'Bible stories'} line={story ? story.readingMinutes + ' min · read or listen' : 'Read together'} onPress={() => (story ? router.push({ pathname: '/story/[id]', params: { id: story.id } }) : router.push('/library/stories'))} />
-      <BigCard testID="home-play" icon="puzzle-outline" kicker="Play a game" title={toddler ? 'Picture games' : 'Games and quizzes'} line={toddler ? 'Big pictures, short words' : 'Saints, stories and quizzes'} onPress={() => router.push('/(tabs)/games')} />
-      {saint ? (
-        <BigCard testID="home-saint" icon="account-heart-outline" kicker="Saint of the day" title={saint.name} line={saint.profiles[ageBand]?.oneLiner ?? saint.role ?? ''} onPress={() => router.push({ pathname: '/saint/[id]', params: { id: saint.id, ofDay: '1' } })} />
-      ) : null}
-      <Pressable accessibilityRole="button" onPress={() => router.push('/(tabs)/mass')} style={{ paddingVertical: 10 }}>
-        <AppText variant="small" style={{ textAlign: 'center', textDecorationLine: 'underline' }}>{(mass.main?.name ?? 'Sunday Mass') + ' · follow the Mass'}</AppText>
+      <Pressable
+        testID="hub-today-prayer"
+        accessibilityRole="button"
+        accessibilityLabel={'Today’s 1-minute prayer: ' + (today.prayer?.title ?? 'Sign of the Cross')}
+        onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: today.prayerId } })}
+        style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 14, borderRadius: 22, padding: 16, backgroundColor: palette.ink, opacity: pressed ? 0.92 : 1 })}
+      >
+        <View style={{ width: 48, height: 48, borderRadius: 24, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center' }}>
+          <MaterialCommunityIcons name="hands-pray" size={26} color={palette.selectedInk} />
+        </View>
+        <View style={{ flex: 1, gap: 2 }}>
+          <AppText variant="label" color={palette.selectedInk}>Today’s 1-minute prayer</AppText>
+          <AppText variant="heading" color={palette.selectedInk}>{today.prayer?.title ?? 'Sign of the Cross'}</AppText>
+        </View>
+        <MaterialCommunityIcons name="play-circle" size={34} color={palette.selectedInk} />
       </Pressable>
+      <Door testID="hub-kids" tone="kids" icon="star-face" title="Kids Space" line={(child ? child.displayName + ': ' : '') + 'Bible stories, games, prayers and saints'} onPress={() => router.push('/kids')} />
+      <Door testID="hub-parents" tone="parents" icon="home-heart" title="Parents Space" line="Family prayer, Sunday Mass, ideas, children and reminders" onPress={() => router.push('/parents')} />
+      {nudge ? (
+        <View testID="hub-nudge" style={{ borderRadius: 20, padding: 16, gap: 8, backgroundColor: palette.surfaceAlt, borderWidth: 1, borderColor: palette.line }}>
+          <AppText variant="heading">{NUDGE_COPY.title}</AppText>
+          <AppText variant="small">{NUDGE_COPY.body}</AppText>
+          <View style={{ flexDirection: 'row', gap: 10 }}>
+            <View style={{ flex: 1 }}><Button label={NUDGE_COPY.action} onPress={() => { setNudge(false); router.push('/paywall'); }} /></View>
+            <Button label={NUDGE_COPY.dismiss} tone="ghost" onPress={() => setNudge(false)} />
+          </View>
+        </View>
+      ) : null}
     </Screen>
-  );
-}
-
-function BigCard({ icon, kicker, title, line, onPress, testID }: { icon: keyof typeof MaterialCommunityIcons.glyphMap; kicker: string; title: string; line: string; onPress: () => void; testID?: string }) {
-  const { palette } = useTheme();
-  return (
-    <Pressable
-      testID={testID}
-      accessibilityRole="button"
-      accessibilityLabel={kicker + ': ' + title}
-      onPress={onPress}
-      style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 16, minHeight: 104, backgroundColor: palette.surface, borderRadius: 22, borderWidth: 1, borderColor: palette.line, padding: 18, opacity: pressed ? 0.9 : 1 })}
-    >
-      <View style={{ width: 56, height: 56, borderRadius: 28, backgroundColor: palette.goldSoft, alignItems: 'center', justifyContent: 'center' }}>
-        <MaterialCommunityIcons name={icon} size={30} color={palette.gold} />
-      </View>
-      <View style={{ flex: 1, gap: 2 }}>
-        <AppText variant="label">{kicker}</AppText>
-        <AppText variant="heading">{title}</AppText>
-        {line ? <AppText variant="small" numberOfLines={2}>{line}</AppText> : null}
-      </View>
-    </Pressable>
   );
 }

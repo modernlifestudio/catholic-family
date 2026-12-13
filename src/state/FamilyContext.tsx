@@ -1,4 +1,9 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { anyReminderOn, type ReminderPrefs } from '../logic/reminders';
+import { countFreeOpen, countLockedTap, markNudgeShown } from '../logic/nudges';
+import { canAddChild } from '../logic/premium';
+
+export const ADD_CHILD_PREMIUM_MESSAGE = 'The free version includes one child. Premium adds every child in your family.';
 import { Platform } from 'react-native';
 import type { AgeBand } from '../content/types';
 import {
@@ -106,6 +111,10 @@ type FamilyContextValue = {
   /** Build 18: one tap on the age bar. */
   setAgeBand: (band: AgeBand) => void;
   addChild: (displayName: string, ageBand: AgeBand) => string | null;
+  /** Build 19: opt-in reminders and the gentle Premium nudge. */
+  setReminders: (prefs: ReminderPrefs) => void;
+  recordLockedTap: () => void;
+  nudgeSeen: (today: string) => void;
   updateChild: (id: string, displayName: string, ageBand: AgeBand) => void;
   removeChild: (id: string) => void;
   toggleSaved: (favourite: Favourite) => void;
@@ -361,9 +370,13 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       updateFamily,
       setActiveChild: (id) => updateFamily((current) => pickChild(current, id)),
       setAgeBand: (band) => updateFamily((current) => pickAgeBand(current, band)),
+      setReminders: (prefs) => updateFamily((current) => ({ ...current, reminders: prefs, notificationsEnabled: anyReminderOn(prefs) })),
+      recordLockedTap: () => updateFamily((current) => (premiumActive(current) ? current : { ...current, nudges: countLockedTap(current.nudges) })),
+      nudgeSeen: (today) => updateFamily((current) => ({ ...current, nudges: markNudgeShown(current.nudges, today) })),
       addChild: (displayName, band) => {
         const name = cleanDisplayName(displayName);
         if (!name || !family) return 'Enter a display name.';
+        if (!canAddChild(family.children.length, premiumActive(family))) return ADD_CHILD_PREMIUM_MESSAGE;
         updateFamily((current) => ({
           ...current,
           children: [...current.children, { id: `child_${Math.random().toString(36).slice(2, 10)}`, displayName: name, ageBand: band }],
@@ -394,7 +407,11 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       toggleSaved: (favourite) => updateFamily((current) => toggleFavourite(current, favourite)),
       saved: (favourite) => (family ? isFavourite(family, favourite) : false),
       markProgress: (kind, id, status, detail) => {
-        updateFamily((current) => setProgress(current, childId, kind, id, status, new Date().toISOString(), detail));
+        updateFamily((current) => {
+          const firstOpen = (kind === 'story' || kind === 'prayer') && !current.progress[progressKey(childId, kind, id)] && !premiumActive(current);
+          const next = setProgress(current, childId, kind, id, status, new Date().toISOString(), detail);
+          return firstOpen ? { ...next, nudges: countFreeOpen(next.nudges) } : next;
+        });
       },
       progressFor: (kind, id) => (family ? family.progress[progressKey(childId, kind, id)] ?? null : null),
       markTask: (date, task) => updateFamily((current) => toggleTask(current, childId, date, task)),

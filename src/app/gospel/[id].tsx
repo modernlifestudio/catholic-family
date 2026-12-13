@@ -4,11 +4,13 @@ import { AppText, Button, Card, EmptyState, Screen } from '../../components/ui';
 import { getMass } from '../../content/catalog';
 import { massLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
+import { useToday } from '../../state/useToday';
 
 export default function GospelScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const mass = id ? getMass(id) : null;
   const { isPremium, saved, toggleSaved, markProgress, recordTask } = useFamily();
+  const today = useToday();
   if (!mass) {
     return (
       <Screen back title="Mass companion">
@@ -20,7 +22,7 @@ export default function GospelScreen() {
       </Screen>
     );
   }
-  const locked = massLocked({ season: mass.season, sundayId: mass.sundayId, isPremium });
+  const locked = massLocked({ season: mass.season, sundayId: mass.sundayId, date: mass.date, freeDate: today.sundayDate, isPremium });
   return (
     <Reader
       kicker={`${mass.date} · ${mass.color}`}

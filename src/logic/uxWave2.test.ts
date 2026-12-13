@@ -251,7 +251,7 @@ test('Wave 2: design system, zero AI, zero Missal texts, zero streaks and guilt'
   assert.match(read('src/app/(tabs)/prayers.tsx'), /'\/rosary'[\s\S]*'\/novenas'[\s\S]*routine-player/);
   assert.match(read('src/app/(tabs)/mass.tsx'), /'\/sunday-prep'[\s\S]*'\/i-spy-mass'/);
   assert.match(read('src/app/(tabs)/games.tsx'), /'\/picture-play'/);
-  assert.match(read('src/app/(tabs)/games.tsx'), /'\/saints'/);
+  assert.match(read('src/app/kids.tsx'), /'\/saints'/);
   const more = read('src/app/(tabs)/more.tsx');
   assert.match(more, /'\/parent-coach'/);
   assert.match(more, /'\/sacrament-prep'/);

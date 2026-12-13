@@ -2,7 +2,8 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { ColouringCanvas } from '../../components/ColouringCanvas';
-import { AppText, Button, EmptyState, Screen } from '../../components/ui';
+import { AppText, Button, EmptyState, Screen, PremiumPanel } from '../../components/ui';
+import { quietLocked } from '../../logic/quietFree';
 import { clearAll, fillRegion, loadFills, saveFills, startState, undo, type ColouringState } from '../../colouring/engine';
 import { pageById, QUIET_PALETTE } from '../../colouring/pages';
 import { activeChild } from '../../logic/family';
@@ -12,7 +13,7 @@ import { useFamily } from '../../state/FamilyContext';
 export default function QuietPageScreen() {
   const { id, mass } = useLocalSearchParams<{ id: string; mass?: string }>();
   const page = id ? pageById(id) : null;
-  const { family } = useFamily();
+  const { family, isPremium } = useFamily();
   const childId = (family && activeChild(family)?.id) || 'family';
   const [ink, setInk] = useState<string>(QUIET_PALETTE[5]);
   const [state, setState] = useState<ColouringState>(startState());
@@ -31,6 +32,13 @@ export default function QuietPageScreen() {
     void loadColouring().then((saved) => storeColouring(saveFills(saved, childId, page.id, state.fills)));
   }, [state.fills, page, childId]);
 
+  if (page && quietLocked(page.id, isPremium)) {
+    return (
+      <Screen back title="Quiet Pages">
+        <PremiumPanel what="This colouring page" />
+      </Screen>
+    );
+  }
   if (!page) {
     return (
       <Screen back title="Quiet Pages">

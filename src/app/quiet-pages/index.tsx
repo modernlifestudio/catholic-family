@@ -3,7 +3,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 import { ColouringCanvas } from '../../components/ColouringCanvas';
 import { ListScreen } from '../../components/ListScreen';
-import { AppText, Button, Chip } from '../../components/ui';
+import { AppText, Button, Chip, LockDot } from '../../components/ui';
+import { quietLocked } from '../../logic/quietFree';
 import type { SavedColouring } from '../../colouring/engine';
 import { CATEGORIES, PAGES, categoryOf, type Category, type ColouringPage } from '../../colouring/pages';
 import { activeChild } from '../../logic/family';
@@ -18,7 +19,7 @@ type Row = { key: string; heading?: string; pages?: ColouringPage[] };
 /** Quiet Pages: silent tap-to-fill colouring, virtualised in rows of two. No sound and no vibration, so it is fine in church. */
 export default function QuietPagesScreen() {
   const { mass } = useLocalSearchParams<{ mass?: string }>();
-  const { family } = useFamily();
+  const { family, isPremium } = useFamily();
   const { palette, kid } = useTheme();
   const childId = (family && activeChild(family)?.id) || 'family';
   const [saved, setSaved] = useState<SavedColouring>({});
@@ -51,7 +52,7 @@ export default function QuietPagesScreen() {
           <ColouringCanvas page={page} fills={saved[childId]?.[page.id] ?? {}} />
         </View>
         <AppText variant="heading" style={{ fontSize: 15, lineHeight: 20 }}>{page.title}</AppText>
-        {started ? <AppText variant="small" style={{ fontSize: 12 }}>Started</AppText> : null}
+        {quietLocked(page.id, isPremium) ? <LockDot /> : started ? <AppText variant="small" style={{ fontSize: 12 }}>Started</AppText> : null}
       </Pressable>
     );
   };

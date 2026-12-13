@@ -1,7 +1,8 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, type ReactNode } from 'react';
 import { View } from 'react-native';
-import { AppText, Banner, Button, Card, Screen } from '../components/ui';
+import { AppText, Banner, Button, Card, PremiumPanel, Screen } from '../components/ui';
+import { planDayLocked } from '../logic/premium';
 import { getBibleStory, getSaint, planSource, resolveCycle } from '../content/catalog';
 import { formatLong, isIsoDate, localIso } from '../logic/dates';
 import { familyYear, tasksFor, type PlanTask } from '../logic/family';
@@ -13,7 +14,7 @@ import { AGE_LABELS } from '../logic/age';
 
 export default function PlanScreen() {
   const params = useLocalSearchParams<{ date?: string }>();
-  const { family, ageBand, childId, markTask } = useFamily();
+  const { family, ageBand, childId, markTask, isPremium } = useFamily();
   const date = params.date && isIsoDate(params.date) ? params.date : family?.previewDate ?? localIso();
   const cycle = resolveCycle(family ? familyYear(family) : 'auto', date);
   const plan = useMemo(() => buildDayPlan(date, ageBand, planSource(cycle)), [date, ageBand, cycle]);
@@ -21,6 +22,14 @@ export default function PlanScreen() {
   const story = plan.bibleStoryId ? getBibleStory(plan.bibleStoryId) : null;
   const saint = plan.saintIds[0] ? getSaint(plan.saintIds[0]) : null;
   if (!family) return null;
+  if (planDayLocked(plan.date, family.previewDate ?? localIso(), isPremium)) {
+    return (
+      <Screen back title={formatLong(plan.date)} kicker={AGE_LABELS[ageBand]}>
+        <PremiumPanel what="Every day of the family year" />
+        <Button label="Open today’s plan" tone="secondary" onPress={() => router.replace('/plan')} />
+      </Screen>
+    );
+  }
   const toggle = (task: PlanTask) => {
     if (plan.inLibrary) markTask(plan.date, task);
   };

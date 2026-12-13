@@ -136,7 +136,8 @@ export default function PrayScreen() {
 
   return (
     <ListScreen
-      title="Pray"
+      back
+      title="Prayer Book"
       kicker="Prayers for every moment"
       header={header}
       data={rows}

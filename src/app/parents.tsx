@@ -1,0 +1,35 @@
+import { router } from 'expo-router';
+import { View } from 'react-native';
+import { ParentCard } from '../components/Hub';
+import { AppText, Screen } from '../components/ui';
+import { useParentGate } from '../features/ParentGate';
+import { useFamily } from '../state/FamilyContext';
+import { useToday } from '../state/useToday';
+
+/** Build 19 Parents Space: calm, structured, one card per job. */
+export default function ParentsSpace() {
+  const { family, isPremium } = useFamily();
+  const { requireParent } = useParentGate();
+  const today = useToday();
+  if (!family) return null;
+  const gated = async (href: string) => {
+    if (await requireParent()) router.push(href as never);
+  };
+  const sunday = today.mass.main?.name ?? 'Sunday Mass';
+  return (
+    <Screen back title="Parents Space" kicker="For grown-ups">
+      <ParentCard testID="parents-prayer" icon="hands-pray" title="Today’s family prayer" line={today.prayer?.title ?? 'Sign of the Cross'} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: today.prayerId } })} />
+      <ParentCard testID="parents-today" icon="calendar-today" title="Today’s family plan" line="A prayer, a story and one small action" onPress={() => router.push('/plan')} />
+      <ParentCard testID="parents-mass" icon="church" title="Sunday Mass" line={sunday + ' · follow along quietly'} onPress={() => router.push('/(tabs)/mass')} />
+      <ParentCard testID="parents-calendar" icon="calendar-month-outline" title="Liturgical calendar" line="Seasons, feasts and saints through the year" onPress={() => router.push('/calendar')} />
+      <ParentCard testID="parents-guide" icon="lightbulb-on-outline" title="Family guide" line="Bedtime, dinner-table and car-journey ideas" onPress={() => router.push('/parent')} />
+      <ParentCard testID="parents-prayer-book" icon="book-cross" title="Prayer Book" line="Every family prayer, with one search" onPress={() => router.push('/(tabs)/prayers')} />
+      <View style={{ height: 4 }} />
+      <AppText variant="label">Settings</AppText>
+      <ParentCard testID="parents-children" icon="account-child-outline" title="Manage children" line={family.children.map((c) => c.displayName).join(', ') || 'Add your children'} onPress={() => void gated('/family')} />
+      <ParentCard testID="parents-notifications" icon="bell-outline" title="Reminders" line={family.notificationsEnabled ? 'On · gentle and optional' : 'Off · choose a time to pray'} onPress={() => router.push('/notifications')} />
+      <ParentCard testID="parents-subscription" icon="star-outline" title="Premium" line={isPremium ? 'Everything is open for every child' : 'See what is free and what Premium adds'} badge={isPremium ? undefined : '7 days free'} onPress={() => router.push('/paywall')} />
+      <ParentCard testID="parents-more" icon="dots-horizontal" title="More" line="Family life, resources, settings and privacy" onPress={() => router.push('/(tabs)/more')} />
+    </Screen>
+  );
+}

@@ -8,6 +8,7 @@ const plainStory = (s: string) => s.replace(/[#*_>\[\]()`]/g, ' ').replace(/\s+/
 import { getBibleStory } from '../../content/catalog';
 import { storyLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
+import { useToday } from '../../state/useToday';
 import { EmptyState } from '../../components/ui';
 import { Screen } from '../../components/ui';
 
@@ -15,7 +16,8 @@ export default function StoryScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const story = id ? getBibleStory(id) : null;
   const { isPremium, saved, toggleSaved, markProgress } = useFamily();
-  const locked = story ? storyLocked(story.weekNumber, isPremium) : false;
+  const today = useToday();
+  const locked = story ? storyLocked(story.weekNumber, isPremium, story.id === today.storyId) : false;
 
   useEffect(() => {
     if (story && !locked) markProgress('story', story.id, 'in_progress');

@@ -13,6 +13,7 @@ import { Component, useEffect, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { RouteAgeGuard } from '../components/AgeGuard';
+import { ReminderSync, RouteProGuard } from '../components/ProGuard';
 import { AppText, fallbackFonts, FontProvider } from '../components/ui';
 import { FeatureProvider } from '../features/ParentGate';
 import { FamilyProvider } from '../state/FamilyContext';
@@ -74,6 +75,8 @@ function ThemedShell() {
           }}
         />
         <RouteAgeGuard />
+        <RouteProGuard />
+        <ReminderSync />
       </ErrorGuard>
     </>
   );

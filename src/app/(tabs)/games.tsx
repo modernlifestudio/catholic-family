@@ -10,7 +10,7 @@ import type { AgeBand } from '../../content/types';
 import { AGE_LABELS } from '../../logic/age';
 import { itemMatchesAge } from '../../logic/age';
 import { activeChild } from '../../logic/family';
-import { quizLocked } from '../../logic/premium';
+import { gameLocked, quizLocked } from '../../logic/premium';
 import { useFamily } from '../../state/FamilyContext';
 import { gameLineup, gamesBlurb } from '../../logic/lineup';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
@@ -37,14 +37,9 @@ export default function GamesScreen() {
 
   const header = (
     <>
-      <SearchField testID="games-search" value={query} onChangeText={setQuery} placeholder="Search quizzes" />
-      <AgeBar />
+      <AgeBar label={false} />
       {searching ? null : (
         <>
-          <ListGroup title="Stories and saints">
-            <ListRow testID="games-stories" title="Bible stories" body={'Stories for ' + AGE_LABELS[browse]} onPress={() => router.push('/library/stories')} />
-            <ListRow title="Saints" body="Saints told for this age" onPress={() => router.push('/saints')} />
-          </ListGroup>
           <AppText variant="small">{gamesBlurb(browse, list.length)}</AppText>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
             {features.map((feature) => (
@@ -70,30 +65,35 @@ export default function GamesScreen() {
                 </View>
                 <AppText variant="heading">{feature.title}</AppText>
                 <AppText variant="small">{feature.subtitle}</AppText>
+                {feature.kind === 'colouring' ? (
+                  isPremium ? null : <AppText variant="label" color={palette.sage}>2 pages free</AppText>
+                ) : gameLocked(feature.kind, isPremium, browse) ? <LockDot /> : <AppText variant="label" color={palette.sage}>Free to play</AppText>}
               </Pressable>
             ))}
           </View>
           {browse === '2-4' || browse === '5-7' ? (
             <ListGroup title="For little ones">
-              <ListRow icon="images-outline" title="Picture play" body="Big pictures, few words" onPress={() => router.push('/picture-play')} />
+              <ListRow icon="images-outline" title="Picture play" body="Big pictures, few words" locked={!isPremium} onPress={() => router.push('/picture-play')} />
             </ListGroup>
           ) : null}
           {browse === '12-14' || browse === '15-18' ? (
             <ListGroup title="For teens">
-              <ListRow title="Faith sparring" body="A friend texts a tough question. How would you answer?" onPress={() => router.push('/sparring')} />
-              <ListRow title="What would a young saint do?" body="Real-life dilemmas, 90 seconds each" onPress={() => router.push('/compass')} />
-              <ListRow title="Big Questions" body="Faith, science, suffering, the Church and more" onPress={() => router.push('/big-questions')} />
-              <ListRow title="Lectio Divina" body="Read, reflect, pray and rest with the Gospel" onPress={() => router.push('/lectio')} />
+              <ListRow title="Faith sparring" body="A friend texts a tough question. How would you answer?" locked={!isPremium} onPress={() => router.push('/sparring')} />
+              <ListRow title="What would a young saint do?" body="Real-life dilemmas, 90 seconds each" locked={!isPremium} onPress={() => router.push('/compass')} />
+              <ListRow title="Big Questions" body="Faith, science, suffering, the Church and more" locked={!isPremium} onPress={() => router.push('/big-questions')} />
+              <ListRow title="Lectio Divina" body="Read, reflect, pray and rest with the Gospel" locked={!isPremium} onPress={() => router.push('/lectio')} />
             </ListGroup>
           ) : null}
           <AppText variant="heading" accessibilityRole="header">Quizzes</AppText>
+          <SearchField testID="games-search" value={query} onChangeText={setQuery} placeholder="Search quizzes" />
         </>
       )}
     </>
   );
   return (
     <ListScreen
-      title="Stories & Play"
+      back
+      title="Play Games"
       kicker={child ? child.displayName + ' · ' + AGE_LABELS[browse] : AGE_LABELS[browse]}
       header={header}
       data={list}
