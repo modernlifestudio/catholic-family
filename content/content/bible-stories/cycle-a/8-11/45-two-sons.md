@@ -31,7 +31,7 @@ It would be easy for listeners to identify with the first son and look down on t
 This parable begins a series of three set in the Temple during the last days before Jesus' Passion, each challenging those who reject the invitation of God.
 
 ## What it means for us
-Saying yes is easy; doing it is sometimes harder! Jesus tells us that God cares about what we do, not just what we say. If we have said no to God, or been grumpy about helping, we can always change our minds, say sorry and do the right thing. God is always happy when we turn back to Him. This week, try to say yes to God with your actions: tidy up when you are asked, help a friend, or say your prayers without being reminded.
+Saying yes is easy; doing it is sometimes harder! Jesus tells us that God cares about what we do, not just what we say. If we have said no to God, or been grumpy about helping, we can always change our minds, say sorry and do the right thing. God is always happy when we turn back to Him. This week, try to say yes to God with your actions: tidy up when you are asked, help a friend, or say your prayers without being reminded. God loves every honest yes.
 
 ## Why it matters
 Actions, not words, show whether we do the Father's will (CCC 546, 1431, 2826). Repentant sinners enter the Kingdom ahead of the self-satisfied. Stewardship of our lives means turning our yes into deeds.

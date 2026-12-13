@@ -38,7 +38,7 @@ A talent was the largest unit of money in the ancient world, worth around fiftee
 The unforgiving servant shows that mercy received must become mercy given (CCC 2843, 2845, 982). Forgiveness has no limit because God's love has none. Loving God with the whole heart frees us to forgive from the heart.
 
 ## Think it through
-The Catechism, explaining the Our Father, teaches that God's mercy cannot penetrate a heart that refuses to forgive; in refusing to forgive, we close our hearts to the Father's mercy (CCC 2840). It is not in our power to stop feeling hurt, but the Holy Spirit can turn injury into compassion and purify memory (CCC 2843). Forgiveness is a high point of Christian prayer and has no limits, because God's own love has none (CCC 2844-2845). This teaching is demanding, and it can be misunderstood. Forgiveness does not require us to stay in harmful situations or to call injustice good. It is a choice, often repeated, to release the desire for revenge and to entrust justice to God.
+The Catechism, explaining the Our Father, teaches that God's mercy cannot penetrate a heart that refuses to forgive; in refusing to forgive, we close our hearts to the Father's mercy (CCC 2840). It is not in our power to stop feeling hurt, but the Holy Spirit can turn injury into compassion and purify memory (CCC 2843). Forgiveness is a summit of Christian prayer and has no limits, because God's own love has none (CCC 2844-2845). This teaching is demanding, and it can be misunderstood. Forgiveness does not require us to stay in harmful situations or to call injustice good. It is a choice, often repeated, to release the desire for revenge and to entrust justice to God.
 
 ## Talk it through
 1. Why do you think forgiving can feel so hard, even when we want to?
