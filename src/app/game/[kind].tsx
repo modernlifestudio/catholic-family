@@ -351,7 +351,7 @@ function Order({ rng, age, title = 'Story order', options }: { rng: () => number
   if (!round) {
     return (
       <Screen back title={title}>
-        <EmptyState title="Not enough stories" body="This age does not have enough stories in a row yet." />
+        <Redirect href="/(tabs)/games" />
       </Screen>
     );
   }
@@ -611,7 +611,7 @@ function Citation({ rng, age, onNext }: { rng: () => number; age: AgeBand; onNex
   if (!round) {
     return (
       <Screen back title="Citation quiz">
-        <EmptyState title="Not enough citations" body="This age does not have enough scripture references on its quizzes yet." />
+        <Redirect href="/(tabs)/games" />
       </Screen>
     );
   }
