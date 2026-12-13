@@ -109,6 +109,7 @@ const ages = ['2-4', '5-7', '8-11', '12-14', '15-18'];
 for (const age of ages) {
   assert.equal(formation.printables.filter((p) => p.ageGroup === age && !p.yearCycle).length, 52, `shared printables ${age}`);
   assert.equal(formation.printables.filter((p) => p.ageGroup === age && p.yearCycle === 'C').length, 52, `Cycle C printables ${age}`);
+  assert.equal(formation.printables.filter((p) => p.ageGroup === age && p.yearCycle === 'A').length, 52, `Cycle A printables ${age}`);
   assert.equal(stats.byAge.guides[age], 24, `guides ${age}`);
   assert.equal(stats.byAge.feastActivities[age], 30, `feasts ${age}`);
   assert.equal(stats.byAge.seasons[age], 6, `seasons ${age}`);

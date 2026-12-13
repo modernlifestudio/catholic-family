@@ -236,7 +236,11 @@ test('Build 17: Bible story and printable browse lists follow the active cycle, 
   const keys = pc.map(printableCycleKey);
   assert.equal(new Set(keys).size, keys.length, 'no week shown twice for one band');
   const pa = listForCycle(printables, 'A', printableCycleKey);
-  assert.ok(pa.length > 0 && pa.every((p) => !p.yearCycle), 'Cycle A falls back to shared printables');
+  assert.ok(pa.filter((p) => p.yearCycle === 'A').length >= 312 && pa.every((p) => !p.yearCycle || p.yearCycle === 'A'), 'Cycle A printables listed');
+  const aKeys = pa.map(printableCycleKey);
+  assert.equal(new Set(aKeys).size, aKeys.length, 'no Cycle A week shown twice for one band');
+  const pb = listForCycle(printables, 'B', printableCycleKey);
+  assert.ok(pb.length > 0 && pb.every((p) => !p.yearCycle), 'Cycle B keeps the shared printables');
   const screen = fs.readFileSync(new URL('../app/library/[kind].tsx', import.meta.url), 'utf8');
   assert.match(screen, /listForCycle\(storyCards\(\), cycle, storyCycleKey\)/);
   assert.match(screen, /listForCycle\(printables, cycle, printableCycleKey\)/);
@@ -263,4 +267,22 @@ test('Cycle A (Year of Matthew) virtue lessons and discussions cover 52 weeks in
   }
   const beat = lessons.find((x) => x.yearCycle === 'A' && x.ageGroup === '8-11' && x.weekNumber === 10);
   assert.match(beat?.body ?? '', /Mt 5:1-12a/);
+});
+
+
+test('Cycle A printables: 52 shared outlines and 52 packs per band, tagged A, citing Matthew Year A and the Catechism', () => {
+  const items = gen('formation.json').printables as { id: string; ageGroup: string | null; weekNumber: number | null; yearCycle?: string; body: string; scriptureRefs: string[]; cccRefs: string[] }[];
+  const a = items.filter((p) => p.yearCycle === 'A');
+  assert.equal(a.length, 312);
+  assert.equal(a.filter((p) => !p.ageGroup).length, 52);
+  assert.equal(new Set(a.map((p) => p.id)).size, 312);
+  for (const age of AGES) {
+    const band = a.filter((p) => p.ageGroup === age);
+    assert.deepEqual(band.map((p) => p.weekNumber).sort((x, y) => (x ?? 0) - (y ?? 0)), Array.from({ length: 52 }, (_, i) => i + 1), age);
+    assert.equal(new Set(band.map((p) => p.body)).size, 52, 'Cycle A packs repeat in ' + age);
+    for (const p of band) { assert.match(p.body, /Year A/); assert.ok(p.scriptureRefs.length > 0 && p.cccRefs.length > 0, p.id); assert.doesNotMatch(p.body, BANNED_POOL, p.id); }
+  }
+  const src = planSource('A');
+  for (const cy of ['A', 'C'] as const) assert.equal(pickForCycle(src.printableWeeks, cy, (i) => i.weekNumber === 10 && i.ageGroup === '8-11')?.yearCycle, cy);
+  assert.ok(!pickForCycle(src.printableWeeks, 'B', (i) => i.weekNumber === 10 && i.ageGroup === '8-11')?.yearCycle);
 });
