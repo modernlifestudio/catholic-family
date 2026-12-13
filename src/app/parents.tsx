@@ -7,10 +7,12 @@ import { useFamily } from '../state/FamilyContext';
 import { useToday } from '../state/useToday';
 import { zeroPrepFor } from '../features/logic';
 import { localIso } from '../logic/dates';
+import { previewBannerText } from '../logic/conversion';
+import { Banner } from '../components/ui';
 
 /** Build 19 Parents Space: calm, structured, one card per job. */
 export default function ParentsSpace() {
-  const { family, isPremium } = useFamily();
+  const { family, isPremium, storePremium, preview } = useFamily();
   const { requireParent } = useParentGate();
   const today = useToday();
   if (!family) return null;
@@ -21,6 +23,9 @@ export default function ParentsSpace() {
   const inSeason = !!zeroPrepFor(family.previewDate ?? localIso());
   return (
     <Screen back title="Parents Space" kicker="For grown-ups">
+      {!storePremium && previewBannerText(preview, family.previewDate ?? localIso()) ? (
+        <View testID="parents-preview-banner"><Banner tone="gold" text={previewBannerText(preview, family.previewDate ?? localIso()) as string} /></View>
+      ) : null}
       <ParentCard testID="parents-prayer" icon="hands-pray" title="Today’s family prayer" line={today.prayer?.title ?? 'Sign of the Cross'} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: today.prayerId } })} />
       <ParentCard testID="parents-today" icon="calendar-today" title="Today’s family plan" line="A prayer, a story and one small action" onPress={() => router.push('/plan')} />
       <ParentCard testID="parents-mass" icon="church" title="Sunday Mass" line={sunday + ' · follow along quietly'} onPress={() => router.push('/(tabs)/mass')} />

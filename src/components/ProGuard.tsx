@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import { View } from 'react-native';
 import { syncReminders } from '../logic/notify';
 import { proRouteLocked } from '../logic/premium';
+import { keepTrialReminder } from '../state/conversionStore';
 import { DEFAULT_REMINDERS } from '../logic/reminders';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
@@ -30,12 +31,12 @@ export function RouteProGuard() {
  * moment Premium starts). Never asks for permission; that happens only in Parents Space > Reminders.
  */
 export function ReminderSync() {
-  const { family, isPremium } = useFamily();
+  const { family, isPremium, storePremium } = useFamily();
   const prefs = family?.reminders;
-  const key = JSON.stringify(prefs ?? null) + (isPremium ? '1' : '0');
+  const key = JSON.stringify(prefs ?? null) + (isPremium ? '1' : '0') + (family?.subscription.status ?? '');
   useEffect(() => {
     if (!prefs) return;
-    void syncReminders({ ...DEFAULT_REMINDERS, ...prefs }, isPremium);
+    void syncReminders({ ...DEFAULT_REMINDERS, ...prefs }, isPremium).then(() => (family?.subscription ? keepTrialReminder({ plan: family.subscription.plan, status: storePremium ? family.subscription.status : 'free' }) : undefined));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
   return null;

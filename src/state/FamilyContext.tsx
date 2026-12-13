@@ -1,3 +1,5 @@
+import { cancelTrialReminder, startTrialReminder, currentPreview, devicePreviewActive, loadPreview, subscribeConversion } from './conversionStore';
+import type { PreviewRecord } from '../logic/conversion';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { anyReminderOn, type ReminderPrefs } from '../logic/reminders';
 import { countFreeOpen, countLockedTap, markNudgeShown } from '../logic/nudges';
@@ -90,6 +92,10 @@ type FamilyContextValue = {
   email: string | null;
   family: FamilyData | null;
   isPremium: boolean;
+  /** Premium from the App Store only (not the free device preview). */
+  storePremium: boolean;
+  /** The free device Premium preview record, for the Parents Space banner. */
+  preview: PreviewRecord | null;
   ageBand: AgeBand;
   childId: string;
   signUp: (input: SignUpInput) => Promise<string | null>;
@@ -145,6 +151,12 @@ const FamilyContext = createContext<FamilyContextValue | null>(null);
 
 export function FamilyProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
+  const [conversionTick, setConversionTick] = useState(0);
+  useEffect(() => {
+    const off = subscribeConversion(() => setConversionTick((n) => n + 1));
+    void loadPreview();
+    return off;
+  }, []);
   const [email, setEmail] = useState<string | null>(null);
   const [accounts, setAccounts] = useState<Record<string, FamilyData>>({});
   const accountsRef = useRef(accounts);
@@ -282,7 +294,9 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       ready,
       email,
       family,
-      isPremium: family ? premiumActive(family) : false,
+      isPremium: family ? premiumActive(family) || devicePreviewActive() : false,
+      storePremium: family ? premiumActive(family) : false,
+      preview: currentPreview(),
       ageBand,
       childId,
       signUp: async (input) => {
@@ -443,12 +457,16 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         if (result.status !== 'purchased') return result;
         const synced = await syncGrants(result.grants, 'purchase');
         if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };
+        // Build 21: a yearly free trial gets one local reminder on day 5.
+        if (plan === 'annual' && synced.accepted.some((g) => g.productId === ANNUAL_PRODUCT_ID && g.introductory)) void startTrialReminder();
         return result;
       },
       restorePurchases: async () => {
         const result = await loadStoreGrants({ askAppleId: true });
         if (result.status !== 'restored') return result;
         const synced = await syncGrants(result.grants, 'restore');
+        // Build 21: restoring ends the trial reminder unless the yearly trial is still the active purchase.
+        if (!synced.accepted.some((g) => g.introductory)) void cancelTrialReminder();
         if (!synced.accepted.length && synced.foreign) return { status: 'error', message: FOREIGN_PURCHASE_MESSAGE };
         return { status: 'restored', grants: synced.accepted };
       },
@@ -484,7 +502,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         persist(null, next);
       },
     };
-  }, [accounts, email, family, persist, ready, syncGrants, updateFamily]);
+  }, [accounts, email, family, persist, ready, syncGrants, updateFamily, conversionTick]);
 
   return <FamilyContext.Provider value={value}>{children}</FamilyContext.Provider>;
 }

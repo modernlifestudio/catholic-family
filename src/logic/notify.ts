@@ -2,6 +2,7 @@ import { Platform } from 'react-native';
 import { calendarMeta, regionDays } from '../calendar/load';
 import { celebrationsOn, seasonOn } from '../calendar/litCal';
 import { localIso } from './dates';
+import { TRIAL_REMINDER_ID } from './conversion';
 import { planReminders, type PlannedReminder, type ReminderPrefs } from './reminders';
 
 type NotificationsModule = typeof import('expo-notifications');
@@ -44,7 +45,9 @@ export async function syncReminders(prefs: ReminderPrefs, isPremium: boolean): P
   const n = notifications();
   if (!n) return plan;
   try {
-    await n.cancelAllScheduledNotificationsAsync();
+    // Build 21: clear only the reminders this planner owns, so the day-5 trial reminder is not wiped.
+    const scheduled = await n.getAllScheduledNotificationsAsync();
+    for (const item of scheduled) if (item.identifier.startsWith('cf-') && item.identifier !== TRIAL_REMINDER_ID) await n.cancelScheduledNotificationAsync(item.identifier);
     if (!plan.length) return plan;
     const perm = await n.getPermissionsAsync();
     if (!perm.granted) return plan;
