@@ -2,7 +2,7 @@
 id: season-ordinary-2
 season: "Ordinary Time II"
 start_date: "2027-05-17"
-end_date: "2027-11-21"
+end_date: "2027-11-27"
 title: "Season Programme: Ordinary Time II"
 theme: "Grow in discipleship"
 ages: ["shared"]
@@ -14,7 +14,7 @@ review_status: verified
 
 # Ordinary Time II
 
-**Dates:** 2027-05-17 → 2027-11-21  
+**Dates:** 2027-05-17 → 2027-11-27  
 **Theme:** Grow in discipleship  
 **Colors:** Green / white solemnities
 

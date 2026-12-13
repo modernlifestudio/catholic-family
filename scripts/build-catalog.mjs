@@ -395,7 +395,7 @@ function main() {
     },
   );
   for (const season of seasons) {
-    if (!season.yearCycle && !season.ageGroup && season.startDate >= '2026-11-29' && season.startDate <= '2027-11-21') {
+    if (!season.yearCycle && !season.ageGroup && season.startDate >= '2026-11-29' && season.startDate <= '2027-11-27') {
       season.yearCycle = 'B';
     }
   }
@@ -433,7 +433,7 @@ function main() {
         title: data.title,
         yearCycle:
           data.year_cycle ??
-          (data.date >= '2026-11-29' && data.date <= '2027-11-21' ? 'B' : null),
+          (data.date >= '2026-11-29' && data.date <= '2027-11-27' ? 'B' : null),
         virtue,
         action,
         virtueWeek,
@@ -455,7 +455,7 @@ function main() {
         date: data.liturgical_date,
         yearCycle:
           data.year_cycle ??
-          (data.liturgical_date >= '2026-11-29' && data.liturgical_date <= '2027-11-21' ? 'B' : null),
+          (data.liturgical_date >= '2026-11-29' && data.liturgical_date <= '2027-11-27' ? 'B' : null),
         title: data.title,
         season: data.season ?? '',
         color: data.color ?? '',
@@ -636,7 +636,7 @@ function main() {
       printables: 'Each age has its own pack. Ages 2–4 and 5–7 print an original colouring or trace plate. Ages 8–11 print a puzzle sheet. Ages 12–14 print a worksheet. Ages 15–18 print a prayer journal. The plates are original marks, not third-party illustrations. Scripture is cited, not pasted.',
       niceneCreed: 'The Nicene Creed entry points families to the Roman Missal text rather than reproducing it.',
       theologicalReview: 'New Year A and Year C material, and the age-specific printables, guides, feasts, seasons, and monthly challenges, are approved_draft. Year B items keep the review status already in their files. Nothing here is a substitute for the Lectionary or the Catechism.',
-      calendarScope: 'Sunday cycles A (30 Nov 2025 – 22 Nov 2026), B (29 Nov 2026 – 21 Nov 2027), and C (28 Nov 2027 – 26 Nov 2028) follow the USCCB calendars. Citations only; no NABRE text. Responsorial psalms are not stored. England & Wales obligations are not calculated. The Ascension is Thursday in Boston, Hartford, New York, Omaha, and Philadelphia, and Sunday elsewhere in the United States.',
+      calendarScope: 'Sunday cycles A (30 Nov 2025 – 28 Nov 2026), B (29 Nov 2026 – 27 Nov 2027), and C (28 Nov 2027 – 2 Dec 2028) each run from the First Sunday of Advent to the Saturday before the next Advent and follow the USCCB calendars. Citations only; no NABRE text. Responsorial psalms are not stored. England & Wales obligations are not calculated. The Ascension is Thursday in Boston, Hartford, New York, Omaha, and Philadelphia, and Sunday elsewhere in the United States.',
     },
   };
 

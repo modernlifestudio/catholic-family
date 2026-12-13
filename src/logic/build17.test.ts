@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { saints, quizzes, familyActions, planSource, storyCards, printables } from '../content/catalog';
+import { saints, quizzes, familyActions, planSource, storyCards, printables, resolveCycle, liturgicalYears } from '../content/catalog';
+import { addDays } from './dates';
 import { pickForCycle, quizOrderForWeek, quizForWeek, quizzesForCycle, ageActionFor, buildDayPlan, promptsForCycle, listForCycle, storyCycleKey, printableCycleKey } from './plan';
 
 const AGES = ['2-4', '5-7', '8-11', '12-14', '15-18'] as const;
@@ -370,4 +371,45 @@ test('Build 17: dedicated Sunday Gospel quizzes for Cycles A and C are well form
   assert.ok(quizzesForCycle(quizzes, 'B').every((q) => !q.yearCycle));
   assert.ok(quizzesForCycle(quizzes, 'A').every((q) => !q.yearCycle || q.yearCycle === 'A'));
   assert.equal(quizzesForCycle(quizzes, 'C').filter((q) => !q.yearCycle).length, 520);
+});
+
+test('Build 17: every day from 2025-11-30 to 2028-12-02 sits inside a Sunday cycle with its own daily plan (no between-cycles gaps)', () => {
+  const ends = Object.fromEntries(liturgicalYears.map((y) => [y.meta.sundayCycle, [y.meta.start, y.meta.end]]));
+  assert.deepEqual(ends, { A: ['2025-11-30', '2026-11-28'], B: ['2026-11-29', '2027-11-27'], C: ['2027-11-28', '2028-12-02'] });
+  const sources = { A: planSource('A'), B: planSource('B'), C: planSource('C') } as const;
+  const gaps: string[] = [];
+  let days = 0;
+  for (let date = '2025-11-30'; date <= '2028-12-02'; date = addDays(date, 1)) {
+    const cycle = resolveCycle('auto', date);
+    for (const age of AGES) {
+      const plan = buildDayPlan(date, age, sources[cycle]);
+      if (!plan.inLibrary || plan.notice !== null || !plan.daily || plan.daily.yearCycle !== cycle || !plan.prompt) gaps.push(date + ' ' + age);
+    }
+    days++;
+  }
+  assert.equal(days, 1099);
+  assert.deepEqual(gaps, []);
+});
+
+test('Build 17: the six weekdays after Christ the King have a plan in every cycle', () => {
+  const weeks: Record<'A' | 'B' | 'C', string> = { A: '2026-11-23', B: '2027-11-22', C: '2028-11-27' };
+  const banned = /\bAI\b|artificial intelligence|lorem|TODO|placeholder|TBD|Roman Missal|streak|guilt|you failed|missed/i;
+  for (const cycle of ['A', 'B', 'C'] as const) {
+    const source = planSource(cycle);
+    for (let i = 0; i < 6; i++) {
+      const date = addDays(weeks[cycle], i);
+      assert.equal(resolveCycle('auto', date), cycle, date);
+      for (const age of AGES) {
+        const plan = buildDayPlan(date, age, source);
+        assert.equal(plan.inLibrary, true, date);
+        assert.equal(plan.notice, null, date);
+        assert.equal(plan.daily?.yearCycle, cycle, date);
+        assert.equal(plan.weekNumber, 52, date);
+        assert.ok(plan.prompt && plan.virtueLesson && plan.quiz && plan.printableId, date + ' ' + age);
+      }
+      const body = buildDayPlan(date, '8-11', source).daily?.body ?? '';
+      assert.match(body, /34th Week in Ordinary Time/);
+      assert.doesNotMatch(body, banned, date);
+    }
+  }
 });

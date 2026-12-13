@@ -69,7 +69,7 @@ const YEARS = {
     cycle: 'A',
     label: '2025-2026',
     start: '2025-11-30',
-    end: '2026-11-22',
+    end: '2026-11-28',
     weekday:
       'Weekday Cycle II runs 12 January–17 February 2026 and 25 May–28 November 2026. Advent, Christmas, Lent, the Triduum, and Easter use the Proper of Seasons (USCCB Liturgical Calendar 2026).',
     source: 'USCCB Liturgical Calendar 2026',
@@ -91,7 +91,7 @@ const YEARS = {
       ['Ordinary Time', 'The teaching of the Lord', '2026-01-12', '2026-02-17', 'green'],
       ['Lent', 'Turn back to the Lord', '2026-02-18', '2026-04-04', 'violet'],
       ['Easter', 'The Lord is risen', '2026-04-05', '2026-05-24', 'white'],
-      ['Ordinary Time', 'The teaching of the Lord', '2026-05-25', '2026-11-22', 'green'],
+      ['Ordinary Time', 'The teaching of the Lord', '2026-05-25', '2026-11-28', 'green'],
     ],
     majorFeasts: [
       ['immaculate-conception-2025', '2025-12-08', 'The Immaculate Conception of the Blessed Virgin Mary', 'Solemnity'],
@@ -111,7 +111,7 @@ const YEARS = {
     cycle: 'C',
     label: '2027-2028',
     start: '2027-11-28',
-    end: '2028-11-26',
+    end: '2028-12-02',
     weekday:
       'Weekday Cycle II runs 10 January–29 February 2028 and 5 June–2 December 2028. Advent, Christmas, Lent, the Triduum, and Easter use the Proper of Seasons (USCCB Liturgical Calendar 2028).',
     source: 'USCCB Liturgical Calendar 2028',
@@ -133,7 +133,7 @@ const YEARS = {
       ['Ordinary Time', 'The teaching of the Lord', '2028-01-10', '2028-02-29', 'green'],
       ['Lent', 'Turn back to the Lord', '2028-03-01', '2028-04-15', 'violet'],
       ['Easter', 'The Lord is risen', '2028-04-16', '2028-06-04', 'white'],
-      ['Ordinary Time', 'The teaching of the Lord', '2028-06-05', '2028-11-26', 'green'],
+      ['Ordinary Time', 'The teaching of the Lord', '2028-06-05', '2028-12-02', 'green'],
     ],
     majorFeasts: [
       ['immaculate-conception-2027', '2027-12-08', 'The Immaculate Conception of the Blessed Virgin Mary', 'Solemnity'],
@@ -753,7 +753,7 @@ function writeSeasonProgrammes() {
     ['ordinary-1', 'Ordinary Time', 'The teaching of the Lord', '2027-01-11', '2027-02-09', '2026-01-12 to 2026-02-17', '2027-01-11 to 2027-02-09', '2028-01-10 to 2028-02-29'],
     ['lent', 'Lent', 'Turn back to the Lord', '2027-02-10', '2027-03-27', '2026-02-18 to 2026-04-04', '2027-02-10 to 2027-03-27', '2028-03-01 to 2028-04-15'],
     ['easter', 'Easter', 'The Lord is risen', '2027-03-28', '2027-05-16', '2026-04-05 to 2026-05-24', '2027-03-28 to 2027-05-16', '2028-04-16 to 2028-06-04'],
-    ['ordinary-2', 'Ordinary Time', 'The teaching of the Lord', '2027-05-17', '2027-11-21', '2026-05-25 to 2026-11-22', '2027-05-17 to 2027-11-21', '2028-06-05 to 2028-11-26'],
+    ['ordinary-2', 'Ordinary Time', 'The teaching of the Lord', '2027-05-17', '2027-11-27', '2026-05-25 to 2026-11-28', '2027-05-17 to 2027-11-27', '2028-06-05 to 2028-12-02'],
   ];
   let count = 0;
   for (const [slug, season, theme, start, end, a, b, c] of base) {

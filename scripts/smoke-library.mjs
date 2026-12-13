@@ -93,8 +93,11 @@ if (!yearC.sunday?.readings?.gospel?.includes('Lk 21:25-28')) throw new Error(ye
 if (yearC.mass?.yearCycle !== 'C') throw new Error('Year C mass cycle');
 if (yearC.virtue?.title !== 'Hope' || yearC.prompt?.dayIndex !== 1) throw new Error('Year C should restart the household cycle');
 
-const gap = buildDayPlan('2026-11-23', '5-7', sourceFor('A'));
-if (gap.inLibrary) throw new Error('23 Nov 2026 sits between Christ the King and the next Advent');
+const week34 = buildDayPlan('2026-11-23', '5-7', sourceFor('A'));
+if (!week34.inLibrary || week34.notice !== null) throw new Error('23 Nov 2026 is a 34th-week weekday inside Year A (the year runs to the Saturday before Advent)');
+if (week34.daily?.yearCycle !== 'A') throw new Error('23 Nov 2026 should have its own Year A daily plan');
+const gap = buildDayPlan('2028-12-03', '5-7', sourceFor('C'));
+if (gap.inLibrary) throw new Error('3 Dec 2028 (Advent 2028) is past the end of Year C');
 if (!gap.notice?.includes('outside every Sunday cycle')) throw new Error(gap.notice);
 
 const forced = buildDayPlan('2026-10-25', '5-7', sourceFor('C'));

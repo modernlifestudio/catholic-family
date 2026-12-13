@@ -32,9 +32,9 @@ function prettyDate(iso) {
 function cycleFor(data) {
   if (data.year_cycle) return data.year_cycle;
   const date = data.date;
-  if (date >= '2025-11-30' && date <= '2026-11-22') return 'A';
-  if (date >= '2026-11-29' && date <= '2027-11-21') return 'B';
-  if (date >= '2027-11-28' && date <= '2028-11-26') return 'C';
+  if (date >= '2025-11-30' && date <= '2026-11-28') return 'A';
+  if (date >= '2026-11-29' && date <= '2027-11-27') return 'B';
+  if (date >= '2027-11-28' && date <= '2028-12-02') return 'C';
   return 'outside';
 }
 
