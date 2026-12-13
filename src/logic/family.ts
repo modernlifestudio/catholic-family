@@ -1,6 +1,6 @@
 import type { AgeBand } from '../content/types';
 import { normalizeLang, type LangCode } from '../i18n/lang';
-import { youngestBand } from './age';
+import { isAgeBand, youngestBand } from './age';
 import { addDays, localIso } from './dates';
 import type { GiftLog, Intention, ParentControls, Referral } from '../features/logic';
 
@@ -85,6 +85,10 @@ export type FamilyData = {
   gifts?: GiftLog;
   intentions?: Intention[];
   faithPlanLength?: 'short' | 'long';
+  /** Build 18: the age group picked with the one-tap age bar. Cleared when a child is picked. */
+  viewBand?: AgeBand | null;
+  /** Build 18: strict age filtering was restored once for families who had 'all ages' on. */
+  strictAgesV18?: boolean;
 };
 
 export function familyAppearance(family: FamilyData): Appearance {
@@ -219,6 +223,7 @@ export function familyYear(family: FamilyData): LectionaryYear {
 }
 
 export function activeAgeBand(family: FamilyData): AgeBand {
+  if (family.viewBand && isAgeBand(family.viewBand)) return family.viewBand;
   if (family.activeChildId === ALL_CHILDREN) {
     return youngestBand(family.children.map((child) => child.ageBand));
   }
@@ -312,4 +317,26 @@ export function validateEmail(email: string): boolean {
 
 export function validatePassword(password: string): boolean {
   return password.length >= 8;
+}
+
+/** Build 18: one tap on the age bar shows that age group everywhere. The child's saved profile is not changed. */
+export function pickAgeBand(family: FamilyData, band: AgeBand): FamilyData {
+  const child = activeChild(family);
+  // Picking the active child's own age simply clears the override.
+  if (child && child.ageBand === band && family.activeChildId !== ALL_CHILDREN) return { ...family, viewBand: null };
+  const match = family.children.find((c) => c.ageBand === band);
+  // If a child already has that age group, switch to that child so names and ages stay in step.
+  if (match) return { ...family, activeChildId: match.id, viewBand: null };
+  return { ...family, viewBand: band };
+}
+
+/** Build 18: one tap on a child's name switches to that child and their age group. */
+export function pickChild(family: FamilyData, id: string): FamilyData {
+  return { ...family, activeChildId: id, viewBand: null };
+}
+
+/** Build 18: every family goes back to strict age filtering once; Show all ages stays a parent choice afterwards. */
+export function migrateBuild18(family: FamilyData): FamilyData {
+  if (family.strictAgesV18) return family;
+  return { ...family, contentAccess: 'age-matched', strictAgesV18: true };
 }

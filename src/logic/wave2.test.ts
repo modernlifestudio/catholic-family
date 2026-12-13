@@ -153,12 +153,12 @@ test('Quiz screen supports explanations, references, ordering and matching', () 
   assert.ok(screen.includes('question.explanation') && screen.includes('refsLine(question.refs)') && screen.includes('ArrangeQuestion'));
 });
 
-test('Tabs are organised: Today, Pray, Mass, Play & Learn, Family; grown-up rows gated', () => {
+test('Tabs are organised (Build 18): Today, Pray, Stories & Play, More; Mass opens from Today; grown-up rows gated', () => {
   const layout = read('src/app/(tabs)/_layout.tsx');
   const order = ['"index"', '"prayers"', '"mass"', '"games"', '"more"'].map((n) => layout.indexOf('name=' + n));
   assert.ok(order.every((i, k) => i > 0 && (k === 0 || i > order[k - 1])), 'tab order');
   assert.doesNotMatch(layout, /tabBarButton: \(\) => null/, 'no hidden tabs: other screens are stack screens with Back');
-  for (const label of ["'Today'", "'Pray'", "'Mass'", "'Play & Learn'", "'Family'"]) assert.ok(layout.includes(label), label);
+  for (const label of ["'Today'", "'Pray'", "'Stories & Play'", "'More'"]) assert.ok(layout.includes(label), label);
   const more = read('src/app/(tabs)/more.tsx');
   for (const href of ['/parental-controls', '/settings', '/family', '/subscription', '/invite-family']) {
     assert.match(more, new RegExp("href: '" + href.replace(/[()/]/g, '\\$&') + "', parent: true"), href);
@@ -169,5 +169,5 @@ test('Tabs are organised: Today, Pray, Mass, Play & Learn, Family; grown-up rows
   assert.ok(read('src/app/(tabs)/mass.tsx').includes('/holy-days'));
   for (const dup of ["'/prayer-book'", "'/shop'", 'YearSwitcher', 'SessionTimer']) assert.ok(!more.includes(dup), 'Family hub has no duplicate ' + dup);
   const home = read('src/app/(tabs)/index.tsx');
-  for (const piece of ['/mass-follow', '/faith-plan', 'SanctuaryArt', '/quiet-pages']) assert.ok(home.includes(piece), piece);
+  for (const piece of ['/prayer/[id]', '/story/[id]', '/(tabs)/games', '/saint/[id]', '/(tabs)/mass', 'AgeBar']) assert.ok(home.includes(piece), piece);
 });

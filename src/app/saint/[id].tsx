@@ -33,8 +33,10 @@ export default function SaintScreen() {
     isSaintOfDay: ofDay === '1',
     isPremium,
   });
-  const body = [profile?.body, story?.body, saint.master?.body].filter(Boolean).join('\n\n');
-  const more = [story?.body, saint.master?.body].filter(Boolean).join('\n\n');
+  // Build 18: the full reference text is for teens; younger ages only see their own profile and story.
+  const master = ageBand === '12-14' || ageBand === '15-18' || (!profile && !story) ? saint.master?.body : null;
+  const body = [profile?.body, story?.body, master].filter(Boolean).join('\n\n');
+  const more = [story?.body, master].filter(Boolean).join('\n\n');
   const quotes = extractQuotations(body).map((quote) => plainInline(quote).replace(/^["“]|["”]$/g, ''));
   const lead = profile?.oneLiner || firstParagraph(body);
   const prayer = extractLabeled(body, 'Pray');

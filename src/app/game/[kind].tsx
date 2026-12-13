@@ -40,6 +40,8 @@ import { gameLocked } from '../../logic/premium';
 import { localIso } from '../../logic/dates';
 import type { AgeBand } from '../../content/types';
 import { useFamily } from '../../state/FamilyContext';
+import { ToddlerMatch, ToddlerStoryOrder } from '../../components/ToddlerGames';
+import { isToddler } from '../../logic/toddler';
 
 export default function GameScreen() {
   const { kind } = useLocalSearchParams<{ kind: string }>();
@@ -72,6 +74,9 @@ export default function GameScreen() {
     );
   }
 
+  // Build 18: ages 2–4 get their own picture games: 4 big cards, 3 big steps, no timer.
+  if (isToddler(ageBand) && (kind === 'match' || kind === 'memory')) return <ToddlerMatch key={seed} rng={rng} onAgain={() => setRound(round + 1)} />;
+  if (isToddler(ageBand) && (kind === 'order' || kind === 'bible')) return <ToddlerStoryOrder key={seed} rng={rng} onAgain={() => setRound(round + 1)} />;
   if (kind === 'who-am-i') return <Who key={seed} rng={rng} age={ageBand} onNext={() => setRound(round + 1)} />;
   if (kind === 'memory') return <Memory key={seed} rng={rng} age={ageBand} options={deckOptions} />;
   if (kind === 'order' || kind === 'bible') return <Order key={seed} rng={rng} age={ageBand} title="Story order" options={deckOptions} />;
