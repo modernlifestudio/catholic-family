@@ -220,10 +220,10 @@ test('Build 17: every live Cycle C (Year of Luke) Bible story meets the same ban
 
 test('Build 17: every live Cycle A (Year of Matthew) Bible story meets the same band depth minimum, all five bands per week', () => {
   const list = stories.filter((s) => s.kind === 'bible-story' && (s as { yearCycle?: string }).yearCycle === 'A') as (Story & { weekNumber: number })[];
-  assert.ok(list.length >= 130, String(list.length));
+  assert.ok(list.length >= 260, String(list.length));
   const weeks = new Set(list.map((s) => s.weekNumber));
   assert.equal(list.length, weeks.size * 5, 'every live week carries all five bands');
-  for (let w = 1; w <= 26; w++) assert.ok(weeks.has(w), 'Cycle A week ' + w + ' live');
+  for (let w = 1; w <= 52; w++) assert.ok(weeks.has(w), 'Cycle A week ' + w + ' live');
   for (const s of list) {
     const story = s.body.replace(/^# .*$/m, '').replace(/^\*\*(Scripture|Theme|Catechism|Read|Bible|Testament)[^*]*:\*\*.*$/gim, '');
     assert.ok(words(story) >= STORY_MIN[s.ageGroup], s.id + ' has ' + words(story) + ' words');
