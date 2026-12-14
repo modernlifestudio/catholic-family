@@ -131,8 +131,9 @@ export function ParentCheck({ onDone, allowCancel = true }: { onDone: (ok: boole
   const submit = async () => {
     if (Date.now() < waitUntil) return setError('Too many tries. Wait a minute and try again.');
     if (mode === 'math') return checkChallenge(challenge, typed) ? onDone(true) : fail();
+    const key = email ?? 'this-device';
+    if (mode === 'pin') return (await hashPassword(key, pinMaterial(key, typed.trim()))) === pinHash ? onDone(true) : fail();
     if (!email) return fail();
-    if (mode === 'pin') return (await hashPassword(email, pinMaterial(email, typed.trim()))) === pinHash ? onDone(true) : fail();
     const stored = await getPasswordHash(email);
     return stored && stored === (await hashPassword(email, typed)) ? onDone(true) : fail();
   };

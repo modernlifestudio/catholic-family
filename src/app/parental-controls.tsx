@@ -13,7 +13,9 @@ export default function ParentalControlsScreen() {
   const [ok, setOk] = useState(isOpen());
   const [pin, setPin] = useState('');
   const [note, setNote] = useState<string | null>(null);
-  if (!family || !email) return null;
+  if (!family) return null;
+  // Build 23: works without a linked account; the PIN is then tied to this device.
+  const key = email ?? 'this-device';
   if (!ok) {
     return (
       <Screen back title={t('pc_title')}>
@@ -27,7 +29,7 @@ export default function ParentalControlsScreen() {
       {note ? <Banner text={note} /> : null}
       <Card>
         <AppText variant="heading">Always protected</AppText>
-        <AppText variant="small">A parent check is always needed before: buying a subscription or pack, opening Settings, removing a child profile, deleting the account, and opening any link, email or share sheet that leaves the app.</AppText>
+        <AppText variant="small">A parent check is always needed before: buying a subscription, opening Settings, removing a child profile, deleting the account, and opening any link, email or share sheet that leaves the app.</AppText>
         <AppText variant="small">Children have no logins, cannot message anyone, and see only content for the age band a parent chooses.</AppText>
       </Card>
       <Card>
@@ -36,7 +38,7 @@ export default function ParentalControlsScreen() {
         <Field testID="pc-pin" label="New 4-digit PIN" value={pin} onChangeText={(v) => setPin(v.replace(/\D/g, '').slice(0, 4))} secure keyboard="number-pad" />
         <Button testID="pc-pin-save" label="Save PIN" onPress={async () => {
           if (!validPin(pin)) return setNote('Choose 4 digits that are not all the same or a simple run like 1234.');
-          const pinHash = await hashPassword(email, pinMaterial(email, pin));
+          const pinHash = await hashPassword(key, pinMaterial(key, pin));
           updateFamily((c) => ({ ...c, parentControls: { ...(c.parentControls ?? {}), pinHash } }));
           setPin('');
           setNote('Parent PIN saved.');
