@@ -10,6 +10,8 @@ import { radius, touch } from '../../theme/tokens';
 import { AppText, Banner, Button, Card, EmptyState, Field, PremiumPanel, Screen, Sources } from '../../components/ui';
 import { getQuiz } from '../../content/catalog';
 import { formatLong } from '../../logic/dates';
+import { quizOfDayId } from '../../logic/daily';
+import { localIso } from '../../logic/dates';
 import { quizLocked } from '../../logic/premium';
 import { quizTotal } from '../../logic/quiz';
 import { checkMatch, checkOrder, questionKind, refsLine, stableShuffle } from '../../logic/quizTypes';
@@ -29,7 +31,7 @@ function backToGames() {
 
 export default function QuizScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { isPremium, markProgress, progressFor } = useFamily();
+  const { isPremium, markProgress, progressFor, ageBand, family } = useFamily();
   const quiz = useMemo(() => (id ? getQuiz(id) : null), [id]);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -55,7 +57,7 @@ export default function QuizScreen() {
       </Screen>
     );
   }
-  if (quizLocked(quiz.order, isPremium)) {
+  if (quizLocked(quiz.order, isPremium, quiz.id === quizOfDayId(ageBand, family?.previewDate ?? localIso()))) {
     return (
       <Screen back title={quiz.title} kicker={quiz.theme}>
         <AppText>The questions stay hidden until Premium is on for this family.</AppText>

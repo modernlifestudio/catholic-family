@@ -186,10 +186,13 @@ export function zeroPrepFor(date: string): ZeroPrepDay | null {
   return null;
 }
 
-/** The first week of each season is free. The rest comes with the one subscription (legacy pack owners keep theirs). */
+/**
+ * The first 3 days of each season are free, and (Build 22) today's card is always free.
+ * The rest comes with the one subscription (legacy pack owners keep theirs).
+ */
 export const ZERO_PREP_FREE_DAYS = 3;
-export function zeroPrepLocked(day: ZeroPrepDay, isPremium: boolean, ownedPacks: string[]): boolean {
-  if (isPremium || day.index < ZERO_PREP_FREE_DAYS) return false;
+export function zeroPrepLocked(day: ZeroPrepDay, isPremium: boolean, ownedPacks: string[], isToday = false): boolean {
+  if (isPremium || isToday || day.index < ZERO_PREP_FREE_DAYS) return false;
   const pack = day.season === 'advent' ? ['pack_advent_2026', 'pack_advent'] : ['pack_lent'];
   return !ownedPacks.some((id) => pack.includes(id));
 }

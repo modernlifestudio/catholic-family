@@ -74,12 +74,11 @@ test('Quizzes: the first quiz of each year is free; Quiet Pages: 2 free pages', 
   assert.equal(quietLocked('not-free', true), false);
 });
 
-test('Prayers: 8 essential prayers and today’s prayer are free; the rest are Premium', () => {
-  assert.equal(FREE_PRAYER_IDS.size, 8);
-  const locked = prayers.filter((p) => prayerLocked(p.id, false));
-  assert.ok(locked.length >= 15);
-  const one = locked[0];
-  assert.equal(prayerLocked(one.id, false, one.id), false);
+test('Prayers (Build 22): all 28 core prayers are free; anything else is Premium unless it is today’s', () => {
+  assert.equal(FREE_PRAYER_IDS.size, 28);
+  assert.ok(prayers.every((p) => !prayerLocked(p.id, false)), 'every core prayer is free');
+  assert.equal(prayerLocked('not-a-core-prayer', false), true);
+  assert.equal(prayerLocked('not-a-core-prayer', false, 'not-a-core-prayer'), false);
   assert.ok(prayers.every((p) => !prayerLocked(p.id, true)));
 });
 
@@ -119,7 +118,7 @@ test('Premium-only screens never include safety, reminders, privacy or purchase 
 
 test('One subscription only: no packs or add-ons for sale, and the Premium page shows the exact free and Premium matrix', () => {
   assert.ok(PRODUCTS_FOR_SALE.every((id: string) => /annual|monthly/.test(id)), PRODUCTS_FOR_SALE.join(','));
-  assert.equal(FREE_VS_PREMIUM.length, 6);
+  assert.equal(FREE_VS_PREMIUM.length, 7);
   const paywall = read('app/paywall.tsx');
   assert.match(paywall, /FREE_VS_PREMIUM/);
   assert.match(paywall, /Start 7-day free trial/);
@@ -219,10 +218,12 @@ test('Time picker steps in 5 minutes and an hour and wraps around midnight', () 
 
 /* ---------- In-app nudge ---------- */
 
-test('In-app nudge: after 3 free opens or 3 locked taps, then day 3, day 7 and weekly; never for Premium', () => {
+test('In-app nudge (Build 22): after 3 different days of use or 3 locked taps, then day 3, day 7 and weekly; never for Premium', () => {
   let s = EMPTY_NUDGES;
   assert.equal(shouldShowNudge(s, false, '2026-12-01'), false);
-  s = countFreeOpen(countFreeOpen(countFreeOpen(s)));
+  s = countFreeOpen(countFreeOpen(countFreeOpen(s, '2026-11-28'), '2026-11-28'), '2026-11-28');
+  assert.equal(shouldShowNudge(s, false, '2026-12-01'), false, '3 opens on one day is not enough');
+  s = countFreeOpen(countFreeOpen(s, '2026-11-29'), '2026-11-30');
   assert.equal(shouldShowNudge(s, true, '2026-12-01'), false);
   assert.equal(shouldShowNudge(s, false, '2026-12-01'), true);
   s = markNudgeShown(s, '2026-12-01');
@@ -241,7 +242,7 @@ test('In-app nudge: after 3 free opens or 3 locked taps, then day 3, day 7 and w
 test('Build 19: iOS build number 19, version 1.0.0, local notifications without push entitlement', () => {
   const app = JSON.parse(readFileSync(join(SRC, '..', 'app.json'), 'utf8')).expo;
   assert.equal(app.version, '1.0.0');
-  assert.equal(app.ios.buildNumber, '21');
+  assert.equal(app.ios.buildNumber, '22');
   const plugin = app.plugins.find((p: unknown) => Array.isArray(p) && p[0] === 'expo-notifications');
   assert.ok(plugin, 'expo-notifications plugin');
   assert.equal(plugin[1].enableRemoteNotifications, false);

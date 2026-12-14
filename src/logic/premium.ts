@@ -1,15 +1,17 @@
+/**
+ * Build 22: every one of the 28 core prayers is free (a Catholic family should never meet a locked Creed).
+ * Premium keeps the 729-prayer book, the age-matched prompts, novenas and devotions.
+ */
 export const FREE_PRAYER_IDS = new Set([
-  'sign-of-cross',
-  'our-father',
-  'hail-mary',
-  'glory-be',
-  'grace-before-meals',
-  'grace-after-meals',
-  'guardian-angel',
-  'act-of-contrition-simple',
+  'sign-of-cross', 'our-father', 'hail-mary', 'glory-be', 'apostles-creed', 'nicene-creed',
+  'act-of-contrition', 'act-of-contrition-simple', 'guardian-angel', 'angelus', 'regina-caeli', 'memorare',
+  'hail-holy-queen', 'st-michael', 'morning-offering', 'grace-before-meals', 'grace-after-meals', 'act-of-faith',
+  'act-of-hope', 'act-of-love', 'come-holy-spirit', 'jesus-prayer', 'fatima-decade', 'divine-mercy',
+  'soul-of-christ', 'prayer-before-crucifix', 'st-joseph', 'rosary-howto',
 ]);
 
 import type { AgeBand } from '../content/types';
+import { gameLineup } from './lineup';
 
 /** Build 19: one free game per age group, so every family can feel how the games work. */
 export const FREE_GAME_BY_BAND: Record<AgeBand, string> = {
@@ -60,8 +62,13 @@ const SAFETY_PREFIXES = [
   '/onboarding',
 ];
 
-export function storyLocked(weekNumber: number | null, isPremium: boolean, isToday = false): boolean {
+/**
+ * Build 22: free stories are the 3 starter weeks, today's story, and this week's stories (rolling with the
+ * liturgical week, so they are always in season).
+ */
+export function storyLocked(weekNumber: number | null, isPremium: boolean, isToday = false, currentWeek: number | null = null): boolean {
   if (isPremium || isToday) return false;
+  if (currentWeek != null && weekNumber != null && weekNumber === currentWeek) return false;
   return (weekNumber ?? 99) > FREE_STORY_WEEKS;
 }
 
@@ -80,8 +87,9 @@ export function prayerLocked(id: string, isPremium: boolean, todayId?: string | 
   return !FREE_PRAYER_IDS.has(id);
 }
 
-export function quizLocked(order: number, isPremium: boolean): boolean {
-  if (isPremium) return false;
+/** Build 22: the first quiz plus today's quiz (one fresh quiz a day, chosen by date) are free. */
+export function quizLocked(order: number, isPremium: boolean, isTodaysQuiz = false): boolean {
+  if (isPremium || isTodaysQuiz) return false;
   return order > FREE_QUIZ_ORDER;
 }
 
@@ -158,22 +166,67 @@ export function proRouteLocked(path: string, isPremium: boolean): boolean {
 
 /** The exact free and Premium boundary, shown on the Premium page and checked by tests. */
 export const FREE_VS_PREMIUM: { area: string; free: string; premium: string }[] = [
-  { area: 'Daily prayer', free: 'Today’s prayer every day, plus 8 essential prayers', premium: 'Every family prayer and the full 729-prayer book' },
-  { area: 'Saints', free: 'Saint of the Day, every day', premium: 'All 436 saints, told for each age' },
-  { area: 'Bible stories', free: '3 stories for each age, plus today’s story', premium: 'All 156 stories for each age' },
-  { area: 'Games', free: '1 game for each age and the first quiz', premium: 'Every game, every quiz and 100 colouring pages' },
-  { area: 'Family year', free: 'Today’s plan and this Sunday’s Mass', premium: 'Every day of the liturgical year, every Sunday and season' },
-  { area: 'Children', free: '1 child profile', premium: 'Every child in your family' },
+  { area: 'Family year', free: 'Today’s plan, this Sunday’s Mass and today’s Advent or Lent card', premium: 'Every Sunday’s Mass for your child’s age, every day of the Church year and every season' },
+  { area: 'Bible stories', free: 'Today’s story, this week’s stories and 3 starter stories', premium: 'All 156 stories for your child’s age, and for every age as they grow' },
+  { area: 'Saints', free: 'Saint of the Day, every day', premium: 'All 436 saints, told for your child’s age' },
+  { area: 'Prayer', free: 'All 28 core prayers and today’s prayer', premium: 'The full 729-prayer book, novenas and devotions' },
+  { area: 'Games', free: 'Today’s game, today’s quiz, today’s colouring page and one try of each extra', premium: 'Every game, every quiz, all 100 colouring pages, no limits' },
+  { area: 'Parents', free: '3 parent guides', premium: 'Every guide and printable, the week ahead and the family faith plan' },
+  { area: 'Children', free: '1 child profile', premium: 'Every child in your family, if you have more than one' },
 ];
 
 export function virtueLocked(weekNumber: number | null, isPremium: boolean): boolean {
   return storyLocked(weekNumber, isPremium);
 }
 
-export function gameLocked(kind: string, isPremium: boolean, band?: AgeBand): boolean {
+/** Day number since 1 Jan 1970 for an ISO date (YYYY-MM-DD), for picking one free item a day. */
+export function dayNumber(date: string): number {
+  return Math.floor(Date.parse(date.slice(0, 10) + 'T12:00:00Z') / 86400000);
+}
+
+/** One item a day from a list, the same for every family on that date. */
+export function dailyPick<T>(items: readonly T[], date: string, salt = 0): T | null {
+  if (!items.length) return null;
+  const n = dayNumber(date) + salt;
+  return items[((n % items.length) + items.length) % items.length];
+}
+
+/** Build 22: today's free game for an age group, rotating through the age's other games (never colouring). */
+export function gameOfDay(band: AgeBand, date: string): string | null {
+  const pool = gameLineup(band).map((g) => g.kind).filter((kind) => kind !== 'colouring' && kind !== FREE_GAME_BY_BAND[band]);
+  return dailyPick(pool, date, 3);
+}
+
+/** Free: the age's own free game and today's game. Pass the date so today's game opens. */
+export function gameLocked(kind: string, isPremium: boolean, band?: AgeBand, date?: string | null): boolean {
   if (isPremium) return false;
-  if (band) return FREE_GAME_BY_BAND[band] !== kind;
+  if (band) {
+    if (FREE_GAME_BY_BAND[band] === kind) return false;
+    if (date && gameOfDay(band, date) === kind) return false;
+    return true;
+  }
   return !FREE_GAME_KINDS.has(kind);
+}
+
+/**
+ * Build 22: the age-specific extras a child can try once for free (one full session), then Premium.
+ * Parent tools (novenas, sacrament prep, coach, faith plan, printables, devotions) stay Premium.
+ */
+export const TASTE_ROUTES = ['/i-spy-mass', '/picture-play', '/stations', '/big-questions', '/sparring', '/compass', '/lectio', '/quiet-room'] as const;
+
+export function tasteRouteFor(path: string): string | null {
+  return TASTE_ROUTES.find((prefix) => path === prefix || path.startsWith(prefix + '/')) ?? null;
+}
+
+/** True when this locked extra still has its one free try. */
+export function tasteAvailable(path: string, tasted: readonly string[] | undefined): boolean {
+  const route = tasteRouteFor(path);
+  return !!route && !(tasted ?? []).includes(route);
+}
+
+/** Locked unless Premium, a safety route, or a free try that has not been used yet. */
+export function extraLocked(path: string, isPremium: boolean, tasted: readonly string[] | undefined): boolean {
+  return proRouteLocked(path, isPremium) && !tasteAvailable(path, tasted);
 }
 
 export function isSafetyRoute(path: string): boolean {

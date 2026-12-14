@@ -6,10 +6,10 @@ import {
   SourceSans3_700Bold,
 } from '@expo-google-fonts/source-sans-3';
 import { useFonts } from 'expo-font';
-import { Stack } from 'expo-router';
+import { Stack, usePathname } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { Component, useEffect, type ReactNode } from 'react';
+import { Component, useEffect, useLayoutEffect, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { RouteAgeGuard } from '../components/AgeGuard';
@@ -18,6 +18,7 @@ import { PreviewEndGate } from '../components/PreviewEndGate';
 import { AppText, fallbackFonts, FontProvider } from '../components/ui';
 import { FeatureProvider } from '../features/ParentGate';
 import { FamilyProvider } from '../state/FamilyContext';
+import { setSpaceFromPath } from '../logic/space';
 import { ThemeProvider, useTheme } from '../theme/ThemeContext';
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
@@ -62,6 +63,15 @@ export default function RootLayout() {
   );
 }
 
+/** Build 22: keeps track of Kids Space vs Parents Space, so child screens never show a buy button. */
+function SpaceTracker() {
+  const pathname = usePathname();
+  useLayoutEffect(() => {
+    setSpaceFromPath(pathname);
+  }, [pathname]);
+  return null;
+}
+
 function ThemedShell() {
   const { palette, resolved } = useTheme();
   return (
@@ -75,6 +85,7 @@ function ThemedShell() {
             animation: 'fade',
           }}
         />
+        <SpaceTracker />
         <RouteAgeGuard />
         <RouteProGuard />
         <ReminderSync />

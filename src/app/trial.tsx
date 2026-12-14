@@ -6,7 +6,7 @@ import { AppText, Banner, Button, Screen, TextLink } from '../components/ui';
 import { PRIVACY_POLICY_URL, TERMS_OF_USE_URL } from '../config/offers';
 import { SUBSCRIPTION, priceLine } from '../config/subscription';
 import { openExternal } from '../logic/deviceActions';
-import { premiumActive } from '../logic/family';
+import { activeChild, premiumActive } from '../logic/family';
 import { useStorePrices } from '../logic/storePrices';
 import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
@@ -23,24 +23,26 @@ function leave(): void { firstOpen = false; void beginPreview(); router.replace(
 
 type Icon = keyof typeof MaterialCommunityIcons.glyphMap;
 
-/** Build 20: what Premium adds, shown once on first open. Honest numbers from the library. */
-export const TRIAL_PROS: { icon: Icon; title: string; line: string }[] = [
-  { icon: 'book-open-page-variant', title: 'All 156 Bible stories for each age', line: 'Matched to every age from 2 to 18' },
-  { icon: 'puzzle', title: '100+ fresh games and colouring pages', line: 'Hundreds of rounds, so play never feels repetitive' },
-  { icon: 'account-heart', title: '436 saints', line: 'A friend in heaven for every day of the year' },
-  { icon: 'calendar-month-outline', title: 'The full family liturgical year', line: 'Every season and feast, ready each morning' },
-  { icon: 'account-group', title: 'Unlimited children', line: 'Each child gets their own space' },
-  { icon: 'check-decagram', title: 'Cancel any time', line: 'No extra purchases, ever' },
-];
-/** Short titles for the compact two-column benefits grid on the first-open screen. */
-export const SHORT_TITLES: Record<string, string> = {
-  'All 156 Bible stories for each age': '156 Bible stories for each age',
-  '100+ fresh games and colouring pages': '100+ games and colouring pages',
-  '436 saints': '436 saints',
-  'The full family liturgical year': 'Full family liturgical year',
-  'Unlimited children': 'Unlimited children',
-  'Cancel any time': 'Cancel any time',
-};
+/**
+ * Build 22: what Premium adds, shown once on first open, written for one child (most families),
+ * with the child's name when we have it. "More children" is a quiet line on the Premium page, never here.
+ */
+export type TrialPro = { icon: Icon; title: string; short: string };
+export function trialPros(name?: string | null): TrialPro[] {
+  const who = name && name.trim() ? name.trim() : null;
+  const whose = who ? who + '’s' : 'your child’s';
+  return [
+    { icon: 'church', title: 'Every Sunday’s Mass, explained for ' + whose + ' age', short: 'Sunday Mass for ' + whose + ' age' },
+    { icon: 'calendar-month-outline', title: 'A plan for every day of the Church year', short: 'Every day of the Church year' },
+    { icon: 'book-open-page-variant', title: 'All 156 Bible stories and 436 saints', short: '156 stories, 436 saints' },
+    { icon: 'puzzle', title: 'Every game, quiz and colouring page', short: 'Every game and quiz' },
+    { icon: 'sprout', title: 'Grows with ' + (who ?? 'your child') + ', from 2 to 18', short: 'Grows with ' + (who ?? 'your child') + ', 2 to 18' },
+    { icon: 'check-decagram', title: 'Cancel any time, no extra purchases', short: 'Cancel any time' },
+  ];
+}
+export const TRIAL_PROS: TrialPro[] = trialPros(null);
+/** Build 22: the honest free line (matches src/logic/premium.ts). */
+export const TRIAL_FREE_LINE = 'Free always includes today’s prayer, saint, story and game, this Sunday’s Mass, all 28 core prayers and one child.';
 export const TRIAL_CTA = 'Start 7-Day Free Trial';
 export const TRIAL_FREE = 'Continue with Free';
 
@@ -65,6 +67,7 @@ export default function TrialWelcome() {
   if (premiumActive(family)) { firstOpen = false; return <Redirect href="/(tabs)" />; }
   const annual = prices[SUBSCRIPTION.annual.id] ?? priceLine('annual', family.country).split(' ')[0];
   const monthly = prices[SUBSCRIPTION.monthly.id] ?? priceLine('monthly', family.country).split(' ')[0];
+  const pros = trialPros(activeChild(family)?.displayName);
   const start = async () => {
     const chosen = plan;
     if (!(await requireParent())) return;
@@ -86,12 +89,12 @@ export default function TrialWelcome() {
       </View>
       {note ? <Banner tone="gold" text={note} /> : null}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: compact ? 6 : 8, columnGap: 10 }} testID="trial-pros">
-        {TRIAL_PROS.map((pro) => (
-          <View key={pro.title} accessibilityLabel={pro.title + '. ' + pro.line} style={{ width: '48%', flexGrow: 1, flexDirection: 'row', gap: 8, alignItems: 'center', minHeight: 34 }}>
+        {pros.map((pro) => (
+          <View key={pro.icon} accessibilityLabel={pro.title} style={{ width: '48%', flexGrow: 1, flexDirection: 'row', gap: 8, alignItems: 'center', minHeight: 34 }}>
             <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: palette.goldSoft, alignItems: 'center', justifyContent: 'center' }}>
               <MaterialCommunityIcons name={pro.icon} size={17} color={palette.gold} />
             </View>
-            <AppText variant="small" style={{ flex: 1, fontWeight: '700', lineHeight: 18 }}>{SHORT_TITLES[pro.title] ?? pro.title}</AppText>
+            <AppText variant="small" style={{ flex: 1, fontWeight: '700', lineHeight: 18 }}>{pro.short}</AppText>
           </View>
         ))}
       </View>
@@ -102,7 +105,7 @@ export default function TrialWelcome() {
       <Button testID="trial-start" label={busy ? 'Contacting the App Store…' : trialCta(plan)} disabled={busy} onPress={() => void start()} />
       <AppText variant="small" style={{ textAlign: "center" }}>{trialSmallPrint(plan, annual, monthly)}</AppText>
       <Button testID="trial-free" label={TRIAL_FREE} tone="secondary" onPress={leave} />
-      <AppText variant="small" style={{ textAlign: 'center' }}>Free includes today’s prayer, Saint of the Day, Bible stories and games for every age, and one child.</AppText>
+      <View testID="trial-free-line"><AppText variant="small" style={{ textAlign: 'center' }}>{TRIAL_FREE_LINE}</AppText></View>
       <View style={{ flexDirection: 'row', gap: 18, justifyContent: 'center' }}>
         <TextLink label="Terms" onPress={() => void openExternal(TERMS_OF_USE_URL)} />
         <TextLink label="Privacy" onPress={() => void openExternal(PRIVACY_POLICY_URL)} />

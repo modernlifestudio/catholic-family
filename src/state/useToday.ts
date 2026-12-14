@@ -2,7 +2,8 @@ import { useMemo } from 'react';
 import { getPrayer, planSource, resolveCycle, saints } from '../content/catalog';
 import type { AgeBand } from '../content/types';
 import { itemMatchesAge } from '../logic/age';
-import { localIso } from '../logic/dates';
+import { addDays, localIso } from '../logic/dates';
+import { getBibleStory } from '../content/catalog';
 import { familyYear } from '../logic/family';
 import { buildDayPlan } from '../logic/plan';
 import { massForDate } from '../mass/today';
@@ -31,6 +32,12 @@ export function useToday() {
     const prayer = todaysPrayerFor(plan.prompt?.traditionalPrayer, ageBand);
     const saint = saintOfDayFor(date, ageBand);
     const mass = massForDate(date);
-    return { date, plan, prayer, prayerId: prayer?.id ?? 'sign-of-cross', storyId: plan.bibleStoryId ?? null, saint, mass, sundayDate: mass.date };
+    // Build 22: tomorrow's saint and story, for the locked "Tomorrow" peek on the Entry Hub.
+    const nextDate = addDays(date, 1);
+    const nextPlan = buildDayPlan(nextDate, ageBand, planSource(resolveCycle(family ? familyYear(family) : 'auto', nextDate)));
+    const nextStory = nextPlan.bibleStoryId ? getBibleStory(nextPlan.bibleStoryId) : null;
+    const tomorrow = { date: nextDate, saint: saintOfDayFor(nextDate, ageBand), storyTitle: nextStory?.title ?? null };
+    return { date, plan, prayer, prayerId: prayer?.id ?? 'sign-of-cross', storyId: plan.bibleStoryId ?? null, saint, mass, sundayDate: mass.date, tomorrow };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [date, ageBand, cycle]);
 }

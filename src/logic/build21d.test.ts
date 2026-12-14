@@ -14,7 +14,7 @@ test('Build 21: first-open trial keeps heading, compact benefits, plans, button 
     last = at;
   }
   assert.match(trial, /flexWrap: 'wrap'/);
-  assert.match(trial, /SHORT_TITLES/);
+  assert.match(trial, /pro\.short/);
   assert.match(trial, /height < 720/);
   for (const keep of [/Continue with Free/, /requireParent/, /label="Privacy"/]) assert.match(trial, keep);
 });

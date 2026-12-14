@@ -115,7 +115,8 @@ test('Build 20 first-open trial: honest pros, Start 7-Day Free Trial, Continue w
   assert.match(trial + src('logic/conversion.ts'), /then ' \+ annualPrice \+ ' a year|then \{annual\} a year/);
   assert.match(trial, /Cancel any time/);
   assert.match(trial, /requireParent/);
-  for (const pro of ['156 Bible stories', '100\\+ fresh games', '436 saints', 'liturgical year', 'Unlimited children', 'Cancel any time']) assert.match(trial, new RegExp(pro));
+  for (const pro of ['156 Bible stories', 'Every game, quiz and colouring page', '436 saints', 'Church year', 'Sunday’s Mass', 'Cancel any time']) assert.match(trial, new RegExp(pro));
+  assert.doesNotMatch(trial, /Unlimited children/, 'Build 22: the first-open pitch is written for one child');
   assert.doesNotMatch(trial, /sync\(|AppleAuthentication|signInAsync/);
   assert.match(src('app/onboarding.tsx'), /router.replace\('\/trial'\)/);
   assert.match(src('app/welcome.tsx'), /router.replace\('\/trial'\)/);
@@ -126,6 +127,6 @@ test('Build 20 lineup, touch targets and build number', () => {
   assert.ok(gameLineup('2-4').some((g) => g.kind === 'who-am-i'));
   assert.match(src('theme/tokens.ts'), /min: 48/);
   const app = JSON.parse(readFileSync(new URL('../../app.json', import.meta.url), 'utf8'));
-  assert.equal(app.expo.ios.buildNumber, '21');
+  assert.equal(app.expo.ios.buildNumber, '22');
   assert.equal(app.expo.version, '1.0.0');
 });

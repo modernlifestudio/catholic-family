@@ -8,6 +8,7 @@ import { AGE_BANDS } from '../content/types';
 import { AGE_LABELS } from '../logic/age';
 import { PICKER_TITLE, kidLook, needsKidPicker } from '../logic/kidPicker';
 import { childLocked } from '../logic/premium';
+import { askParent } from '../logic/deviceActions';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
 
@@ -35,7 +36,8 @@ export default function WhoIsPlaying() {
               accessibilityRole="button"
               accessibilityLabel={child.displayName + ', ' + AGE_LABELS[child.ageBand] + (locked ? ', Premium' : '')}
               onPress={() => {
-                if (locked) return router.push('/paywall');
+                // Build 22: never sell to a child; a grown-up passes the parent check first.
+                if (locked) return void askParent().then((ok) => { if (ok) router.push('/paywall'); });
                 setActiveChild(child.id);
                 router.push('/kid-space');
               }}

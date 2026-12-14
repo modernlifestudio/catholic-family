@@ -140,7 +140,7 @@ export default function GameScreen() {
   const again = () => setRound(round + 1);
 
   if (!kind) return null;
-  if (kind !== 'colouring' && gameLocked(kind, isPremium, ageBand)) {
+  if (kind !== 'colouring' && gameLocked(kind, isPremium, ageBand, family?.previewDate ?? localIso())) {
     return (
       <Screen back title="Game">
         <PremiumPanel what="This game" />

@@ -19,6 +19,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useT } from '../i18n/useT';
 import { useFamily } from '../state/FamilyContext';
 import { reviewLabel } from '../logic/text';
+import { askParent } from '../logic/deviceActions';
+import { ASK_GROWN_UP } from '../logic/moments';
+import { useSpace } from '../logic/space';
 import { useTheme } from '../theme/ThemeContext';
 import { colors, fontScale, kidType, radius, space, touch, type } from '../theme/tokens';
 
@@ -561,17 +564,37 @@ export function EmptyState({ title, body, actionLabel, onAction }: { title: stri
   );
 }
 
-export const PREMIUM_PANEL_LINES = ['All 156 Bible stories for each age', 'Every game, quiz and colouring page', 'The whole family year and every child'];
+export const PREMIUM_PANEL_LINES = ['Every Sunday’s Mass and every day of the Church year', 'All 156 stories and 436 saints for your child’s age', 'Every game, quiz and colouring page'];
 
-/** Build 19: a warm, clear preview of what Premium opens, one tap from the Premium page. */
+/**
+ * Build 19: a warm, clear preview of what Premium opens, one tap from the Premium page.
+ * Build 22: on a child's screens it never sells. It says "Ask a grown-up", with a parent-checked link.
+ */
 export function PremiumPanel({ what = 'This' }: { what?: string }) {
   const { palette } = useTheme();
   const { recordLockedTap } = useFamily();
+  const space = useSpace();
   useEffect(() => {
     recordLockedTap();
     // Count each locked screen once per visit.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  if (space === 'kids') {
+    return (
+      <View testID="kid-ask-panel"><Card style={{ backgroundColor: palette.goldSoft, borderColor: palette.goldSoft }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+          <Ionicons name="people" size={16} color={palette.gold} />
+          <AppText variant="label">{ASK_GROWN_UP.label}</AppText>
+        </View>
+        <AppText variant="heading" style={{ marginTop: 4 }}>{ASK_GROWN_UP.heading(what)}</AppText>
+        <AppText variant="small" color={palette.ink} style={{ marginTop: 6 }}>{ASK_GROWN_UP.body}</AppText>
+        <AppText variant="small" style={{ marginTop: 6 }}>{ASK_GROWN_UP.free}</AppText>
+        <View style={{ marginTop: 12, alignItems: 'center' }}>
+          <View testID="kid-ask-grown-ups"><TextLink label={ASK_GROWN_UP.parentLink} onPress={() => void askParent().then((ok) => { if (ok) router.push('/paywall'); })} /></View>
+        </View>
+      </Card></View>
+    );
+  }
   return (
     <Card style={{ backgroundColor: palette.goldSoft, borderColor: palette.goldSoft }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
@@ -587,7 +610,7 @@ export function PremiumPanel({ what = 'This' }: { what?: string }) {
       <View style={{ marginTop: 12 }}>
         <Button testID="premium-panel-open" label="Try 7 days free" onPress={() => router.push('/paywall')} />
       </View>
-      <AppText variant="small" style={{ marginTop: 6, textAlign: 'center' }}>Today’s prayer, Saint of the Day and your free stories stay free.</AppText>
+      <AppText variant="small" style={{ marginTop: 6, textAlign: 'center' }}>Today’s prayer, saint, story and game stay free, with all 28 core prayers.</AppText>
     </Card>
   );
 }

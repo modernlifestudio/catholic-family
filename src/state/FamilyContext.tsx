@@ -2,7 +2,7 @@ import { cancelTrialReminder, startTrialReminder, currentPreview, devicePreviewA
 import type { PreviewRecord } from '../logic/conversion';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { anyReminderOn, type ReminderPrefs } from '../logic/reminders';
-import { countFreeOpen, countLockedTap, markNudgeShown } from '../logic/nudges';
+import { countFreeOpen, countLockedTap, markFirstWinShown, markNudgeShown } from '../logic/nudges';
 import { canAddChild } from '../logic/premium';
 
 export const ADD_CHILD_PREMIUM_MESSAGE = 'The free version includes one child. Premium adds every child in your family.';
@@ -121,6 +121,10 @@ type FamilyContextValue = {
   setReminders: (prefs: ReminderPrefs) => void;
   recordLockedTap: () => void;
   nudgeSeen: (today: string) => void;
+  /** Build 22: the one-off "lovely start" card has been shown. */
+  firstWinSeen: () => void;
+  /** Build 22: use up the one free try of an age-specific extra. */
+  markTasted: (route: string) => void;
   updateChild: (id: string, displayName: string, ageBand: AgeBand) => void;
   removeChild: (id: string) => void;
   toggleSaved: (favourite: Favourite) => void;
@@ -387,6 +391,8 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       setReminders: (prefs) => updateFamily((current) => ({ ...current, reminders: prefs, notificationsEnabled: anyReminderOn(prefs) })),
       recordLockedTap: () => updateFamily((current) => (premiumActive(current) ? current : { ...current, nudges: countLockedTap(current.nudges) })),
       nudgeSeen: (today) => updateFamily((current) => ({ ...current, nudges: markNudgeShown(current.nudges, today) })),
+      firstWinSeen: () => updateFamily((current) => ({ ...current, nudges: markFirstWinShown(current.nudges) })),
+      markTasted: (route) => updateFamily((current) => ((current.tasted ?? []).includes(route) ? current : { ...current, tasted: [...(current.tasted ?? []), route] })),
       addChild: (displayName, band) => {
         const name = cleanDisplayName(displayName);
         if (!name || !family) return 'Enter a display name.';
@@ -424,7 +430,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         updateFamily((current) => {
           const firstOpen = (kind === 'story' || kind === 'prayer') && !current.progress[progressKey(childId, kind, id)] && !premiumActive(current);
           const next = setProgress(current, childId, kind, id, status, new Date().toISOString(), detail);
-          return firstOpen ? { ...next, nudges: countFreeOpen(next.nudges) } : next;
+          return firstOpen ? { ...next, nudges: countFreeOpen(next.nudges, localIso()) } : next;
         });
       },
       progressFor: (kind, id) => (family ? family.progress[progressKey(childId, kind, id)] ?? null : null),

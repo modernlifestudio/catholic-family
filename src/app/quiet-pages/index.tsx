@@ -8,6 +8,7 @@ import { quietLocked } from '../../logic/quietFree';
 import type { SavedColouring } from '../../colouring/engine';
 import { CATEGORIES, PAGES, categoryOf, type Category, type ColouringPage } from '../../colouring/pages';
 import { activeChild } from '../../logic/family';
+import { localIso } from '../../logic/dates';
 import { loadColouring } from '../../state/colouringStore';
 import { useFamily } from '../../state/FamilyContext';
 import { useTheme } from '../../theme/ThemeContext';
@@ -52,7 +53,7 @@ export default function QuietPagesScreen() {
           <ColouringCanvas page={page} fills={saved[childId]?.[page.id] ?? {}} />
         </View>
         <AppText variant="heading" style={{ fontSize: 15, lineHeight: 20 }}>{page.title}</AppText>
-        {quietLocked(page.id, isPremium) ? <LockDot /> : started ? <AppText variant="small" style={{ fontSize: 12 }}>Started</AppText> : null}
+        {quietLocked(page.id, isPremium, family?.previewDate ?? localIso()) ? <LockDot /> : started ? <AppText variant="small" style={{ fontSize: 12 }}>Started</AppText> : null}
       </Pressable>
     );
   };

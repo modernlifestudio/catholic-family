@@ -164,7 +164,7 @@ test('opening the app never asks for an Apple ID', () => {
 
 test('the subscription page is short, plain and lists everything included', () => {
   const pay = read('app/paywall.tsx');
-  assert.match(pay, /Everything for your Catholic family, in one place/);
+  assert.match(pay, /The whole Catholic year for your family, in one place/);
   assert.match(pay, /No extra purchases, ever/);
   assert.match(pay, /Restore purchases/);
   assert.match(pay, /Terms/);

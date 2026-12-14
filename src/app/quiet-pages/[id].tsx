@@ -7,6 +7,7 @@ import { quietLocked } from '../../logic/quietFree';
 import { clearAll, fillRegion, loadFills, saveFills, startState, undo, type ColouringState } from '../../colouring/engine';
 import { pageById, QUIET_PALETTE } from '../../colouring/pages';
 import { activeChild } from '../../logic/family';
+import { localIso } from '../../logic/dates';
 import { loadColouring, storeColouring } from '../../state/colouringStore';
 import { useFamily } from '../../state/FamilyContext';
 
@@ -32,7 +33,7 @@ export default function QuietPageScreen() {
     void loadColouring().then((saved) => storeColouring(saveFills(saved, childId, page.id, state.fills)));
   }, [state.fills, page, childId]);
 
-  if (page && quietLocked(page.id, isPremium)) {
+  if (page && quietLocked(page.id, isPremium, family?.previewDate ?? localIso())) {
     return (
       <Screen back title="Quiet Pages">
         <PremiumPanel what="This colouring page" />

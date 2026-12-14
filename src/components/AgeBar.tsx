@@ -3,6 +3,7 @@ import { AGE_BANDS } from '../content/types';
 import { router } from 'expo-router';
 import { ALL_CHILDREN } from '../logic/family';
 import { childLocked } from '../logic/premium';
+import { askParent } from '../logic/deviceActions';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
 import { Pressable } from 'react-native';
@@ -33,7 +34,7 @@ export function AgeBar({ label = true }: { label?: boolean }) {
                 testID={'age-bar-child-' + child.id}
                 label={child.displayName + ' · ' + SHORT_AGE[child.ageBand] + (locked ? ' · Premium' : '')}
                 selected={!locked && family.activeChildId === child.id && !family.viewBand}
-                onPress={() => (locked ? router.push('/paywall') : setActiveChild(child.id))}
+                onPress={() => (locked ? void askParent().then((ok) => { if (ok) router.push('/paywall'); }) : setActiveChild(child.id))}
               />
             );
           })}

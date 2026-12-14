@@ -11,7 +11,7 @@ import { AGE_LABELS } from '../logic/age';
 import { localIso } from '../logic/dates';
 import { activeChild } from '../logic/family';
 import { kidSpaceTiles, kidSpaceTitle, needsKidPicker, type KidTileSpec } from '../logic/kidPicker';
-import { proRouteLocked } from '../logic/premium';
+import { extraLocked, proRouteLocked } from '../logic/premium';
 import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
 import { useToday } from '../state/useToday';
@@ -48,7 +48,9 @@ export default function KidSpace() {
     }
     router.push(tile.href as never);
   };
-  const locked = (tile: KidTileSpec) => proRouteLocked(tile.href, isPremium);
+  const locked = (tile: KidTileSpec) => extraLocked(tile.href, isPremium, family.tasted);
+  /** Build 22: a Premium extra that still has its one free try. */
+  const freeTry = (tile: KidTileSpec) => proRouteLocked(tile.href, isPremium) && !locked(tile);
   return (
     <Screen
       back
@@ -79,7 +81,7 @@ export default function KidSpace() {
                   <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: palette.goldSoft, alignItems: 'center', justifyContent: 'center' }}>
                     <MaterialCommunityIcons name={tile.icon as Icon} size={24} color={palette.gold} />
                   </View>
-                  {locked(tile) ? <LockDot /> : null}
+                  {locked(tile) ? <LockDot /> : freeTry(tile) ? <AppText variant="label" color={palette.sage}>Free try</AppText> : null}
                 </View>
                 <AppText variant="heading" style={{ fontSize: 17, lineHeight: 22 }}>{tile.title}</AppText>
                 <AppText variant="small" numberOfLines={2}>{tile.line}</AppText>

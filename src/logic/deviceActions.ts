@@ -8,6 +8,11 @@ export function setExternalGuard(guard: (() => Promise<boolean>) | null): void {
   externalGuard = guard;
 }
 
+/** Build 22: the same parent check, for the "For grown-ups" link on child screens. */
+export function askParent(): Promise<boolean> {
+  return parentAllows();
+}
+
 async function parentAllows(): Promise<boolean> {
   return externalGuard ? externalGuard() : true;
 }

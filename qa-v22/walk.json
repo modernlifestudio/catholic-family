@@ -1,0 +1,1093 @@
+{
+ "rows": [
+  {
+   "where": "375x667 first-open trial",
+   "url": "/trial",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kid-space 2-4",
+   "url": "/kid-space",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free try 2-4 kids-picture-play",
+   "url": "/picture-play",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 after try 2-4 kids-picture-play",
+   "url": "/picture-play",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free games 2-4",
+   "url": "/games",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kids prayers 2-4",
+   "url": "/kids-prayers",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free hub",
+   "url": "/",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kid-space 5-7",
+   "url": "/kid-space",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free try 5-7 kids-i-spy",
+   "url": "/i-spy-mass",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 after try 5-7 kids-i-spy",
+   "url": "/i-spy-mass",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free games 5-7",
+   "url": "/games",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kids prayers 5-7",
+   "url": "/kids-prayers",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kid-space 8-11",
+   "url": "/kid-space",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free try 8-11 kids-stations",
+   "url": "/stations",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 after try 8-11 kids-stations",
+   "url": "/stations",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free games 8-11",
+   "url": "/games",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kids prayers 8-11",
+   "url": "/kids-prayers",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kid-space 12-14",
+   "url": "/kid-space",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free try 12-14 kids-big-questions",
+   "url": "/big-questions",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 after try 12-14 kids-big-questions",
+   "url": "/big-questions",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free games 12-14",
+   "url": "/games",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kids prayers 12-14",
+   "url": "/kids-prayers",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kid-space 15-18",
+   "url": "/kid-space",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free try 15-18 kids-lectio",
+   "url": "/lectio",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 after try 15-18 kids-lectio",
+   "url": "/lectio",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free games 15-18",
+   "url": "/games",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free kids prayers 15-18",
+   "url": "/kids-prayers",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free parents (Saturday)",
+   "url": "/parents",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 week ahead (locked plan)",
+   "url": "/plan?date=2026-12-21",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 free hub before Lent",
+   "url": "/",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 paywall free",
+   "url": "/paywall",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 premium hub",
+   "url": "/",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 premium parents",
+   "url": "/parents",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 premium kid-space 12-14",
+   "url": "/kid-space",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 paywall premium",
+   "url": "/paywall",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 first-open trial",
+   "url": "/trial",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kid-space 2-4",
+   "url": "/kid-space",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free try 2-4 kids-picture-play",
+   "url": "/picture-play",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 after try 2-4 kids-picture-play",
+   "url": "/picture-play",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free games 2-4",
+   "url": "/games",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kids prayers 2-4",
+   "url": "/kids-prayers",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free hub",
+   "url": "/",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kid-space 5-7",
+   "url": "/kid-space",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free try 5-7 kids-i-spy",
+   "url": "/i-spy-mass",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 after try 5-7 kids-i-spy",
+   "url": "/i-spy-mass",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free games 5-7",
+   "url": "/games",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kids prayers 5-7",
+   "url": "/kids-prayers",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kid-space 8-11",
+   "url": "/kid-space",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free try 8-11 kids-stations",
+   "url": "/stations",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 after try 8-11 kids-stations",
+   "url": "/stations",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free games 8-11",
+   "url": "/games",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kids prayers 8-11",
+   "url": "/kids-prayers",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kid-space 12-14",
+   "url": "/kid-space",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free try 12-14 kids-big-questions",
+   "url": "/big-questions",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 after try 12-14 kids-big-questions",
+   "url": "/big-questions",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free games 12-14",
+   "url": "/games",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kids prayers 12-14",
+   "url": "/kids-prayers",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kid-space 15-18",
+   "url": "/kid-space",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free try 15-18 kids-lectio",
+   "url": "/lectio",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 after try 15-18 kids-lectio",
+   "url": "/lectio",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free games 15-18",
+   "url": "/games",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free kids prayers 15-18",
+   "url": "/kids-prayers",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free parents (Saturday)",
+   "url": "/parents",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 week ahead (locked plan)",
+   "url": "/plan?date=2026-12-21",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 free hub before Lent",
+   "url": "/",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 paywall free",
+   "url": "/paywall",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 premium hub",
+   "url": "/",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 premium parents",
+   "url": "/parents",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 premium kid-space 12-14",
+   "url": "/kid-space",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 paywall premium",
+   "url": "/paywall",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 first-open trial",
+   "url": "/trial",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kid-space 2-4",
+   "url": "/kid-space",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free try 2-4 kids-picture-play",
+   "url": "/picture-play",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 after try 2-4 kids-picture-play",
+   "url": "/picture-play",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free games 2-4",
+   "url": "/games",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kids prayers 2-4",
+   "url": "/kids-prayers",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free hub",
+   "url": "/",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kid-space 5-7",
+   "url": "/kid-space",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free try 5-7 kids-i-spy",
+   "url": "/i-spy-mass",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 after try 5-7 kids-i-spy",
+   "url": "/i-spy-mass",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free games 5-7",
+   "url": "/games",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kids prayers 5-7",
+   "url": "/kids-prayers",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kid-space 8-11",
+   "url": "/kid-space",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free try 8-11 kids-stations",
+   "url": "/stations",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 after try 8-11 kids-stations",
+   "url": "/stations",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free games 8-11",
+   "url": "/games",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kids prayers 8-11",
+   "url": "/kids-prayers",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kid-space 12-14",
+   "url": "/kid-space",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free try 12-14 kids-big-questions",
+   "url": "/big-questions",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 after try 12-14 kids-big-questions",
+   "url": "/big-questions",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free games 12-14",
+   "url": "/games",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kids prayers 12-14",
+   "url": "/kids-prayers",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kid-space 15-18",
+   "url": "/kid-space",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free try 15-18 kids-lectio",
+   "url": "/lectio",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 after try 15-18 kids-lectio",
+   "url": "/lectio",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free games 15-18",
+   "url": "/games",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free kids prayers 15-18",
+   "url": "/kids-prayers",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free parents (Saturday)",
+   "url": "/parents",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 week ahead (locked plan)",
+   "url": "/plan?date=2026-12-21",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 free hub before Lent",
+   "url": "/",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 paywall free",
+   "url": "/paywall",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 premium hub",
+   "url": "/",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 premium parents",
+   "url": "/parents",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 premium kid-space 12-14",
+   "url": "/kid-space",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 paywall premium",
+   "url": "/paywall",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  }
+ ],
+ "issues": [],
+ "log": [
+  "PASS 375x667 trial: heading",
+  "PASS 375x667 trial: single-child pitch",
+  "PASS 375x667 trial: honest free line",
+  "PASS 375x667 trial: yearly price shown",
+  "PASS 375x667 trial: Start trial button above the fold (bottom 501 of 667)",
+  "PASS 375x667 free 2-4: extras show Free try",
+  "PASS 375x667 2-4: kids-picture-play first try opens the real screen",
+  "PASS 375x667 2-4: kids-picture-play second visit says Ask a grown-up",
+  "PASS 375x667 2-4: no buy button or price on the child screen",
+  "PASS 375x667 2-4: today’s free game labelled",
+  "PASS 375x667 2-4: today’s free quiz labelled",
+  "PASS 375x667 free hub: tomorrow peek shown",
+  "PASS 375x667 free 5-7: extras show Free try",
+  "PASS 375x667 5-7: kids-i-spy first try opens the real screen",
+  "PASS 375x667 5-7: kids-i-spy second visit says Ask a grown-up",
+  "PASS 375x667 5-7: no buy button or price on the child screen",
+  "PASS 375x667 5-7: today’s free game labelled",
+  "PASS 375x667 5-7: today’s free quiz labelled",
+  "PASS 375x667 free 8-11: extras show Free try",
+  "PASS 375x667 8-11: kids-stations first try opens the real screen",
+  "PASS 375x667 8-11: kids-stations second visit says Ask a grown-up",
+  "PASS 375x667 8-11: no buy button or price on the child screen",
+  "PASS 375x667 8-11: today’s free game labelled",
+  "PASS 375x667 8-11: today’s free quiz labelled",
+  "PASS 375x667 free 12-14: extras show Free try",
+  "PASS 375x667 12-14: kids-big-questions first try opens the real screen",
+  "PASS 375x667 12-14: kids-big-questions second visit says Ask a grown-up",
+  "PASS 375x667 12-14: no buy button or price on the child screen",
+  "PASS 375x667 12-14: today’s free game labelled",
+  "PASS 375x667 12-14: today’s free quiz labelled",
+  "PASS 375x667 free 15-18: extras show Free try",
+  "PASS 375x667 15-18: kids-lectio first try opens the real screen",
+  "PASS 375x667 15-18: kids-lectio second visit says Ask a grown-up",
+  "PASS 375x667 15-18: no buy button or price on the child screen",
+  "PASS 375x667 15-18: today’s free game labelled",
+  "PASS 375x667 15-18: today’s free quiz labelled",
+  "PASS 375x667 parents: Plan next week shown on Saturday",
+  "PASS 375x667 week ahead: Premium panel for parents",
+  "PASS 375x667 hub: Lent banner",
+  "PASS 375x667 paywall: single-child lead",
+  "PASS 375x667 paywall: prices unchanged",
+  "PASS 375x667 premium hub: no tomorrow peek for Premium",
+  "PASS 375x667 premium parents: no Plan next week card for Premium",
+  "PASS 375x667 premium kid-space: nothing locked",
+  "PASS 375x667 premium: extra opens",
+  "PASS 375x667 paywall premium: banner",
+  "375x667 page errors: 0 []",
+  "PASS 390x844 trial: heading",
+  "PASS 390x844 trial: single-child pitch",
+  "PASS 390x844 trial: honest free line",
+  "PASS 390x844 trial: yearly price shown",
+  "PASS 390x844 trial: Start trial button above the fold (bottom 571 of 844)",
+  "PASS 390x844 free 2-4: extras show Free try",
+  "PASS 390x844 2-4: kids-picture-play first try opens the real screen",
+  "PASS 390x844 2-4: kids-picture-play second visit says Ask a grown-up",
+  "PASS 390x844 2-4: no buy button or price on the child screen",
+  "PASS 390x844 2-4: today’s free game labelled",
+  "PASS 390x844 2-4: today’s free quiz labelled",
+  "PASS 390x844 free hub: tomorrow peek shown",
+  "PASS 390x844 free 5-7: extras show Free try",
+  "PASS 390x844 5-7: kids-i-spy first try opens the real screen",
+  "PASS 390x844 5-7: kids-i-spy second visit says Ask a grown-up",
+  "PASS 390x844 5-7: no buy button or price on the child screen",
+  "PASS 390x844 5-7: today’s free game labelled",
+  "PASS 390x844 5-7: today’s free quiz labelled",
+  "PASS 390x844 free 8-11: extras show Free try",
+  "PASS 390x844 8-11: kids-stations first try opens the real screen",
+  "PASS 390x844 8-11: kids-stations second visit says Ask a grown-up",
+  "PASS 390x844 8-11: no buy button or price on the child screen",
+  "PASS 390x844 8-11: today’s free game labelled",
+  "PASS 390x844 8-11: today’s free quiz labelled",
+  "PASS 390x844 free 12-14: extras show Free try",
+  "PASS 390x844 12-14: kids-big-questions first try opens the real screen",
+  "PASS 390x844 12-14: kids-big-questions second visit says Ask a grown-up",
+  "PASS 390x844 12-14: no buy button or price on the child screen",
+  "PASS 390x844 12-14: today’s free game labelled",
+  "PASS 390x844 12-14: today’s free quiz labelled",
+  "PASS 390x844 free 15-18: extras show Free try",
+  "PASS 390x844 15-18: kids-lectio first try opens the real screen",
+  "PASS 390x844 15-18: kids-lectio second visit says Ask a grown-up",
+  "PASS 390x844 15-18: no buy button or price on the child screen",
+  "PASS 390x844 15-18: today’s free game labelled",
+  "PASS 390x844 15-18: today’s free quiz labelled",
+  "PASS 390x844 parents: Plan next week shown on Saturday",
+  "PASS 390x844 week ahead: Premium panel for parents",
+  "PASS 390x844 hub: Lent banner",
+  "PASS 390x844 paywall: single-child lead",
+  "PASS 390x844 paywall: prices unchanged",
+  "PASS 390x844 premium hub: no tomorrow peek for Premium",
+  "PASS 390x844 premium parents: no Plan next week card for Premium",
+  "PASS 390x844 premium kid-space: nothing locked",
+  "PASS 390x844 premium: extra opens",
+  "PASS 390x844 paywall premium: banner",
+  "390x844 page errors: 0 []",
+  "PASS 430x932 trial: heading",
+  "PASS 430x932 trial: single-child pitch",
+  "PASS 430x932 trial: honest free line",
+  "PASS 430x932 trial: yearly price shown",
+  "PASS 430x932 trial: Start trial button above the fold (bottom 571 of 932)",
+  "PASS 430x932 free 2-4: extras show Free try",
+  "PASS 430x932 2-4: kids-picture-play first try opens the real screen",
+  "PASS 430x932 2-4: kids-picture-play second visit says Ask a grown-up",
+  "PASS 430x932 2-4: no buy button or price on the child screen",
+  "PASS 430x932 2-4: today’s free game labelled",
+  "PASS 430x932 2-4: today’s free quiz labelled",
+  "PASS 430x932 free hub: tomorrow peek shown",
+  "PASS 430x932 free 5-7: extras show Free try",
+  "PASS 430x932 5-7: kids-i-spy first try opens the real screen",
+  "PASS 430x932 5-7: kids-i-spy second visit says Ask a grown-up",
+  "PASS 430x932 5-7: no buy button or price on the child screen",
+  "PASS 430x932 5-7: today’s free game labelled",
+  "PASS 430x932 5-7: today’s free quiz labelled",
+  "PASS 430x932 free 8-11: extras show Free try",
+  "PASS 430x932 8-11: kids-stations first try opens the real screen",
+  "PASS 430x932 8-11: kids-stations second visit says Ask a grown-up",
+  "PASS 430x932 8-11: no buy button or price on the child screen",
+  "PASS 430x932 8-11: today’s free game labelled",
+  "PASS 430x932 8-11: today’s free quiz labelled",
+  "PASS 430x932 free 12-14: extras show Free try",
+  "PASS 430x932 12-14: kids-big-questions first try opens the real screen",
+  "PASS 430x932 12-14: kids-big-questions second visit says Ask a grown-up",
+  "PASS 430x932 12-14: no buy button or price on the child screen",
+  "PASS 430x932 12-14: today’s free game labelled",
+  "PASS 430x932 12-14: today’s free quiz labelled",
+  "PASS 430x932 free 15-18: extras show Free try",
+  "PASS 430x932 15-18: kids-lectio first try opens the real screen",
+  "PASS 430x932 15-18: kids-lectio second visit says Ask a grown-up",
+  "PASS 430x932 15-18: no buy button or price on the child screen",
+  "PASS 430x932 15-18: today’s free game labelled",
+  "PASS 430x932 15-18: today’s free quiz labelled",
+  "PASS 430x932 parents: Plan next week shown on Saturday",
+  "PASS 430x932 week ahead: Premium panel for parents",
+  "PASS 430x932 hub: Lent banner",
+  "PASS 430x932 paywall: single-child lead",
+  "PASS 430x932 paywall: prices unchanged",
+  "PASS 430x932 premium hub: no tomorrow peek for Premium",
+  "PASS 430x932 premium parents: no Plan next week card for Premium",
+  "PASS 430x932 premium kid-space: nothing locked",
+  "PASS 430x932 premium: extra opens",
+  "PASS 430x932 paywall premium: banner",
+  "430x932 page errors: 0 []"
+ ]
+}

@@ -7,6 +7,7 @@ import { Button } from '../../components/ui';
 const plainStory = (s: string) => s.replace(/[#*_>\[\]()`]/g, ' ').replace(/\s+/g, ' ').trim();
 import { getBibleStory } from '../../content/catalog';
 import { storyLocked } from '../../logic/premium';
+import { storyWeekOf } from '../../logic/daily';
 import { useFamily } from '../../state/FamilyContext';
 import { useToday } from '../../state/useToday';
 import { EmptyState } from '../../components/ui';
@@ -17,7 +18,7 @@ export default function StoryScreen() {
   const story = id ? getBibleStory(id) : null;
   const { isPremium, saved, toggleSaved, markProgress } = useFamily();
   const today = useToday();
-  const locked = story ? storyLocked(story.weekNumber, isPremium, story.id === today.storyId) : false;
+  const locked = story ? storyLocked(story.weekNumber, isPremium, story.id === today.storyId, storyWeekOf(today.storyId)) : false;
 
   useEffect(() => {
     if (story && !locked) markProgress('story', story.id, 'in_progress');

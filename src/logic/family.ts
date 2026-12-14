@@ -95,6 +95,8 @@ export type FamilyData = {
   reminders?: ReminderPrefs;
   /** Build 19: counts for the gentle in-app Premium nudge. */
   nudges?: NudgeState;
+  /** Build 22: age-specific extras whose one free try has been used (route prefixes). */
+  tasted?: string[];
 };
 
 export function familyAppearance(family: FamilyData): Appearance {

@@ -12,13 +12,13 @@ import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
 
-/** Build 18: five plain benefits. No packs, no add-ons, no tiers. */
-export const PAYWALL_HEADLINE = 'Everything for your Catholic family, in one place';
+/** Build 22: lead with the Catholic year for one child; Bible stories and games come after (free apps have those). */
+export const PAYWALL_HEADLINE = 'The whole Catholic year for your family, in one place';
 export const PAYWALL_BENEFITS = [
-  'Every age from 2 to 18, for all your children',
-  'Daily prayers and Bible stories',
-  'Toddler-to-teen games and quizzes',
-  'Every liturgical season included',
+  'Every Sunday’s Mass, explained for your child’s age',
+  'A plan for every day of the Church year, with Advent and Lent',
+  'All 156 Bible stories and 436 saints, growing with your child from 2 to 18',
+  'Every game, quiz and colouring page, with no daily limit',
   'No extra purchases, ever',
 ];
 
@@ -107,7 +107,7 @@ export default function Paywall() {
         ))}
       </View>
       {entitled ? (
-        <Banner tone="sage" text="You have Premium. Everything is open for every child." />
+        <Banner tone="sage" text="You have Premium. Everything is open." />
       ) : (
         <>
           <View style={{ flexDirection: 'row', gap: 12 }}>

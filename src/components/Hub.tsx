@@ -74,10 +74,10 @@ export function ParentCard({ icon, title, line, onPress, testID, badge }: { icon
         <MaterialCommunityIcons name={icon} size={24} color={palette.gold} />
       </View>
       <View style={{ flex: 1, gap: 2 }}>
-        <AppText variant="heading" style={{ fontSize: 18, lineHeight: 24 }} numberOfLines={1}>{title}</AppText>
-        <AppText variant="small" numberOfLines={2}>{line}</AppText>
+        <AppText variant="heading" style={{ fontSize: 18, lineHeight: 24 }}>{title}</AppText>
+        <AppText variant="small">{line}</AppText>
+        {badge ? <AppText variant="small" color={palette.gold} style={{ fontWeight: '700' }}>{badge}</AppText> : null}
       </View>
-      {badge ? <AppText variant="small" color={palette.gold} style={{ fontWeight: '700' }}>{badge}</AppText> : null}
       <MaterialCommunityIcons name="chevron-right" size={22} color={palette.muted} />
     </Pressable>
   );

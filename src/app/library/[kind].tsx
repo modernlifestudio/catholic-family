@@ -25,6 +25,7 @@ import {
   storyLocked,
 } from '../../logic/premium';
 import { useToday } from '../../state/useToday';
+import { quizOfDayId, storyWeekOf } from '../../logic/daily';
 import { useFamily } from '../../state/FamilyContext';
 import type { AgeBand } from '../../content/types';
 import type { ContentAccess } from '../../logic/family';
@@ -73,7 +74,7 @@ export default function LibraryScreen() {
             .filter((card) => filter === 'all' || card.category === filter)
             .filter((card) => !needle || `${card.title} ${card.subtitle}`.toLowerCase().includes(needle))
             .map((card) => {
-              const locked = storyLocked(card.weekNumber, isPremium, card.id === today.storyId);
+              const locked = storyLocked(card.weekNumber, isPremium, card.id === today.storyId, storyWeekOf(today.storyId));
               return (
                 <Card key={card.key} onPress={() => openStory(card.kind, card.id)}>
                   <RowTitle title={card.title} locked={locked} />
@@ -147,7 +148,7 @@ export default function LibraryScreen() {
             .filter((quiz) => !needle || `${quiz.title} ${quiz.theme}`.toLowerCase().includes(needle))
             .map((quiz) => (
               <Card key={quiz.id} onPress={() => router.push({ pathname: '/quiz/[id]', params: { id: quiz.id } })}>
-                <RowTitle title={quiz.title} locked={quizLocked(quiz.order, isPremium)} />
+                <RowTitle title={quiz.title} locked={quizLocked(quiz.order, isPremium, quiz.id === quizOfDayId(ageBand, today.date))} />
                 <AppText variant="small">{quiz.theme}</AppText>
               </Card>
             ))
@@ -205,7 +206,7 @@ export default function LibraryScreen() {
         <>
           {gameLineup(ageBand).map((game) => (
             <Card key={game.kind} onPress={() => router.push({ pathname: '/game/[kind]', params: { kind: game.kind } })}>
-              <RowTitle title={game.title} locked={game.kind !== 'colouring' && gameLocked(game.kind, isPremium, ageBand)} />
+              <RowTitle title={game.title} locked={game.kind !== 'colouring' && gameLocked(game.kind, isPremium, ageBand, today.date)} />
               <AppText variant="small">{game.subtitle}</AppText>
             </Card>
           ))}

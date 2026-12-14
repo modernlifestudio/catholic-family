@@ -1,5 +1,4 @@
-import { router } from 'expo-router';
-import { AppText, Button, Card, Screen } from '../components/ui';
+import { AppText, Card, PremiumPanel, Screen } from '../components/ui';
 import { zeroPrepFor, zeroPrepLocked } from '../features/logic';
 import { useT } from '../i18n/useT';
 import { formatLong, localIso } from '../logic/dates';
@@ -18,17 +17,14 @@ export default function AdventLentScreen() {
       </Screen>
     );
   }
-  const locked = zeroPrepLocked(day, isPremium, family.ownedPacks ?? []);
+  // Build 22: the card this screen shows is always today's, and today's card is always free.
+  const locked = zeroPrepLocked(day, isPremium, family.ownedPacks ?? [], true);
   const name = day.season === 'advent' ? 'Advent' : 'Lent';
   return (
     <Screen back title={t('zero_title')} kicker={name + ' · day ' + (day.index + 1) + ' of ' + day.total}>
       <AppText variant="small">Five minutes at the dinner table. No crafts, glue or printing.</AppText>
       {locked ? (
-        <Card>
-          <AppText variant="heading">The rest of {name} is in Premium</AppText>
-          <AppText>The first week is free. Premium opens every day’s card, and every season, with no extra purchases.</AppText>
-          <Button label="See Premium" onPress={() => router.push('/paywall')} />
-        </Card>
+        <PremiumPanel what={'The rest of ' + name} />
       ) : (
         <Card>
           <AppText variant="label">1 · Read</AppText>

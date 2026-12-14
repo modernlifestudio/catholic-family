@@ -132,7 +132,8 @@ test('premium locks the library and never safety screens', () => {
   assert.equal(storyLocked(5, false), true);
   assert.equal(storyLocked(5, true), false);
   assert.equal(prayerLocked('our-father', false), false);
-  assert.equal(prayerLocked('angelus', false), true);
+  assert.equal(prayerLocked('angelus', false), false, 'Build 22: every core prayer is free');
+  assert.equal(prayerLocked('not-a-core-prayer', false), true);
   assert.equal(isSafetyRoute('/privacy'), true);
   assert.equal(isSafetyRoute('/settings'), true);
   assert.equal(isSafetyRoute('/story/creation'), false);
