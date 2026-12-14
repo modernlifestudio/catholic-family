@@ -1,11 +1,9 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { useState } from 'react';
+import { useEffect } from 'react';
 import { Pressable, View } from 'react-native';
-import { SHORT_AGE } from '../components/AgeBar';
 import { KidTile } from '../components/Hub';
 import { AppText, Chip, LockDot, Screen } from '../components/ui';
-import { AGE_BANDS } from '../content/types';
 import { zeroPrepFor } from '../features/logic';
 import { AGE_LABELS } from '../logic/age';
 import { localIso } from '../logic/dates';
@@ -21,14 +19,19 @@ type Icon = keyof typeof MaterialCommunityIcons.glyphMap;
 
 /**
  * Build 21 child's space: their name, a way back, then every age-appropriate activity as big tiles.
- * The everyday eight come first; the rest sit under "More for [name]". No menu bar.
+ * The everyday eight come first; the rest sit under "More for [name]". No menu bar and, since Build 23, no age menu.
  */
 export default function KidSpace() {
-  const { family, ageBand, setAgeBand, isPremium } = useFamily();
+  const { family, ageBand, setActiveChild, isPremium } = useFamily();
   const { requireParent } = useParentGate();
   const { palette } = useTheme();
   const today = useToday();
-  const [ages, setAges] = useState(false);
+  // Build 23: this is the child's own area. A parent's age choice in Parents Space does not follow them in here.
+  const override = !!family?.viewBand && !!family?.children.length;
+  useEffect(() => {
+    if (override && family) setActiveChild(family.activeChildId ?? family.children[0].id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [override]);
   if (!family) return null;
   const many = needsKidPicker(family);
   const child = activeChild(family);
@@ -91,18 +94,10 @@ export default function KidSpace() {
         </View>
       ) : null}
       {many ? null : (
-        <View style={{ flexDirection: 'row', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <Chip testID="kid-change-age" label={ages ? 'Done' : 'Change age'} selected={ages} onPress={() => setAges(!ages)} />
+        <View style={{ alignItems: 'center' }}>
           <Chip testID="kid-add-child" label="Add child" onPress={() => void requireParent().then((ok) => { if (ok) router.push('/family'); })} />
         </View>
       )}
-      {ages ? (
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>
-          {AGE_BANDS.map((band) => (
-            <Chip key={band} testID={'kid-age-' + band} label={'Ages ' + SHORT_AGE[band]} selected={ageBand === band} onPress={() => { setAgeBand(band); setAges(false); }} />
-          ))}
-        </View>
-      ) : null}
       <AppText variant="small" style={{ textAlign: 'center' }}>Everything here is chosen for {AGE_LABELS[ageBand].toLowerCase()}.</AppText>
     </Screen>
   );

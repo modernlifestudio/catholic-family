@@ -82,7 +82,7 @@ test('Build 21: Parents Space keeps every job and regains the faith plan and Adv
 
 test('Build 21: build number, Android icon layers and audit file', () => {
   const app = JSON.parse(src('app.json')).expo;
-  assert.equal(app.ios.buildNumber, '22');
+  assert.equal(app.ios.buildNumber, '23');
   assert.equal(app.version, '1.0.0');
   assert.equal(app.android.adaptiveIcon.backgroundColor, '#16264F');
   assert.ok(existsSync(new URL('qa-v21/feature-regression-audit.md', root)));

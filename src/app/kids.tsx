@@ -1,10 +1,8 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Redirect, router } from 'expo-router';
-import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { SHORT_AGE } from '../components/AgeBar';
-import { AppText, Chip, Screen } from '../components/ui';
-import { AGE_BANDS } from '../content/types';
+import { AppText, Screen } from '../components/ui';
 import { AGE_LABELS } from '../logic/age';
 import { PICKER_TITLE, kidLook, needsKidPicker } from '../logic/kidPicker';
 import { childLocked } from '../logic/premium';
@@ -17,9 +15,8 @@ import { useTheme } from '../theme/ThemeContext';
  * One tap opens that child's own space. One-child families go straight in.
  */
 export default function WhoIsPlaying() {
-  const { family, isPremium, setActiveChild, setAgeBand } = useFamily();
+  const { family, isPremium, setActiveChild } = useFamily();
   const { palette } = useTheme();
-  const [browse, setBrowse] = useState(false);
   if (!family) return null;
   if (!needsKidPicker(family)) return <Redirect href="/kid-space" />;
   return (
@@ -55,16 +52,6 @@ export default function WhoIsPlaying() {
           );
         })}
       </View>
-      <View style={{ alignItems: 'center' }}>
-        <Chip testID="kid-browse-age" label={browse ? 'Hide ages' : 'Browse another age'} selected={browse} onPress={() => setBrowse(!browse)} />
-      </View>
-      {browse ? (
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>
-          {AGE_BANDS.map((band) => (
-            <Chip key={band} testID={'kid-browse-' + band} label={'Ages ' + SHORT_AGE[band]} onPress={() => { setAgeBand(band); router.push('/kid-space'); }} />
-          ))}
-        </View>
-      ) : null}
       <AppText variant="small" color={palette.muted} style={{ textAlign: 'center' }}>Grown-ups add or change children in Parents Space.</AppText>
     </Screen>
   );

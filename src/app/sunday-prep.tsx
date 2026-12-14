@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { ParentAgeMenu } from '../components/AgeBar';
 import { View } from 'react-native';
 import { ListenButton } from '../components/Listen';
 import { AppText, Card, Screen, WordChip } from '../components/ui';
@@ -22,6 +23,7 @@ export default function SundayPrepScreen() {
   const prep = sundayPrep({ theme: cue.theme, words: cue.words, gospel: cue.readings?.gospel ?? null, season: mass.day.season }, ageBand);
   return (
     <Screen back title="Sunday prep" kicker={formatLong(mass.date) + ' · ' + AGE_LABELS[ageBand]}>
+      <ParentAgeMenu />
       <Card>
         <AppText variant="label">Before Mass</AppText>
         <AppText variant="heading">{mass.main?.name ?? 'This Sunday'}</AppText>

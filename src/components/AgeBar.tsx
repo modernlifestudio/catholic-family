@@ -68,3 +68,23 @@ export function ShowingFor() {
     </View>
   );
 }
+
+/**
+ * Build 23: the parents' age menu. Just the five age brackets, at the top of Parents Space screens,
+ * so a parent can tailor a talk, plan or prayer to each child in the house. Never shown in Kids Space.
+ */
+export function ParentAgeMenu({ value, onPick }: { value?: string; onPick?: (band: (typeof AGE_BANDS)[number]) => void }) {
+  const { family, ageBand, setAgeBand } = useFamily();
+  if (!family) return null;
+  const current = value ?? ageBand;
+  return (
+    <View testID="parent-age-menu" style={{ gap: 6 }}>
+      <AppText variant="label">Tailor for ages</AppText>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        {AGE_BANDS.map((band) => (
+          <Chip key={band} testID={'parent-age-' + band} label={SHORT_AGE[band]} selected={current === band} onPress={() => (onPick ? onPick(band) : setAgeBand(band))} />
+        ))}
+      </View>
+    </View>
+  );
+}

@@ -62,8 +62,8 @@ test('one tap on a child switches to that child and their age', () => {
 test('the age bar is on Home, Stories & Play and every library list, with no Parent Gate', () => {
   const bar = read('components/AgeBar.tsx');
   assert.doesNotMatch(bar, /requireParent|ParentGate/);
-  // Build 20: Kids Space picks the child first; kid screens show one quiet line instead of chips.
-  for (const screen of ['app/(tabs)/games.tsx', 'app/library/[kind].tsx']) assert.match(read(screen), /<ShowingFor/);
+  // Build 23: Kids Space picks the child first; kid screens show no child or age menu at all.
+  for (const screen of ['app/(tabs)/games.tsx', 'app/library/[kind].tsx']) assert.doesNotMatch(read(screen), /<ShowingFor|<AgeBar|<ParentAgeMenu/);
   assert.match(read('app/kids.tsx'), /kid-card-/);
   assert.doesNotMatch(read('components/ChildSwitcher.tsx'), /requireParent/);
 });

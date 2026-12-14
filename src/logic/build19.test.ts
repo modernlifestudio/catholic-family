@@ -242,7 +242,7 @@ test('In-app nudge (Build 22): after 3 different days of use or 3 locked taps, t
 test('Build 19: iOS build number 19, version 1.0.0, local notifications without push entitlement', () => {
   const app = JSON.parse(readFileSync(join(SRC, '..', 'app.json'), 'utf8')).expo;
   assert.equal(app.version, '1.0.0');
-  assert.equal(app.ios.buildNumber, '22');
+  assert.equal(app.ios.buildNumber, '23');
   const plugin = app.plugins.find((p: unknown) => Array.isArray(p) && p[0] === 'expo-notifications');
   assert.ok(plugin, 'expo-notifications plugin');
   assert.equal(plugin[1].enableRemoteNotifications, false);

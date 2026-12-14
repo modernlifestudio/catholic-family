@@ -5,7 +5,7 @@ Premium; one free try of an extra then "Ask a grown-up" with no buy button; firs
 import asyncio, os, json, re
 from playwright.async_api import async_playwright
 OUT=os.path.join(os.path.dirname(__file__),'..','qa-v22'); os.makedirs(OUT,exist_ok=True)
-BASE='http://127.0.0.1:8823'
+BASE='http://127.0.0.1:8824'
 DEAD=re.compile(r"(?i:Not enough|Unknown game|Unmatched Route|This screen doesn|not found|undefined|artificial intelligence|Unlimited children)|\bNaN\b|\bAI\b")
 AUDIT_JS="""() => { const w = window.innerWidth; const sw = document.scrollingElement.scrollWidth; const off = []; const clip = [];
  const leaves = [...document.querySelectorAll('div,span')].filter(e => e.childElementCount === 0 && (e.innerText||'').trim().length > 0);

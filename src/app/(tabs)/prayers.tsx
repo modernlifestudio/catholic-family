@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { ListScreen } from '../../components/ListScreen';
-import { AgeBar } from '../../components/AgeBar';
+import { ParentAgeMenu } from '../../components/AgeBar';
 import { AppText, Card, Chip, EmptyState, ListGroup, ListRow, LockDot, SearchField, Segmented } from '../../components/ui';
 import { getPrayer, planSource, prayers, prompts, resolveCycle } from '../../content/catalog';
 import { itemMatchesAge } from '../../logic/age';
@@ -70,7 +70,7 @@ export default function PrayScreen() {
 
   const header = (
     <>
-      <AgeBar />
+      <ParentAgeMenu />
       <SearchField testID="prayers-search" value={query} onChangeText={setQuery} placeholder={'Search ' + (meta.prayers.length + prayers.length) + ' prayers'} />
       {searching ? (
         <AppText variant="small">{rows.length} prayers found</AppText>

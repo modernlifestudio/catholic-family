@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { View } from 'react-native';
 import { ParentCard } from '../components/Hub';
+import { ParentAgeMenu } from '../components/AgeBar';
 import { AppText, Screen } from '../components/ui';
 import { useParentGate } from '../features/ParentGate';
 import { useFamily } from '../state/FamilyContext';
@@ -22,6 +23,7 @@ export default function ParentsSpace() {
   const inSeason = !!zeroPrepFor(family.previewDate ?? localIso());
   return (
     <Screen back title="Parents Space" kicker="For grown-ups">
+      <ParentAgeMenu />
       <ParentCard testID="parents-prayer" icon="hands-pray" title="Today’s family prayer" line={today.prayer?.title ?? 'Sign of the Cross'} onPress={() => router.push({ pathname: '/prayer/[id]', params: { id: today.prayerId } })} />
       {weekAheadDue(family.previewDate ?? localIso(), isPremium) ? (
         <ParentCard testID="parents-week-ahead" icon="calendar-week" title="Plan next week" line="Monday’s plan, the next Sunday’s Mass and the week ahead" badge="Premium" onPress={() => router.push({ pathname: '/plan', params: { date: nextMonday(family.previewDate ?? localIso()) } })} />

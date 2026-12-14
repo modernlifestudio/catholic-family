@@ -48,7 +48,7 @@ export default function SaintsBrowser() {
         <Card accessibilityLabel={r.name + ', ' + formatFeast(r.feast)} onPress={() => open(r)}>
           <AppText variant="label">{formatFeast(r.feast)}{r.uk ? ' · UK and Ireland' : ''}</AppText>
           <AppText variant="heading">{r.name}</AppText>
-          {r.line ? <AppText variant="small" numberOfLines={1}>{r.line}</AppText> : null}
+          {r.line ? <AppText variant="small">{r.line}</AppText> : null}
         </Card>
       )}
       empty={<View><EmptyState title="No saints found" body="Try another month, theme or word." /></View>}

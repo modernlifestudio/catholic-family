@@ -3,7 +3,6 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { ListScreen } from '../../components/ListScreen';
-import { ShowingFor } from '../../components/AgeBar';
 import { AppText, Card, ListGroup, ListRow, LockDot, SearchField } from '../../components/ui';
 import { quizzes } from '../../content/catalog';
 import type { AgeBand } from '../../content/types';
@@ -47,7 +46,6 @@ export default function GamesScreen() {
 
   const header = (
     <>
-      <ShowingFor />
       {searching ? null : (
         <>
           <AppText variant="small">{gamesBlurb(browse, list.length)}</AppText>

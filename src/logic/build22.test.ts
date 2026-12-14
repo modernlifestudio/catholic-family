@@ -201,5 +201,5 @@ test('Build 22 copy: written for one child, honest free line, no "AI", no price 
   assert.equal(SUBSCRIPTION.trialDays, 7);
   assert.deepEqual([...PRODUCTS_FOR_SALE], ['catholic_family_annual', 'catholic_family_monthly']);
   const app = JSON.parse(src('../app.json'));
-  assert.equal(app.expo.ios.buildNumber, '22');
+  assert.equal(app.expo.ios.buildNumber, '23');
 });

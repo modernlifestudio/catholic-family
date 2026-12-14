@@ -96,13 +96,13 @@ test('Build 20 kid picker: a layer only on multi-kid devices, no menu bar in a c
   const picker = src('app/kids.tsx');
   assert.match(picker, /Who’s playing\?|PICKER_TITLE/);
   assert.match(picker, /kid-card-/);
-  assert.match(picker, /Browse another age/);
+  assert.doesNotMatch(picker, /Browse another age/, 'Build 23: no age menu on kid pages');
   assert.match(picker, /Redirect href="\/kid-space"/);
   const space = src('app/kid-space.tsx') + src('logic/kidPicker.ts').replace(/id: '([a-z-]+)'/g, "kids-$1 id: '$1'");
   assert.match(space, /Switch child/);
   assert.doesNotMatch(space, /<AgeBar/);
   for (const tile of ['kids-stories', 'kids-games', 'kids-prayers', 'kids-saints']) assert.match(space, new RegExp(tile));
-  assert.match(space, /Change age/);
+  assert.doesNotMatch(space, /Change age/, 'Build 23: no age menu on kid pages');
   assert.match(space, /Add child/);
   assert.doesNotMatch(src('app/(tabs)/games.tsx'), /<AgeBar/);
   assert.match(src('app/(tabs)/index.tsx'), /router.push\('\/kids'\)/);
@@ -127,6 +127,6 @@ test('Build 20 lineup, touch targets and build number', () => {
   assert.ok(gameLineup('2-4').some((g) => g.kind === 'who-am-i'));
   assert.match(src('theme/tokens.ts'), /min: 48/);
   const app = JSON.parse(readFileSync(new URL('../../app.json', import.meta.url), 'utf8'));
-  assert.equal(app.expo.ios.buildNumber, '22');
+  assert.equal(app.expo.ios.buildNumber, '23');
   assert.equal(app.expo.version, '1.0.0');
 });

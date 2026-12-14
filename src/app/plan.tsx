@@ -1,4 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
+import { ParentAgeMenu } from '../components/AgeBar';
 import { useMemo, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { AppText, Banner, Button, Card, PremiumPanel, Screen } from '../components/ui';
@@ -25,6 +26,7 @@ export default function PlanScreen() {
   if (planDayLocked(plan.date, family.previewDate ?? localIso(), isPremium)) {
     return (
       <Screen back title={formatLong(plan.date)} kicker={AGE_LABELS[ageBand]}>
+      <ParentAgeMenu />
         <PremiumPanel what="Every day of the family year" />
         <Button label="Open today’s plan" tone="secondary" onPress={() => router.replace('/plan')} />
       </Screen>

@@ -1,4 +1,5 @@
 import { router } from 'expo-router';
+import { ParentAgeMenu } from '../../components/AgeBar';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, Switch, View } from 'react-native';
 import { AppText, Button, Card, ListGroup, ListRow, Screen, WordChip } from '../../components/ui';
@@ -24,6 +25,7 @@ export default function MassTab() {
   const colour = mass.main?.colour ?? 'green';
   return (
     <Screen back title="Mass Follower" kicker="Follow the Mass, quietly">
+      <ParentAgeMenu />
       <Card>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <View
