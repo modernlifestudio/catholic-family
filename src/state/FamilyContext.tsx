@@ -1,5 +1,4 @@
-import { cancelTrialReminder, startTrialReminder, currentPreview, devicePreviewActive, loadPreview, subscribeConversion } from './conversionStore';
-import type { PreviewRecord } from '../logic/conversion';
+import { cancelTrialReminder, startTrialReminder } from './conversionStore';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { anyReminderOn, type ReminderPrefs } from '../logic/reminders';
 import { countFreeOpen, countLockedTap, markFirstWinShown, markNudgeShown } from '../logic/nudges';
@@ -92,10 +91,8 @@ type FamilyContextValue = {
   email: string | null;
   family: FamilyData | null;
   isPremium: boolean;
-  /** Premium from the App Store only (not the free device preview). */
+  /** Premium from the App Store only. */
   storePremium: boolean;
-  /** The free device Premium preview record, for the Parents Space banner. */
-  preview: PreviewRecord | null;
   ageBand: AgeBand;
   childId: string;
   signUp: (input: SignUpInput) => Promise<string | null>;
@@ -155,12 +152,6 @@ const FamilyContext = createContext<FamilyContextValue | null>(null);
 
 export function FamilyProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
-  const [conversionTick, setConversionTick] = useState(0);
-  useEffect(() => {
-    const off = subscribeConversion(() => setConversionTick((n) => n + 1));
-    void loadPreview();
-    return off;
-  }, []);
   const [email, setEmail] = useState<string | null>(null);
   const [accounts, setAccounts] = useState<Record<string, FamilyData>>({});
   const accountsRef = useRef(accounts);
@@ -298,9 +289,8 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
       ready,
       email,
       family,
-      isPremium: family ? premiumActive(family) || devicePreviewActive() : false,
+      isPremium: family ? premiumActive(family) : false,
       storePremium: family ? premiumActive(family) : false,
-      preview: currentPreview(),
       ageBand,
       childId,
       signUp: async (input) => {
@@ -508,7 +498,7 @@ export function FamilyProvider({ children }: { children: ReactNode }) {
         persist(null, next);
       },
     };
-  }, [accounts, email, family, persist, ready, syncGrants, updateFamily, conversionTick]);
+  }, [accounts, email, family, persist, ready, syncGrants, updateFamily]);
 
   return <FamilyContext.Provider value={value}>{children}</FamilyContext.Provider>;
 }

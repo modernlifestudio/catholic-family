@@ -19,13 +19,12 @@ AUDIT_JS="""() => { const w = window.innerWidth; const sw = document.scrollingEl
  return { sw, w, off: off.slice(0,6), clip: clip.slice(0,6), text: document.body.innerText }; }"""
 rows=[]; issues=[]; log=[]
 def set_js():
-    return """([kids, premium, previewDate]) => { let done = 0;
- localStorage.setItem('cf_premium_preview_v1', JSON.stringify({ firstOpenOn: '2026-01-01', startedOn: '2026-01-01', endShown: true }));
+    return """([kids, premium, previewDate, nudges]) => { let done = 0;
  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); const raw = localStorage.getItem(k);
   if (!raw || raw.indexOf('activeChildId') < 0) continue; let data; try { data = JSON.parse(raw); } catch (e) { continue; }
   const visit = (o) => { if (!o || typeof o !== 'object') return; if (Array.isArray(o.children) && 'activeChildId' in o) {
      o.children = kids.map((c, j) => ({ id: 'qa_child_' + j, displayName: c[0], ageBand: c[1] })); o.activeChildId = 'qa_child_0'; o.viewBand = null;
-     o.previewDate = previewDate; o.tasted = []; o.nudges = { lockedTaps: 0, freeOpens: 0, firstShownDay: null, lastShownDay: null, shownCount: 0 };
+     o.previewDate = previewDate; o.tasted = []; o.nudges = nudges || { lockedTaps: 0, freeOpens: 0, firstShownDay: null, lastShownDay: null, shownCount: 0 };
      o.subscription = premium ? { plan: 'annual', status: 'active', renewsOrExpiresOn: '2027-12-31' } : { plan: 'free', status: 'free', renewsOrExpiresOn: null }; done++; }
      for (const v of Object.values(o)) visit(v); };
   visit(data); localStorage.setItem(k, JSON.stringify(data)); } return done; }"""
@@ -44,11 +43,16 @@ async def audit(page, label, shot=None, full=True):
 def expect(cond, label, msg):
     log.append(('PASS ' if cond else 'FAIL ') + label + ': ' + msg)
     if not cond: issues.append({'where': label, 'issue': 'expectation failed: ' + msg})
-async def fresh(page, kids, premium, date):
-    await page.evaluate(set_js(), [kids, premium, date])
+async def fresh(page, kids, premium, date, nudges=None):
+    await page.evaluate(set_js(), [kids, premium, date, nudges])
     await page.goto(BASE + '/', wait_until='networkidle'); await page.wait_for_timeout(1600)
 async def click(page, tid, wait=1300):
     await page.get_by_test_id(tid).first.click(); await page.wait_for_timeout(wait)
+async def card_shot(page, tid, name):
+    loc = page.get_by_test_id(tid).first
+    if await loc.count():
+        await loc.scroll_into_view_if_needed(); await page.wait_for_timeout(400)
+        await page.screenshot(path=os.path.join(OUT, name + '.png'))
 async def has(page, tid):
     return await page.get_by_test_id(tid).count() > 0
 async def run(b, vw, vh):
@@ -67,6 +71,9 @@ async def run(b, vw, vh):
     box = await page.get_by_test_id('trial-start').bounding_box()
     expect(box is not None and box['y'] + box['height'] <= vh, tag + ' trial', 'Start trial button above the fold (bottom %s of %s)' % (round(box['y'] + box['height']) if box else None, vh))
     await click(page, 'trial-free', 1500)
+    # Build 22: no device Premium preview. Straight after Continue with Free the family is on the free tier (free-only Tomorrow peek is shown).
+    t = await audit(page, tag + ' hub straight after Continue with Free')
+    expect(await has(page, 'hub-tomorrow') and 'premium preview' not in t.lower(), tag + ' free from day 1', 'free tier straight after Continue with Free, no preview')
     # ---------- Free, one child, every age ----------
     for name, band in [['Mia', '2-4'], ['Ava', '5-7'], ['Sofia', '8-11'], ['Tom', '12-14'], ['Grace', '15-18']]:
         await fresh(page, [[name, band]], False, '2026-12-14')
@@ -102,9 +109,19 @@ async def run(b, vw, vh):
     await click(page, 'parents-week-ahead')
     t = await audit(page, tag + ' week ahead (locked plan)')
     expect('part of premium' in t.lower(), tag + ' week ahead', 'Premium panel for parents')
+    # ---------- First-day card and the nudge (one card at a time) ----------
+    await fresh(page, [['Ava', '5-7']], False, '2026-12-14', {'lockedTaps': 0, 'freeOpens': 1, 'firstShownDay': None, 'lastShownDay': None, 'shownCount': 0, 'activeDays': 1, 'lastActiveDay': '2026-12-13', 'firstWinShown': False})
+    t = await audit(page, tag + ' first-day card', 'hub-first-win-' + tag, True)
+    expect(await has(page, 'hub-first-win') and not await has(page, 'hub-nudge'), tag + ' first-day card', 'shown alone')
+    await card_shot(page, 'hub-first-win', 'card-first-win-' + tag)
+    await fresh(page, [['Ava', '5-7']], False, '2026-12-14', {'lockedTaps': 3, 'freeOpens': 4, 'firstShownDay': None, 'lastShownDay': None, 'shownCount': 0, 'activeDays': 3, 'lastActiveDay': '2026-12-13', 'firstWinShown': True})
+    t = await audit(page, tag + ' nudge card', 'hub-nudge-' + tag, True)
+    expect(await has(page, 'hub-nudge') and not await has(page, 'hub-first-win'), tag + ' nudge card', 'shown alone')
+    await card_shot(page, 'hub-nudge', 'card-nudge-' + tag)
     await fresh(page, [['Ava', '5-7']], False, '2027-02-05')
-    t = await audit(page, tag + ' free hub before Lent', 'hub-lent-' + tag, False)
+    t = await audit(page, tag + ' free hub before Lent', 'hub-lent-' + tag, True)
     expect('Lent starts in 5 days' in t, tag + ' hub', 'Lent banner')
+    await card_shot(page, 'hub-season', 'card-lent-banner-' + tag)
     await page.goto(BASE + '/paywall', wait_until='networkidle')
     t = await audit(page, tag + ' paywall free', 'paywall-free-' + tag)
     expect('The whole Catholic year for your family' in t and 'every child' not in t.lower().replace('every child in your family, if you have more than one', ''), tag + ' paywall', 'single-child lead')

@@ -10,6 +10,15 @@
    "dead": []
   },
   {
+   "where": "375x667 hub straight after Continue with Free",
+   "url": "/",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
    "where": "375x667 free kid-space 2-4",
    "url": "/kid-space",
    "w": 375,
@@ -262,6 +271,24 @@
    "dead": []
   },
   {
+   "where": "375x667 first-day card",
+   "url": "/",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "375x667 nudge card",
+   "url": "/",
+   "w": 375,
+   "scrollWidth": 375,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
    "where": "375x667 free hub before Lent",
    "url": "/",
    "w": 375,
@@ -318,6 +345,15 @@
   {
    "where": "390x844 first-open trial",
    "url": "/trial",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 hub straight after Continue with Free",
+   "url": "/",
    "w": 390,
    "scrollWidth": 390,
    "off": [],
@@ -577,6 +613,24 @@
    "dead": []
   },
   {
+   "where": "390x844 first-day card",
+   "url": "/",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "390x844 nudge card",
+   "url": "/",
+   "w": 390,
+   "scrollWidth": 390,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
    "where": "390x844 free hub before Lent",
    "url": "/",
    "w": 390,
@@ -633,6 +687,15 @@
   {
    "where": "430x932 first-open trial",
    "url": "/trial",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 hub straight after Continue with Free",
+   "url": "/",
    "w": 430,
    "scrollWidth": 430,
    "off": [],
@@ -892,6 +955,24 @@
    "dead": []
   },
   {
+   "where": "430x932 first-day card",
+   "url": "/",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
+   "where": "430x932 nudge card",
+   "url": "/",
+   "w": 430,
+   "scrollWidth": 430,
+   "off": [],
+   "clip": [],
+   "dead": []
+  },
+  {
    "where": "430x932 free hub before Lent",
    "url": "/",
    "w": 430,
@@ -953,6 +1034,7 @@
   "PASS 375x667 trial: honest free line",
   "PASS 375x667 trial: yearly price shown",
   "PASS 375x667 trial: Start trial button above the fold (bottom 501 of 667)",
+  "PASS 375x667 free from day 1: free tier straight after Continue with Free, no preview",
   "PASS 375x667 free 2-4: extras show Free try",
   "PASS 375x667 2-4: kids-picture-play first try opens the real screen",
   "PASS 375x667 2-4: kids-picture-play second visit says Ask a grown-up",
@@ -986,6 +1068,8 @@
   "PASS 375x667 15-18: today’s free quiz labelled",
   "PASS 375x667 parents: Plan next week shown on Saturday",
   "PASS 375x667 week ahead: Premium panel for parents",
+  "PASS 375x667 first-day card: shown alone",
+  "PASS 375x667 nudge card: shown alone",
   "PASS 375x667 hub: Lent banner",
   "PASS 375x667 paywall: single-child lead",
   "PASS 375x667 paywall: prices unchanged",
@@ -1000,6 +1084,7 @@
   "PASS 390x844 trial: honest free line",
   "PASS 390x844 trial: yearly price shown",
   "PASS 390x844 trial: Start trial button above the fold (bottom 571 of 844)",
+  "PASS 390x844 free from day 1: free tier straight after Continue with Free, no preview",
   "PASS 390x844 free 2-4: extras show Free try",
   "PASS 390x844 2-4: kids-picture-play first try opens the real screen",
   "PASS 390x844 2-4: kids-picture-play second visit says Ask a grown-up",
@@ -1033,6 +1118,8 @@
   "PASS 390x844 15-18: today’s free quiz labelled",
   "PASS 390x844 parents: Plan next week shown on Saturday",
   "PASS 390x844 week ahead: Premium panel for parents",
+  "PASS 390x844 first-day card: shown alone",
+  "PASS 390x844 nudge card: shown alone",
   "PASS 390x844 hub: Lent banner",
   "PASS 390x844 paywall: single-child lead",
   "PASS 390x844 paywall: prices unchanged",
@@ -1047,6 +1134,7 @@
   "PASS 430x932 trial: honest free line",
   "PASS 430x932 trial: yearly price shown",
   "PASS 430x932 trial: Start trial button above the fold (bottom 571 of 932)",
+  "PASS 430x932 free from day 1: free tier straight after Continue with Free, no preview",
   "PASS 430x932 free 2-4: extras show Free try",
   "PASS 430x932 2-4: kids-picture-play first try opens the real screen",
   "PASS 430x932 2-4: kids-picture-play second visit says Ask a grown-up",
@@ -1080,6 +1168,8 @@
   "PASS 430x932 15-18: today’s free quiz labelled",
   "PASS 430x932 parents: Plan next week shown on Saturday",
   "PASS 430x932 week ahead: Premium panel for parents",
+  "PASS 430x932 first-day card: shown alone",
+  "PASS 430x932 nudge card: shown alone",
   "PASS 430x932 hub: Lent banner",
   "PASS 430x932 paywall: single-child lead",
   "PASS 430x932 paywall: prices unchanged",

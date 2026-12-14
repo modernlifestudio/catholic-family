@@ -1,8 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import {
-  previewActive, previewBannerText, previewDaysLeft, previewEndDue, recordFirstOpen, startPreview,
   trialCta, trialPlanLine, trialReminderFor, trialReminderStillWanted, trialSmallPrint, TRIAL_REMINDER_BODY,
 } from './conversion';
 
@@ -47,31 +46,14 @@ test('Build 21 conversion 2: day-5 reminder, scheduled only after a yearly trial
   assert.ok(pkg.dependencies['expo-notifications']);
 });
 
-test('Build 21 conversion 3: free Premium preview counted from first open, ends cleanly, shown once, kept across reinstall', () => {
-  const first = recordFirstOpen(null, '2026-12-01');
-  assert.equal(previewActive(first, '2026-12-01'), false, 'not started until Continue with Free');
-  const started = startPreview(first, '2026-12-01');
-  assert.equal(previewActive(started, '2026-12-01'), true);
-  assert.equal(previewDaysLeft(started, '2026-12-01'), 7);
-  assert.equal(previewBannerText(started, '2026-12-01'), 'Premium preview: 7 days left');
-  assert.equal(previewBannerText(started, '2026-12-07'), 'Premium preview: 1 day left');
-  assert.equal(previewActive(started, '2026-12-07'), true);
-  assert.equal(previewActive(started, '2026-12-08'), false, 'falls back to free on day 8');
-  assert.equal(previewBannerText(started, '2026-12-08'), null);
-  assert.equal(previewEndDue(started, '2026-12-08'), true);
-  assert.equal(previewEndDue({ ...started, endShown: true }, '2026-12-09'), false, 'paywall shown once');
-  const late = startPreview(recordFirstOpen(null, '2026-12-01'), '2026-12-05');
-  assert.equal(previewDaysLeft(late, '2026-12-05'), 3);
-  const restored = recordFirstOpen(started, '2026-12-20');
-  assert.equal(restored.firstOpenOn, '2026-12-01');
-  assert.equal(previewActive(startPreview(restored, '2026-12-20'), '2026-12-20'), false);
-  const neverStarted = recordFirstOpen(first, '2026-12-20');
-  assert.equal(startPreview(neverStarted, '2026-12-20').startedOn, null);
-  assert.match(src('state/conversionStore.ts'), /SecureStore\.setItemAsync/);
-  assert.match(src('state/FamilyContext.tsx'), /premiumActive\(family\) \|\| devicePreviewActive\(\)/);
-  assert.match(src('app/trial.tsx'), /void beginPreview\(\)/);
-  assert.match(src('app/parents.tsx'), /parents-preview-banner/);
-  assert.match(src('components/PreviewEndGate.tsx'), /router\.push\('\/paywall'\)/);
+test('Build 22: the free device Premium preview is gone, so the free tier starts on day 1', () => {
+  assert.doesNotMatch(src('logic/conversion.ts'), /previewActive|startPreview|previewBannerText|PREVIEW_DAYS/);
+  assert.doesNotMatch(src('state/conversionStore.ts'), /cf_premium_preview_v1|beginPreview|devicePreviewActive|startPreview/);
+  assert.match(src('state/FamilyContext.tsx'), /isPremium: family \? premiumActive\(family\) : false/);
+  assert.doesNotMatch(src('state/FamilyContext.tsx'), /devicePreviewActive/);
+  assert.doesNotMatch(src('app/trial.tsx'), /beginPreview|noteFirstOpen/);
+  assert.doesNotMatch(src('app/parents.tsx'), /parents-preview-banner|previewBannerText/);
+  assert.doesNotMatch(src('app/_layout.tsx'), /PreviewEndGate/);
+  assert.equal(existsSync(new URL('../components/PreviewEndGate.tsx', import.meta.url)), false);
   for (const f of ['app/parents.tsx', 'app/trial.tsx', 'logic/conversion.ts']) assert.doesNotMatch(src(f), /\bAI\b|artificial intelligence/);
-  assert.doesNotMatch(previewBannerText(started, '2026-12-02') ?? '', /trial|payment|Apple|charge/i);
 });

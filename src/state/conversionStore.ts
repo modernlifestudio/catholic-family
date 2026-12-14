@@ -3,26 +3,20 @@ import { Platform } from 'react-native';
 import * as SecureStore from 'expo-secure-store';
 import { localIso } from '../logic/dates';
 import {
-  previewActive,
-  previewEndDue,
-  recordFirstOpen,
-  startPreview,
   trialReminderFor,
   trialReminderStillWanted,
   TRIAL_REMINDER_BODY,
   TRIAL_REMINDER_HOUR,
   TRIAL_REMINDER_ID,
   TRIAL_REMINDER_TITLE,
-  type PreviewRecord,
   type TrialReminder,
 } from '../logic/conversion';
 
 /**
  * Build 21: device-held conversion state.
- * The Premium preview record is kept in the iOS keychain (SecureStore), which survives deleting and
- * reinstalling the app, with an AsyncStorage copy for the web preview. So a reinstall does not restart it.
+ * Build 22 removed the free device Premium preview: the free tier starts on day 1 and nothing here grants Premium.
+ * The day-5 reminder for the yearly Apple trial is kept in AsyncStorage.
  */
-const PREVIEW_KEY = 'cf_premium_preview_v1';
 const TRIAL_REMINDER_KEY = 'cf_trial_day5_v1';
 
 async function keychainGet(key: string): Promise<string | null> {
@@ -57,69 +51,6 @@ async function writeJson(key: string, value: unknown, keychain: boolean): Promis
   const raw = JSON.stringify(value);
   await AsyncStorage.setItem(key, raw).catch(() => undefined);
   if (keychain) await keychainSet(key, raw);
-}
-
-type Listener = () => void;
-const listeners = new Set<Listener>();
-let previewCache: PreviewRecord | null | undefined;
-let loading: Promise<void> | null = null;
-
-function emit() {
-  for (const l of listeners) l();
-}
-
-export function subscribeConversion(listener: Listener): () => void {
-  listeners.add(listener);
-  return () => listeners.delete(listener);
-}
-
-export function loadPreview(): Promise<void> {
-  if (!loading) {
-    loading = readJson<PreviewRecord>(PREVIEW_KEY, true).then((r) => {
-      previewCache = r && typeof r.firstOpenOn === 'string' ? r : null;
-      emit();
-    });
-  }
-  return loading;
-}
-
-export function currentPreview(): PreviewRecord | null {
-  return previewCache ?? null;
-}
-export function previewLoaded(): boolean {
-  return previewCache !== undefined;
-}
-
-async function savePreview(next: PreviewRecord) {
-  previewCache = next;
-  emit();
-  await writeJson(PREVIEW_KEY, next, true);
-}
-
-export async function noteFirstOpen(today = localIso()): Promise<void> {
-  await loadPreview();
-  const next = recordFirstOpen(currentPreview(), today);
-  if (next !== currentPreview()) await savePreview(next);
-}
-
-/** "Continue with Free": start the device Premium preview (no Apple ID, no purchase). */
-export async function beginPreview(today = localIso()): Promise<void> {
-  await loadPreview();
-  const next = startPreview(currentPreview(), today);
-  if (JSON.stringify(next) !== JSON.stringify(currentPreview())) await savePreview(next);
-}
-
-export async function markPreviewEndShown(): Promise<void> {
-  await loadPreview();
-  const r = currentPreview();
-  if (r && !r.endShown) await savePreview({ ...r, endShown: true });
-}
-
-export function devicePreviewActive(today = localIso()): boolean {
-  return previewActive(currentPreview(), today);
-}
-export function devicePreviewEndDue(today = localIso()): boolean {
-  return previewEndDue(currentPreview(), today);
 }
 
 /* ---------- Day-5 yearly trial reminder ---------- */

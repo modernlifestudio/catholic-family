@@ -1,6 +1,6 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Redirect, router } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Image, Pressable, View } from 'react-native';
 import { AppText, Banner, Button, Screen, TextLink } from '../components/ui';
 import { PRIVACY_POLICY_URL, TERMS_OF_USE_URL } from '../config/offers';
@@ -13,13 +13,12 @@ import { useFamily } from '../state/FamilyContext';
 import { useTheme } from '../theme/ThemeContext';
 import { useWindowDimensions } from 'react-native';
 import { SAVE_BADGE, trialCta, trialPlanLine, trialSmallPrint, type PlanId } from '../logic/conversion';
-import { beginPreview, noteFirstOpen } from '../state/conversionStore';
 
 /** Set the moment a new family is created, so the first open shows this screen once (cleared on leaving it). */
 let firstOpen = false;
 export function markFirstOpen(): void { firstOpen = true; }
 export function isFirstOpen(): boolean { return firstOpen; }
-function leave(): void { firstOpen = false; void beginPreview(); router.replace('/(tabs)'); }
+function leave(): void { firstOpen = false; router.replace('/(tabs)'); }
 
 type Icon = keyof typeof MaterialCommunityIcons.glyphMap;
 
@@ -60,9 +59,6 @@ export default function TrialWelcome() {
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
   const [plan, setPlan] = useState<PlanId>('annual');
-  useEffect(() => {
-    void noteFirstOpen();
-  }, []);
   if (!family) return <Redirect href="/" />;
   if (premiumActive(family)) { firstOpen = false; return <Redirect href="/(tabs)" />; }
   const annual = prices[SUBSCRIPTION.annual.id] ?? priceLine('annual', family.country).split(' ')[0];

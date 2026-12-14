@@ -1,10 +1,9 @@
-import { addDays, daysBetween } from './dates';
+import { addDays } from './dates';
 
 /**
  * Build 21 conversion tweaks, kept pure so tests can check every rule.
  * 1. Plan choice and wording on the first-open screen.
  * 2. Day-5 reminder for the yearly Apple free trial.
- * 3. A free 7-day Premium preview on this device, counted from first open.
  */
 
 export type PlanId = 'annual' | 'monthly';
@@ -48,57 +47,4 @@ export function trialReminderStillWanted(reminder: TrialReminder | null, subscri
   if (!reminder) return false;
   if (subscription.status !== 'trial') return false;
   return reminder.dueOn >= today;
-}
-
-/* ---------- Free Premium preview ---------- */
-
-export const PREVIEW_DAYS = 7;
-
-export type PreviewRecord = {
-  /** Day the family first opened the app (the first-open screen). */
-  firstOpenOn: string;
-  /** Day "Continue with Free" was tapped, if it was. */
-  startedOn: string | null;
-  /** The end-of-preview Premium page has been shown once. */
-  endShown: boolean;
-};
-
-export function previewEndsOn(record: PreviewRecord): string {
-  return addDays(record.firstOpenOn, PREVIEW_DAYS);
-}
-
-export function previewActive(record: PreviewRecord | null, today: string): boolean {
-  if (!record || !record.startedOn) return false;
-  return today < previewEndsOn(record);
-}
-
-/** Days left, counting today: 7 on the first day, 1 on the last day, 0 once it has ended. */
-export function previewDaysLeft(record: PreviewRecord | null, today: string): number {
-  if (!previewActive(record, today) || !record) return 0;
-  return Math.max(1, daysBetween(today, previewEndsOn(record)));
-}
-
-export function previewBannerText(record: PreviewRecord | null, today: string): string | null {
-  const left = previewDaysLeft(record, today);
-  if (!left) return null;
-  return 'Premium preview: ' + left + (left === 1 ? ' day left' : ' days left');
-}
-
-/** Record first open once. A later open (or reinstall that restores the keychain copy) never moves the date. */
-export function recordFirstOpen(record: PreviewRecord | null, today: string): PreviewRecord {
-  return record ?? { firstOpenOn: today, startedOn: null, endShown: false };
-}
-
-/** Start the preview only if it was never started and the 7 days from first open have not run out. */
-export function startPreview(record: PreviewRecord | null, today: string): PreviewRecord {
-  const base = recordFirstOpen(record, today);
-  if (base.startedOn) return base;
-  if (today >= previewEndsOn(base)) return base;
-  return { ...base, startedOn: today };
-}
-
-/** The preview ran and has now ended, and the Premium page has not yet been shown for it. */
-export function previewEndDue(record: PreviewRecord | null, today: string): boolean {
-  if (!record || !record.startedOn || record.endShown) return false;
-  return today >= previewEndsOn(record);
 }
